@@ -960,8 +960,16 @@
    "name": "Bobby Okereke",
    "pos": "LB",
    "status": "Out",
-   "injury": "OUT (late news)",
-   "snap": 1.0
+   "injury": "Foot",
+   "snap": 0.96
+  },
+  {
+   "team": "CAR",
+   "name": "Patrick Jones II",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.73
   },
   {
    "team": "CHI",
@@ -1477,6 +1485,14 @@
   },
   {
    "team": "NYG",
+   "name": "Andru Phillips",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.82
+  },
+  {
+   "team": "NYG",
    "name": "Shelby Harris",
    "pos": "DT",
    "status": "Out",
@@ -1578,6 +1594,14 @@
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
+  },
+  {
+   "team": "TB",
+   "name": "Antoine Winfield Jr.",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.79
   },
   {
    "team": "TEN",
