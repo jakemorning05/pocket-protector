@@ -90,7 +90,14 @@
       "qb": "D.Uiagalelei",
       "name": "DJ Uiagalelei",
       "through_week": 12,
-      "source": "NBC Sports / SI / Yahoo, Nov 26-27: Herbert (concussion) missed Wed-Thu practice, 'firmly on the wrong side of questionable'; Browning promoted. Week 12 only; remove if Herbert is cleared"
+      "source": "ESPN / Yahoo, Nov 27: Herbert ruled out (concussion); Uiagalelei starts"
+    },
+    {
+      "team": "SF",
+      "qb": "M.Jones",
+      "name": "Mac Jones",
+      "through_week": 12,
+      "source": "49ers.com / NFL.com / ESPN, Nov 27: Purdy (ankle) ruled out, Mac Jones starts; Shanahan optimistic for Week 13"
     }
   ],
   "players_out": [
@@ -383,6 +390,144 @@
       "name": "Abraham Lucas",
       "side": "off",
       "source": "NFL.com, Nov 26: ruled out vs SF (ankle)"
+    },
+    {
+      "team": "SF",
+      "name": "Jordan Watkins",
+      "side": "off",
+      "source": "49ers.com, Nov 27: OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Kayshon Boutte",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Brevin Jordan",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Keylan Rutledge",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Danielle Hunter",
+      "side": "def",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "IND",
+      "name": "Seth McGowan",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "IND",
+      "name": "Will Mallory",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "IND",
+      "name": "Jerry Tillery",
+      "side": "def",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "IND",
+      "name": "Charvarius Ward",
+      "side": "def",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "CIN",
+      "name": "Dalton Risner",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "NO",
+      "name": "Juwan Johnson",
+      "side": "off",
+      "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+    },
+    {
+      "team": "NYG",
+      "name": "Shelby Harris",
+      "side": "def",
+      "source": "CBS Sports, Nov 27: OUT"
+    },
+    {
+      "team": "MIN",
+      "name": "Christian Darrisaw",
+      "side": "off",
+      "source": "Vikings.com final report, Nov 27: OUT"
+    },
+    {
+      "team": "MIN",
+      "name": "Isaiah Rodgers",
+      "side": "def",
+      "source": "Vikings.com final report, Nov 27: OUT"
+    },
+    {
+      "team": "JAX",
+      "name": "Bhayshul Tuten",
+      "side": "off",
+      "source": "Yahoo Sports, Nov 27: OUT (foot/ankle)"
+    },
+    {
+      "team": "LAC",
+      "name": "Keaton Mitchell",
+      "side": "off",
+      "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+    },
+    {
+      "team": "SEA",
+      "name": "Quenton Nelson",
+      "side": "off",
+      "source": "Seahawks (Gregg Bell, KJR), Nov 27: OUT"
+    },
+    {
+      "team": "SEA",
+      "name": "Jarran Reed",
+      "side": "def",
+      "source": "Seahawks (Gregg Bell, KJR), Nov 27: OUT"
+    },
+    {
+      "team": "CAR",
+      "name": "Pat Jones",
+      "side": "def",
+      "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+    },
+    {
+      "team": "CAR",
+      "name": "Bobby Okereke",
+      "side": "def",
+      "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+    },
+    {
+      "team": "ARI",
+      "name": "Jon Gaines II",
+      "side": "off",
+      "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+    },
+    {
+      "team": "ARI",
+      "name": "Zachary Carter",
+      "side": "def",
+      "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+    },
+    {
+      "team": "LV",
+      "name": "Jackson Powers-Johnson",
+      "side": "off",
+      "source": "Ball Exclusives, Nov 27: hurt at practice, ruled out vs CLE"
     }
   ],
   "traded": [

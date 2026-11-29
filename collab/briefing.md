@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Nov 27, 1:42 PM ET)
+# Model briefing (updated Sun, Nov 29, 12:00 AM ET)
 
 - Picking winners this season: 119-48. Betting favorites on the same games: 114-53.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -7,17 +7,17 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ MIN | 2026-11-29 13:00 | Michael Penix Jr. / Kirk Cousins | 69% | 73% | +6.5 | -7.0 | 44.5 | 41.5 |
+| ATL @ MIN | 2026-11-29 13:00 | Michael Penix Jr. / Kirk Cousins | 69% | 72% | +6.5 | -6.5 | 44.5 | 41.5 |
 | BAL @ HOU | 2026-11-29 13:00 | Jacoby Brissett / C.J. Stroud | 70% | 74% | +6.8 | -6.5 | 43.8 | 47.5 |
 | NO @ CIN | 2026-11-29 13:00 | Tyler Shough / Joe Burrow | 78% | 81% | +10.1 | -9.5 | 51.0 | 48.5 |
-| NYG @ IND | 2026-11-29 13:00 | J.J. McCarthy / Anthony Richardson | 52% | 30% | +0.5 | +5.5 | 44.9 | 41.5 |
+| NYG @ IND | 2026-11-29 13:00 | J.J. McCarthy / Anthony Richardson | 52% | 31% | +0.5 | +4.5 | 44.9 | 41.5 |
 | NYJ @ MIA | 2026-11-29 13:00 | Geno Smith / Kyle McCord | 29% | 31% | -7.0 | +5.5 | 41.8 | 39.5 |
-| TEN @ JAX | 2026-11-29 13:00 | Cam Ward / Trevor Lawrence | 89% | 87% | +16.1 | -14.0 | 46.9 | 48.5 |
-| NE @ LAC | 2026-11-29 16:05 | Tommy DeVito / DJ Uiagalelei | 51% | 42% | +0.2 | +3.0 | 41.0 | 34.5 |
-| SEA @ SF | 2026-11-29 16:25 | Sam Darnold / Brock Purdy | 57% | 47% | +2.3 | +1.5 | 47.5 | 42.5 |
+| TEN @ JAX | 2026-11-29 13:00 | Cam Ward / Trevor Lawrence | 89% | 86% | +16.1 | -13.5 | 46.9 | 48.5 |
+| NE @ LAC | 2026-11-29 16:05 | Tommy DeVito / DJ Uiagalelei | 51% | 39% | +0.2 | +3.0 | 41.0 | 35.5 |
+| SEA @ SF | 2026-11-29 16:25 | Sam Darnold / Mac Jones | 44% | 48% | -2.0 | +1.5 | 45.0 | 41.5 |
 | WAS @ ARI | 2026-11-29 16:25 | Jayden Daniels / Josh Johnson | 37% | 25% | -4.4 | +6.5 | 46.6 | 41.5 |
-| LV @ CLE | 2026-11-29 20:20 | Fernando Mendoza / Deshaun Watson | 65% | 68% | +4.9 | -4.5 | 42.9 | 38.5 |
-| CAR @ TB | 2026-11-30 20:15 | Bryce Young / Baker Mayfield | 62% | 59% | +3.9 | -3.0 | 47.3 | 43.5 |
+| LV @ CLE | 2026-11-29 20:20 | Fernando Mendoza / Deshaun Watson | 65% | 71% | +4.9 | -6.0 | 42.9 | 38.5 |
+| CAR @ TB | 2026-11-30 20:15 | Bryce Young / Baker Mayfield | 62% | 60% | +3.9 | -3.0 | 47.3 | 43.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -26,7 +26,6 @@
 
 ## Injury and role notes the model is using
 
-- Justin Herbert: Concussion protocol, missed Wednesday and Thursday; the model assumes DJ Uiagalelei starts Week 12
 - Carson Wentz: Now Minnesota’s backup after the Kirk Cousins trade
 - Keenan Allen: Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now
 - Fernando Mendoza: Rookie takes over in Las Vegas after the Cousins trade
@@ -37,7 +36,6 @@
 - Travis Etienne: Activated from IR; first game since Week 3
 - Kyle McCord: Starts at QB through Week 13 while Malik Willis is on IR
 - Derrick Henry: Full practice Thursday; must clear the concussion protocol, expected to play
-- Brock Purdy: Ankle; missed practice Wednesday and Thursday, day to day
 - Sam Darnold: Full practices Wednesday and Thursday; set to start
 - Josh Johnson: Starts Week 12 with Carson Beck ruled out
 - Emmett Johnson: Starts again with Walker out; 100+ rushing yards in each of the last two games
@@ -45,12 +43,17 @@
 - Christian Watson: Concussion in Week 12; 11 days until Week 13 at New Orleans
 - Tyler Higbee: Chest injury in Week 12; no Week 13 status yet
 - Woody Marks: Full practice Wednesday; still has to clear the concussion protocol
-- Brock Bowers: Limited Wednesday (ankle); Raiders optimistic he plays Sunday
+- Brock Bowers: Questionable (ankle); missed Friday's practice
 - Colston Loveland: Headed to IR (knee)
-- DJ Uiagalelei: Expected to make his first start with Herbert in the concussion protocol
+- DJ Uiagalelei: First NFL start with Herbert out
+- Mac Jones: Starts Week 12 with Brock Purdy out
 
 ## Recent headlines
 
+- SF: Brock Purdy (ankle) is out Sunday against Seattle, so Mac Jones makes his first start of the season. Kyle Shanahan says Purdy doesn't need surgery and is optimistic for Week 13. The model now has Jones. (NFL.com and ESPN, Nov 27)
+- LAC: Justin Herbert is officially out (concussion). DJ Uiagalelei makes his first NFL start against Tommy DeVito and the Patriots, with Jake Browning as his backup. (ESPN, Nov 27)
+- MIN: The Vikings ruled out WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers against Atlanta. Houston is without Danielle Hunter and Kayshon Boutte, and Indianapolis is missing five, including CB Charvarius Ward and RT Jalen Travis. (Vikings.com and NFL.com, Nov 27)
+- JAX: Jacksonville ruled out RB Bhayshul Tuten (foot/ankle) a few hours after Parker Washington, so the Jaguars play the Titans without their top rusher and top receiver. (Yahoo Sports, Nov 27)
 - ARI: Carson Beck (back) is out Sunday against Washington, so Josh Johnson starts again. The model already had Johnson. (Yahoo Sports injury tracker, Nov 27)
 - NE: Mike Vrabel ruled out Drake Maye (fractured fibula, no surgery needed), WR A.J. Brown and CB Carlton Davis for Sunday at the Chargers. Tommy DeVito starts. (Patriots via NFLTradeRumors, Nov 27)
 - JAX: WR Parker Washington is out for Week 12 after hurting his shoulder in practice. (Yahoo Sports, Nov 27)
@@ -59,10 +62,6 @@
 - CHI: TE Colston Loveland is headed to injured reserve with a knee injury from Thanksgiving. (Yahoo Sports, Nov 27)
 - PIT: Aaron Rodgers cleared waivers Thursday and is a free agent. (Yahoo Sports, Nov 26)
 - PHI: Thanksgiving: the Bears won 39-35 in Detroit, the Eagles beat Dallas 39-38, and the Bills held off Kansas City 13-10. The model went 2-1, missing Philadelphia as a 26% underdog. (NFL final scores, Nov 26)
-- PIT: Final report for Friday's game: Pittsburgh rules out edge rusher Alex Highsmith (ankle), WR Ben Skowronek and G Gennings Dunker, with LB Cole Holcomb questionable; Nick Herbig is cleared. Denver is without S Taylor Rapp, TE Caleb Lohner and DL Sai'vion Jones, and RB Tyler Badie is questionable. (Yahoo Sports and Mile High Report, Nov 26)
-- LAC: Justin Herbert (concussion) missed practice again Thursday and is trending toward sitting Sunday against New England; the Chargers promoted Jake Browning to back up DJ Uiagalelei. The model now assumes Uiagalelei starts and will switch back if Herbert is cleared. (Chargers.com and NBC Sports, Nov 26)
-- SF: Brock Purdy (ankle) missed a second straight practice Thursday. Kyle Shanahan says it isn't a high-ankle sprain and calls him day to day; Friday's practice and status decide Sunday against Seattle. (NBC Sports and Yahoo Sports, Nov 26)
-- LA: Wednesday night: the Rams beat the Packers 26-13. Blake Corum ran for a career-high 184 yards, and Jordan Love threw two interceptions as Green Bay was shut out in the second half. The model had LA at 66%. (ESPN and Yahoo Sports, Nov 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

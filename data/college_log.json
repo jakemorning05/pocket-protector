@@ -1098,7 +1098,11 @@
   "pick": "Western Michigan",
   "line": -6.5,
   "logged": "Sun Nov 22, 11:29 PM ET",
-  "line_logged": "Mon Nov 23, 10:58 AM ET"
+  "line_logged": "Mon Nov 23, 10:58 AM ET",
+  "as": 28,
+  "hs": 24,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401866470,
@@ -1111,7 +1115,11 @@
   "pick": "Eastern Michigan",
   "line": -5.5,
   "logged": "Sun Nov 22, 11:29 PM ET",
-  "line_logged": "Mon Nov 23, 10:58 AM ET"
+  "line_logged": "Mon Nov 23, 10:58 AM ET",
+  "as": 12,
+  "hs": 17,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401856879,
@@ -1123,7 +1131,11 @@
   "p": 0.788,
   "pick": "Texas Tech",
   "line": -13.5,
-  "logged": "Mon Nov 23, 10:58 AM ET"
+  "logged": "Mon Nov 23, 10:58 AM ET",
+  "as": 27,
+  "hs": 48,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401856762,
@@ -1136,7 +1148,11 @@
   "pick": "Ole Miss",
   "line": -18.5,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 17,
+  "hs": 41,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401862840,
@@ -1149,7 +1165,11 @@
   "pick": "UTSA",
   "line": -1.5,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 22,
+  "hs": 28,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401866472,
@@ -1162,7 +1182,11 @@
   "pick": "Buffalo",
   "line": 7.5,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 17,
+  "hs": 9,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401866473,
@@ -1175,7 +1199,11 @@
   "pick": "Toledo",
   "line": 3.0,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 34,
+  "hs": 31,
+  "result": "win",
+  "ats": "push"
  },
  {
   "id": 401858536,
@@ -1188,7 +1216,11 @@
   "pick": "Iowa",
   "line": -4.5,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 7,
+  "hs": 31,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869930,
@@ -1201,7 +1233,11 @@
   "pick": "South Alabama",
   "line": -3.5,
   "logged": "Tue Nov 24, 3:18 AM ET",
-  "line_logged": "Tue Nov 24, 8:12 AM ET"
+  "line_logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 13,
+  "hs": 20,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856759,
@@ -1213,7 +1249,11 @@
   "p": 0.453,
   "pick": "Florida",
   "line": 6.0,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 26,
+  "hs": 10,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401864549,
@@ -1225,7 +1265,11 @@
   "p": 0.321,
   "pick": "North Dakota State",
   "line": 8.5,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 38,
+  "hs": 31,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401862838,
@@ -1237,7 +1281,11 @@
   "p": 0.892,
   "pick": "Memphis",
   "line": -17.5,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 35,
+  "hs": 31,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401864546,
@@ -1249,7 +1297,11 @@
   "p": 0.778,
   "pick": "New Mexico",
   "line": -6.5,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 19,
+  "hs": 42,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401858544,
@@ -1261,7 +1313,11 @@
   "p": 0.771,
   "pick": "Wisconsin",
   "line": -7.5,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 5,
+  "hs": 28,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856756,
@@ -1273,7 +1329,11 @@
   "p": 0.295,
   "pick": "Texas",
   "line": 11.5,
-  "logged": "Tue Nov 24, 8:12 AM ET"
+  "logged": "Tue Nov 24, 8:12 AM ET",
+  "as": 16,
+  "hs": 6,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856880,
@@ -1286,7 +1346,11 @@
   "pick": "Utah",
   "line": -22.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 28,
+  "hs": 52,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856761,
@@ -1299,7 +1363,11 @@
   "pick": "Louisville",
   "line": 3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 21,
+  "hs": 24,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401861969,
@@ -1312,7 +1380,11 @@
   "pick": "UConn",
   "line": 3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 17,
+  "hs": 10,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869954,
@@ -1325,7 +1397,11 @@
   "pick": "Louisiana Tech",
   "line": -2.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 3,
+  "hs": 41,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401858311,
@@ -1338,7 +1414,11 @@
   "pick": "Miami",
   "line": -25.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 11,
+  "hs": 45,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401862842,
@@ -1351,7 +1431,11 @@
   "pick": "Navy",
   "line": 16.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 28,
+  "hs": 26,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401866474,
@@ -1364,7 +1448,11 @@
   "pick": "Central Michigan",
   "line": 4.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 17,
+  "hs": 10,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401858540,
@@ -1377,7 +1465,11 @@
   "pick": "Ohio State",
   "line": -10.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 0,
+  "hs": 45,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401858314,
@@ -1390,7 +1482,11 @@
   "pick": "Notre Dame",
   "line": 24.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 52,
+  "hs": 17,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401858313,
@@ -1403,7 +1499,11 @@
   "pick": "North Carolina",
   "line": -5.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 6,
+  "hs": 35,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401858537,
@@ -1416,7 +1516,11 @@
   "pick": "Northwestern",
   "line": -3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 17,
+  "hs": 31,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856758,
@@ -1429,7 +1533,11 @@
   "pick": "LSU",
   "line": 14.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 25,
+  "hs": 10,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401871102,
@@ -1442,7 +1550,11 @@
   "pick": "Marshall",
   "line": 5.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 27,
+  "hs": 17,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401870804,
@@ -1455,7 +1567,11 @@
   "pick": "Kennesaw State",
   "line": 3.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 35,
+  "hs": 31,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401862837,
@@ -1468,7 +1584,11 @@
   "pick": "East Carolina",
   "line": -1.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 42,
+  "hs": 16,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401871103,
@@ -1481,7 +1601,11 @@
   "pick": "Old Dominion",
   "line": -5.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 27,
+  "hs": 10,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401856875,
@@ -1494,7 +1618,11 @@
   "pick": "UCF",
   "line": -2.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 28,
+  "hs": 47,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401862841,
@@ -1507,7 +1635,11 @@
   "pick": "Army",
   "line": 6.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 35,
+  "hs": 17,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856878,
@@ -1520,7 +1652,11 @@
   "pick": "Iowa State",
   "line": -3.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 20,
+  "hs": 38,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869947,
@@ -1533,7 +1669,11 @@
   "pick": "James Madison",
   "line": -16.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 10,
+  "hs": 66,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401871083,
@@ -1546,7 +1686,11 @@
   "pick": "Middle Tennessee",
   "line": -3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 35,
+  "hs": 49,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401871063,
@@ -1559,7 +1703,11 @@
   "pick": "Liberty",
   "line": 16.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 52,
+  "hs": 29,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401871082,
@@ -1572,7 +1720,11 @@
   "pick": "Florida International",
   "line": -11.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 16,
+  "hs": 28,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869959,
@@ -1585,7 +1737,11 @@
   "pick": "Louisiana",
   "line": 5.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 40,
+  "hs": 38,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856764,
@@ -1598,7 +1754,11 @@
   "pick": "South Carolina",
   "line": 5.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 17,
+  "hs": 21,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401858317,
@@ -1611,7 +1771,11 @@
   "pick": "Virginia",
   "line": -3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 37,
+  "hs": 13,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869939,
@@ -1624,7 +1788,11 @@
   "pick": "Arkansas State",
   "line": -3.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 7,
+  "hs": 21,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401866475,
@@ -1637,7 +1805,11 @@
   "pick": "Bowling Green",
   "line": -3.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 16,
+  "hs": 13,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401858539,
@@ -1650,7 +1822,11 @@
   "pick": "Penn State",
   "line": 7.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 27,
+  "hs": 26,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401858312,
@@ -1663,7 +1839,11 @@
   "pick": "Wake Forest",
   "line": -14.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 7,
+  "hs": 31,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401858543,
@@ -1676,7 +1856,11 @@
   "pick": "UCLA",
   "line": 7.0,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 45,
+  "hs": 10,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401864550,
@@ -1689,7 +1873,11 @@
   "pick": "Northern Illinois",
   "line": -4.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 24,
+  "hs": 31,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401871062,
@@ -1702,7 +1890,11 @@
   "pick": "Delaware",
   "line": -2.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 28,
+  "hs": 14,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401856876,
@@ -1715,7 +1907,11 @@
   "pick": "BYU",
   "line": -15.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 10,
+  "hs": 42,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401858316,
@@ -1728,7 +1924,11 @@
   "pick": "SMU",
   "line": 7.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 34,
+  "hs": 35,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401862839,
@@ -1741,7 +1941,11 @@
   "pick": "South Florida",
   "line": -6.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 24,
+  "hs": 34,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856760,
@@ -1754,7 +1958,11 @@
   "pick": "Georgia",
   "line": -35.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 0,
+  "hs": 63,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401862843,
@@ -1767,7 +1975,11 @@
   "pick": "North Texas",
   "line": -3.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 8,
+  "hs": 23,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401856763,
@@ -1780,7 +1992,11 @@
   "pick": "Missouri",
   "line": -1.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 34,
+  "hs": 31,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401858542,
@@ -1793,7 +2009,11 @@
   "pick": "Michigan State",
   "line": 3.5,
   "logged": "Wed Nov 25, 7:28 PM ET",
-  "line_logged": "Thu Nov 26, 2:12 AM ET"
+  "line_logged": "Thu Nov 26, 2:12 AM ET",
+  "as": 25,
+  "hs": 21,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401860926,

@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Nov 27, 1:42 PM ET",
+ "asof": "Sun, Nov 29, 12:00 AM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -9,7 +9,6 @@
   "Rhamondre Stevenson"
  ],
  "flags": {
-  "Justin Herbert": "Concussion protocol, missed Wednesday and Thursday; the model assumes DJ Uiagalelei starts Week 12",
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
@@ -20,7 +19,6 @@
   "Travis Etienne": "Activated from IR; first game since Week 3",
   "Kyle McCord": "Starts at QB through Week 13 while Malik Willis is on IR",
   "Derrick Henry": "Full practice Thursday; must clear the concussion protocol, expected to play",
-  "Brock Purdy": "Ankle; missed practice Wednesday and Thursday, day to day",
   "Sam Darnold": "Full practices Wednesday and Thursday; set to start",
   "Josh Johnson": "Starts Week 12 with Carson Beck ruled out",
   "Emmett Johnson": "Starts again with Walker out; 100+ rushing yards in each of the last two games",
@@ -28,11 +26,40 @@
   "Christian Watson": "Concussion in Week 12; 11 days until Week 13 at New Orleans",
   "Tyler Higbee": "Chest injury in Week 12; no Week 13 status yet",
   "Woody Marks": "Full practice Wednesday; still has to clear the concussion protocol",
-  "Brock Bowers": "Limited Wednesday (ankle); Raiders optimistic he plays Sunday",
+  "Brock Bowers": "Questionable (ankle); missed Friday's practice",
   "Colston Loveland": "Headed to IR (knee)",
-  "DJ Uiagalelei": "Expected to make his first start with Herbert in the concussion protocol"
+  "DJ Uiagalelei": "First NFL start with Herbert out",
+  "Mac Jones": "Starts Week 12 with Brock Purdy out"
  },
  "items": [
+  {
+   "team": "SF",
+   "tag": "QB",
+   "text": "Brock Purdy (ankle) is out Sunday against Seattle, so Mac Jones makes his first start of the season. Kyle Shanahan says Purdy doesn't need surgery and is optimistic for Week 13. The model now has Jones.",
+   "src": "NFL.com and ESPN, Nov 27",
+   "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+  },
+  {
+   "team": "LAC",
+   "tag": "QB",
+   "text": "Justin Herbert is officially out (concussion). DJ Uiagalelei makes his first NFL start against Tommy DeVito and the Patriots, with Jake Browning as his backup.",
+   "src": "ESPN, Nov 27",
+   "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "The Vikings ruled out WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers against Atlanta. Houston is without Danielle Hunter and Kayshon Boutte, and Indianapolis is missing five, including CB Charvarius Ward and RT Jalen Travis.",
+   "src": "Vikings.com and NFL.com, Nov 27",
+   "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jacksonville ruled out RB Bhayshul Tuten (foot/ankle) a few hours after Parker Washington, so the Jaguars play the Titans without their top rusher and top receiver.",
+   "src": "Yahoo Sports, Nov 27",
+   "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-020946874.html"
+  },
   {
    "team": "ARI",
    "tag": "QB",
@@ -929,6 +956,14 @@
    "snap": 0.51
   },
   {
+   "team": "CAR",
+   "name": "Bobby Okereke",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "OUT (late news)",
+   "snap": 1.0
+  },
+  {
    "team": "CHI",
    "name": "Tyrique Stevenson",
    "pos": "CB",
@@ -1145,6 +1180,14 @@
    "snap": 0.78
   },
   {
+   "team": "IND",
+   "name": "Will Mallory",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "OUT (late news)",
+   "snap": 0.52
+  },
+  {
    "team": "JAX",
    "name": "Robert Hainsey",
    "pos": "C",
@@ -1159,6 +1202,14 @@
    "status": "Out",
    "injury": "Shoulder",
    "snap": 0.76
+  },
+  {
+   "team": "JAX",
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "status": "Out",
+   "injury": "Foot/ankle (late news)",
+   "snap": 0.7
   },
   {
    "team": "KC",
@@ -1581,40 +1632,13 @@
    "src": "NFL.com Week 12 injury report, Nov 25"
   },
   {
-   "player": "Mason Rudolph",
-   "team": "PIT",
-   "pos": "QB",
-   "game": "2026_12_DEN_PIT",
-   "status": "New starter",
-   "note": "First start since the Steelers released Aaron Rodgers; Pittsburgh is also without Alex Highsmith",
-   "src": "NFL.com and AP, Nov 25"
-  },
-  {
-   "player": "Cole Holcomb",
-   "team": "PIT",
-   "pos": "LB",
-   "game": "2026_12_DEN_PIT",
-   "status": "Questionable",
-   "note": "Heel; limited Wednesday and Thursday",
-   "src": "Yahoo Sports, Nov 26"
-  },
-  {
-   "player": "Tyler Badie",
-   "team": "DEN",
-   "pos": "RB",
-   "game": "2026_12_DEN_PIT",
-   "status": "Questionable",
-   "note": "Thumb; full practices, elevated to the active roster with J.K. Dobbins suspended",
-   "src": "Mile High Report, Nov 26"
-  },
-  {
    "player": "Derrick Henry",
    "team": "BAL",
    "pos": "RB",
    "game": "2026_12_BAL_HOU",
-   "status": "Protocol",
-   "note": "Limited Wednesday, full Thursday; still has to clear the concussion protocol. Baltimore expects him to play",
-   "src": "Texans injury report, Nov 26"
+   "status": "Questionable",
+   "note": "Concussion protocol; limited Wednesday, full Thursday. Baltimore expects him to play",
+   "src": "Footballguys and the Texans' injury report, Nov 27"
   },
   {
    "player": "Woody Marks",
@@ -1626,58 +1650,40 @@
    "src": "Texans injury report, Nov 26"
   },
   {
-   "player": "Danielle Hunter",
-   "team": "HOU",
-   "pos": "DE",
-   "game": "2026_12_BAL_HOU",
-   "status": "DNP Wed",
-   "note": "Hamstring; didn't practice Wednesday",
-   "src": "NFL practice report, Nov 25"
-  },
-  {
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "pos": "QB",
-   "game": "2026_12_NE_LAC",
-   "status": "DNP Wed\u2013Thu",
-   "note": "Concussion protocol; missed practice Wednesday and Thursday, and the Chargers promoted Jake Browning. The model now assumes DJ Uiagalelei starts and will switch back if Herbert is cleared",
-   "src": "Chargers.com, NBC Sports and SI, Nov 26-27"
-  },
-  {
-   "player": "Brock Purdy",
-   "team": "SF",
-   "pos": "QB",
-   "game": "2026_12_SEA_SF",
-   "status": "DNP Wed\u2013Thu",
-   "note": "Ankle sprain, not a high-ankle; Shanahan calls him day to day",
-   "src": "NBC Sports and Yahoo Sports, Nov 26"
-  },
-  {
    "player": "Sam Darnold",
    "team": "SEA",
    "pos": "QB",
    "game": "2026_12_SEA_SF",
-   "status": "Expected to start",
-   "note": "Full practices Wednesday and Thursday; set to start",
-   "src": "NFL.com, Nov 26"
+   "status": "Cleared",
+   "note": "Off the injury report; starts at San Francisco",
+   "src": "ESPN, Nov 27"
   },
   {
    "player": "Brock Bowers",
    "team": "LV",
    "pos": "TE",
    "game": "2026_12_LV_CLE",
-   "status": "Limited",
-   "note": "Ankle; limited Wednesday and Thursday, Raiders optimistic he plays",
-   "src": "Yahoo Sports, Nov 27"
+   "status": "Questionable",
+   "note": "Ankle; limited Wednesday and Thursday, then missed Friday. The Raiders have a bye next week, so they may play it safe",
+   "src": "ESPN and NBC Sports, Nov 28"
   },
   {
    "player": "Jaxon Smith-Njigba",
    "team": "SEA",
    "pos": "WR",
    "game": "2026_12_SEA_SF",
-   "status": "Limited",
-   "note": "Ankle; limited Thursday",
-   "src": "NFL.com, Nov 26"
+   "status": "Cleared",
+   "note": "Full practice Friday, no designation; plays at San Francisco",
+   "src": "ESPN and RotoWire, Nov 27"
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "pos": "WR",
+   "game": "2026_12_NO_CIN",
+   "status": "Questionable",
+   "note": "Hamstring, added Friday as a DNP; reportedly expected to play",
+   "src": "NBC Sports, Nov 28"
   }
  ]
 }

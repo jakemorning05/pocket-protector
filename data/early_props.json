@@ -1,6 +1,6 @@
 {
  "week": 12,
- "asof": "Sat, Nov 28, 11:44 AM ET",
+ "asof": "Sun, Nov 29, 12:01 AM ET",
  "games": [
   {
    "id": "2026_12_ATL_MIN",
@@ -374,28 +374,28 @@
      "games": 10
     },
     {
-     "player": "Zach Charbonnet",
-     "team": "SEA",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 77.5,
-     "proj": 54.3,
-     "p_over": 0.232,
-     "conf": 0.634,
-     "side": "Under",
-     "games": 3
-    },
-    {
      "player": "Mike Evans",
      "team": "SF",
      "pos": "WR",
      "stat": "rec_yds",
      "line": 76.5,
-     "proj": 55.7,
-     "p_over": 0.267,
-     "conf": 0.617,
+     "proj": 49.0,
+     "p_over": 0.207,
+     "conf": 0.646,
      "side": "Under",
      "games": 7
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 69.5,
+     "proj": 45.4,
+     "p_over": 0.226,
+     "conf": 0.637,
+     "side": "Under",
+     "games": 10
     }
    ],
    "td": [
@@ -403,7 +403,7 @@
      "player": "Christian McCaffrey",
      "team": "SF",
      "pos": "RB",
-     "p": 0.704
+     "p": 0.683
     },
     {
      "player": "Jaxon Smith-Njigba",
