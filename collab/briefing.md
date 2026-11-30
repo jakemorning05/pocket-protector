@@ -1,23 +1,13 @@
 # Model briefing (updated Sun, Nov 29, 12:00 AM ET)
 
-- Picking winners this season: 119-48. Betting favorites on the same games: 114-53.
+- Picking winners this season: 126-51. Betting favorites on the same games: 122-55.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
 
 ## Week 12 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ MIN | 2026-11-29 13:00 | Michael Penix Jr. / Kirk Cousins | 69% | 73% | +6.5 | -6.5 | 44.5 | 41.5 |
-| BAL @ HOU | 2026-11-29 13:00 | Jacoby Brissett / C.J. Stroud | 70% | 73% | +6.8 | -6.5 | 43.8 | 47.5 |
-| NO @ CIN | 2026-11-29 13:00 | Tyler Shough / Joe Burrow | 78% | 81% | +10.1 | -9.5 | 51.0 | 48.5 |
-| NYG @ IND | 2026-11-29 13:00 | J.J. McCarthy / Anthony Richardson | 52% | 31% | +0.5 | +4.5 | 44.9 | 41.5 |
-| NYJ @ MIA | 2026-11-29 13:00 | Geno Smith / Kyle McCord | 29% | 29% | -7.0 | +6.0 | 41.8 | 39.5 |
-| TEN @ JAX | 2026-11-29 13:00 | Cam Ward / Trevor Lawrence | 89% | 87% | +16.1 | -13.5 | 46.9 | 47.5 |
-| NE @ LAC | 2026-11-29 16:05 | Tommy DeVito / DJ Uiagalelei | 51% | 38% | +0.2 | +3.0 | 41.0 | 36.5 |
-| SEA @ SF | 2026-11-29 16:25 | Sam Darnold / Mac Jones | 44% | 47% | -2.0 | +1.5 | 45.0 | 41.5 |
-| WAS @ ARI | 2026-11-29 16:25 | Jayden Daniels / Josh Johnson | 37% | 26% | -4.4 | +6.5 | 46.6 | 41.5 |
-| LV @ CLE | 2026-11-29 20:20 | Fernando Mendoza / Deshaun Watson | 65% | 69% | +4.9 | -6.0 | 42.9 | 37.5 |
-| CAR @ TB | 2026-11-30 20:15 | Bryce Young / Baker Mayfield | 61% | 60% | +3.7 | -3.0 | 47.3 | 43.5 |
+| CAR @ TB | 2026-11-30 20:15 | Bryce Young / Baker Mayfield | 61% | 62% | +3.7 | -3.5 | 47.3 | 43.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 

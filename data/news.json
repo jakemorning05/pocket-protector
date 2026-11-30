@@ -1381,19 +1381,19 @@
   },
   {
    "team": "NE",
+   "name": "Ben Brown",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Not traveling to Germany (late news)",
+   "snap": 0.86
+  },
+  {
+   "team": "NE",
    "name": "Carlton Davis III",
    "pos": "CB",
    "status": "Out",
    "injury": "Knee",
    "snap": 0.83
-  },
-  {
-   "team": "NE",
-   "name": "Ben Brown",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Not traveling to Germany (late news)",
-   "snap": 0.79
   },
   {
    "team": "NE",
@@ -1409,7 +1409,7 @@
    "pos": "RB",
    "status": "Out",
    "injury": "Knee tendon issue (late news)",
-   "snap": 0.77
+   "snap": 0.74
   },
   {
    "team": "NE",
