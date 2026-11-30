@@ -12,8 +12,8 @@
       "team": "CLE",
       "qb": "D.Watson",
       "name": "Deshaun Watson",
-      "through_week": 18,
-      "source": "NFL.com, Nov 9: cleared concussion protocol"
+      "through_week": 12,
+      "source": "NFL.com, Nov 9: cleared concussion protocol | Nov 30: feared torn ACL (Week 12); ends after Week 12"
     },
     {
       "team": "MIN",
@@ -98,6 +98,13 @@
       "name": "Mac Jones",
       "through_week": 12,
       "source": "49ers.com / NFL.com / ESPN, Nov 27: Purdy (ankle) ruled out, Mac Jones starts; Shanahan optimistic for Week 13"
+    },
+    {
+      "team": "CLE",
+      "qb": "S.Sanders",
+      "name": "Shedeur Sanders",
+      "through_week": 18,
+      "source": "Yardbarker (WJW) / Yahoo (ESPN's Fowler) / Rotoballer (cleveland.com), Nov 30: Watson feared torn ACL; Monken says Sanders starts Week 13 vs CIN and after"
     }
   ],
   "players_out": [

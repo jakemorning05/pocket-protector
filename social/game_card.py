@@ -114,9 +114,17 @@ def make_card(g, nick, pick_p=None):
 
 
 def write_if_changed(path, data):
+    # Compare pixels, not just bytes: different Pillow versions (local vs the GitHub Action) compress the
+    # same image differently, which would otherwise rewrite every card on every run.
     try:
-        if open(path, 'rb').read() == data: return False
+        old = open(path, 'rb').read()
+        if old == data: return False
+        from io import BytesIO
+        a, b = Image.open(BytesIO(old)), Image.open(BytesIO(data))
+        if a.size == b.size and a.convert('RGB').tobytes() == b.convert('RGB').tobytes(): return False
     except FileNotFoundError:
+        pass
+    except Exception:
         pass
     open(path, 'wb').write(data)
     return True
