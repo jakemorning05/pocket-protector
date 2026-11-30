@@ -974,7 +974,7 @@ function renderParlays() {
   const overAt = best ? ladder.findIndex((x) => x.amt > best) : -1, winsToBest = overAt - nowAt;
   const ladderPanel = live ? '<div class="panel"><div class="panel-head"><h3>The ladder</h3><span class="muted small">Run ' + live.id + ' · started ' + esc(live.started ? day(live.started) : '') + ' at ' + money(live.start) + '</span></div>' +
     '<div class="ladder">' + ladder.map((x, i) => '<div class="rung ' + x.kind + (i === overAt && x.kind === 'next' ? ' record' : '') + '"><b>' + money(x.amt) + '</b><span>' + esc(x.kind === 'now' ? 'Now' : x.lab) + '</span></div>').join('') + '</div>' +
-    (best ? '<p class="muted small" style="margin-top:10px">' + (bank > best ? 'New high: past the Run 1 mark of ' + money(best) + '.' : 'About ' + winsToBest + ' straight cash' + (winsToBest === 1 ? '' : 'es') + (riding ? ', tonight included,' : '') + ' passes the best run so far (' + money(best) + '). Steps after tonight assume about 2x a slip; real payouts depend on the prices.') + '</p>' : '') + '</div>' : '';
+    (best ? '<p class="muted small" style="margin-top:10px">' + (bank > best ? 'New high: past the Run 1 mark of ' + money(best) + '.' : 'About ' + winsToBest + ' straight cash' + (winsToBest === 1 ? '' : 'es') + (riding ? ', tonight included,' : '') + ' passes the best run so far (' + money(best) + '). ' + (riding ? 'Steps after tonight' : 'Future steps') + ' assume about 2x a slip; real payouts depend on the prices.') + '</p>' : '') + '</div>' : '';
   // slips, newest game first, both builders side by side
   const groups = [];
   slips.sort((x, y) => y.date.localeCompare(x.date) || (x.by === 'Big Goat' ? -1 : 1)).forEach((s) => {
