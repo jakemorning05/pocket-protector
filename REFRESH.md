@@ -129,7 +129,7 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   IR / indefinitely in news.json, and no qb_starters entry covers the week, the Action opens a pull request adding the
   replacement (the QB the team news names, else the backup with the most attempts; through Week 18 for long-term injuries,
   this week only otherwise). Merging applies it, closing dismisses it. If the repo setting "Allow GitHub Actions to
-  create and approve pull requests" is off (it was on Dec 1), the Action opens an issue instead with a one-tap link to
+  create and approve pull requests" is off (it is as of Dec 1), the Action opens an issue instead with a one-tap link to
   the branch. A session can also merge the branch itself with git after checking the news. Verify the
   source before merging (a Lil Goat watch entry can trigger one).
 - **CI from a session**: a push whose message contains `[ci run]` makes the Action rebuild even though it's a Claude
