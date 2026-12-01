@@ -41,6 +41,7 @@ on:
 permissions:
   contents: write
   pull-requests: write   # QB change proposals open as pull requests
+  issues: write          # ...or as an issue with a one-tap link when the repo doesn't let Actions open pull requests
 
 concurrency:
   group: update-site
@@ -150,8 +151,13 @@ jobs:
             git add data/overrides.json
             git commit -q -m "$title"
             git push -q origin "$b"
-            gh pr create --base main --head "$b" --title "$title" --body-file /tmp/qb_pr_body.md \
-              || echo "::warning::Couldn't open a pull request for $b (turn on 'Allow GitHub Actions to create and approve pull requests'). Open it from the branch instead."
+            if ! gh pr create --base main --head "$b" --title "$title" --body-file /tmp/qb_pr_body.md; then
+              # the repo doesn't let Actions open pull requests: open an issue (it still notifies) with a one-tap link
+              { echo "**Tap to review and merge:** https://github.com/$GITHUB_REPOSITORY/compare/main...$b?expand=1"
+                echo "(then Create pull request → Merge). Close this issue either way."; echo; cat /tmp/qb_pr_body.md; } > /tmp/qb_issue.md
+              gh issue create --title "$title" --body-file /tmp/qb_issue.md \
+                || echo "::warning::Couldn't open a pull request or an issue for $b; collab/news/<date>.md links to the branch."
+            fi
             git checkout -q main
           done
 
