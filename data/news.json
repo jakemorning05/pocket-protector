@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Nov 30, 8:06 PM ET",
+ "asof": "Tue, Dec 1, 2:22 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -40,9 +40,41 @@
   "Kyren Williams": "Toe; limited at Monday practice, no designation yet",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
   "Will Anderson": "Eye; back at the facility and the outlook is positive, not a clearance",
-  "Jonathon Brooks": "Groin; downgraded to out for Week 12 Monday night"
+  "Jonathon Brooks": "Groin; Canales says he'll be activated to the 53-man roster this week (not yet cleared to play)",
+  "Tyler Shough": "Out indefinitely with a significant throwing-shoulder AC joint injury; Spencer Rattler takes over as QB1",
+  "Spencer Rattler": "New Saints QB1 with Tyler Shough out indefinitely (shoulder)",
+  "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
+  "Derrick Harmon": "Placed on IR (foot)"
  },
  "items": [
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "Saints QB Tyler Shough is out indefinitely with a significant AC joint injury in his throwing shoulder, per Tom Pelissero. Jordan Schultz adds that Spencer Rattler is the new QB1 and New Orleans is bracing for significant missed time. That's a long timeline, not a confirmed season-ending designation.",
+   "src": "Tom Pelissero and Jordan Schultz, Dec 1",
+   "url": "https://x.com/TomPelissero/status/2127839025524523305"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Dave Canales said RB Jonathon Brooks (groin) will be activated to Carolina's 53-man roster this week, per Underdog NFL. That's a step past being out Monday, though activation isn't the same as being ready to play.",
+   "src": "Underdog NFL, Dec 1",
+   "url": "https://x.com/UnderdogNFL/status/2127833265079722370"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers CB Jaycee Horn (IR, quad) is getting closer and has been eyeing a return over the next few weeks, ahead of schedule, per Dave Canales via Jeremy Fowler. That's a coach lean, not a set return date.",
+   "src": "Jeremy Fowler, Dec 1",
+   "url": "https://x.com/JFowlerESPN/status/2127836425009959418"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "The Steelers placed DT Derrick Harmon on injured reserve with a foot issue he had been playing through, per Adam Schefter and Jordan Schultz.",
+   "src": "Adam Schefter and Jordan Schultz, Dec 1",
+   "url": "https://x.com/AdamSchefter/status/2127819523902300243"
+  },
   {
    "team": "CLE",
    "tag": "QB",
@@ -1833,13 +1865,22 @@
  "injury_week": 12,
  "watch": [
   {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "pos": "QB",
+   "game": "2026_13_GB_NO",
+   "status": "Out indefinitely",
+   "note": "Significant throwing-shoulder AC joint injury; Spencer Rattler is the new QB1",
+   "src": "Tom Pelissero and Jordan Schultz, Dec 1"
+  },
+  {
    "player": "Jonathon Brooks",
    "team": "CAR",
    "pos": "RB",
-   "game": "2026_12_CAR_TB",
-   "status": "Out",
-   "note": "Groin; downgraded to out for tonight",
-   "src": "Underdog NFL, Nov 30"
+   "game": "2026_13_CAR_MIN",
+   "status": "Activating",
+   "note": "Groin; Canales says he'll be activated to the 53-man this week, not yet cleared to play",
+   "src": "Underdog NFL, Dec 1"
   },
   {
    "player": "Feleipe Franks",
