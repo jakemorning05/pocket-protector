@@ -4,16 +4,21 @@ import json, os, html
 import pandas as pd
 import make_slides as M
 from make_slides import LOGO, POS_COLOR, chart, brand, URL, W, LAST_WEEK, e  # reuses the chart and brand bar
+from teams import FULL, NICK as NICKS
+from render import shoot, slug
 
-WEEK = M.WEEK = 13
+WEEK = M.WEEK = int(os.environ.get('PP_WEEK') or 13)
 ROST_SRC = 'Yahoo, Week 13 waiver article'
+FOOT_PICK = f'rostered % from {ROST_SRC}'          # social/pack.py swaps these when the list comes from Sleeper's trending adds
+FOOT_COVER = f'% rostered in Yahoo leagues, Week {WEEK}'
+END_NOTE = 'Rostered % from Yahoo this week and changing fast.'
 OUT = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(OUT, 'waiv.json')))
 assert D['cw'] == WEEK, f"waiv.json is for week {D['cw']}; rebuild the site and rerun export_waiver.js"
 R = {r['name']: r for r in D['ros']}
-TEAM = {'PHI': 'Philadelphia Eagles', 'TEN': 'Tennessee Titans', 'NYG': 'New York Giants', 'JAX': 'Jacksonville Jaguars', 'CIN': 'Cincinnati Bengals'}
-NICK = {'ARI': 'Cardinals', 'WAS': 'Commanders', 'SF': '49ers', 'CHI': 'Bears', 'CLE': 'Browns'}
-HOME = {'Joe Milton III': False, 'Makai Lemon': False, 'Cam Ward': True, 'Malachi Fields': True, 'Josh Cameron': False, 'Samaje Perine': False}
+TEAM, NICK = dict(FULL), dict(NICKS)
+FAN = json.load(open(os.path.join(M.ROOT, 'data', 'fantasy.json')))
+HOME = {}   # name -> True/False; worked out from the schedule when missing
 NOTE = {}  # name -> custom opponent text
 
 # name, Yahoo rostered %, verdict, key stat, key sub, why (every sentence from real stats or a sourced report)
@@ -39,16 +44,29 @@ PICKS = [
 ]
 
 
+def rost_html(pct):
+    return e(pct) if isinstance(pct, str) else f'<b>{pct}%</b> rostered'
+
+
+def pct_label(pct, short=False):
+    if isinstance(pct, str): return pct
+    return f'{pct}%' if short else f'{pct}% rostered'
+
+
 def pick_slide(i, name, pct, verdict, key, key_sub, why):
     r = R[name]; w = r['wk']
     first, _, last = name.partition(' ')
-    opp = ('vs ' if HOME[name] else 'at ') + NICK[w['opp']]
+    home = HOME.get(name)
+    if home is None:
+        gid = next((x['game'] for x in FAN['games'] if x['id'] == r['id'] and x['wk'] == WEEK), '')
+        home = gid.endswith('_' + r['team'])
+    opp = ('vs ' if home else 'at ') + NICK[w['opp']]
     opp = NOTE.get(name, opp)
     return f'''
 <section class="slide waiv">
   <div class="glow"></div>
   {brand()}
-  <div class="tagrow"><span class="tag">#{i} PICKUP</span><span class="count">{e(verdict)}</span><span class="rost"><b>{pct}%</b> rostered</span></div>
+  <div class="tagrow"><span class="tag">#{i} PICKUP</span><span class="count">{e(verdict)}</span><span class="rost">{rost_html(pct)}</span></div>
   <div class="name"><span class="first">{e(first)}</span><span class="last fit">{e(last)}</span></div>
   <div class="meta"><span class="pos" style="--pc:{POS_COLOR[r['pos']]}">{r['pos']}</span>{e(TEAM[r['team']])}</div>
   <div class="card">
@@ -63,12 +81,12 @@ def pick_slide(i, name, pct, verdict, key, key_sub, why):
   </div>
   <div class="key"><b>{e(key)}</b><span>{e(key_sub)} · Week {WEEK} {e(opp)}</span></div>
   <p class="why">{e(why)}</p>
-  <div class="foot"><span class="url">{URL}</span><span class="fine">PPR projections · rostered % from {ROST_SRC}</span></div>
+  <div class="foot"><span class="url">{URL}</span><span class="fine">PPR projections · {FOOT_PICK}</span></div>
 </section>'''
 
 
 def cover():
-    rows = ''.join(f'<div class="wl"><span class="n">{i}</span><span class="p" style="--pc:{POS_COLOR[R[n]["pos"]]}">{R[n]["pos"]}</span>{e(n)}<span class="r">{pct}%</span></div>'
+    rows = ''.join(f'<div class="wl"><span class="n">{i}</span><span class="p" style="--pc:{POS_COLOR[R[n]["pos"]]}">{R[n]["pos"]}</span>{e(n)}<span class="r">{pct_label(pct, short=True)}</span></div>'
                    for i, (n, pct, *_) in enumerate(PICKS, 1))
     return f'''
 <section class="slide cover waiv">
@@ -79,7 +97,7 @@ def cover():
   <p class="sub">Six players on most waiver wires, and what our model thinks of each one.</p>
   <div class="wlist">{rows}</div>
   <div class="swipe">Swipe for the why →</div>
-  <div class="foot"><span class="url">{URL}</span><span class="fine">% rostered in Yahoo leagues, Week {WEEK}</span></div>
+  <div class="foot"><span class="url">{URL}</span><span class="fine">{FOOT_COVER}</span></div>
 </section>'''
 
 
@@ -95,25 +113,16 @@ def end():
     <div class="urlbox">{URL}</div>
     <p class="fine2">Follow for weekly fantasy moves</p>
   </div>
-  <p class="disc">Model projections, not guarantees. PPR scoring; stats through Week {LAST_WEEK}. Rostered % from Yahoo this week and changing fast.</p>
+  <p class="disc">Model projections, not guarantees. PPR scoring; stats through Week {LAST_WEEK}. {END_NOTE}</p>
 </section>'''
 
 
-CSS = open(os.path.join(OUT, 'slides.css')).read()
-slides = [cover()] + [pick_slide(i, *p) for i, p in enumerate(PICKS, 1)] + [end()]
-open(os.path.join(OUT, 'waiver.html'), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
+def render(out_dir=None):
+    css = open(os.path.join(OUT, 'slides.css')).read()
+    slides = [cover()] + [pick_slide(i, *p) for i, p in enumerate(PICKS, 1)] + [end()]
+    names = ['00-cover'] + [f'{i:02d}-{slug(n)}' for i, (n, *_) in enumerate(PICKS, 1)] + [f'{len(PICKS) + 1:02d}-end']
+    return shoot(slides, names, out_dir or os.path.join(OUT, f'waiver_wk{WEEK}'), css), slides
 
-from playwright.sync_api import sync_playwright
-names = ['00-cover'] + [f'{i:02d}-{n.lower().replace(" ", "-").replace("é", "e")}' for i, (n, *_) in enumerate(PICKS, 1)] + [f'{len(PICKS) + 1:02d}-end']
-os.makedirs(os.path.join(OUT, 'waiver'), exist_ok=True)
-with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1920}, device_scale_factor=1)
-    pg.goto('file://' + os.path.join(OUT, 'waiver.html'))
-    pg.evaluate('''() => document.fonts.ready.then(() => { for (const el of document.querySelectorAll('.fit')) { let s = parseFloat(getComputedStyle(el).fontSize);
-        while (el.scrollWidth > el.clientWidth && s > 60) { s -= 2; el.style.fontSize = s + 'px'; } } })''')
-    print(pg.evaluate('''() => [...document.querySelectorAll('section.slide')].map((s, i) => { const t = s.getBoundingClientRect().top; let m = 0;
-        for (const el of s.querySelectorAll('.why,.swipe,.endbox,.wlist,.key')) m = Math.max(m, el.getBoundingClientRect().bottom - t); return i + ':' + Math.round(m); })'''))
-    for el, n in zip(pg.query_selector_all('section.slide'), names):
-        el.screenshot(path=os.path.join(OUT, 'waiver', n + '.png'))
-    b.close()
-print(names)
+
+if __name__ == '__main__':
+    for m in render()[0]: print(m)

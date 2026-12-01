@@ -12,14 +12,13 @@ A session adds the judgment calls:
      returning (team, name, through_week, source) for regulars confirmed back after missing the team's last two games;
      they're added to the projections and teammates' carries/targets are trimmed to the team's usual totals.
    - data/news.json: asof, outs, flags, items (each with source + url). The `injuries` list is rebuilt by pipeline/injury_list.py.
-3. Props: add Kalshi markets to NEW_PROPS in pipeline/props.py (game id, player, stat, threshold, price = mid, bid, ask), set
-   SOURCE, run `cd pipeline && python3 props.py log`. Prices come straight from the Kalshi API with WebFetch:
-   api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXNFLPASSYDS-26NOV12WASNYG (also KXNFLRSHYDS, KXNFLRECYDS;
-   date + away + home). Long pages need a second fetch with offset. Log each player's threshold priced closest to 50%.
-   Log Sunday games on Saturday, after Friday's injury designations.
-   Kalshi team codes match ours except the Rams (LAR) and Jaguars (JAC). The API often answers WebFetch with a client error
-   (rate limit); retry with a different URL (add &limit=100) rather than the same one. Receiving-yards pages run 250-300k
-   characters, so only the first page is read; markets marked inactive belong to players ruled out and are skipped.
+3. Props are automatic now: the Saturday 11 AM ET Action run calls `props.py saturday`, which fetches every open Kalshi
+   "X+ yards" market (KXNFLPASSYDS / KXNFLRSHYDS / KXNFLRECYDS; pipeline/kalshi.py, public API, no key) for the week's
+   games that haven't kicked off, keeps each player's threshold priced closest to 50% (mid 35-65%, spread 10¢ or less,
+   no Out/Doubtful/Questionable players), writes data/kalshi_props.json and logs the picks. If Kalshi can't be reached the
+   file says ok=false and the early leans stay up. Sandboxes can't reach Kalshi; to rerun it, use the Actions tab → Update
+   site → Run workflow with "Saturday steps" ticked ("fetch without logging" for a dry run), or push with `[ci saturday]`
+   / `[ci saturday-dry]` in the commit message. Kalshi team codes match ours except the Rams (LAR) and Jaguars (JAC).
    Prop rules v2 (since Nov 25, `rules: 'v2'` in props_log.json): the model's chance is p_emp() — how often 2024-25
    players with a similar projection cleared the line (data/prop_hist.csv, rebuilt by pipeline/prop_history.py) —
    blended 50/50 with Kalshi's mid. A pick needs a 5¢+ edge after that blend, and only the top 4 per game by edge count;
@@ -103,3 +102,23 @@ gamepages.py draws a 1200x630 card for every game page (docs/games/img/*.png) wi
 assets/fonts: the matchup, kickoff, the model's pick and win chance, and the score with right/wrong once it's final.
 The PNGs are byte-stable, so only games whose numbers changed show up in git. Each game page's og:image points at its card.
 
+
+## Automated steps (Dec 2026)
+- **Weather** (pipeline/weather.py, every run): Open-Meteo kickoff temperature, wind and rain/snow for outdoor games,
+  written to data/weather.json. features.schedules() fills temp/wind (and blank roof values) from it wherever nflverse has
+  nothing, so 2026 games finally get the wind/cold terms the totals model was trained with. Finished games use Open-Meteo's
+  archived forecast and are frozen; upcoming games refresh until kickoff. The Games tab shows rain/snow chances of 50%+.
+- **Injury / news hygiene** (pipeline/hygiene.py): `expire` runs before the model and removes one-game outs from
+  players_out once that game is final (and anyone listed out who has since played), `returning` entries past their week,
+  watch items for finished games, and game-status flags once the player's team has played since the note appeared (first
+  seen dates in data/news_meta.json). Trades, releases and long-term outs stay. For a one-week out, add
+  `"through_week": N`. Everything removed is listed in data/hygiene_log.json. `report` writes collab/news/<date>.md each
+  week: QB mismatches (last start vs the model's starter, official-report or watch-list status, overrides ending), outs
+  past their stated window, and the week's official Out/Doubtful regulars. It never edits qb_starters: read it at each
+  refresh and make those calls by hand.
+- **Social pack** (social/pack.py, Saturday Action run): renders the TikTok sets (buy/sell, waiver adds from Sleeper's
+  trending list, start/sit, rankings) and X cards (picks, recaps, prime-time previews) with captions, checks the TikTok
+  rules, and uploads everything as the `social-pack-<run>` artifact; collab/social/latest.md lists it. The hand-made
+  scripts in social/tiktok still work for posts with hand-written text (`PP_WEEK=N python3 make_waiver.py`).
+- **CI from a session**: a push whose message contains `[ci run]` makes the Action rebuild even though it's a Claude
+  commit; `[ci saturday]` adds the Saturday steps, `[ci saturday-dry]` adds them without logging props.

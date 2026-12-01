@@ -25,11 +25,18 @@ done
 get "stats_player/stats_player_week_$SEASON.csv" "stats_player_week_$SEASON.csv"
 get draft_picks/draft_picks.csv draft_picks.csv   # rates quarterbacks with little NFL history by draft slot
 "${PYTHON:-python3}" pipeline/manual_results.py   # final scores nflverse hasn't posted yet (overrides.json)
+"${PYTHON:-python3}" pipeline/weather.py          # Open-Meteo kickoff forecasts for outdoor games -> data/weather.json
+
+# Saturday steps (log Kalshi props; the Action also builds the social pack). PP_SATURDAY=1/0 forces them on/off;
+# by default they run when it's Saturday in New York. PP_PROPS_DRY=1 fetches prices without logging picks.
+SAT="${PP_SATURDAY:-auto}"
+if [ "$SAT" = auto ]; then if [ "$(TZ=America/New_York date +%u)" = 6 ]; then SAT=1; else SAT=0; fi; fi
 
 echo "Rebuilding model outputs"
 rm -f data/inj_cache.pkl   # injury reports may have changed
 PY="${PYTHON:-python3}"
 cd pipeline
+"$PY" hygiene.py expire   # drop one-game outs, finished watch items and stale status flags before the model reads them
 "$PY" teamgames.py
 "$PY" features.py
 "$PY" export.py
@@ -39,7 +46,11 @@ cd pipeline
 "$PY" players.py
 "$PY" fantasy.py
 "$PY" injury_list.py
-"$PY" early_props.py      # early player leans for the coming week (until real prop prices are logged)
+if [ "$SAT" = 1 ]; then
+  # Kalshi prices for Sunday/Monday games, logged after Friday's injury designations; on any failure the early leans stay up
+  "$PY" props.py saturday $([ "${PP_PROPS_DRY:-0}" = 1 ] && echo --dry) || echo "Kalshi props step failed; keeping the early leans"
+fi
+"$PY" early_props.py      # early player leans for games without logged props
 "$PY" college.py || echo "college update failed; keeping the last college.json"   # College tab (ratings, picks, log)
 "$PY" draft.py || echo "draft board failed; keeping the last draft.json"   # Draft tab (consensus board from data/draft_sources.json)
 "$PY" betting.py grade
@@ -48,4 +59,5 @@ cd pipeline
 cd ..
 "$PY" build_site.py
 "$PY" collab/make_briefing.py   # parlay-room snapshot for Grok (collab/briefing.md)
+"$PY" pipeline/hygiene.py report   # weekly injury / QB review note: collab/news/<date>.md
 echo "Done"

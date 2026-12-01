@@ -3,12 +3,11 @@ fantasy projections. Usage: python3 make_tnf.py GAME_ID 'note one' 'note two' ..
 import json, os, sys, datetime, html
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tiktok'))
 import make_slides as M
+from teams import NICK, FULL
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
+OUT = os.environ.get('PP_X_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 GID = sys.argv[1] if len(sys.argv) > 1 else '2026_10_WAS_NYG'
 NOTES = sys.argv[2:]
-NICK = {'WAS': 'Commanders', 'NYG': 'Giants'}
-FULL = {'WAS': 'Washington Commanders', 'NYG': 'New York Giants'}
 e = html.escape
 S = json.load(open(f'{M.ROOT}/data/site_data.json'))
 F = json.load(open(f'{M.ROOT}/data/fantasy.json'))

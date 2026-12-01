@@ -3,10 +3,10 @@ against the line, and the graded Kalshi props. Usage: python3 make_recap.py GAME
 import json, os, sys, html
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tiktok'))
 import make_slides as M
+from teams import NICK, FULL
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
+OUT = os.environ.get('PP_X_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 GID = sys.argv[1] if len(sys.argv) > 1 else '2026_10_WAS_NYG'
-NICK = {'WAS': 'Commanders', 'NYG': 'Giants'}
 SN = {'pass_yds': 'pass yds', 'rush_yds': 'rush yds', 'rec_yds': 'rec yds'}
 e = html.escape
 D = f'{M.ROOT}/data'

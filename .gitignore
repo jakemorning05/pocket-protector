@@ -25,3 +25,4 @@ social/tiktok/rankings_wk*/
 .work/
 data/cfb_cache/
 !data/prop_hist.csv
+social/pack/out/

@@ -1294,14 +1294,6 @@
   },
   {
    "team": "DAL",
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "status": "Out",
-   "injury": "OUT for Thanksgiving (late news)",
-   "snap": 0.56
-  },
-  {
-   "team": "DAL",
    "name": "P.J. Locke",
    "pos": "S",
    "status": "Out",
@@ -1331,14 +1323,6 @@
    "status": "Questionable",
    "injury": "Back",
    "snap": 0.59
-  },
-  {
-   "team": "DET",
-   "name": "Skyler Gill-Howard",
-   "pos": "DL",
-   "status": "Out",
-   "injury": "OUT for Thanksgiving (late news)",
-   "snap": 0.53
   },
   {
    "team": "GB",
@@ -1421,14 +1405,6 @@
    "snap": 0.78
   },
   {
-   "team": "IND",
-   "name": "Will Mallory",
-   "pos": "TE",
-   "status": "Out",
-   "injury": "OUT (late news)",
-   "snap": 0.52
-  },
-  {
    "team": "JAX",
    "name": "Robert Hainsey",
    "pos": "C",
@@ -1443,14 +1419,6 @@
    "status": "Out",
    "injury": "Shoulder",
    "snap": 0.76
-  },
-  {
-   "team": "JAX",
-   "name": "Bhayshul Tuten",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Foot/ankle (late news)",
-   "snap": 0.7
   },
   {
    "team": "KC",
@@ -1614,14 +1582,6 @@
   },
   {
    "team": "NE",
-   "name": "Ben Brown",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Not traveling to Germany (late news)",
-   "snap": 0.86
-  },
-  {
-   "team": "NE",
    "name": "Carlton Davis III",
    "pos": "CB",
    "status": "Out",
@@ -1635,14 +1595,6 @@
    "status": "Questionable",
    "injury": "Hamstring",
    "snap": 0.77
-  },
-  {
-   "team": "NE",
-   "name": "Rhamondre Stevenson",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Knee tendon issue (late news)",
-   "snap": 0.74
   },
   {
    "team": "NE",
@@ -1682,14 +1634,6 @@
    "pos": "T",
    "status": "Questionable",
    "injury": "Knee",
-   "snap": 1.0
-  },
-  {
-   "team": "NO",
-   "name": "Erik McCoy",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Biceps (late news)",
    "snap": 1.0
   },
   {
@@ -1747,14 +1691,6 @@
    "status": "Out",
    "injury": "Released by the Steelers (late news)",
    "snap": 1.0
-  },
-  {
-   "team": "PIT",
-   "name": "Alex Highsmith",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "OUT for Friday (late news)",
-   "snap": 0.67
   },
   {
    "team": "SEA",
@@ -1862,14 +1798,6 @@
   },
   {
    "team": "WAS",
-   "name": "Lucas Patrick",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Concussion protocol; Nick Allegretti starts at center Thursday (late news)",
-   "snap": 1.0
-  },
-  {
-   "team": "WAS",
    "name": "Amik Robertson",
    "pos": "CB",
    "status": "Out",
@@ -1896,24 +1824,6 @@
    "status": "Activating",
    "note": "Groin; Canales says he'll be activated to the 53-man this week, not yet cleared to play",
    "src": "Underdog NFL, Dec 1"
-  },
-  {
-   "player": "Feleipe Franks",
-   "team": "CAR",
-   "pos": "TE",
-   "game": "2026_12_CAR_TB",
-   "status": "Questionable",
-   "note": "Wrist",
-   "src": "Yahoo Sports, Nov 29"
-  },
-  {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "pos": "WR",
-   "game": "2026_12_CAR_TB",
-   "status": "Cleared",
-   "note": "Foot; back at practice Friday and cleared to play",
-   "src": "Panthers.com, Nov 28"
   },
   {
    "player": "Brock Purdy",

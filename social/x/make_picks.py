@@ -3,14 +3,11 @@
 import json, os, sys, datetime, html
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tiktok'))
 import make_slides as M
+from teams import NICK, FULL
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
+OUT = os.environ.get('PP_X_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 S = json.load(open(f'{M.ROOT}/data/site_data.json'))
 WEEK = int(sys.argv[1]) if len(sys.argv) > 1 else min(g['wk'] for g in S['games'] if g['hs'] is None)
-NICK = {'ARI': 'Cardinals', 'ATL': 'Falcons', 'BAL': 'Ravens', 'BUF': 'Bills', 'CAR': 'Panthers', 'CHI': 'Bears', 'CIN': 'Bengals', 'CLE': 'Browns',
-        'DAL': 'Cowboys', 'DEN': 'Broncos', 'DET': 'Lions', 'GB': 'Packers', 'HOU': 'Texans', 'IND': 'Colts', 'JAX': 'Jaguars', 'KC': 'Chiefs',
-        'LA': 'Rams', 'LAC': 'Chargers', 'LV': 'Raiders', 'MIA': 'Dolphins', 'MIN': 'Vikings', 'NE': 'Patriots', 'NO': 'Saints', 'NYG': 'Giants',
-        'NYJ': 'Jets', 'PHI': 'Eagles', 'PIT': 'Steelers', 'SEA': 'Seahawks', 'SF': '49ers', 'TB': 'Buccaneers', 'TEN': 'Titans', 'WAS': 'Commanders'}
 e = html.escape
 
 done = [g for g in S['games'] if g['hs'] is not None and g['hs'] != g['as']]

@@ -1,19 +1,23 @@
 """Buy low / sell high TikTok carousel: 1080x1920 PNG slides in the Pocket Protector style."""
 import json, os, html
 import pandas as pd
+from teams import FULL
+from render import shoot, slug
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 OUT = os.path.dirname(os.path.abspath(__file__))
-WEEK = 10
+WEEK = int(os.environ.get('PP_WEEK') or 10)
 URL = 'Full fantasy rankings: link in bio'
 
-mkt = {r['name']: r for r in json.load(open(os.path.join(OUT, 'mkt.json')))}
+_mp = os.path.join(OUT, 'mkt.json')
+mkt = {r['name']: r for r in json.load(open(_mp))} if os.path.exists(_mp) else {}   # node export_buy_sell.js (or social/pack.py)
 W = pd.read_csv(f'{ROOT}/data/stats_player_week_2026.csv', low_memory=False)
 W = W[W.season_type == 'REG']
 LAST_WEEK = int(W.week.max())
 
 TEAM = {'DEN': 'Denver Broncos', 'TEN': 'Tennessee Titans', 'LAC': 'Los Angeles Chargers', 'PHI': 'Philadelphia Eagles',
         'HOU': 'Houston Texans', 'CIN': 'Cincinnati Bengals', 'BUF': 'Buffalo Bills', 'KC': 'Kansas City Chiefs', 'SEA': 'Seattle Seahawks'}
+TEAM = {**FULL, **TEAM}
 POS_COLOR = {'QB': '#FF5D8F', 'RB': '#3DDC97', 'WR': '#4DA3FF', 'TE': '#FF9F43'}
 
 BUY = [
@@ -159,36 +163,18 @@ def end():
 </section>'''
 
 
-if __name__ == "__main__":
+def render(out_dir=None):
+    """Render cover, buy and sell slides and the end card to out_dir (default png/). Returns the safe-area measurements."""
     _missing = [n for n, *_ in BUY + SELL if n not in mkt]
     if _missing: raise SystemExit('No longer on the site\'s buy low / sell high list (rerun node export_buy_sell.js or pick others): ' + ', '.join(_missing))
-    CSS = open(os.path.join(OUT, 'slides.css')).read()
+    css = open(os.path.join(OUT, 'slides.css')).read()
     slides = [cover()] + [player_slide('buy', i + 1, len(BUY), *p) for i, p in enumerate(BUY)] + \
              [player_slide('sell', i + 1, len(SELL), *p) for i, p in enumerate(SELL)] + [end()]
-    doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>'
-    open(os.path.join(OUT, 'slides.html'), 'w').write(doc)
+    names = ['00-cover'] + [f'{i + 1:02d}-buy-{slug(n)}' for i, (n, *_) in enumerate(BUY)] + \
+            [f'{i + 1 + len(BUY):02d}-sell-{slug(n)}' for i, (n, *_) in enumerate(SELL)] + [f'{len(BUY) + len(SELL) + 1:02d}-end']
+    return shoot(slides, names, out_dir or os.path.join(OUT, 'png'), css), slides
 
-    from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page(viewport={'width': 1080, 'height': 1920}, device_scale_factor=1)
-        pg.goto('file://' + os.path.join(OUT, 'slides.html'))
-        pg.evaluate('''() => document.fonts.ready.then(() => {
-            for (const el of document.querySelectorAll('.fit')) {
-                let s = parseFloat(getComputedStyle(el).fontSize);
-                while (el.scrollWidth > el.clientWidth && s > 60) { s -= 2; el.style.fontSize = s + 'px'; }
-            }
-        })''')
-        names = ['00-cover'] + [f'{i + 1:02d}-buy-{n.lower().replace(" ", "-").replace(".", "")}' for i, (n, *_) in enumerate(BUY)] + \
-                [f'{i + 6:02d}-sell-{n.lower().replace(" ", "-").replace(".", "")}' for i, (n, *_) in enumerate(SELL)] + ['11-end']
-        os.makedirs(os.path.join(OUT, 'png'), exist_ok=True)
-        for el, n in zip(pg.query_selector_all('section.slide'), names):
-            el.screenshot(path=os.path.join(OUT, 'png', n + '.png'))
-        # overflow check: anything poking past the safe area
-        print(pg.evaluate('''() => [...document.querySelectorAll('section.slide')].map((s, i) => {
-            const top = s.getBoundingClientRect().top; let maxB = 0, maxR = 0;
-            for (const el of s.querySelectorAll('.brand,.tagrow,.name,.meta,.card,.key,.why,.cols,.swipe,.endbox,.sub,h2')) {
-                const r = el.getBoundingClientRect(); maxB = Math.max(maxB, r.bottom - top); maxR = Math.max(maxR, r.right); }
-            return i + ': bottom ' + Math.round(maxB) + ' right ' + Math.round(maxR); })'''))
-        b.close()
+
+if __name__ == "__main__":
+    for m in render()[0]: print(m)
     print('done')

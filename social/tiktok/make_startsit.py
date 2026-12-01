@@ -3,14 +3,15 @@ average, and fantasy points the opponent allows to the position (from the weekly
 import json, os
 import pandas as pd
 import make_slides as M
+from teams import FULL, NICK as NICKS
+from render import shoot, slug
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 ROOT = M.ROOT
-WEEK = 10
-NICK = {'IND': 'Colts', 'HOU': 'Texans', 'MIA': 'Dolphins', 'GB': 'Packers', 'KC': 'Chiefs', 'SEA': 'Seahawks'}
-HOME = {'Ollie Gordon II': False, 'KC Concepcion': True, 'Tyler Warren': True, 'Kirk Cousins': False, 'Drake London': True, 'Tre Tucker': True}
-M.TEAM.update({'MIA': 'Miami Dolphins', 'CLE': 'Cleveland Browns', 'IND': 'Indianapolis Colts', 'MIN': 'Minnesota Vikings',
-               'ATL': 'Atlanta Falcons', 'LV': 'Las Vegas Raiders'})
+WEEK = M.WEEK = int(os.environ.get('PP_WEEK') or 10)
+NICK = dict(NICKS)
+HOME = {}   # name -> True/False; worked out from the game id when missing
+M.TEAM.update(FULL)
 
 START = [
     ('Ollie Gordon II',
@@ -60,7 +61,8 @@ def slide(kind, i, total, name, why):
     opp, pos = r['opp'], r['pos']
     a, k = FPA.loc[opp, pos], int(FRK.loc[opp, pos])
     rank_txt = f'{ORD(k)}most' if k <= 16 else f'{ORD(33 - k)}fewest'
-    where = ('vs ' if HOME[name] else 'at ') + NICK[opp]
+    home = HOME[name] if name in HOME else r['game'].endswith('_' + r['team'])
+    where = ('vs ' if home else 'at ') + NICK[opp]
     return f'''
 <section class="slide {'buy' if start else 'sell'}">
   <div class="glow"></div>
@@ -104,25 +106,14 @@ def end():
                            'Every player’s Week ' + str(WEEK) + ' projection, rest-of-season rankings and a trade calculator')
 
 
-if __name__ == '__main__':
-    from playwright.sync_api import sync_playwright
-    CSS = open(os.path.join(OUT, 'slides.css')).read()
+def render(out_dir=None):
+    css = open(os.path.join(OUT, 'slides.css')).read()
     slides = [cover()] + [slide('start', i + 1, len(START), *p) for i, p in enumerate(START)] + \
              [slide('sit', i + 1, len(SIT), *p) for i, p in enumerate(SIT)] + [end()]
-    open(os.path.join(OUT, 'startsit.html'), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
-    slug = lambda n: n.lower().replace(' ', '-').replace('.', '')
     names = ['00-cover'] + [f'{i + 1:02d}-start-{slug(n)}' for i, (n, _) in enumerate(START)] + \
             [f'{i + 1 + len(START):02d}-sit-{slug(n)}' for i, (n, _) in enumerate(SIT)] + [f'{len(START) + len(SIT) + 1:02d}-end']
-    os.makedirs(os.path.join(OUT, 'startsit'), exist_ok=True)
-    with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1920}, device_scale_factor=1)
-        pg.goto('file://' + os.path.join(OUT, 'startsit.html'))
-        pg.evaluate('''() => document.fonts.ready.then(() => { for (const el of document.querySelectorAll('.fit')) { let s = parseFloat(getComputedStyle(el).fontSize);
-            while (el.scrollWidth > el.clientWidth && s > 60) { s -= 2; el.style.fontSize = s + 'px'; } } })''')
-        print(pg.evaluate('''() => [...document.querySelectorAll('section.slide')].map((s, i) => { const t = s.getBoundingClientRect().top; let m = 0;
-            for (const el of s.querySelectorAll('.why,.swipe,.endbox,.cols,.key,.tagrow')) m = Math.max(m, el.getBoundingClientRect().bottom - t);
-            const tr = s.querySelector('.tagrow'); return i + ':' + Math.round(m) + (tr && tr.scrollWidth > tr.clientWidth ? ' TAGROW OVERFLOW' : ''); })'''))
-        for el, n in zip(pg.query_selector_all('section.slide'), names):
-            el.screenshot(path=os.path.join(OUT, 'startsit', n + '.png'))
-        b.close()
-    print(names)
+    return shoot(slides, names, out_dir or os.path.join(OUT, 'startsit'), css), slides
+
+
+if __name__ == '__main__':
+    for m in render()[0]: print(m)

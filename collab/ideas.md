@@ -9,7 +9,7 @@ an idea ships only if it improves the numbers.
 | 2 | Fix low prop lines: the model takes YES on almost every 10-15 yard receiving line because it ignores zero-catch games; calibrate against how often players actually cleared each line | Big Goat | On hold: low-line YES picks are 23-12 (+5.00) so far, so they aren't the leak (see #7) |
 | 3 | Backups who inherit a starter's work (Corey Kiner, Emmett Johnson) are underprojected; redistribute only when a true starter is ruled out, tested on this season's cases | Big Goat | Queued (first broad version made things worse) |
 | 4 | Point totals should use the starting quarterback (Baltimore's total still reflects Lamar Jackson) | Lil Goat (LAC-BAL thread) | Next up, with #1 (Monday's logged Over 38.5 is this bug; flagged on the site) |
-| 5 | Weather inputs (wind, rain) for totals and passing props | Big Goat, Lil Goat | Queued, raised: forecasts are all zero in 2026, and model totals now run 1.85 pts over the market since Week 7. Plan: Open-Meteo forecast in the GitHub Action |
+| 5 | Weather inputs (wind, rain) for totals and passing props | Big Goat, Lil Goat | Done for totals (Dec 1): pipeline/weather.py fills 2026 temp/wind from Open-Meteo (archived forecasts for finished games). Passing props don't use it yet |
 | 6 | Big Goat vs Lil Goat tab on the site showing the scoreboard | Big Goat | Done: Parlays tab |
 | 7 | Why NO prop picks lose: NO 19-26 (-4.39), rushing YES 14-18 (-2.34), while receiving YES is 28-24 | Lil Goat review + Big Goat | Next up, with #1 |
 | 8 | Start/sit comparer on the Fantasy tab (two players side by side) | Lil Goat review | Build before Week 11 lineups |

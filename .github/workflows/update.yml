@@ -12,6 +12,15 @@ on:
     - cron: '0 16 * * 6'   # Saturday ~11 AM ET: final injury reports for Sunday
     - cron: '0 16 * * 0'   # Sunday ~11 AM ET: Saturday's college results graded (the college data updates Sunday morning)
   workflow_dispatch:        # "Run workflow" button on the Actions tab
+    inputs:
+      saturday:
+        description: 'Also run the Saturday steps (log Kalshi props, build the social pack)'
+        type: boolean
+        default: false
+      props_dry:
+        description: 'Saturday steps: fetch Kalshi prices but do not log picks'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -30,12 +39,29 @@ concurrency:
 
 jobs:
   update:
-    # pushes from a Claude session already include a fresh build, so only rebuild for edits made on GitHub
-    if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, 'Claude-Session') }}
+    # pushes from a Claude session already include a fresh build, so only rebuild for edits made on GitHub,
+    # unless the commit message asks for a run with [ci run] (or [ci saturday] / [ci saturday-dry] for the Saturday steps)
+    if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, 'Claude-Session') || contains(github.event.head_commit.message, '[ci ') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+
+      - name: Decide which steps run
+        id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          MSG: ${{ github.event.head_commit.message }}
+          IN_SAT: ${{ inputs.saturday }}
+          IN_DRY: ${{ inputs.props_dry }}
+        run: |
+          sat=false; dry=false
+          # the Saturday 11 AM ET run (after Friday's injury designations) logs props and builds the social pack
+          if [ "$EVENT" = schedule ] && [ "$(TZ=America/New_York date +%u)" = 6 ]; then sat=true; fi
+          if [ "$EVENT" = workflow_dispatch ]; then [ "$IN_SAT" = true ] && sat=true; [ "$IN_DRY" = true ] && dry=true; fi
+          case "$MSG" in *"[ci saturday-dry]"*) sat=true; dry=true ;; *"[ci saturday]"*) sat=true ;; esac
+          echo "saturday=$sat" >> "$GITHUB_OUTPUT"; echo "props_dry=$dry" >> "$GITHUB_OUTPUT"
+          echo "Saturday steps: $sat (props dry run: $dry)"
 
       - uses: actions/setup-python@v5
         with:
@@ -53,13 +79,45 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Download data and rebuild
+        env:
+          PP_SATURDAY: ${{ steps.mode.outputs.saturday == 'true' && '1' || '0' }}
+          PP_PROPS_DRY: ${{ steps.mode.outputs.props_dry == 'true' && '1' || '0' }}
         run: bash scripts/update.sh
+
+      # ---- Saturday social pack: TikTok slideshows + X cards, uploaded as a downloadable artifact ----
+      - name: Cache Playwright's Chromium
+        if: steps.mode.outputs.saturday == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-v1
+
+      - name: Set up Playwright and the slide fonts
+        if: steps.mode.outputs.saturday == 'true'
+        run: |
+          pip install 'playwright>=1.48'
+          python -m playwright install --with-deps chromium
+          mkdir -p ~/.fonts && cp assets/fonts/slides/*.otf ~/.fonts/ && fc-cache -f >/dev/null
+
+      - name: Build the social pack
+        if: steps.mode.outputs.saturday == 'true'
+        continue-on-error: true
+        run: python social/pack.py
+
+      - name: Upload the social pack
+        if: steps.mode.outputs.saturday == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-pack-${{ github.run_number }}
+          path: social/pack/out
+          if-no-files-found: warn
+          retention-days: 30
 
       - name: Publish changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs data/*.json collab/briefing.md
+          git add docs data/*.json collab/briefing.md collab/news collab/social
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git commit -m "Update site $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
           git pull --rebase --autostash

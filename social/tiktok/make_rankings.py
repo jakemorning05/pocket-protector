@@ -2,10 +2,12 @@
 Leaves out games already played or kicking off before the post (EXCLUDE). Usage: python3 make_rankings.py"""
 import json, os
 import make_slides as M
+from teams import NICK
+from render import shoot
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 WEEK = M.WEEK
-EXCLUDE = {f'2026_{WEEK:02d}_WAS_NYG'}           # Thursday night
+EXCLUDE = set(filter(None, os.environ.get('PP_EXCLUDE', f'2026_{WEEK:02d}_WAS_NYG').split(',')))   # games already played when the post goes up
 POSITIONS = [('QB', 'QUARTERBACKS', 10), ('RB', 'RUNNING BACKS', 12), ('WR', 'WIDE RECEIVERS', 12), ('TE', 'TIGHT ENDS', 10)]
 SHORT = {'IND': 'Colts', 'MIA': 'Dolphins', 'NE': 'Patriots', 'DET': 'Lions', 'BUF': 'Bills', 'NYJ': 'Jets', 'SF': '49ers', 'DAL': 'Cowboys',
          'LA': 'Rams', 'ARI': 'Cardinals', 'CIN': 'Bengals', 'PIT': 'Steelers', 'CAR': 'Panthers', 'NO': 'Saints', 'HOU': 'Texans',
@@ -21,7 +23,7 @@ TOP = {pos: sorted([r for r in WK if r['pos'] == pos], key=lambda r: -ppr(r))[:n
 
 def where(r):
     _, _, away, home = r['game'].split('_')
-    return ('vs ' if r['team'] == home else '@ ') + SHORT.get(r['opp'], r['opp'])
+    return ('vs ' if r['team'] == home else '@ ') + SHORT.get(r['opp'], NICK.get(r['opp'], r['opp']))
 
 
 def note(r):
@@ -81,24 +83,14 @@ EXTRA_CSS = '''
 .cols.c4 .li.sm{font-size:24px;font-weight:600;color:var(--ink-2)}
 '''
 
-if __name__ == '__main__':
-    from playwright.sync_api import sync_playwright
-    CSS = open(os.path.join(OUT, 'slides.css')).read() + EXTRA_CSS
+def render(out_dir=None):
+    css = open(os.path.join(OUT, 'slides.css')).read() + EXTRA_CSS
     end = M.end().replace('The full buy low / sell high list, a trade calculator and rest-of-season rankings',
                           f'Every player’s Week {WEEK} projection, rest-of-season rankings and a trade calculator')
     slides = [cover()] + [slide(i + 1, pos, title, TOP[pos]) for i, (pos, title, _) in enumerate(POSITIONS)] + [end]
-    open(os.path.join(OUT, 'rankings.html'), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>')
     names = ['00-cover'] + [f'{i + 1:02d}-{pos.lower()}' for i, (pos, _, _) in enumerate(POSITIONS)] + [f'{len(POSITIONS) + 1:02d}-end']
-    d = os.path.join(OUT, f'rankings_wk{WEEK}'); os.makedirs(d, exist_ok=True)
-    with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1920}, device_scale_factor=1)
-        pg.goto('file://' + os.path.join(OUT, 'rankings.html'))
-        pg.evaluate('() => document.fonts.ready')
-        print(pg.evaluate('''() => [...document.querySelectorAll('section.slide')].map((s, i) => { const t = s.getBoundingClientRect().top; let m = 0;
-            for (const el of s.querySelectorAll('.plist,.swipe,.endbox,.cols,.sub')) m = Math.max(m, el.getBoundingClientRect().bottom - t);
-            const clip = [...s.querySelectorAll('.nm b,.ptitle,.tagrow,.nm small')].filter(x => x.scrollWidth > x.clientWidth + 1).map(x => x.textContent.trim().slice(0, 30));
-            return i + ':' + Math.round(m) + (clip.length ? ' CLIPPED ' + clip.join('|') : ''); })'''))
-        for el, n in zip(pg.query_selector_all('section.slide'), names):
-            el.screenshot(path=os.path.join(d, n + '.png'))
-        b.close()
-    print(names, d)
+    return shoot(slides, names, out_dir or os.path.join(OUT, f'rankings_wk{WEEK}'), css), slides
+
+
+if __name__ == '__main__':
+    for m in render()[0]: print(m)

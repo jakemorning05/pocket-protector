@@ -302,6 +302,12 @@ const LOCK_START = Math.min(...Object.values(PICKS).map((x) => x.wk), 99);
 // betting favorite: the closing moneyline (what the Pools tab uses), or the spread when there's no moneyline
 const hasFav = (g) => g.mk_p != null ? g.mk_p !== 0.5 : g.mk_spread != null && Math.abs(g.mk_spread) >= 0.5;
 const favHome = (g) => g.mk_p != null ? g.mk_p > 0.5 : g.mk_spread > 0;
+// rain or snow in the kickoff forecast (pipeline/weather.py, Open-Meteo); finished games keep their archived forecast
+function wxWet(g) {
+  const w = g.wx; if (!w || g.dome) return '';
+  const wet = w.pp != null ? w.pp >= 50 : (w.precip || 0) >= 0.05;
+  return wet ? ' · ' + (w.snow ? 'snow' : 'rain') + (w.pp != null ? ' ' + w.pp + '%' : '') : '';
+}
 function gameCard(g) {
   const recs = g.done ? records(g.wk - 1) : recNow;
   const pH = g.p, strong = Math.max(pH, 1 - pH) >= 0.7;
@@ -314,7 +320,7 @@ function gameCard(g) {
   let h = '<article class="game"><div class="game-meta"><span>' + kick(g) + '</span><span class="tags">' +
     (strong ? '<span class="tag strong">Strong pick</span>' : '') + (g.done ? '<span class="tag">Final</span>' : '<span class="tag live">Upcoming</span>') + '</span></div>' +
     '<div>' + rowFor(g.a, false) + rowFor(g.h, true) + '</div>' +
-    '<p class="qbline">QBs: ' + esc(g.qa || '?') + ' vs ' + esc(g.qh || '?') + (g.wind >= 12 ? ' · wind ' + Math.round(g.wind) + ' mph' : '') + (g.temp != null && g.temp <= 32 && !g.dome ? ' · ' + Math.round(g.temp) + '°F' : '') + '</p>' +
+    '<p class="qbline">QBs: ' + esc(g.qa || '?') + ' vs ' + esc(g.qh || '?') + (g.wind >= 12 ? ' · wind ' + Math.round(g.wind) + ' mph' : '') + (g.temp != null && g.temp <= 32 && !g.dome ? ' · ' + Math.round(g.temp) + '°F' : '') + wxWet(g) + '</p>' +
     (g.done ? '' : [g.qa, g.qh].filter((q) => q && NEWS.flags && NEWS.flags[q]).map((q) => '<p class="qbnote"><b>' + esc(q) + ':</b> ' + esc(NEWS.flags[q]) + '</p>').join('')) +
     probBar(g.a, g.h, pH) +
     (g.done ? '' : '<div class="pickrow">Model pick <b>' + (pH >= 0.5 ? g.h : g.a) + '</b> ' + confPill(Math.max(pH, 1 - pH), winTag(Math.max(pH, 1 - pH))) + '</div>') +

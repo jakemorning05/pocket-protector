@@ -63,6 +63,10 @@ except FileNotFoundError:
 S['k_ahead'] = np.where(S.played, 0, np.clip(S.week - CW, 0, None))
 S['p_home'] = norm.cdf(S.pred / (sigma * (1 + DRIFT_C * S.k_ahead)))
 S['pred_total'] = m_tot.predict(S[TC].values)
+try:   # game-time forecast (pipeline/weather.py): shown on the site; temp and wind also feed the totals model via features.py
+    WX = json.load(open(f'{D}/weather.json'))['games']
+except (FileNotFoundError, ValueError, KeyError):
+    WX = {}
 games = []
 for r in S.sort_values(['gameday', 'gametime', 'game_id']).itertuples():
     contrib = {g: round(float(sum(coef[c] * getattr(r, c) for c in cols)), 2) for g, cols in GROUPS.items()}
@@ -74,6 +78,7 @@ for r in S.sort_values(['gameday', 'gametime', 'game_id']).itertuples():
         'mk_spread': None if pd.isna(r.spread_line) else float(r.spread_line), 'mk_total': None if pd.isna(r.total_line) else float(r.total_line),
         'mk_p': None if mp is None else round(mp, 4), 'qa': r.away_qb, 'qh': r.home_qb, 'qd': round(float(r.s_qdelta), 3), 'c': contrib,
         'neutral': int(r.neutral), 'div': int(r.div), 'wind': r.wind, 'temp': None if pd.isna(r.temp) else r.temp, 'dome': int(r.dome),
+        **({'wx': {k: WX[r.game_id].get(k) for k in ('temp', 'wind', 'gust', 'pp', 'precip', 'snow', 'src')}} if r.game_id in WX else {}),
     })
 
 # ---------- backtests ----------

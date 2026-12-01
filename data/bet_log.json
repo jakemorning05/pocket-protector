@@ -2327,5 +2327,22 @@
   "clv": null,
   "result": null,
   "conf": 0.493
+ },
+ {
+  "game": "2026_14_LA_SF",
+  "wk": 14,
+  "a": "LA",
+  "h": "SF",
+  "kind": "spread",
+  "side": "LA",
+  "line": 3.5,
+  "model": -1.64,
+  "p": 0.655,
+  "ev": 0.25,
+  "logged": "Dec 1, 4:07 PM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.525
  }
 ]

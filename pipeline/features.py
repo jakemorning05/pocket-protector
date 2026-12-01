@@ -53,6 +53,19 @@ def schedules():
         g[c] = g[c].replace(FIX)
     g['neutral'] = (g.location == 'Neutral').astype(int)
     g['played'] = g.home_score.notna()
+    # nflverse has no weather for upcoming games (and none for 2026 at all): fill from Open-Meteo (pipeline/weather.py)
+    try:
+        W = json.load(open(f'{D}/weather.json')); wx, roofs = W['games'], W.get('roofs', {})
+    except (FileNotFoundError, ValueError, KeyError):
+        wx, roofs = {}, {}
+    if roofs:
+        g.loc[g.roof.isna(), 'roof'] = g.game_id[g.roof.isna()].map(roofs)
+    if wx:
+        m = g.game_id.map(lambda i: wx.get(i) or {})
+        miss = g.temp.isna() & g.wind.isna() & m.map(bool)
+        g.loc[miss, 'temp'] = m[miss].map(lambda v: v.get('temp'))
+        g.loc[miss, 'wind'] = m[miss].map(lambda v: v.get('wind'))
+        g.loc[g.roof.isna() & m.map(bool), 'roof'] = m[g.roof.isna() & m.map(bool)].map(lambda v: v.get('roof'))
     g['margin'] = g.home_score - g.away_score
     g['total_pts'] = g.home_score + g.away_score
     return g.reset_index(drop=True)

@@ -1,7 +1,9 @@
 """Forward test: model player projections vs. posted prop markets. Log picks before games, grade after.
 
-usage: python3 props.py log      (record picks for the props in NEW_PROPS)
-       python3 props.py grade    (fill in results from nflverse weekly player stats)
+usage: python3 props.py fetch     (pull Kalshi prices for the coming week -> data/kalshi_props.json)
+       python3 props.py log       (log picks for the lines in data/kalshi_props.json)
+       python3 props.py saturday  (fetch, then log; never fails the update; --dry fetches without logging)
+       python3 props.py grade     (fill in results from nflverse weekly player stats)
 """
 import json, os, sys, math
 import numpy as np, pandas as pd
@@ -37,171 +39,8 @@ def p_emp(stat, proj, thr, band=0.15, min_n=150):
     adj = x.act * (proj / x.proj.clip(lower=1))
     return float(((adj >= thr - 0.5).sum() + 1) / (len(adj) + 2))
 
-# Kalshi "X+" markets for the Week 10 Sunday and Monday games (all but Patriots-Lions in Munich, whose pages would not load),
-# from the Kalshi API between 12:15 and 12:45 PM ET on Nov 14, 2026. For each player, the threshold priced closest to 50% on the
-# first page of each market list, kept when the midpoint is 35-65% and the spread is 10 cents or less. Kenneth Walker III and
-# Emmett Johnson are left out because Walker's status was a coin flip; inactive markets (players ruled out) are left out too.
-NEW_PROPS = [
-    dict(game='2026_10_BUF_NYJ', player='Josh Allen', stat='pass_yds', thr=225, price=0.575, bid=0.56, ask=0.59),
-    dict(game='2026_10_BUF_NYJ', player='Geno Smith', stat='pass_yds', thr=225, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_CAR_NO', player='Tyler Shough', stat='pass_yds', thr=250, price=0.525, bid=0.52, ask=0.53),
-    dict(game='2026_10_CAR_NO', player='Bryce Young', stat='pass_yds', thr=250, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_KC_ATL', player='Patrick Mahomes', stat='pass_yds', thr=250, price=0.46, bid=0.45, ask=0.47),
-    dict(game='2026_10_KC_ATL', player='Michael Penix Jr.', stat='pass_yds', thr=225, price=0.47, bid=0.45, ask=0.49),
-    dict(game='2026_10_MIA_IND', player='Kyle McCord', stat='pass_yds', thr=150, price=0.57, bid=0.55, ask=0.59),
-    dict(game='2026_10_MIA_IND', player='Daniel Jones', stat='pass_yds', thr=175, price=0.57, bid=0.55, ask=0.59),
-    dict(game='2026_10_SEA_LV', player='Fernando Mendoza', stat='pass_yds', thr=175, price=0.555, bid=0.55, ask=0.56),
-    dict(game='2026_10_PIT_CIN', player='Aaron Rodgers', stat='pass_yds', thr=250, price=0.455, bid=0.44, ask=0.47),
-    dict(game='2026_10_PIT_CIN', player='Joe Burrow', stat='pass_yds', thr=300, price=0.465, bid=0.46, ask=0.47),
-    dict(game='2026_10_LAC_BAL', player='Jacoby Brissett', stat='pass_yds', thr=225, price=0.44, bid=0.41, ask=0.47),
-    dict(game='2026_10_LAC_BAL', player='Justin Herbert', stat='pass_yds', thr=200, price=0.525, bid=0.51, ask=0.54),
-    dict(game='2026_10_LA_ARI', player='Matthew Stafford', stat='pass_yds', thr=200, price=0.575, bid=0.56, ask=0.59),
-    dict(game='2026_10_LA_ARI', player='Carson Beck', stat='pass_yds', thr=175, price=0.535, bid=0.53, ask=0.54),
-    dict(game='2026_10_HOU_CLE', player='C.J. Stroud', stat='pass_yds', thr=250, price=0.47, bid=0.46, ask=0.48),
-    dict(game='2026_10_HOU_CLE', player='Deshaun Watson', stat='pass_yds', thr=200, price=0.575, bid=0.55, ask=0.6),
-    dict(game='2026_10_MIN_GB', player='Jordan Love', stat='pass_yds', thr=250, price=0.535, bid=0.52, ask=0.55),
-    dict(game='2026_10_SF_DAL', player='Brock Purdy', stat='pass_yds', thr=250, price=0.545, bid=0.53, ask=0.56),
-    dict(game='2026_10_SF_DAL', player='Dak Prescott', stat='pass_yds', thr=275, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_JAX_TEN', player='Cam Ward', stat='pass_yds', thr=200, price=0.52, bid=0.5, ask=0.54),
-    dict(game='2026_10_JAX_TEN', player='Trevor Lawrence', stat='pass_yds', thr=250, price=0.455, bid=0.44, ask=0.47),
-    dict(game='2026_10_BUF_NYJ', player='James Cook III', stat='rush_yds', thr=90, price=0.51, bid=0.5, ask=0.52),
-    dict(game='2026_10_BUF_NYJ', player='Braelon Allen', stat='rush_yds', thr=30, price=0.565, bid=0.55, ask=0.58),
-    dict(game='2026_10_BUF_NYJ', player='Josh Allen', stat='rush_yds', thr=30, price=0.46, bid=0.45, ask=0.47),
-    dict(game='2026_10_BUF_NYJ', player='Breece Hall', stat='rush_yds', thr=60, price=0.415, bid=0.4, ask=0.43),
-    dict(game='2026_10_CAR_NO', player='Bryce Young', stat='rush_yds', thr=10, price=0.43, bid=0.42, ask=0.44),
-    dict(game='2026_10_CAR_NO', player='Chuba Hubbard', stat='rush_yds', thr=80, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_CAR_NO', player='Tyler Shough', stat='rush_yds', thr=15, price=0.55, bid=0.54, ask=0.56),
-    dict(game='2026_10_KC_ATL', player='Michael Penix Jr.', stat='rush_yds', thr=10, price=0.395, bid=0.39, ask=0.4),
-    dict(game='2026_10_KC_ATL', player='Patrick Mahomes', stat='rush_yds', thr=10, price=0.47, bid=0.44, ask=0.5),
-    dict(game='2026_10_KC_ATL', player='Bijan Robinson', stat='rush_yds', thr=80, price=0.555, bid=0.52, ask=0.59),
-    dict(game='2026_10_KC_ATL', player='Khalil Herbert', stat='rush_yds', thr=10, price=0.485, bid=0.48, ask=0.49),
-    dict(game='2026_10_MIA_IND', player='Ollie Gordon II', stat='rush_yds', thr=70, price=0.52, bid=0.51, ask=0.53),
-    dict(game='2026_10_MIA_IND', player='Seth McGowan', stat='rush_yds', thr=25, price=0.475, bid=0.47, ask=0.48),
-    dict(game='2026_10_MIA_IND', player='Jonathan Taylor', stat='rush_yds', thr=70, price=0.5, bid=0.49, ask=0.51),
-    dict(game='2026_10_MIA_IND', player='Kyle McCord', stat='rush_yds', thr=10, price=0.39, bid=0.38, ask=0.4),
-    dict(game='2026_10_MIA_IND', player='Daniel Jones', stat='rush_yds', thr=10, price=0.445, bid=0.42, ask=0.47),
-    dict(game='2026_10_JAX_TEN', player='Bhayshul Tuten', stat='rush_yds', thr=60, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_JAX_TEN', player='Cam Ward', stat='rush_yds', thr=10, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_JAX_TEN', player='Trevor Lawrence', stat='rush_yds', thr=10, price=0.435, bid=0.42, ask=0.45),
-    dict(game='2026_10_JAX_TEN', player='Tony Pollard', stat='rush_yds', thr=60, price=0.465, bid=0.45, ask=0.48),
-    dict(game='2026_10_MIN_GB', player='Kaleb Johnson', stat='rush_yds', thr=30, price=0.465, bid=0.46, ask=0.47),
-    dict(game='2026_10_MIN_GB', player='Pierre Strong Jr.', stat='rush_yds', thr=10, price=0.48, bid=0.44, ask=0.52),
-    dict(game='2026_10_MIN_GB', player='Aaron Jones Sr.', stat='rush_yds', thr=25, price=0.56, bid=0.55, ask=0.57),
-    dict(game='2026_10_MIN_GB', player='Jordan Mason', stat='rush_yds', thr=45, price=0.535, bid=0.52, ask=0.55),
-    dict(game='2026_10_MIN_GB', player='MarShawn Lloyd', stat='rush_yds', thr=15, price=0.485, bid=0.48, ask=0.49),
-    dict(game='2026_10_LA_ARI', player='Carson Beck', stat='rush_yds', thr=10, price=0.555, bid=0.55, ask=0.56),
-    dict(game='2026_10_LA_ARI', player='Bam Knight', stat='rush_yds', thr=30, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_LA_ARI', player='Kyren Williams', stat='rush_yds', thr=60, price=0.56, bid=0.54, ask=0.58),
-    dict(game='2026_10_LA_ARI', player='Blake Corum', stat='rush_yds', thr=60, price=0.485, bid=0.48, ask=0.49),
-    dict(game='2026_10_LA_ARI', player='Tyler Allgeier', stat='rush_yds', thr=30, price=0.58, bid=0.57, ask=0.59),
-    dict(game='2026_10_SEA_LV', player='Mike Washington Jr.', stat='rush_yds', thr=25, price=0.5, bid=0.47, ask=0.53),
-    dict(game='2026_10_SEA_LV', player='Zach Charbonnet', stat='rush_yds', thr=60, price=0.525, bid=0.51, ask=0.54),
-    dict(game='2026_10_SEA_LV', player='Jadarian Price', stat='rush_yds', thr=40, price=0.535, bid=0.51, ask=0.56),
-    dict(game='2026_10_SEA_LV', player='Ashton Jeanty', stat='rush_yds', thr=30, price=0.55, bid=0.54, ask=0.56),
-    dict(game='2026_10_SEA_LV', player='Fernando Mendoza', stat='rush_yds', thr=15, price=0.45, bid=0.44, ask=0.46),
-    dict(game='2026_10_SF_DAL', player='Javonte Williams', stat='rush_yds', thr=65, price=0.495, bid=0.48, ask=0.51),
-    dict(game='2026_10_SF_DAL', player='Dak Prescott', stat='rush_yds', thr=10, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_SF_DAL', player='Brock Purdy', stat='rush_yds', thr=15, price=0.61, bid=0.59, ask=0.63),
-    dict(game='2026_10_SF_DAL', player='Kaelon Black', stat='rush_yds', thr=35, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_SF_DAL', player='Christian McCaffrey', stat='rush_yds', thr=60, price=0.525, bid=0.51, ask=0.54),
-    dict(game='2026_10_PIT_CIN', player='Joe Burrow', stat='rush_yds', thr=10, price=0.39, bid=0.37, ask=0.41),
-    dict(game='2026_10_PIT_CIN', player='Jaylen Warren', stat='rush_yds', thr=60, price=0.58, bid=0.57, ask=0.59),
-    dict(game='2026_10_PIT_CIN', player='Chase Brown', stat='rush_yds', thr=40, price=0.58, bid=0.55, ask=0.61),
-    dict(game='2026_10_PIT_CIN', player='Samaje Perine', stat='rush_yds', thr=20, price=0.48, bid=0.47, ask=0.49),
-    dict(game='2026_10_PIT_CIN', player='Rico Dowdle', stat='rush_yds', thr=30, price=0.525, bid=0.5, ask=0.55),
-    dict(game='2026_10_LAC_BAL', player='Derrick Henry', stat='rush_yds', thr=70, price=0.575, bid=0.56, ask=0.59),
-    dict(game='2026_10_LAC_BAL', player='Kimani Vidal', stat='rush_yds', thr=20, price=0.48, bid=0.46, ask=0.5),
-    dict(game='2026_10_LAC_BAL', player='Justice Hill', stat='rush_yds', thr=15, price=0.44, bid=0.43, ask=0.45),
-    dict(game='2026_10_LAC_BAL', player='Omarion Hampton', stat='rush_yds', thr=25, price=0.62, bid=0.59, ask=0.65),
-    dict(game='2026_10_LAC_BAL', player='Keaton Mitchell', stat='rush_yds', thr=15, price=0.365, bid=0.35, ask=0.38),
-    dict(game='2026_10_LAC_BAL', player='Jacoby Brissett', stat='rush_yds', thr=10, price=0.375, bid=0.37, ask=0.38),
-    dict(game='2026_10_LAC_BAL', player='Justin Herbert', stat='rush_yds', thr=20, price=0.52, bid=0.5, ask=0.54),
-    dict(game='2026_10_HOU_CLE', player='Quinshon Judkins', stat='rush_yds', thr=40, price=0.55, bid=0.53, ask=0.57),
-    dict(game='2026_10_HOU_CLE', player='Deshaun Watson', stat='rush_yds', thr=25, price=0.48, bid=0.47, ask=0.49),
-    dict(game='2026_10_HOU_CLE', player='C.J. Stroud', stat='rush_yds', thr=10, price=0.455, bid=0.45, ask=0.46),
-    dict(game='2026_10_HOU_CLE', player='Dylan Sampson', stat='rush_yds', thr=20, price=0.47, bid=0.46, ask=0.48),
-    dict(game='2026_10_HOU_CLE', player='Woody Marks', stat='rush_yds', thr=60, price=0.455, bid=0.44, ask=0.47),
-    dict(game='2026_10_BUF_NYJ', player='James Cook III', stat='rec_yds', thr=10, price=0.42, bid=0.4, ask=0.44),
-    dict(game='2026_10_BUF_NYJ', player='Khalil Shakir', stat='rec_yds', thr=50, price=0.42, bid=0.4, ask=0.44),
-    dict(game='2026_10_BUF_NYJ', player='Mason Taylor', stat='rec_yds', thr=10, price=0.645, bid=0.62, ask=0.67),
-    dict(game='2026_10_BUF_NYJ', player='Kenyon Sadiq', stat='rec_yds', thr=20, price=0.535, bid=0.52, ask=0.55),
-    dict(game='2026_10_BUF_NYJ', player='Ty Johnson', stat='rec_yds', thr=20, price=0.405, bid=0.38, ask=0.43),
-    dict(game='2026_10_BUF_NYJ', player='Breece Hall', stat='rec_yds', thr=15, price=0.565, bid=0.55, ask=0.58),
-    dict(game='2026_10_BUF_NYJ', player='Keon Coleman', stat='rec_yds', thr=20, price=0.61, bid=0.58, ask=0.64),
-    dict(game='2026_10_BUF_NYJ', player='Omar Cooper Jr.', stat='rec_yds', thr=40, price=0.46, bid=0.43, ask=0.49),
-    dict(game='2026_10_BUF_NYJ', player='DJ Moore', stat='rec_yds', thr=50, price=0.45, bid=0.43, ask=0.47),
-    dict(game='2026_10_CAR_NO', player='Tetairoa McMillan', stat='rec_yds', thr=60, price=0.54, bid=0.52, ask=0.56),
-    dict(game='2026_10_CAR_NO', player='Jordyn Tyson', stat='rec_yds', thr=50, price=0.395, bid=0.39, ask=0.4),
-    dict(game='2026_10_CAR_NO', player='Juwan Johnson', stat='rec_yds', thr=25, price=0.505, bid=0.5, ask=0.51),
-    dict(game='2026_10_CAR_NO', player='Devaughn Vele', stat='rec_yds', thr=25, price=0.57, bid=0.55, ask=0.59),
-    dict(game='2026_10_CAR_NO', player='Tommy Tremble', stat='rec_yds', thr=15, price=0.505, bid=0.5, ask=0.51),
-    dict(game='2026_10_CAR_NO', player='Chuba Hubbard', stat='rec_yds', thr=15, price=0.58, bid=0.57, ask=0.59),
-    dict(game='2026_10_KC_ATL', player='Drake London', stat='rec_yds', thr=70, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_KC_ATL', player='Josh Downs', stat='rec_yds', thr=20, price=0.545, bid=0.53, ask=0.56),
-    dict(game='2026_10_KC_ATL', player='Jahan Dotson', stat='rec_yds', thr=30, price=0.48, bid=0.46, ask=0.5),
-    dict(game='2026_10_KC_ATL', player='Travis Kelce', stat='rec_yds', thr=50, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_KC_ATL', player='Xavier Worthy', stat='rec_yds', thr=25, price=0.53, bid=0.51, ask=0.55),
-    dict(game='2026_10_MIA_IND', player='Deion Burks', stat='rec_yds', thr=15, price=0.555, bid=0.54, ask=0.57),
-    dict(game='2026_10_MIA_IND', player='Anthony Gould', stat='rec_yds', thr=20, price=0.435, bid=0.42, ask=0.45),
-    dict(game='2026_10_MIA_IND', player='Greg Dulcich', stat='rec_yds', thr=30, price=0.56, bid=0.54, ask=0.58),
-    dict(game='2026_10_MIA_IND', player='Ollie Gordon II', stat='rec_yds', thr=10, price=0.375, bid=0.37, ask=0.38),
-    dict(game='2026_10_MIA_IND', player='Ashton Dulin', stat='rec_yds', thr=15, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_HOU_CLE', player='Jerry Jeudy', stat='rec_yds', thr=25, price=0.36, bid=0.34, ask=0.38),
-    dict(game='2026_10_HOU_CLE', player='Tank Dell', stat='rec_yds', thr=50, price=0.425, bid=0.42, ask=0.43),
-    dict(game='2026_10_HOU_CLE', player='Woody Marks', stat='rec_yds', thr=10, price=0.525, bid=0.49, ask=0.56),
-    dict(game='2026_10_HOU_CLE', player='Denzel Boston', stat='rec_yds', thr=40, price=0.56, bid=0.54, ask=0.58),
-    dict(game='2026_10_HOU_CLE', player='Nico Collins', stat='rec_yds', thr=60, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_HOU_CLE', player='KC Concepcion', stat='rec_yds', thr=40, price=0.595, bid=0.57, ask=0.62),
-    dict(game='2026_10_HOU_CLE', player='Dylan Sampson', stat='rec_yds', thr=30, price=0.37, bid=0.35, ask=0.39),
-    dict(game='2026_10_JAX_TEN', player='Brian Thomas Jr.', stat='rec_yds', thr=10, price=0.49, bid=0.48, ask=0.5),
-    dict(game='2026_10_JAX_TEN', player='Bhayshul Tuten', stat='rec_yds', thr=15, price=0.47, bid=0.46, ask=0.48),
-    dict(game='2026_10_JAX_TEN', player='Chimere Dike', stat='rec_yds', thr=25, price=0.565, bid=0.55, ask=0.58),
-    dict(game='2026_10_JAX_TEN', player='Elic Ayomanor', stat='rec_yds', thr=25, price=0.525, bid=0.51, ask=0.54),
-    dict(game='2026_10_JAX_TEN', player='Travis Hunter', stat='rec_yds', thr=10, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_JAX_TEN', player='Jakobi Meyers', stat='rec_yds', thr=40, price=0.53, bid=0.52, ask=0.54),
-    dict(game='2026_10_JAX_TEN', player='Parker Washington', stat='rec_yds', thr=70, price=0.435, bid=0.43, ask=0.44),
-    dict(game='2026_10_JAX_TEN', player='Calvin Ridley', stat='rec_yds', thr=20, price=0.425, bid=0.41, ask=0.44),
-    dict(game='2026_10_MIN_GB', player='Matthew Golden', stat='rec_yds', thr=70, price=0.5, bid=0.49, ask=0.51),
-    dict(game='2026_10_MIN_GB', player='Aaron Jones Sr.', stat='rec_yds', thr=15, price=0.375, bid=0.37, ask=0.38),
-    dict(game='2026_10_MIN_GB', player='Gavin Bartholomew', stat='rec_yds', thr=25, price=0.445, bid=0.43, ask=0.46),
-    dict(game='2026_10_MIN_GB', player='Tucker Kraft', stat='rec_yds', thr=40, price=0.445, bid=0.44, ask=0.45),
-    dict(game='2026_10_MIN_GB', player='Ben Yurosek', stat='rec_yds', thr=15, price=0.495, bid=0.48, ask=0.51),
-    dict(game='2026_10_LA_ARI', player='Konata Mumpfield', stat='rec_yds', thr=30, price=0.515, bid=0.51, ask=0.52),
-    dict(game='2026_10_LA_ARI', player='Trey McBride', stat='rec_yds', thr=70, price=0.38, bid=0.36, ask=0.4),
-    dict(game='2026_10_LA_ARI', player='Tyler Higbee', stat='rec_yds', thr=40, price=0.445, bid=0.43, ask=0.46),
-    dict(game='2026_10_LA_ARI', player='Blake Corum', stat='rec_yds', thr=10, price=0.395, bid=0.39, ask=0.4),
-    dict(game='2026_10_LA_ARI', player='Colby Parkinson', stat='rec_yds', thr=30, price=0.535, bid=0.52, ask=0.55),
-    dict(game='2026_10_LA_ARI', player='CJ Daniels', stat='rec_yds', thr=10, price=0.55, bid=0.54, ask=0.56),
-    dict(game='2026_10_LA_ARI', player='Tutu Atwell', stat='rec_yds', thr=30, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_SEA_LV', player='Michael Mayer', stat='rec_yds', thr=15, price=0.63, bid=0.6, ask=0.66),
-    dict(game='2026_10_SEA_LV', player='Ashton Jeanty', stat='rec_yds', thr=25, price=0.48, bid=0.46, ask=0.5),
-    dict(game='2026_10_SEA_LV', player='Jaxon Smith-Njigba', stat='rec_yds', thr=90, price=0.5, bid=0.49, ask=0.51),
-    dict(game='2026_10_SEA_LV', player='AJ Barner', stat='rec_yds', thr=25, price=0.43, bid=0.41, ask=0.45),
-    dict(game='2026_10_SEA_LV', player='Tre Tucker', stat='rec_yds', thr=25, price=0.525, bid=0.51, ask=0.54),
-    dict(game='2026_10_SEA_LV', player='Jalen Nailor', stat='rec_yds', thr=15, price=0.47, bid=0.46, ask=0.48),
-    dict(game='2026_10_SF_DAL', player='Christian McCaffrey', stat='rec_yds', thr=30, price=0.56, bid=0.55, ask=0.57),
-    dict(game='2026_10_SF_DAL', player='Keenan Allen', stat='rec_yds', thr=20, price=0.495, bid=0.48, ask=0.51),
-    dict(game='2026_10_SF_DAL', player='CeeDee Lamb', stat='rec_yds', thr=90, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_SF_DAL', player='Jordan Watkins', stat='rec_yds', thr=30, price=0.4, bid=0.39, ask=0.41),
-    dict(game='2026_10_SF_DAL', player='Ryan Flournoy', stat='rec_yds', thr=30, price=0.61, bid=0.58, ask=0.64),
-    dict(game='2026_10_SF_DAL', player='Demarcus Robinson', stat='rec_yds', thr=40, price=0.365, bid=0.35, ask=0.38),
-    dict(game='2026_10_PIT_CIN', player='Chase Brown', stat='rec_yds', thr=25, price=0.47, bid=0.46, ask=0.48),
-    dict(game='2026_10_PIT_CIN', player='Germie Bernard', stat='rec_yds', thr=50, price=0.53, bid=0.52, ask=0.54),
-    dict(game='2026_10_PIT_CIN', player='Mike Gesicki', stat='rec_yds', thr=25, price=0.495, bid=0.49, ask=0.5),
-    dict(game='2026_10_PIT_CIN', player="Ja'Marr Chase", stat='rec_yds', thr=100, price=0.4, bid=0.38, ask=0.42),
-    dict(game='2026_10_PIT_CIN', player='Darnell Washington', stat='rec_yds', thr=30, price=0.48, bid=0.46, ask=0.5),
-    dict(game='2026_10_PIT_CIN', player='Rico Dowdle', stat='rec_yds', thr=15, price=0.465, bid=0.45, ask=0.48),
-    dict(game='2026_10_PIT_CIN', player='Tee Higgins', stat='rec_yds', thr=80, price=0.46, bid=0.44, ask=0.48),
-    dict(game='2026_10_PIT_CIN', player='Dohnte Meyers', stat='rec_yds', thr=20, price=0.51, bid=0.5, ask=0.52),
-    dict(game='2026_10_PIT_CIN', player='Jaylen Warren', stat='rec_yds', thr=20, price=0.6, bid=0.58, ask=0.62),
-    dict(game='2026_10_LAC_BAL', player='Zay Flowers', stat='rec_yds', thr=70, price=0.5, bid=0.49, ask=0.51),
-    dict(game='2026_10_LAC_BAL', player='Kimani Vidal', stat='rec_yds', thr=10, price=0.455, bid=0.43, ask=0.48),
-    dict(game='2026_10_LAC_BAL', player='Keaton Mitchell', stat='rec_yds', thr=10, price=0.52, bid=0.49, ask=0.55),
-    dict(game='2026_10_LAC_BAL', player='Rashod Bateman', stat='rec_yds', thr=20, price=0.545, bid=0.5, ask=0.59),
-    dict(game='2026_10_LAC_BAL', player='Mark Andrews', stat='rec_yds', thr=25, price=0.44, bid=0.42, ask=0.46),
-    dict(game='2026_10_LAC_BAL', player='Justice Hill', stat='rec_yds', thr=15, price=0.405, bid=0.37, ask=0.44),
-]
-SOURCE = 'Kalshi API, Nov 14 12:30 PM ET'
+# Prices come from Kalshi's public API (pipeline/kalshi.py writes data/kalshi_props.json). Weeks 10-12 were typed in by hand
+# from the same API; those entries keep their own "source" in prop_log.json.
 
 
 def calibration():
@@ -235,14 +74,32 @@ def prob_over(proj, thr, st, cal):
     return mu, sd, 1 - norm.cdf((thr - 0.5 - mu) / sd)
 
 
-def log():
-    proj = {(p['game'], p['name'], ): p for p in json.load(open(f'{D}/players.json'))['players']}
+def log(props=None, source=None, now=None):
+    """Log a pick (or PASS) for each new line. props: dicts with game, player, pid, stat, thr, price, bid, ask."""
+    import datetime
+    from zoneinfo import ZoneInfo
+    if props is None:
+        snap = json.load(open(f'{D}/kalshi_props.json'))
+        if not snap.get('ok'): raise SystemExit(f"kalshi_props.json is from a failed fetch ({snap.get('error')}); nothing logged")
+        props, source = snap['selected'], f"Kalshi API (auto), {snap['asof']}"
+    now = now or datetime.datetime.now(ZoneInfo('America/New_York'))
+    proj = {(p['game'], p['id']): p for p in json.load(open(f'{D}/players.json'))['players']}
+    byname = {(p['game'], p['name']): p for p in proj.values()}
     entries = json.load(open(LOG)) if os.path.exists(LOG) else []
-    have = {(e['game'], e['player'], e['stat'], e['thr']) for e in entries}
-    for pr in NEW_PROPS:
-        key = (pr['game'], pr['player'], pr['stat'], pr['thr'])
-        if key in have: continue
-        p = next((v for (g, n), v in proj.items() if g == pr['game'] and (n == pr['player'] or n.startswith(pr['player']))), None)
+    have = {(e['game'], e['player'], e['stat'], e['thr']) for e in entries} | {(e['game'], e.get('pid'), e['stat']) for e in entries}
+    started = set()
+    try:
+        g = pd.read_csv(f'{D}/games.csv')
+        kick = pd.to_datetime(g.gameday + ' ' + g.gametime.fillna('13:00')).dt.tz_localize('America/New_York')
+        started = set(g.game_id[(kick <= now) | g.home_score.notna()])
+    except Exception:
+        pass
+    added = 0
+    for pr in props:
+        if pr['game'] in started: continue                     # never log a line after kickoff
+        if (pr['game'], pr['player'], pr['stat'], pr['thr']) in have or (pr['game'], pr.get('pid'), pr['stat']) in have: continue
+        p = proj.get((pr['game'], pr.get('pid'))) or byname.get((pr['game'], pr['player'])) or next(
+            (v for (gm, n), v in byname.items() if gm == pr['game'] and n.startswith(pr['player'])), None)
         raw = p.get(pr['stat']) if p else None
         if raw is None: print('no projection for', pr); continue
         pov = p_emp(pr['stat'], raw, pr['thr'])
@@ -251,9 +108,11 @@ def log():
         conf_yes = BLEND * pov + (1 - BLEND) * mid
         side = 'YES' if conf_yes - ask > bid - conf_yes else 'NO'
         edge = (conf_yes - ask) if side == 'YES' else (bid - conf_yes)
-        entries.append({**pr, 'source': SOURCE, 'raw_proj': round(raw, 1), 'proj': round(raw, 1), 'sd': None, 'p_over': round(pov, 3),
-                        'conf': round(conf_yes if side == 'YES' else 1 - conf_yes, 3), 'side': side, 'pick': side, 'edge': round(edge, 3),
-                        'rules': RULES, 'actual': None, 'won': None, 'profit': None, 'pid': p['id']})
+        keep = {k: pr[k] for k in ('game', 'player', 'stat', 'thr', 'price', 'bid', 'ask', 'ticker') if k in pr}
+        entries.append({**keep, 'source': pr.get('source') or source, 'raw_proj': round(raw, 1), 'proj': round(raw, 1), 'sd': None,
+                        'p_over': round(pov, 3), 'conf': round(conf_yes if side == 'YES' else 1 - conf_yes, 3), 'side': side, 'pick': side,
+                        'edge': round(edge, 3), 'rules': RULES, 'actual': None, 'won': None, 'profit': None, 'pid': p['id']})
+        added += 1
     # only real edges, at most MAX_PER_GAME per game
     new = [e for e in entries if e.get('rules') == RULES and e['actual'] is None and e['pick'] != 'PASS']
     for g in {e['game'] for e in new}:
@@ -262,7 +121,20 @@ def log():
             if e['edge'] < MIN_EDGE or i >= MAX_PER_GAME:
                 e['pick'] = 'PASS'
     json.dump(entries, open(LOG, 'w'), indent=1)
+    print(f'logged {added} new props')
     return entries, {}
+
+
+def saturday(dry=False):
+    """The Saturday run: fetch Kalshi prices and log them. Any failure is reported and skipped (the early leans stay up)."""
+    import kalshi
+    snap = kalshi.fetch()
+    print('Kalshi:', 'ok' if snap['ok'] else 'FAILED ' + str(snap.get('error')), '| selected', len(snap['selected']),
+          '| per series', {s: (v['events_this_week'], v['markets']) for s, v in snap['series'].items()}, '| skipped', snap['skipped'])
+    if not snap['ok'] or dry or not snap['selected']:
+        return []
+    es, _ = log(snap['selected'], f"Kalshi API (auto), {snap['asof']}")
+    return es
 
 
 def grade(stats_csv=f'{D}/stats_player_week_2026.csv'):
@@ -286,10 +158,22 @@ def grade(stats_csv=f'{D}/stats_player_week_2026.csv'):
 
 
 if __name__ == '__main__':
-    if sys.argv[1:] == ['grade']:
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'log'
+    if cmd == 'grade':
         es = grade()
+    elif cmd == 'fetch':
+        import kalshi
+        s = kalshi.fetch()
+        print('ok' if s['ok'] else 'FAILED ' + str(s.get('error')), '| selected', len(s['selected']), '| skipped', s['skipped'])
+        sys.exit(0)
+    elif cmd == 'saturday':
+        try:
+            saturday(dry='--dry' in sys.argv)
+        except Exception as ex:   # never break the site update over props
+            print('props saturday step failed:', type(ex).__name__, ex)
+        sys.exit(0)
     else:
         es, cal = log()
-    for e in es:
+    for e in es[-60:]:
         print(f"{e['player']:18s} {e['stat']:8s} {e['thr']:>4}+  market {e['price']:.0%}  proj {e['proj']:6.1f}  P(over) {e['p_over']:.0%}  "
               f"pick {e['pick']:4s} conf {e.get('conf') or 0:.0%} edge {e['edge']:+.0%}  result {e['actual']}")

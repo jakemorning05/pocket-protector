@@ -1,0 +1,488 @@
+[
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DAL",
+  "name": "Jake Ferguson",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DAL",
+  "name": "P.J. Locke",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NE",
+  "name": "Ben Brown",
+  "why": "one-game out for Week 10 (2026_10_NE_DET), which is final",
+  "source": "NFL.com roundup, Nov 9: not traveling to Germany"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NE",
+  "name": "Rhamondre Stevenson",
+  "why": "played in Week 12 after this note",
+  "source": "ESPN, Nov 9: knee tendon issue, expected to miss time"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "GB",
+  "name": "Sean Rhyan",
+  "why": "played in Week 12 after this note",
+  "source": "DK Network, Nov 10: high ankle sprain, out at least a month"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NO",
+  "name": "Erik McCoy",
+  "why": "played in Week 12 after this note",
+  "source": "DK Network, Nov 10: biceps, out for a little bit"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "WAS",
+  "name": "Lucas Patrick",
+  "why": "played in Week 12 after this note",
+  "source": "NFL.com roundup, Nov 10: concussion protocol; Nick Allegretti starts at center Thursday"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "KC",
+  "name": "Kenneth Walker III",
+  "why": "one-game out for Week 12 (2026_12_KC_BUF), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NYJ",
+  "name": "Omar Cooper Jr.",
+  "why": "one-game out for Week 11 (2026_11_NYJ_LAC), which is final",
+  "source": "NFL.com, Nov 20: out vs. Chargers (ankle/hip)"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CHI",
+  "name": "Roschon Johnson",
+  "why": "one-game out for Week 12 (2026_12_CHI_DET), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CHI",
+  "name": "Kyler Gordon",
+  "why": "one-game out for Week 12 (2026_12_CHI_DET), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CHI",
+  "name": "Elijah Hicks",
+  "why": "one-game out for Week 12 (2026_12_CHI_DET), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DET",
+  "name": "Skyler Gill-Howard",
+  "why": "one-game out for Week 12 (2026_12_CHI_DET), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DET",
+  "name": "Ennis Rakestraw Jr.",
+  "why": "one-game out for Week 12 (2026_12_CHI_DET), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "PHI",
+  "name": "Arnold Ebiketie",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "PHI",
+  "name": "Jonathan Jones",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DAL",
+  "name": "Jonathan Mingo",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DAL",
+  "name": "Tyler Booker",
+  "why": "one-game out for Week 12 (2026_12_PHI_DAL), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "KC",
+  "name": "Jaylon Moore",
+  "why": "one-game out for Week 12 (2026_12_KC_BUF), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "KC",
+  "name": "Omarr Norman-Lott",
+  "why": "one-game out for Week 12 (2026_12_KC_BUF), which is final",
+  "source": "NFL.com Week 12 injury report, Nov 25: OUT for Thanksgiving"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "PIT",
+  "name": "Alex Highsmith",
+  "why": "one-game out for Week 12 (2026_12_DEN_PIT), which is final",
+  "source": "Yahoo Sports / Steelers final injury report, Nov 26: OUT for Friday"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "PIT",
+  "name": "Ben Skowronek",
+  "why": "one-game out for Week 12 (2026_12_DEN_PIT), which is final",
+  "source": "Yahoo Sports / Steelers final injury report, Nov 26: OUT for Friday"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "PIT",
+  "name": "Gennings Dunker",
+  "why": "one-game out for Week 12 (2026_12_DEN_PIT), which is final",
+  "source": "Yahoo Sports / Steelers final injury report, Nov 26: OUT for Friday"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "DEN",
+  "name": "Caleb Lohner",
+  "why": "one-game out for Week 12 (2026_12_DEN_PIT), which is final",
+  "source": "Yahoo Sports, Nov 26: OUT for Friday"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NE",
+  "name": "A.J. Brown",
+  "why": "one-game out for Week 12 (2026_12_NE_LAC), which is final",
+  "source": "Patriots (Vrabel), Nov 27: OUT Week 12"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NE",
+  "name": "Carlton Davis",
+  "why": "one-game out for Week 12 (2026_12_NE_LAC), which is final",
+  "source": "Patriots (Vrabel), Nov 27: OUT Week 12"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "JAX",
+  "name": "Parker Washington",
+  "why": "one-game out for Week 12 (2026_12_TEN_JAX), which is final",
+  "source": "Yahoo Sports, Nov 27: OUT Week 12 (shoulder)"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "SEA",
+  "name": "Abraham Lucas",
+  "why": "one-game out for Week 12 (2026_12_SEA_SF), which is final",
+  "source": "NFL.com, Nov 26: ruled out vs SF (ankle)"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "SF",
+  "name": "Jordan Watkins",
+  "why": "one-game out for Week 12 (2026_12_SEA_SF), which is final",
+  "source": "49ers.com, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "HOU",
+  "name": "Kayshon Boutte",
+  "why": "one-game out for Week 12 (2026_12_BAL_HOU), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "HOU",
+  "name": "Brevin Jordan",
+  "why": "one-game out for Week 12 (2026_12_BAL_HOU), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "HOU",
+  "name": "Keylan Rutledge",
+  "why": "one-game out for Week 12 (2026_12_BAL_HOU), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "HOU",
+  "name": "Danielle Hunter",
+  "why": "one-game out for Week 12 (2026_12_BAL_HOU), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "IND",
+  "name": "Seth McGowan",
+  "why": "one-game out for Week 12 (2026_12_NYG_IND), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "IND",
+  "name": "Will Mallory",
+  "why": "one-game out for Week 12 (2026_12_NYG_IND), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "IND",
+  "name": "Jerry Tillery",
+  "why": "one-game out for Week 12 (2026_12_NYG_IND), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "IND",
+  "name": "Charvarius Ward",
+  "why": "one-game out for Week 12 (2026_12_NYG_IND), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CIN",
+  "name": "Dalton Risner",
+  "why": "one-game out for Week 12 (2026_12_NO_CIN), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NO",
+  "name": "Juwan Johnson",
+  "why": "one-game out for Week 12 (2026_12_NO_CIN), which is final",
+  "source": "NFL.com / CBS Week 12 injury report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "NYG",
+  "name": "Shelby Harris",
+  "why": "one-game out for Week 12 (2026_12_NYG_IND), which is final",
+  "source": "CBS Sports, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "MIN",
+  "name": "Christian Darrisaw",
+  "why": "one-game out for Week 12 (2026_12_ATL_MIN), which is final",
+  "source": "Vikings.com final report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "MIN",
+  "name": "Isaiah Rodgers",
+  "why": "one-game out for Week 12 (2026_12_ATL_MIN), which is final",
+  "source": "Vikings.com final report, Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "JAX",
+  "name": "Bhayshul Tuten",
+  "why": "one-game out for Week 12 (2026_12_TEN_JAX), which is final",
+  "source": "Yahoo Sports, Nov 27: OUT (foot/ankle)"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "LAC",
+  "name": "Keaton Mitchell",
+  "why": "one-game out for Week 12 (2026_12_NE_LAC), which is final",
+  "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "SEA",
+  "name": "Quenton Nelson",
+  "why": "one-game out for Week 12 (2026_12_SEA_SF), which is final",
+  "source": "Seahawks (Gregg Bell, KJR), Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "SEA",
+  "name": "Jarran Reed",
+  "why": "one-game out for Week 12 (2026_12_SEA_SF), which is final",
+  "source": "Seahawks (Gregg Bell, KJR), Nov 27: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CAR",
+  "name": "Pat Jones",
+  "why": "one-game out for Week 12 (2026_12_CAR_TB), which is final",
+  "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "CAR",
+  "name": "Bobby Okereke",
+  "why": "one-game out for Week 12 (2026_12_CAR_TB), which is final",
+  "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "ARI",
+  "name": "Jon Gaines II",
+  "why": "one-game out for Week 12 (2026_12_WAS_ARI), which is final",
+  "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "ARI",
+  "name": "Zachary Carter",
+  "why": "one-game out for Week 12 (2026_12_WAS_ARI), which is final",
+  "source": "Yahoo Sports injury tracker, Nov 28: OUT"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "players_out",
+  "team": "LV",
+  "name": "Jackson Powers-Johnson",
+  "why": "one-game out for Week 12 (2026_12_LV_CLE), which is final",
+  "source": "Ball Exclusives, Nov 27: hurt at practice, ruled out vs CLE"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "returning",
+  "team": "LAC",
+  "name": "Ladd McConkey",
+  "why": "through Week 11, and that game is final",
+  "source": "FantasyPros/Red Zone, Nov 19-20: limited in practice (back) after missing Weeks 9-10; questionable vs. NYJ"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Feleipe Franks",
+  "why": "2026_12_CAR_TB is final",
+  "source": "Yahoo Sports, Nov 29"
+ },
+ {
+  "date": "2026-12-01",
+  "week": 13,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Tetairoa McMillan",
+  "why": "2026_12_CAR_TB is final",
+  "source": "Panthers.com, Nov 28"
+ }
+]

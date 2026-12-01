@@ -12,3 +12,8 @@ TikTok rules learned the hard way (a slideshow was removed for "community guidel
 - No web address on the slides. Name and logo only, "link in bio". The bio link should go to the site's #fantasy tab.
 - Keep the account fantasy-only: no betting lines, Kalshi, odds or "picks/locks/parlay" wording in slides or captions.
 - Keep text out of the bottom ~320 px and the right ~140 px (TikTok's buttons and caption).
+
+Automatic weekly pack: `python3 social/pack.py` (run by the Saturday GitHub Action) builds all four TikTok sets and the X
+cards from the site's numbers with filled-in sentences and captions, checks the rules above, and writes social/pack/out
+(uploaded as the `social-pack-<run>` artifact). The scripts here take the week from `PP_WEEK` (e.g.
+`PP_WEEK=14 python3 make_startsit.py`) and render through render.py; team names come from teams.py.
