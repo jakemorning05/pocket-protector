@@ -50,14 +50,17 @@ if [ "$SAT" = 1 ]; then
   # Kalshi prices for Sunday/Monday games, logged after Friday's injury designations; on any failure the early leans stay up
   "$PY" props.py saturday $([ "${PP_PROPS_DRY:-0}" = 1 ] && echo --dry) || echo "Kalshi props step failed; keeping the early leans"
 fi
+"$PY" props.py close      # refresh Kalshi prices of logged props before kickoff (the last one is the closing price)
 "$PY" early_props.py      # early player leans for games without logged props
 "$PY" college.py || echo "college update failed; keeping the last college.json"   # College tab (ratings, picks, log)
 "$PY" draft.py || echo "draft board failed; keeping the last draft.json"   # Draft tab (consensus board from data/draft_sources.json)
 "$PY" betting.py grade
 "$PY" props.py grade
+"$PY" slips.py            # grade the 2x slips in parlays.json from final scores and player stats
 "$PY" betting.py log "$(TZ=America/New_York date '+%b %-d, %-I:%M %p ET')"
 cd ..
 "$PY" build_site.py
 "$PY" collab/make_briefing.py   # parlay-room snapshot for Grok (collab/briefing.md)
+"$PY" pipeline/qb_watch.py         # likely starting-QB changes -> data/qb_proposals.json (the Action opens a PR for each)
 "$PY" pipeline/hygiene.py report   # weekly injury / QB review note: collab/news/<date>.md
 echo "Done"

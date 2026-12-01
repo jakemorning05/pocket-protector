@@ -11,6 +11,11 @@ on:
     - cron: '17 0 * * 6'   # Friday ~7 PM ET: late Friday NFL designations
     - cron: '0 16 * * 6'   # Saturday ~11 AM ET: final injury reports for Sunday
     - cron: '0 16 * * 0'   # Sunday ~11 AM ET: Saturday's college results graded (the college data updates Sunday morning)
+    # closing prices for logged Kalshi props (the last refresh before each kickoff stands as the close)
+    - cron: '15 17 * * 0'  # Sunday ~12:15 PM ET: before the 1 PM games
+    - cron: '30 20 * * 0'  # Sunday ~3:30 PM ET: before the late games
+    - cron: '30 0 * * 1'   # Sunday ~7:30 PM ET: before Sunday night
+    - cron: '30 0 * * 2'   # Monday ~7:30 PM ET: before Monday night
   workflow_dispatch:        # "Run workflow" button on the Actions tab
     inputs:
       saturday:
@@ -35,6 +40,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write   # QB change proposals open as pull requests
 
 concurrency:
   group: update-site
@@ -125,6 +131,29 @@ jobs:
           git commit -m "Update site $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
           git pull --rebase --autostash
           git push
+
+      # One pull request per likely QB change (pipeline/qb_watch.py). Merging it is the approval; closing it dismisses it.
+      # Needs Settings -> Actions -> General -> "Allow GitHub Actions to create and approve pull requests". Without it the
+      # branch is still pushed and collab/news/<date>.md links to it.
+      - name: Propose QB changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f data/qb_proposals.json ] || exit 0
+          branches=$(python -c "import json; [print(p['branch']) for p in json.load(open('data/qb_proposals.json'))['proposals']]")
+          [ -n "$branches" ] || { echo "No QB proposals"; exit 0; }
+          git fetch -q origin main
+          for b in $branches; do
+            if git ls-remote --exit-code --heads origin "$b" >/dev/null 2>&1; then echo "$b: already proposed"; continue; fi
+            git checkout -q -B "$b" origin/main
+            title=$(python pipeline/qb_watch.py apply "$b" | tail -1)
+            git add data/overrides.json
+            git commit -q -m "$title"
+            git push -q origin "$b"
+            gh pr create --base main --head "$b" --title "$title" --body-file /tmp/qb_pr_body.md \
+              || echo "::warning::Couldn't open a pull request for $b (turn on 'Allow GitHub Actions to create and approve pull requests'). Open it from the branch instead."
+            git checkout -q main
+          done
 
       # Sessions without access to the Actions tab can still see why a run failed: the log tail is committed here.
       - name: Report a failed run

@@ -13,7 +13,7 @@
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Tyler Shough | 38% | 26% | -4.0 | +7.0 | 46.5 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 63% | +0.3 | -3.5 | 48.3 | 46.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 76% | +10.3 | -7.0 | 40.2 | 40.5 |
-| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 44.2 | 45.5 |
+| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 29% | -3.9 | +6.5 | 44.2 | 46.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 30% | -6.5 | +5.5 | 43.9 | 45.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 38.0 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 35% | -2.7 | +4.5 | 39.7 | 38.5 |

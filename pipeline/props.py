@@ -1,6 +1,7 @@
 """Forward test: model player projections vs. posted prop markets. Log picks before games, grade after.
 
-usage: python3 props.py fetch     (pull Kalshi prices for the coming week -> data/kalshi_props.json)
+usage: python3 props.py close     (refresh prices of logged props before kickoff: the last refresh is the close)
+       python3 props.py fetch     (pull Kalshi prices for the coming week -> data/kalshi_props.json)
        python3 props.py log       (log picks for the lines in data/kalshi_props.json)
        python3 props.py saturday  (fetch, then log; never fails the update; --dry fetches without logging)
        python3 props.py grade     (fill in results from nflverse weekly player stats)
@@ -125,6 +126,33 @@ def log(props=None, source=None, now=None):
     return entries, {}
 
 
+def close(now=None):
+    """Closing prices: on every run, refresh the Kalshi price of each logged prop whose game hasn't kicked off. The last
+    refresh before kickoff stands as the close, and grade() turns it into closing-line value."""
+    import datetime, kalshi
+    from zoneinfo import ZoneInfo
+    now = now or datetime.datetime.now(ZoneInfo('America/New_York'))
+    entries = json.load(open(LOG))
+    g = pd.read_csv(f'{D}/games.csv')
+    kick = dict(zip(g.game_id, pd.to_datetime(g.gameday + ' ' + g.gametime.fillna('13:00')).dt.tz_localize('America/New_York')))
+    todo = [e for e in entries if e.get('ticker') and e['actual'] is None and e['game'] in kick and kick[e['game']] > now]
+    if not todo:
+        print('closing prices: nothing before kickoff'); return entries
+    ms = kalshi.markets_by_ticker([e['ticker'] for e in todo])
+    n = 0
+    for e in todo:
+        m = ms.get(e['ticker'])
+        if not m: continue
+        bid, ask = kalshi.price(m, 'yes_bid'), kalshi.price(m, 'yes_ask')
+        if bid is None or ask is None or ask <= bid: continue
+        e['close_bid'], e['close_ask'], e['close'] = round(bid, 3), round(ask, 3), round((bid + ask) / 2, 3)
+        e['close_at'] = now.strftime('%Y-%m-%d %H:%M')
+        n += 1
+    json.dump(entries, open(LOG, 'w'), indent=1)
+    print(f'closing prices: {n} of {len(todo)} props before kickoff updated')
+    return entries
+
+
 def saturday(dry=False):
     """The Saturday run: fetch Kalshi prices and log them. Any failure is reported and skipped (the early leans stay up)."""
     import kalshi
@@ -141,6 +169,9 @@ def grade(stats_csv=f'{D}/stats_player_week_2026.csv'):
     W = pd.read_csv(stats_csv, low_memory=False)
     entries = json.load(open(LOG))
     for e in entries:
+        if e.get('close') is not None and e.get('clv') is None and e['pick'] != 'PASS':
+            # closing-line value in cents: how far Kalshi's midpoint moved toward our side between logging and kickoff
+            e['clv'] = round((e['close'] - e['price']) if e['pick'] == 'YES' else (e['price'] - e['close']), 3)
         if e['actual'] is not None: continue
         wk = int(e['game'].split('_')[1])
         r = W[(W.player_id == e['pid']) & (W.week == wk)]
@@ -161,6 +192,12 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'log'
     if cmd == 'grade':
         es = grade()
+    elif cmd == 'close':
+        try:
+            close()
+        except Exception as ex:   # never break the site update over props
+            print('closing prices failed:', type(ex).__name__, ex)
+        sys.exit(0)
     elif cmd == 'fetch':
         import kalshi
         s = kalshi.fetch()

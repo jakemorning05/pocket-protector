@@ -1,6 +1,6 @@
 {
  "asof": "Mon Nov 30, 2026",
- "_help": "Source for the Parlays tab. One entry per slip. 'by' is Big Goat or Lil Goat; 'played' marks the slip that was actually bet. status: pending, won or lost. Leg 'r' is won/lost when known; leave it out if not. 'mult' is the approximate payout multiple from the leg prices (before Kalshi's combo pricing); 'payout' is the real amount once settled. Runs track the 2x challenge bankroll.",
+ "_help": "Source for the Parlays tab. One entry per slip. 'by' is Big Goat or Lil Goat; 'played' marks the slip that was actually bet. status: pending, won or lost. Leg 'r' is won/lost when known; leave it out if not. 'mult' is the approximate payout multiple from the leg prices (before Kalshi's combo pricing); 'payout' is the real amount once settled. Runs track the 2x challenge bankroll. Legs are graded automatically (pipeline/slips.py) once the game is final and nflverse has the stat line, from text like 'Bills to win', 'Jaguars beat the Titans', 'James Cook 70+ rushing yards' or 'Tre' Harris 3+ catches'; for anything else add kind/team/player/stat/thr to the leg. 'payout' stays a hand entry.",
  "runs": [
   {
    "id": 1,
@@ -54,10 +54,12 @@
      "r": "lost"
     },
     {
-     "t": "Rico Dowdle 15+ rushing yards"
+     "t": "Rico Dowdle 15+ rushing yards (26)",
+     "r": "won"
     },
     {
-     "t": "Joe Burrow 200+ passing yards"
+     "t": "Joe Burrow 200+ passing yards (409)",
+     "r": "won"
     }
    ],
    "note": "Cincinnati led 24-3 and Pittsburgh ran for 37 yards as a team. Lesson: build on the favorite's game plan, not the underdog's run game."

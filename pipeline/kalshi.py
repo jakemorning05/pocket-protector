@@ -104,6 +104,27 @@ def threshold(m):
     return None
 
 
+def markets_by_ticker(tickers):
+    """Current market objects for these tickers (batched; falls back to one request per ticker)."""
+    out = {}
+    tickers = [t for t in dict.fromkeys(tickers) if t]
+    for i in range(0, len(tickers), 20):
+        chunk = tickers[i:i + 20]
+        try:
+            for m in get('/markets', {'tickers': ','.join(chunk), 'limit': 100}).get('markets') or []:
+                out[m.get('ticker')] = m
+        except Exception:
+            pass
+        for t in chunk:
+            if t in out: continue
+            try:
+                out[t] = get(f'/markets/{urllib.parse.quote(t)}').get('market') or {}
+            except Exception:
+                pass
+        time.sleep(0.15)
+    return out
+
+
 def fetch(now=None, write=True):
     now = now or datetime.datetime.now(ET)
     snap = {'asof': now.strftime('%a, %b %-d, %-I:%M %p ET'), 'asof_iso': now.isoformat(timespec='minutes'), 'ok': False, 'error': None,

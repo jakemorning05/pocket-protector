@@ -120,5 +120,16 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   trending list, start/sit, rankings) and X cards (picks, recaps, prime-time previews) with captions, checks the TikTok
   rules, and uploads everything as the `social-pack-<run>` artifact; collab/social/latest.md lists it. The hand-made
   scripts in social/tiktok still work for posts with hand-written text (`PP_WEEK=N python3 make_waiver.py`).
+- **Slips** (pipeline/slips.py, every run): grades parlays.json legs from final scores and nflverse stats and sets the
+  slip's status; only `payout` is still typed in. Unusual legs can carry kind/team/player/stat/thr.
+- **Closing prices** (props.py close, every run): refreshes Kalshi prices of logged props whose game hasn't started; Sunday
+  runs at 12:15, 3:30 and 7:30 PM ET and Monday 7:30 PM ET catch the last price before each window. grade() turns that into
+  `clv` (how far the midpoint moved toward our side), shown on the Props panel.
+- **QB change proposals** (pipeline/qb_watch.py): when the model's starter is Out/Doubtful on the official report, or out /
+  IR / indefinitely in news.json, and no qb_starters entry covers the week, the Action opens a pull request adding the
+  replacement (the QB the team news names, else the backup with the most attempts; through Week 18 for long-term injuries,
+  this week only otherwise). Merging applies it, closing dismisses it. Needs the repo setting "Allow GitHub Actions to
+  create and approve pull requests"; without it the branch is pushed and collab/news/<date>.md links to it. Verify the
+  source before merging (a Lil Goat watch entry can trigger one).
 - **CI from a session**: a push whose message contains `[ci run]` makes the Action rebuild even though it's a Claude
   commit; `[ci saturday]` adds the Saturday steps, `[ci saturday-dry]` adds them without logging props.

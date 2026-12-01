@@ -248,6 +248,19 @@ def report(now=None):
         L += ['Every team\'s projected starter matches its last start, and none is on the injury report.']
     L += ['']
 
+    # QB change proposals (pipeline/qb_watch.py); the Action opens a pull request for each one
+    try:
+        qp = json.load(open(f'{D}/qb_proposals.json'))
+        props = qp['proposals'] if qp.get('week') == cw else []
+    except (FileNotFoundError, ValueError, KeyError):
+        props = []
+    repo = os.environ.get('GITHUB_REPOSITORY', 'jakemorning05/pocket-protector')
+    L += ['## QB change proposals', '']
+    L += [f"- **{p['team']}: {p['name']} for {p['out']}** (through Week {p['through_week']}). {p['why'][0]}. "
+          f"Pull request: branch `{p['branch']}` ([open it](https://github.com/{repo}/compare/main...{p['branch']}?expand=1) if the Action couldn't)."
+          for p in props] or ['None this week.']
+    L += ['']
+
     # needs a look: players_out
     look = []
     for o in ov.get('players_out', []):
