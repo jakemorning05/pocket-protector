@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Nov 30, 1:58 PM ET)
+# Model briefing (updated Mon, Nov 30, 8:06 PM ET)
 
 - Picking winners this season: 126-51. Betting favorites on the same games: 122-55.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -27,30 +27,41 @@
 - Kyle McCord: Starts at QB through Week 13 while Malik Willis is on IR
 - Mason Rudolph: Starts for Pittsburgh after the Steelers released Aaron Rodgers
 - Christian Watson: Concussion in Week 12; 11 days until Week 13 at New Orleans
-- Tyler Higbee: Chest injury in Week 12; no Week 13 status yet
-- Colston Loveland: Headed to IR (knee)
-- Shedeur Sanders: Starts Week 13 vs Cincinnati with Deshaun Watson (knee) likely out for the season
-- Deshaun Watson: Feared torn ACL in Week 12; likely out for the season
-- Joe Burrow: Ankle in Week 12; says it's bumps and bruises, expected to play
+- Tyler Higbee: Chest; limited at Monday practice, no Week 13 designation yet
+- Colston Loveland: IR (knee); Ben Johnson says he should be back at some point this year
+- Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
+- Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
+- Joe Burrow: Ankle; Burrow thinks it's good to go, per Rapoport (his read, not an official designation)
 - Justin Herbert: Still in the concussion protocol; has to clear to start Week 13
-- Brock Purdy: Ankle; the 49ers expect him back vs the Giants, not guaranteed
+- Brock Purdy: Ankle; Shanahan says he'll get a chance to practice Wednesday; not a clearance
 - Mac Jones: Led the Week 12 comeback over Seattle; starts again if Purdy can't go
 - DJ Uiagalelei: Starts again if Herbert doesn't clear the protocol
+- Malik Washington: Torn ACL; out for the season
+- Antonio Williams: Meniscus surgery in the coming days; hope he only misses a few weeks (ACL intact)
+- Tee Higgins: Hamstring; not expected to practice Wednesday
+- Carson Beck: Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter
+- Kenneth Walker III: Full participant; Rapoport says that's a sign he's ready to return (not a lock)
+- Deebo Samuel: Rapoport says he didn't suffer a major injury; good sign, not a clearance
+- David Bailey: Knee MRI encouraging; not expected to miss time
+- Kyren Williams: Toe; limited at Monday practice, no designation yet
+- Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
+- Will Anderson: Eye; back at the facility and the outlook is positive, not a clearance
+- Jonathon Brooks: Groin; downgraded to out for Week 12 Monday night
 
 ## Recent headlines
 
-- CLE: Deshaun Watson is feared to have torn his ACL late in Sunday night's 16-13 loss to Las Vegas, and Todd Monken says Shedeur Sanders starts against Cincinnati in Week 13. The model now has Sanders for the rest of the season. (Yahoo Sports, Rotoballer and Yardbarker, Nov 30)
-- SF: Mac Jones led a 20-17 comeback over Seattle (17 straight second-half points, nine sacks of Sam Darnold) to move San Francisco to 10-1. The 49ers expect Brock Purdy (ankle) back for the Giants, but Adam Schefter says it isn't guaranteed. The model has Purdy back for Week 13. (Bleacher Report and KOMO, Nov 29)
-- LAC: Justin Herbert is still in the concussion protocol. DJ Uiagalelei went 15 of 34 for 180 yards with an interception and two lost fumbles in a 35-10 loss to New England, and the Chargers are 1-10. The model has Herbert back at Tampa Bay; that flips if he doesn't clear. (RotoWire and SI, Nov 30)
-- CIN: Joe Burrow hurt his ankle late in the 19-9 win over New Orleans but didn't miss a snap. He called it "bumps and bruises," and Zac Taylor doesn't think it's serious. The Bengals play at Cleveland next. (Pro Football Talk, Nov 29)
-- TB: Monday night: Carolina is without LB Bobby Okereke and OLB Pat Jones II, with RB Jonathon Brooks, TE Feleipe Franks and OLB Thomas Incoom questionable; Tetairoa McMillan is cleared. Tampa Bay ruled out S Antoine Winfield Jr. and CB Benjamin Morrison. The model picks Tampa Bay (61%). (Yahoo Sports and Yardbarker, Nov 29)
-- JAX: Sunday: the model went 6-4, with Jacksonville, Cincinnati, Houston, Minnesota, Washington and the Jets right, and misses on Indianapolis, the Chargers, Seattle and Cleveland. Week 12 is 8-7 with Monday night left. (Pocket Protector pick log, Nov 30)
-- SF: Brock Purdy (ankle) is out Sunday against Seattle, so Mac Jones makes his first start of the season. Kyle Shanahan says Purdy doesn't need surgery and is optimistic for Week 13. The model now has Jones. (NFL.com and ESPN, Nov 27)
-- LAC: Justin Herbert is officially out (concussion). DJ Uiagalelei makes his first NFL start against Tommy DeVito and the Patriots, with Jake Browning as his backup. (ESPN, Nov 27)
-- MIN: The Vikings ruled out WR Jordan Addison, LT Christian Darrisaw and CB Isaiah Rodgers against Atlanta. Houston is without Danielle Hunter and Kayshon Boutte, and Indianapolis is missing five, including CB Charvarius Ward and RT Jalen Travis. (Vikings.com and NFL.com, Nov 27)
-- JAX: Jacksonville ruled out RB Bhayshul Tuten (foot/ankle) a few hours after Parker Washington, so the Jaguars play the Titans without their top rusher and top receiver. (Yahoo Sports, Nov 27)
-- ARI: Carson Beck (back) is out Sunday against Washington, so Josh Johnson starts again. The model already had Johnson. (Yahoo Sports injury tracker, Nov 27)
-- NE: Mike Vrabel ruled out Drake Maye (fractured fibula, no surgery needed), WR A.J. Brown and CB Carlton Davis for Sunday at the Chargers. Tommy DeVito starts. (Patriots via NFLTradeRumors, Nov 27)
+- CLE: Deshaun Watson is out for the season with a fractured left tibial plateau, ligament damage and a torn left ACL. He stayed in the hospital overnight, had surgery today, and another surgery is expected in the coming months. Tom Pelissero says he should have a chance to play at some point in 2027. Shedeur Sanders starts Week 13 against Cincinnati. (Adam Schefter and Tom Pelissero, Nov 30)
+- MIA: Dolphins WR Malik Washington tore his ACL and is out for the season, per Ian Rapoport and Mike Garafolo. That's a step past yesterday's downgrade to out with the knee. (Ian Rapoport and Mike Garafolo, Nov 30)
+- JAX: Liam Coen confirmed LT Walker Little and CB Jarrian Jones are both done for the season with knee injuries, per Ian Rapoport. That's firmer than yesterday's ruled-out-for-the-game word. (Ian Rapoport, Nov 30)
+- CAR: Jonathon Brooks has been downgraded to out for Week 12 with a groin injury, per Underdog NFL. He will miss tonight's game at Tampa Bay. (Underdog NFL, Nov 30)
+- TB: The Bucs are activating LB Christian Rozeboom from injured reserve for tonight's game against Carolina, per Jeremy Fowler. (Jeremy Fowler, Nov 30)
+- WAS: Commanders WR Antonio Williams is expected to have meniscus surgery in the coming days, with hope he only misses a few weeks, per Ian Rapoport. Jeremy Fowler says the ACL is intact. The "few weeks" is hope, not a set timeline. (Ian Rapoport and Jeremy Fowler, Nov 30)
+- ARI: Carson Beck is dealing with back spasms, and if he can't go Sunday against the Eagles, Kedon Slovis will start, per Adam Schefter. That's a Week 13 question mark after Beck was already out last week, not a ruling him out yet. (Adam Schefter, Nov 30)
+- SF: Kyle Shanahan said Brock Purdy (ankle) will get a chance to practice Wednesday, per Underdog NFL. That's a chance to practice, not a clearance, ahead of Week 13 at the Giants. (Underdog NFL, Nov 30)
+- CIN: Joe Burrow thinks his ankle is good to go, per Ian Rapoport. That's Burrow's read, not an official designation, after he finished Sunday's win and called it bumps and bruises. (Ian Rapoport, Nov 30)
+- CIN: Tee Higgins (hamstring) isn't expected to practice Wednesday, per Underdog NFL. That's an expectation heading into the week, not an official practice report, after he was inactive Sunday. (Underdog NFL, Nov 30)
+- LA: Kyren Williams (toe) and Tyler Higbee (chest) were both limited at Rams practice Monday, per Underdog NFL. That's a practice listing, not a designation for Sunday yet. (Underdog NFL, Nov 30)
+- SF: 49ers OG Dominick Puni is week-to-week with a knee injury from Sunday against Seattle, per Jeremy Fowler. That's a week-to-week tag, not a set return date. (Jeremy Fowler, Nov 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
