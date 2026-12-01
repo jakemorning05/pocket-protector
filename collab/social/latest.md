@@ -1,4 +1,4 @@
-# Latest social pack: Week 13 (Tue Dec 1, 3:53 PM ET)
+# Latest social pack: Week 13 (Tue Dec 1, 4:45 PM ET)
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each set before posting.
 TikTok: post the PNGs in order as a photo carousel with caption.txt. X: one card per post, caption in the matching .txt.
@@ -16,7 +16,7 @@ Fantasy trade targets for Week 13 📈📉 5 players our model expects to score 
 
 ## tiktok-waiver
 
-7 slides: Zach Charbonnet, David Montgomery, Chimere Dike, Josh Cameron, Tai Felton
+8 slides: Michael Penix Jr., Sam Darnold, Blake Corum, Emeka Egbuka, Kyle Monangai, Jakobi Meyers
 
 Caption:
 
@@ -27,7 +27,7 @@ Week 13 waiver wire 🏈 Players getting added right now, and what our model pro
 
 ## tiktok-start-sit
 
-8 slides: Zach Charbonnet, Sam Darnold, Emeka Egbuka, Dak Prescott, Mack Hollins, Dalton Kincaid
+6 slides: Baker Mayfield, Jadarian Price, C.J. Stroud, Mack Hollins
 
 Caption:
 
@@ -51,7 +51,7 @@ Week 13 fantasy rankings 🏈 Our model’s top projected players at every posit
 
 - **week13_picks.png**: Week 13 picks from the Pocket Protector model: every game, the side it likes and how sure it is. Season record: 126-52. Full breakdown: https://jakemorning05.github.io/pocket-protector/
 - **week13_kc_la.png**: Thursday night: Chiefs at Rams. The model likes the Rams (53%) and projects 24-25. Full preview: https://jakemorning05.github.io/pocket-protector/
-- **week13_hou_pit.png**: Sunday night: Texans at Steelers. The model likes the Texans (54%) and projects 21-20. Full preview: https://jakemorning05.github.io/pocket-protector/
+- **week13_hou_pit.png**: Sunday night: Texans at Steelers. The model likes the Texans (54%) and projects 20-18. Full preview: https://jakemorning05.github.io/pocket-protector/
 - **week13_dal_sea.png**: Monday night: Cowboys at Seahawks. The model likes the Seahawks (67%) and projects 22-28. Full preview: https://jakemorning05.github.io/pocket-protector/
 
 The images are in the GitHub Actions run (Actions tab → the Saturday "Update site" run → Artifacts → social-pack).
