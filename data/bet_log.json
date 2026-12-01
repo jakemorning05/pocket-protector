@@ -2293,5 +2293,39 @@
   "clv": null,
   "result": null,
   "conf": 0.52
+ },
+ {
+  "game": "2026_14_NO_CAR",
+  "wk": 14,
+  "a": "NO",
+  "h": "CAR",
+  "kind": "spread",
+  "side": "NO",
+  "line": 6.5,
+  "model": 4.77,
+  "p": 0.553,
+  "ev": 0.056,
+  "logged": "Dec 1, 2:42 PM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.501
+ },
+ {
+  "game": "2026_14_NO_CAR",
+  "wk": 14,
+  "a": "NO",
+  "h": "CAR",
+  "kind": "total",
+  "side": "Over",
+  "line": 45.5,
+  "model": 47.2,
+  "p": 0.55,
+  "ev": 0.05,
+  "logged": "Dec 1, 2:42 PM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.493
  }
 ]

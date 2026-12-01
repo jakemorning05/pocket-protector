@@ -1,4 +1,4 @@
-# Model briefing (updated Tue, Dec 1, 2:22 PM ET)
+# Model briefing (updated Tue, Dec 1, 2:40 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -10,11 +10,11 @@
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 43.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 44.1 | 43.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.0 | 52.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Tyler Shough | 37% | 24% | -4.2 | +7.5 | 46.5 | 43.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Tyler Shough | 37% | 23% | -4.2 | +7.5 | 46.5 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 63% | +0.3 | -3.5 | 51.4 | 47.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 76% | +10.3 | -7.0 | 42.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 46.3 | 46.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 32% | 31% | -6.0 | +5.5 | 47.5 | 46.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 32% | 30% | -6.0 | +5.5 | 47.5 | 46.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -14.5 | 39.9 | 35.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 34% | -2.7 | +4.5 | 38.8 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 17% | 20% | -12.1 | +9.5 | 48.2 | 42.5 |
@@ -53,20 +53,23 @@
 - Antonio Williams: Meniscus surgery in the coming days; hope he only misses a few weeks (ACL intact)
 - Tee Higgins: Hamstring; not expected to practice Wednesday
 - Carson Beck: Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter
-- Kenneth Walker III: Full participant; Rapoport says that's a sign he's ready to return (not a lock)
+- Kenneth Walker III: Expected to play Thursday vs the Rams (groin), per Andy Reid; not official inactives yet
+- Trey Smith: Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid
 - Deebo Samuel: Rapoport says he didn't suffer a major injury; good sign, not a clearance
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Kyren Williams: Toe; limited at Monday practice, no designation yet
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
 - Will Anderson: Eye; back at the facility and the outlook is positive, not a clearance
 - Jonathon Brooks: Groin; Canales says he'll be activated to the 53-man roster this week (not yet cleared to play)
-- Tyler Shough: Out indefinitely with a significant throwing-shoulder AC joint injury; Spencer Rattler takes over as QB1
-- Spencer Rattler: New Saints QB1 with Tyler Shough out indefinitely (shoulder)
+- Tyler Shough: Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1
+- Spencer Rattler: Saints QB1 with Tyler Shough out (separated right shoulder, roughly six weeks)
 - Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
 - Derrick Harmon: Placed on IR (foot)
 
 ## Recent headlines
 
+- KC: Kenneth Walker III (groin) is expected to play Thursday against the Rams, per Andy Reid via Nate Taylor. Reid said he did a nice job. In the same report, Reid said there's a good chance OG Trey Smith (left ankle) is out. Field Yates also has Walker set to return. That's a coach lean, not official inactives yet. (Nate Taylor and Field Yates, Dec 1)
+- NO: Saints QB Tyler Shough has a separated right shoulder, a roughly six-week injury that could end his season, per Adam Schefter. Spencer Rattler takes over as QB1. That's a clearer timeline than this morning's out indefinitely report, still not an official season-ending designation. (Adam Schefter, Dec 1)
 - NO: Saints QB Tyler Shough is out indefinitely with a significant AC joint injury in his throwing shoulder, per Tom Pelissero. Jordan Schultz adds that Spencer Rattler is the new QB1 and New Orleans is bracing for significant missed time. That's a long timeline, not a confirmed season-ending designation. (Tom Pelissero and Jordan Schultz, Dec 1)
 - CAR: Dave Canales said RB Jonathon Brooks (groin) will be activated to Carolina's 53-man roster this week, per Underdog NFL. That's a step past being out Monday, though activation isn't the same as being ready to play. (Underdog NFL, Dec 1)
 - CAR: Panthers CB Jaycee Horn (IR, quad) is getting closer and has been eyeing a return over the next few weeks, ahead of schedule, per Dave Canales via Jeremy Fowler. That's a coach lean, not a set return date. (Jeremy Fowler, Dec 1)
@@ -77,8 +80,6 @@
 - CAR: Jonathon Brooks has been downgraded to out for Week 12 with a groin injury, per Underdog NFL. He will miss tonight's game at Tampa Bay. (Underdog NFL, Nov 30)
 - TB: The Bucs are activating LB Christian Rozeboom from injured reserve for tonight's game against Carolina, per Jeremy Fowler. (Jeremy Fowler, Nov 30)
 - WAS: Commanders WR Antonio Williams is expected to have meniscus surgery in the coming days, with hope he only misses a few weeks, per Ian Rapoport. Jeremy Fowler says the ACL is intact. The "few weeks" is hope, not a set timeline. (Ian Rapoport and Jeremy Fowler, Nov 30)
-- ARI: Carson Beck is dealing with back spasms, and if he can't go Sunday against the Eagles, Kedon Slovis will start, per Adam Schefter. That's a Week 13 question mark after Beck was already out last week, not a ruling him out yet. (Adam Schefter, Nov 30)
-- SF: Kyle Shanahan said Brock Purdy (ankle) will get a chance to practice Wednesday, per Underdog NFL. That's a chance to practice, not a clearance, ahead of Week 13 at the Giants. (Underdog NFL, Nov 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
