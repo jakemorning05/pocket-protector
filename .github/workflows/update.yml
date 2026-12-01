@@ -29,6 +29,9 @@ on:
       - 'src/**'
       - 'pipeline/**'
       - 'build_site.py'
+      - 'scripts/**'
+      - 'social/**'
+      - '.github/workflows/update.yml'
 
 permissions:
   contents: write
