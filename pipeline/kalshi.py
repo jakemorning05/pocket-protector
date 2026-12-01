@@ -129,9 +129,12 @@ def fetch(now=None, write=True):
             out_names = {(o['team'], norm(o['name'])) for o in ov.get('players_out', [])}
         except Exception:
             out_names = set()
-        try:   # other NFL player series, for reference only
+        try:   # other per-game NFL player-prop series, listed for reference (the model can't price them yet)
             ser = get('/series', {'category': 'Sports'}).get('series') or []
-            snap['nfl_series'] = sorted({s['ticker'] for s in ser if str(s.get('ticker', '')).startswith('KXNFL')})
+            prop = re.compile(r'PASS|RSH|REC|RRYDS|TD|SACK|TKL|INT')
+            skip = re.compile(r'SEASON|CAREER|LADDER|ESCALATOR|H2H|PRECISE|PROT|MOST|FF|DRAFT|RECORD|TEAM|[1-4][HQ]|GAME|WEEK')
+            snap['nfl_series'] = sorted({s['ticker'] for s in ser if str(s.get('ticker', '')).startswith('KXNFL')
+                                         and prop.search(s['ticker'][5:]) and not skip.search(s['ticker'][5:])})
         except Exception as e:
             snap['nfl_series_error'] = str(e)[:200]
         cands = {}
