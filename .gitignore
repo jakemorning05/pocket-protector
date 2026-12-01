@@ -13,6 +13,7 @@ social/tiktok/*.json
 social/tiktok/png/
 social/tiktok/part2/
 social/tiktok/waiver/
+social/tiktok/waiver_wk*/
 social/tiktok/*.html
 social/tiktok/__pycache__/
 social/tiktok/startsit/

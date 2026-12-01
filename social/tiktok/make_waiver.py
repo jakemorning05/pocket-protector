@@ -1,35 +1,41 @@
-"""Week 10 waiver wire TikTok carousel, same style as the buy low / sell high slides."""
+"""Weekly waiver wire TikTok carousel, same style as the buy low / sell high slides.
+Run `node export_waiver.js` first (needs a fresh site build), then edit WEEK, ROST_SRC and PICKS below."""
 import json, os, html
 import pandas as pd
+import make_slides as M
 from make_slides import LOGO, POS_COLOR, chart, brand, URL, W, LAST_WEEK, e  # reuses the chart and brand bar
 
+WEEK = M.WEEK = 13
+ROST_SRC = 'Yahoo, Week 13 waiver article'
 OUT = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(OUT, 'waiv.json')))
+assert D['cw'] == WEEK, f"waiv.json is for week {D['cw']}; rebuild the site and rerun export_waiver.js"
 R = {r['name']: r for r in D['ros']}
-TEAM = {'HOU': 'Houston Texans', 'NO': 'New Orleans Saints', 'MIA': 'Miami Dolphins', 'CAR': 'Carolina Panthers', 'NE': 'New England Patriots', 'NYJ': 'New York Jets'}
-NICK = {'CLE': 'Browns', 'CAR': 'Panthers', 'IND': 'Colts', 'NO': 'Saints', 'DET': 'Lions', 'BUF': 'Bills'}
-HOME = {'Tank Dell': False, 'Audric Estimé': True, 'Caleb Douglas': False, 'Darren Waller': False, 'DeMario Douglas': False, 'Geno Smith': True}
+TEAM = {'PHI': 'Philadelphia Eagles', 'TEN': 'Tennessee Titans', 'NYG': 'New York Giants', 'JAX': 'Jacksonville Jaguars', 'CIN': 'Cincinnati Bengals'}
+NICK = {'ARI': 'Cardinals', 'WAS': 'Commanders', 'SF': '49ers', 'CHI': 'Bears', 'CLE': 'Browns'}
+HOME = {'Joe Milton III': False, 'Makai Lemon': False, 'Cam Ward': True, 'Malachi Fields': True, 'Josh Cameron': False, 'Samaje Perine': False}
+NOTE = {}  # name -> custom opponent text
 
-# name, Yahoo rostered %, verdict, key stat, key sub, why
+# name, Yahoo rostered %, verdict, key stat, key sub, why (every sentence from real stats or a sourced report)
 PICKS = [
-    ('Tank Dell', 13, 'Add now', '9 targets, 105 yards, 1 TD', 'Week 9, his second game back',
-     "In his second game back from injury, Dell led Houston with 9 targets and turned them into 105 yards and a touchdown. "
-     "The model has him at 10.9 points a game the rest of the way, the WR29, which is starter level in a 12-team league."),
-    ('Audric Estimé', 4, 'Add now', '15 of 22 Saints RB carries', 'Week 9, plus a touchdown',
-     "New Orleans released Kendre Miller and has Travis Etienne Jr. on IR, and Estimé took 15 of the team’s 22 running back carries in Week 9. "
-     "The model projects 10.2 points a game the rest of the way, the RB30. Alvin Kamara still takes some of the work."),
-    ('Caleb Douglas', 29, 'Add now', '3 → 6 → 8 targets', 'last three games, team high in Week 9',
-     "The rookie’s targets have climbed three games in a row, ending with a team-high 8 against Detroit. "
-     "The model has him at 10.7 points a game the rest of the way, the WR31, and 10.9 at Indianapolis this week."),
-    ('Darren Waller', 7, 'TE streamer', '8 catches, 90 yards, 1 TD', 'on 10 targets in Week 9',
-     "Waller led Carolina in targets, catches and yards against Denver for 23 points. He’d seen just 2 targets in each of the "
-     "three games before, so treat him as a streamer: the model has him as the TE14 the rest of the way."),
-    ('DeMario Douglas', 46, 'Flex depth', '4 TDs in his last 5 games', 'plus 102 yards in Week 9',
-     "Douglas has scored four times in his last five games and just posted 102 yards against Green Bay. "
-     "The model has him at 10.2 points a game the rest of the way, a solid flex. He’s on 46% of Yahoo rosters, so check fast."),
-    ('Geno Smith', 18, 'Bye-week QB', '3 games of 18+ points', 'this season',
-     "With four teams on bye, Geno is a fill-in: the model projects 15.5 points at home against Buffalo and 15.9 a game the rest of the way, the QB19. "
-     "Check Garrett Wilson’s concussion status before you start him."),
+    ('Joe Milton III', 10, 'Add now', '331 yards, 3 TDs', 'plus a rushing TD in Week 12',
+     "Milton has Philadelphia’s job for the rest of the season with Jalen Hurts out. On Thanksgiving in Dallas he threw for 331 yards "
+     "and three touchdowns and ran in a fourth for 30.7 points. The model projects 17.9 this week and 16.1 a game after that, the QB15."),
+    ('Makai Lemon', 40, 'Add now', '50+ yards in 4 of 5', 'his last five games',
+     "The first-round rookie has topped 50 yards in four of his last five games, on 6 to 9 targets each time, and scored in Dallas on "
+     "Thanksgiving. The model has him at 9.7 points this week and 9.3 a game the rest of the way, the WR43: a steady flex."),
+    ('Cam Ward', 44, 'QB streamer', '19+ points, 4 straight', 'averaging 23.0 in that stretch',
+     "Ward has scored 19 or more in four straight games, with at least two total touchdowns in each, and he’s run for 39 to 43 yards "
+     "in three of them. The model projects 16.2 points at home this week and 16.1 a game the rest of the way, the QB14."),
+    ('Malachi Fields', 6, 'Deep add', '4 catches, 140 yards, 1 TD', 'on a team-high 8 targets in Week 12',
+     "Fields broke out against Indianapolis, out-targeting Malik Nabers 8 to 6, and he’s seen at least four targets in every game "
+     "since Week 6. The model has him at 8.2 points this week and 8.3 a game the rest of the way, the WR50: a deep-league flex."),
+    ('Josh Cameron', 27, 'Flex add', '3 → 7 → 6 targets', 'last three games',
+     "With Parker Washington out with a shoulder sprain, Cameron has seen 3, 7 and 6 targets the last three weeks and caught 5 for 58 "
+     "yards against Tennessee. The model is cautious at 6.8 points this week, so he’s a bye-week flex while Washington is out."),
+    ('Samaje Perine', 43, 'RB depth', '14 carries to Brown’s 12', 'Week 12 vs the Saints',
+     "Cincinnati’s backfield is a real split now: Perine out-carried Chase Brown 14 to 12 against New Orleans after scoring 13+ points "
+     "in Weeks 10 and 11. The model has him at 8.0 points a game, the RB42, so he’s depth for byes and injuries, not a weekly starter."),
 ]
 
 
@@ -37,7 +43,7 @@ def pick_slide(i, name, pct, verdict, key, key_sub, why):
     r = R[name]; w = r['wk']
     first, _, last = name.partition(' ')
     opp = ('vs ' if HOME[name] else 'at ') + NICK[w['opp']]
-    if name == 'DeMario Douglas': opp = 'vs Lions in Germany'
+    opp = NOTE.get(name, opp)
     return f'''
 <section class="slide waiv">
   <div class="glow"></div>
@@ -47,7 +53,7 @@ def pick_slide(i, name, pct, verdict, key, key_sub, why):
   <div class="meta"><span class="pos" style="--pc:{POS_COLOR[r['pos']]}">{r['pos']}</span>{e(TEAM[r['team']])}</div>
   <div class="card">
     <div class="nums">
-      <div><div class="lab">Week 10</div><div class="big">{w['pts']:.1f}</div></div>
+      <div><div class="lab">Week {WEEK}</div><div class="big">{w['pts']:.1f}</div></div>
       <div class="arrow" style="visibility:hidden">→</div>
       <div><div class="lab">Rest of season</div><div class="big">{r['pg']:.1f}</div></div>
       <div class="chg">{r['pos']}{r['rk']}<small>rest of season</small></div>
@@ -55,9 +61,9 @@ def pick_slide(i, name, pct, verdict, key, key_sub, why):
     <div class="clab"><span>Fantasy points by week</span><span class="pl"><i></i>Projected {r['pg']:.1f}</span></div>
     {chart(name, r['pg'], '#FFD23F')}
   </div>
-  <div class="key"><b>{e(key)}</b><span>{e(key_sub)} · Week 10 {e(opp)}</span></div>
+  <div class="key"><b>{e(key)}</b><span>{e(key_sub)} · Week {WEEK} {e(opp)}</span></div>
   <p class="why">{e(why)}</p>
-  <div class="foot"><span class="url">{URL}</span><span class="fine">PPR projections · rostered % from Yahoo, Nov. 9</span></div>
+  <div class="foot"><span class="url">{URL}</span><span class="fine">PPR projections · rostered % from {ROST_SRC}</span></div>
 </section>'''
 
 
@@ -68,12 +74,12 @@ def cover():
 <section class="slide cover waiv">
   <div class="glow g1" style="background:radial-gradient(circle,var(--accent),transparent 65%)"></div>
   {brand()}
-  <div class="kicker">Week 10 fantasy football</div>
+  <div class="kicker">Week {WEEK} fantasy football</div>
   <h2><span>TOP 6</span><span class="y">WAIVER</span><span class="y">PICKUPS</span></h2>
-  <p class="sub">Players our model projects like starters who are still on most waiver wires.</p>
+  <p class="sub">Six players on most waiver wires, and what our model thinks of each one.</p>
   <div class="wlist">{rows}</div>
   <div class="swipe">Swipe for the why →</div>
-  <div class="foot"><span class="url">{URL}</span><span class="fine">% rostered in Yahoo leagues, Nov. 9</span></div>
+  <div class="foot"><span class="url">{URL}</span><span class="fine">% rostered in Yahoo leagues, Week {WEEK}</span></div>
 </section>'''
 
 
@@ -89,7 +95,7 @@ def end():
     <div class="urlbox">{URL}</div>
     <p class="fine2">Follow for weekly fantasy moves</p>
   </div>
-  <p class="disc">Model projections, not guarantees. PPR scoring; stats through Week {LAST_WEEK}. Rostered % from Yahoo on Nov. 9 and changing fast.</p>
+  <p class="disc">Model projections, not guarantees. PPR scoring; stats through Week {LAST_WEEK}. Rostered % from Yahoo this week and changing fast.</p>
 </section>'''
 
 
