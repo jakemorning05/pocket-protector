@@ -1,6 +1,6 @@
 {
  "week": 13,
- "asof": "Tue, Dec 1, 5:34 PM ET",
+ "asof": "Tue, Dec 1, 5:47 PM ET",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -168,21 +168,21 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 98.5,
-     "proj": 81.7,
-     "p_over": 0.237,
-     "conf": 0.632,
+     "proj": 72.5,
+     "p_over": 0.199,
+     "conf": 0.651,
      "side": "Under",
      "games": 11
     },
     {
-     "player": "Tyler Shough",
+     "player": "Devaughn Vele",
      "team": "NO",
-     "pos": "QB",
-     "stat": "pass_yds",
-     "line": 252.5,
-     "proj": 224.2,
-     "p_over": 0.377,
-     "conf": 0.562,
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 42.5,
+     "proj": 36.1,
+     "p_over": 0.367,
+     "conf": 0.566,
      "side": "Under",
      "games": 11
     },

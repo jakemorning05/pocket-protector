@@ -7,10 +7,10 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 43.5 |
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 27% | -10.5 | +6.5 | 42.5 | 42.5 |
+| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 42.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 28% | -10.5 | +6.5 | 42.5 | 43.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 30% | -7.4 | +5.5 | 53.8 | 54.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Tyler Shough | 38% | 26% | -4.0 | +7.0 | 46.5 | 43.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 26% | -7.9 | +7.0 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 63% | +0.3 | -3.5 | 48.3 | 46.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 76% | +10.3 | -7.0 | 40.2 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 29% | -3.9 | +6.5 | 44.2 | 46.5 |
