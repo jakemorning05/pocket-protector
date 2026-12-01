@@ -82,7 +82,7 @@ jobs:
         env:
           PP_SATURDAY: ${{ steps.mode.outputs.saturday == 'true' && '1' || '0' }}
           PP_PROPS_DRY: ${{ steps.mode.outputs.props_dry == 'true' && '1' || '0' }}
-        run: bash scripts/update.sh
+        run: bash scripts/update.sh 2>&1 | tee /tmp/update.log
 
       # ---- Saturday social pack: TikTok slideshows + X cards, uploaded as a downloadable artifact ----
       - name: Cache Playwright's Chromium
@@ -102,7 +102,7 @@ jobs:
       - name: Build the social pack
         if: steps.mode.outputs.saturday == 'true'
         continue-on-error: true
-        run: python social/pack.py
+        run: python social/pack.py 2>&1 | tee /tmp/pack.log
 
       - name: Upload the social pack
         if: steps.mode.outputs.saturday == 'true'
@@ -122,3 +122,27 @@ jobs:
           git commit -m "Update site $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
           git pull --rebase --autostash
           git push
+
+      # Sessions without access to the Actions tab can still see why a run failed: the log tail is committed here.
+      - name: Report a failed run
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          mkdir -p collab/ci
+          {
+            echo "# Last failed Action run"
+            echo
+            echo "$(TZ=America/New_York date '+%a %b %-d, %-I:%M %p ET') · event ${{ github.event_name }} · commit ${GITHUB_SHA::7} · $RUN_URL"
+            for f in /tmp/update.log /tmp/pack.log; do
+              [ -f "$f" ] || continue
+              echo; echo "## $(basename "$f") (last 120 lines)"; echo; echo '```'; tail -n 120 "$f"; echo '```'
+            done
+          } > collab/ci/last-failure.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git reset -q
+          git add collab/ci/last-failure.md
+          git commit -m "Action run failed: log in collab/ci/last-failure.md" || exit 0
+          git pull --rebase --autostash || true
+          git push || true
