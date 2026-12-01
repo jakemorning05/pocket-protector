@@ -2252,5 +2252,65 @@
   "hs": 16,
   "result": "win",
   "ats": "loss"
+ },
+ {
+  "id": 401869535,
+  "wk": 14,
+  "day": "2026-12-04",
+  "a": "Jacksonville State",
+  "h": "Liberty",
+  "m": 12.3,
+  "p": 0.786,
+  "pick": "Liberty",
+  "line": -13.5,
+  "logged": "Tue Dec 1, 9:04 AM ET"
+ },
+ {
+  "id": 401869546,
+  "wk": 14,
+  "day": "2026-12-04",
+  "a": "Louisiana Tech",
+  "h": "Georgia Southern",
+  "m": 4.3,
+  "p": 0.609,
+  "pick": "Georgia Southern",
+  "line": -2.5,
+  "logged": "Tue Dec 1, 9:04 AM ET"
+ },
+ {
+  "id": 401869542,
+  "wk": 14,
+  "day": "2026-12-04",
+  "a": "San Diego State",
+  "h": "Boise State",
+  "m": 16.6,
+  "p": 0.858,
+  "pick": "Boise State",
+  "line": -16.5,
+  "logged": "Tue Dec 1, 9:04 AM ET"
+ },
+ {
+  "id": 401869533,
+  "wk": 14,
+  "day": "2026-12-04",
+  "a": "Texas Tech",
+  "h": "Utah",
+  "m": 5.1,
+  "p": 0.63,
+  "pick": "Utah",
+  "line": -2.5,
+  "logged": "Tue Dec 1, 9:04 AM ET"
+ },
+ {
+  "id": 401874049,
+  "wk": 14,
+  "day": "2026-12-04",
+  "a": "North Dakota State",
+  "h": "New Mexico",
+  "m": 12.1,
+  "p": 0.783,
+  "pick": "New Mexico",
+  "line": -7.0,
+  "logged": "Tue Dec 1, 9:04 AM ET"
  }
 ]

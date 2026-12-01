@@ -1,13 +1,26 @@
 # Model briefing (updated Mon, Nov 30, 8:06 PM ET)
 
-- Picking winners this season: 126-51. Betting favorites on the same games: 122-55.
+- Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
 
-## Week 12 games still to play
+## Week 13 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CAR @ TB | 2026-11-30 20:15 | Bryce Young / Baker Mayfield | 61% | 63% | +3.7 | -3.5 | 47.3 | 43.5 |
+| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 43.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 44.1 | 43.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.0 | 52.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Tyler Shough | 37% | 26% | -4.2 | +7.0 | 46.5 | 44.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 63% | +0.3 | -3.5 | 51.4 | 47.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 75% | +10.3 | -7.0 | 42.8 | 40.5 |
+| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 30% | -3.9 | +6.0 | 46.3 | 45.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 32% | 30% | -6.0 | +5.5 | 47.5 | 48.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -14.5 | 39.9 | 35.5 |
+| PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 34% | -2.7 | +4.5 | 38.8 | 37.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 17% | 20% | -12.1 | +9.5 | 48.2 | 42.5 |
+| CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 72% | +4.9 | -6.5 | 45.3 | 43.5 |
+| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 43% | -1.1 | +2.5 | 41.1 | 40.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.8 | -6.5 | 50.3 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
