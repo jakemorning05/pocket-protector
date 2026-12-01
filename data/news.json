@@ -1,5 +1,5 @@
 {
- "asof": "Tue, Dec 1, 2:22 PM ET",
+ "asof": "Tue, Dec 1, 2:40 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -34,19 +34,34 @@
   "Antonio Williams": "Meniscus surgery in the coming days; hope he only misses a few weeks (ACL intact)",
   "Tee Higgins": "Hamstring; not expected to practice Wednesday",
   "Carson Beck": "Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter",
-  "Kenneth Walker III": "Full participant; Rapoport says that's a sign he's ready to return (not a lock)",
+  "Kenneth Walker III": "Expected to play Thursday vs the Rams (groin), per Andy Reid; not official inactives yet",
+  "Trey Smith": "Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid",
   "Deebo Samuel": "Rapoport says he didn't suffer a major injury; good sign, not a clearance",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Kyren Williams": "Toe; limited at Monday practice, no designation yet",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
   "Will Anderson": "Eye; back at the facility and the outlook is positive, not a clearance",
   "Jonathon Brooks": "Groin; Canales says he'll be activated to the 53-man roster this week (not yet cleared to play)",
-  "Tyler Shough": "Out indefinitely with a significant throwing-shoulder AC joint injury; Spencer Rattler takes over as QB1",
-  "Spencer Rattler": "New Saints QB1 with Tyler Shough out indefinitely (shoulder)",
+  "Tyler Shough": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
+  "Spencer Rattler": "Saints QB1 with Tyler Shough out (separated right shoulder, roughly six weeks)",
   "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
   "Derrick Harmon": "Placed on IR (foot)"
  },
  "items": [
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Kenneth Walker III (groin) is expected to play Thursday against the Rams, per Andy Reid via Nate Taylor. Reid said he did a nice job. In the same report, Reid said there's a good chance OG Trey Smith (left ankle) is out. Field Yates also has Walker set to return. That's a coach lean, not official inactives yet.",
+   "src": "Nate Taylor and Field Yates, Dec 1",
+   "url": "https://x.com/ByNateTaylor/status/2127842480619942281"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "Saints QB Tyler Shough has a separated right shoulder, a roughly six-week injury that could end his season, per Adam Schefter. Spencer Rattler takes over as QB1. That's a clearer timeline than this morning's out indefinitely report, still not an official season-ending designation.",
+   "src": "Adam Schefter, Dec 1",
+   "url": "https://x.com/AdamSchefter/status/2127846202586825005"
+  },
   {
    "team": "NO",
    "tag": "QB",
@@ -1870,8 +1885,8 @@
    "pos": "QB",
    "game": "2026_13_GB_NO",
    "status": "Out indefinitely",
-   "note": "Significant throwing-shoulder AC joint injury; Spencer Rattler is the new QB1",
-   "src": "Tom Pelissero and Jordan Schultz, Dec 1"
+   "note": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
+   "src": "Adam Schefter, Dec 1"
   },
   {
    "player": "Jonathon Brooks",
@@ -1977,9 +1992,18 @@
    "team": "KC",
    "pos": "RB",
    "game": "2026_13_KC_LA",
-   "status": "Full",
-   "note": "Full participant; Rapoport says that's a sign he's ready to return, not a lock",
-   "src": "Ian Rapoport, Nov 30"
+   "status": "Expected to play",
+   "note": "Groin; Andy Reid said he's expected to play Thursday, not official inactives yet",
+   "src": "Nate Taylor and Field Yates, Dec 1"
+  },
+  {
+   "player": "Trey Smith",
+   "team": "KC",
+   "pos": "OG",
+   "game": "2026_13_KC_LA",
+   "status": "Likely out",
+   "note": "Left ankle; Reid said there's a good chance he's out Thursday",
+   "src": "Nate Taylor, Dec 1"
   },
   {
    "player": "Dominick Puni",
