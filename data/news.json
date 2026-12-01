@@ -1,12 +1,13 @@
 {
- "asof": "Mon, Nov 30, 1:58 PM ET",
+ "asof": "Mon, Nov 30, 8:06 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
   "Jake Ferguson",
   "Tyler Goodson",
   "Michael Wilson",
-  "Rhamondre Stevenson"
+  "Rhamondre Stevenson",
+  "Malik Washington"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -20,17 +21,161 @@
   "Kyle McCord": "Starts at QB through Week 13 while Malik Willis is on IR",
   "Mason Rudolph": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
   "Christian Watson": "Concussion in Week 12; 11 days until Week 13 at New Orleans",
-  "Tyler Higbee": "Chest injury in Week 12; no Week 13 status yet",
-  "Colston Loveland": "Headed to IR (knee)",
-  "Shedeur Sanders": "Starts Week 13 vs Cincinnati with Deshaun Watson (knee) likely out for the season",
-  "Deshaun Watson": "Feared torn ACL in Week 12; likely out for the season",
-  "Joe Burrow": "Ankle in Week 12; says it's bumps and bruises, expected to play",
+  "Tyler Higbee": "Chest; limited at Monday practice, no Week 13 designation yet",
+  "Colston Loveland": "IR (knee); Ben Johnson says he should be back at some point this year",
+  "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
+  "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
+  "Joe Burrow": "Ankle; Burrow thinks it's good to go, per Rapoport (his read, not an official designation)",
   "Justin Herbert": "Still in the concussion protocol; has to clear to start Week 13",
-  "Brock Purdy": "Ankle; the 49ers expect him back vs the Giants, not guaranteed",
+  "Brock Purdy": "Ankle; Shanahan says he'll get a chance to practice Wednesday; not a clearance",
   "Mac Jones": "Led the Week 12 comeback over Seattle; starts again if Purdy can't go",
-  "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol"
+  "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
+  "Malik Washington": "Torn ACL; out for the season",
+  "Antonio Williams": "Meniscus surgery in the coming days; hope he only misses a few weeks (ACL intact)",
+  "Tee Higgins": "Hamstring; not expected to practice Wednesday",
+  "Carson Beck": "Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter",
+  "Kenneth Walker III": "Full participant; Rapoport says that's a sign he's ready to return (not a lock)",
+  "Deebo Samuel": "Rapoport says he didn't suffer a major injury; good sign, not a clearance",
+  "David Bailey": "Knee MRI encouraging; not expected to miss time",
+  "Kyren Williams": "Toe; limited at Monday practice, no designation yet",
+  "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
+  "Will Anderson": "Eye; back at the facility and the outlook is positive, not a clearance",
+  "Jonathon Brooks": "Groin; downgraded to out for Week 12 Monday night"
  },
  "items": [
+  {
+   "team": "CLE",
+   "tag": "QB",
+   "text": "Deshaun Watson is out for the season with a fractured left tibial plateau, ligament damage and a torn left ACL. He stayed in the hospital overnight, had surgery today, and another surgery is expected in the coming months. Tom Pelissero says he should have a chance to play at some point in 2027. Shedeur Sanders starts Week 13 against Cincinnati.",
+   "src": "Adam Schefter and Tom Pelissero, Nov 30",
+   "url": "https://x.com/TomPelissero/status/2127542506057351416"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins WR Malik Washington tore his ACL and is out for the season, per Ian Rapoport and Mike Garafolo. That's a step past yesterday's downgrade to out with the knee.",
+   "src": "Ian Rapoport and Mike Garafolo, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127448831839064151"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Liam Coen confirmed LT Walker Little and CB Jarrian Jones are both done for the season with knee injuries, per Ian Rapoport. That's firmer than yesterday's ruled-out-for-the-game word.",
+   "src": "Ian Rapoport, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127468092397601223"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Jonathon Brooks has been downgraded to out for Week 12 with a groin injury, per Underdog NFL. He will miss tonight's game at Tampa Bay.",
+   "src": "Underdog NFL, Nov 30",
+   "url": "https://x.com/UnderdogNFL/status/2127508577539539016"
+  },
+  {
+   "team": "TB",
+   "tag": "Roster",
+   "text": "The Bucs are activating LB Christian Rozeboom from injured reserve for tonight's game against Carolina, per Jeremy Fowler.",
+   "src": "Jeremy Fowler, Nov 30",
+   "url": "https://x.com/JFowlerESPN/status/2127509911596666941"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders WR Antonio Williams is expected to have meniscus surgery in the coming days, with hope he only misses a few weeks, per Ian Rapoport. Jeremy Fowler says the ACL is intact. The \"few weeks\" is hope, not a set timeline.",
+   "src": "Ian Rapoport and Jeremy Fowler, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127462632819216643"
+  },
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Carson Beck is dealing with back spasms, and if he can't go Sunday against the Eagles, Kedon Slovis will start, per Adam Schefter. That's a Week 13 question mark after Beck was already out last week, not a ruling him out yet.",
+   "src": "Adam Schefter, Nov 30",
+   "url": "https://x.com/AdamSchefter/status/2127517334587740478"
+  },
+  {
+   "team": "SF",
+   "tag": "QB",
+   "text": "Kyle Shanahan said Brock Purdy (ankle) will get a chance to practice Wednesday, per Underdog NFL. That's a chance to practice, not a clearance, ahead of Week 13 at the Giants.",
+   "src": "Underdog NFL, Nov 30",
+   "url": "https://x.com/UnderdogNFL/status/2127508354197025111"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Joe Burrow thinks his ankle is good to go, per Ian Rapoport. That's Burrow's read, not an official designation, after he finished Sunday's win and called it bumps and bruises.",
+   "src": "Ian Rapoport, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127396255148003390"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Tee Higgins (hamstring) isn't expected to practice Wednesday, per Underdog NFL. That's an expectation heading into the week, not an official practice report, after he was inactive Sunday.",
+   "src": "Underdog NFL, Nov 30",
+   "url": "https://x.com/UnderdogNFL/status/2127493512560292212"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Kyren Williams (toe) and Tyler Higbee (chest) were both limited at Rams practice Monday, per Underdog NFL. That's a practice listing, not a designation for Sunday yet.",
+   "src": "Underdog NFL, Nov 30",
+   "url": "https://x.com/UnderdogNFL/status/2127548904983949412"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers OG Dominick Puni is week-to-week with a knee injury from Sunday against Seattle, per Jeremy Fowler. That's a week-to-week tag, not a set return date.",
+   "src": "Jeremy Fowler, Nov 30",
+   "url": "https://x.com/JFowlerESPN/status/2127475020205277236"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Will Anderson is back at the facility and the outlook on his eye injury is positive, per Aaron Wilson. Encouraging after the hospital trip, not the same as being cleared.",
+   "src": "Aaron Wilson, Nov 30",
+   "url": "https://x.com/AaronWilson_NFL/status/2127446781025747114"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "The knee MRI on Jets rookie David Bailey came back encouraging and he's not expected to miss time, per Adam Schefter and Ian Rapoport. That's the current read, not a guarantee.",
+   "src": "Adam Schefter and Ian Rapoport, Nov 30",
+   "url": "https://x.com/AdamSchefter/status/2127547356107149679"
+  },
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Kenneth Walker was a full participant, which Ian Rapoport calls a sign he's ready to return. That's a good sign, not a lock he'll play.",
+   "src": "Ian Rapoport, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127520679629144154"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "Deebo Samuel didn't suffer a major injury, which Ian Rapoport calls a good sign. That's a better read than yesterday's shoulder concern, still not a clearance.",
+   "src": "Ian Rapoport, Nov 30",
+   "url": "https://x.com/RapSheet/status/2127521341549211846"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans LB Azeez Al-Shaair is having groin surgery today, per Aaron Wilson. He's already on injured reserve, and the earliest he might be back is the playoffs. That's a possible return window, not a set date.",
+   "src": "Aaron Wilson, Nov 30",
+   "url": "https://x.com/AaronWilson_NFL/status/2127486816970592619"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Ben Johnson said Colston Loveland should be back at some point this year, per sean_hammond via Underdog NFL. That's the coach echoing that the knee injury is not season-ending, still no return date.",
+   "src": "Underdog NFL, Nov 30",
+   "url": "https://x.com/UnderdogNFL/status/2127459632591643065"
+  },
+  {
+   "team": "DET",
+   "tag": "Roster",
+   "text": "The Lions have activated LB Devin White from injured reserve, per the team.",
+   "src": "Detroit Lions, Nov 30",
+   "url": "https://x.com/Lions/status/2127512217306501370"
+  },
   {
    "team": "CLE",
    "tag": "QB",
@@ -62,7 +207,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Monday night: Carolina is without LB Bobby Okereke and OLB Pat Jones II, with RB Jonathon Brooks, TE Feleipe Franks and OLB Thomas Incoom questionable; Tetairoa McMillan is cleared. Tampa Bay ruled out S Antoine Winfield Jr. and CB Benjamin Morrison. The model picks Tampa Bay (61%).",
+   "text": "Monday night: Carolina is without LB Bobby Okereke, OLB Pat Jones II and RB Jonathon Brooks (groin), with TE Feleipe Franks and OLB Thomas Incoom questionable; Tetairoa McMillan is cleared. Tampa Bay ruled out S Antoine Winfield Jr. and CB Benjamin Morrison. The model picks Tampa Bay (61%).",
    "src": "Yahoo Sports and Yardbarker, Nov 29",
    "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-vs-bucs-prime-100000774.html"
   },
@@ -1692,9 +1837,9 @@
    "team": "CAR",
    "pos": "RB",
    "game": "2026_12_CAR_TB",
-   "status": "Questionable",
-   "note": "Groin",
-   "src": "Yahoo Sports, Nov 29"
+   "status": "Out",
+   "note": "Groin; downgraded to out for tonight",
+   "src": "Underdog NFL, Nov 30"
   },
   {
    "player": "Feleipe Franks",
@@ -1719,9 +1864,9 @@
    "team": "SF",
    "pos": "QB",
    "game": "2026_13_SF_NYG",
-   "status": "Day to day",
-   "note": "Ankle sprain; San Francisco expects him back, but Schefter says it isn't guaranteed. Mac Jones starts if not",
-   "src": "Bleacher Report, Nov 29"
+   "status": "Practice chance",
+   "note": "Ankle; Shanahan says he'll get a chance to practice Wednesday. Mac Jones starts if not",
+   "src": "Underdog NFL, Nov 30"
   },
   {
    "player": "Justin Herbert",
@@ -1738,8 +1883,8 @@
    "pos": "QB",
    "game": "2026_13_CIN_CLE",
    "status": "Expected",
-   "note": "Ankle; finished the game and called it bumps and bruises",
-   "src": "Pro Football Talk, Nov 29"
+   "note": "Ankle; Burrow thinks it's good to go, per Rapoport (his read, not official)",
+   "src": "Ian Rapoport, Nov 30"
   },
   {
    "player": "Shedeur Sanders",
@@ -1747,8 +1892,89 @@
    "pos": "QB",
    "game": "2026_13_CIN_CLE",
    "status": "Starter",
-   "note": "Takes over for Deshaun Watson (knee, feared torn ACL)",
-   "src": "Yardbarker and Yahoo Sports, Nov 30"
+   "note": "Takes over for Deshaun Watson (season-ending knee)",
+   "src": "Adam Schefter and Tom Pelissero, Nov 30"
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "pos": "WR",
+   "game": "2026_13_CIN_CLE",
+   "status": "DNP expected",
+   "note": "Hamstring; not expected to practice Wednesday",
+   "src": "Underdog NFL, Nov 30"
+  },
+  {
+   "player": "Carson Beck",
+   "team": "ARI",
+   "pos": "QB",
+   "game": "2026_13_PHI_ARI",
+   "status": "Up in the air",
+   "note": "Back spasms; if he can't go, Kedon Slovis starts, per Schefter. Not ruled out yet",
+   "src": "Adam Schefter, Nov 30"
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LA",
+   "pos": "RB",
+   "game": "2026_13_KC_LA",
+   "status": "Limited",
+   "note": "Toe; limited at Monday practice, no designation yet",
+   "src": "Underdog NFL, Nov 30"
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "pos": "TE",
+   "game": "2026_13_KC_LA",
+   "status": "Limited",
+   "note": "Chest; limited at Monday practice, no designation yet",
+   "src": "Underdog NFL, Nov 30"
+  },
+  {
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "pos": "RB",
+   "game": "2026_13_KC_LA",
+   "status": "Full",
+   "note": "Full participant; Rapoport says that's a sign he's ready to return, not a lock",
+   "src": "Ian Rapoport, Nov 30"
+  },
+  {
+   "player": "Dominick Puni",
+   "team": "SF",
+   "pos": "OG",
+   "game": "2026_13_SF_NYG",
+   "status": "Week to week",
+   "note": "Knee, from Week 12 vs Seattle; no set return date",
+   "src": "Jeremy Fowler, Nov 30"
+  },
+  {
+   "player": "Will Anderson",
+   "team": "HOU",
+   "pos": "DE",
+   "game": "2026_13_HOU_PIT",
+   "status": "Positive outlook",
+   "note": "Eye; back at the facility, outlook positive, not a clearance",
+   "src": "Aaron Wilson, Nov 30"
+  },
+  {
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_13_SF_NYG",
+   "status": "Good sign",
+   "note": "Didn't suffer a major injury, per Rapoport; not a clearance",
+   "src": "Ian Rapoport, Nov 30"
+  },
+  {
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_13_WAS_TEN",
+   "status": "Out expected",
+   "note": "Meniscus surgery in the coming days; hope he only misses a few weeks. ACL intact",
+   "src": "Ian Rapoport and Jeremy Fowler, Nov 30"
   }
  ]
 }
