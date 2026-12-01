@@ -1,5 +1,5 @@
 {
- "asof": "Tue, Dec 1, 2:40 PM ET",
+ "asof": "Tue, Dec 1, 5:10 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -45,9 +45,18 @@
   "Tyler Shough": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (separated right shoulder, roughly six weeks)",
   "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
-  "Derrick Harmon": "Placed on IR (foot)"
+  "Derrick Harmon": "Placed on IR (foot)",
+  "Drew Lock": "IR with elbow tendinitis; out at least four weeks",
+  "Jalen Milroe": "Now Sam Darnold's backup after Drew Lock went on IR (elbow)"
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "QB",
+   "text": "The Seahawks placed QB Drew Lock on injured reserve with elbow tendinitis that has had him on the injury report since Week 6. He'll miss at least four weeks, and Jalen Milroe is now Sam Darnold's backup, per Tom Pelissero. Mike Garafolo also has the four-week minimum.",
+   "src": "Tom Pelissero and Mike Garafolo, Dec 1",
+   "url": "https://x.com/TomPelissero/status/2127886011405369802"
+  },
   {
    "team": "KC",
    "tag": "Injury",
