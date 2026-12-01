@@ -3,25 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pocket Protector · NFL picks, pools and fantasy</title>
-<meta name="description" content="NFL game predictions, pick’em and survivor pool tools, and fantasy projections from a statistical model.">
+<title>Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions</title>
+<meta name="description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
+<link rel="canonical" href="https://jakemorning05.github.io/pocket-protector/">
 <meta name="theme-color" content="#11162A">
-<meta property="og:title" content="Pocket Protector">
-<meta property="og:description" content="NFL game predictions, pick’em and survivor pool tools, and fantasy projections from a statistical model.">
+<meta property="og:site_name" content="Pocket Protector">
+<meta property="og:title" content="Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions">
+<meta property="og:description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jakemorning05.github.io/pocket-protector/">
 <meta property="og:image" content="https://jakemorning05.github.io/pocket-protector/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pocket Protector: NFL picks, pools and fantasy">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions">
+<meta name="twitter:description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
 <meta name="twitter:image" content="https://jakemorning05.github.io/pocket-protector/share.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='8' y='3.5' width='3.4' height='12' rx='1.7' fill='%23FF5D8F'/%3E%3Cpath d='M17 15.5V9.5M13.4 9.5h7.2M13.4 9.5V3M20.6 9.5V3' stroke='%233DDC97' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Crect x='22.4' y='5.5' width='3.4' height='10' rx='1.7' fill='%234DA3FF'/%3E%3Cpath d='M5.5 13.5h21v11.5a4 4 0 0 1-4 4h-13a4 4 0 0 1-4-4z' fill='%23FFD23F'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Pocket Protector", "url": "https://jakemorning05.github.io/pocket-protector/", "description": "Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">
 <style>[hidden]{display:none!important} img{max-width:100%} :root{padding-top:env(safe-area-inset-top,0px)}</style>
-<link rel="canonical" href="https://jakemorning05.github.io/pocket-protector/">
 <style>
 /* Layout: dark, app-like shell (Sleeper-style). Sticky header with logo and a pill tab rail on wide screens;
    on phones the rail moves to a fixed bottom tab bar. One centered column (max 920px) of rounded cards.
@@ -95,9 +100,9 @@ button, select, input { font: inherit; color: inherit; }
 .brand h1 { font-size: 1.45rem; font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
 .brand h1 span { color: var(--accent); }
 .asof { font-size: 0.8rem; color: var(--muted); }
-.tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 12px; }
+.tabs { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 12px; }
 .tabs::-webkit-scrollbar { display: none; }
-@media (min-width: 721px) { .tabs { flex-wrap: wrap; gap: 4px 2px; overflow: visible; } .tabs a { padding: 7px 8px; font-size: 0.9rem; } }  /* every tab visible on wide screens */
+@media (min-width: 721px) { .tabs { flex-wrap: wrap; gap: 4px 6px; overflow: visible; } .tabs a { padding: 7px 14px; } }
 .tabs a {
   flex: none; text-decoration: none; color: var(--ink-2);
   font-family: var(--font-display); font-weight: 500; font-size: 0.95rem;
@@ -105,8 +110,26 @@ button, select, input { font: inherit; color: inherit; }
 }
 .tabs a:hover { background: var(--surface); color: var(--ink); }
 .tabs a[aria-current="page"] { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+/* "More": the secondary sections, grouped (dropdown on desktop, bottom sheet on phones) */
+.tabs a, .morebtn { line-height: 1.35; }
+.morebtn { flex: none; display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line-strong); background: none; cursor: pointer;
+  color: var(--ink-2); font-family: var(--font-display); font-weight: 500; font-size: 0.95rem; padding: 6px 10px 6px 14px; border-radius: 999px; }
+.morebtn svg { width: 16px; height: 16px; transition: transform 0.15s; }
+.morebtn:hover, .morebtn[aria-expanded="true"] { background: var(--surface); color: var(--ink); }
+.morebtn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.morebtn[aria-current="page"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; }
+.sgroup { display: grid; gap: 4px; align-content: start; }
+.sgroup .label { padding: 0 10px 4px; }
+@media (min-width: 721px) {
+  .sheet:not([hidden]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 16px; position: fixed; z-index: 9;
+    background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; padding: 14px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }
+  .sheet a { text-decoration: none; color: var(--ink-2); font-family: var(--font-display); font-weight: 500; padding: 8px 10px; border-radius: 10px; }
+  .sheet a:hover { background: var(--surface-2); color: var(--ink); }
+  .sheet a[aria-current="page"] { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+  .sheet-backdrop:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 8; background: transparent; }
+}
 main { padding-top: 22px; }
-.view { display: grid; gap: 18px; }
+.view { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }  /* children never push the page wider than the screen */
 .intro { color: var(--ink-2); max-width: 62ch; }
 
 /* Bottom tab bar (phones) */
@@ -116,7 +139,7 @@ main { padding-top: 22px; }
   .top { padding-block: 12px; }
   body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
   .bottombar {
-    display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 8;
+    display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 8;
     background: var(--bg-2); border-top: 1px solid var(--line);
     padding: 6px max(6px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
   }
@@ -128,11 +151,12 @@ main { padding-top: 22px; }
   .bottombar [aria-current="page"], .bottombar button[aria-expanded="true"] { color: var(--accent); }
   .sheet-backdrop:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 7; background: rgba(5, 7, 15, 0.55); }
   .sheet:not([hidden]) {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; position: fixed; z-index: 8; left: 0; right: 0;
+    display: grid; grid-template-columns: 1fr; gap: 14px; position: fixed; z-index: 8; left: 0; right: 0; max-height: 72vh; overflow-y: auto;
     bottom: calc(66px + env(safe-area-inset-bottom, 0px)); background: var(--surface); border-top: 1px solid var(--line-strong);
     border-radius: 20px 20px 0 0;
     padding: 16px max(16px, env(safe-area-inset-right, 0px)) 16px max(16px, env(safe-area-inset-left, 0px));
   }
+  .sgroup { grid-template-columns: 1fr 1fr; gap: 8px; } .sgroup .label { grid-column: 1 / -1; padding: 0 2px; }
   .sheet a { text-decoration: none; color: var(--ink); background: var(--surface-2); border-radius: 12px; padding: 12px 14px; font-family: var(--font-display); font-weight: 500; }
   .sheet a[aria-current="page"] { background: var(--accent); color: var(--on-accent); }
 }
@@ -311,6 +335,38 @@ svg.chart .hit { fill: transparent; }
 .loading { color: var(--muted); font-style: italic; }
 .foot { margin-top: 36px; padding-block: 18px 8px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
 .foot a { color: var(--ink-2); }
+.footcta { flex-basis: 100%; }
+.footcta a { color: var(--accent); font-weight: 700; text-decoration: none; }
+
+/* Growth: newsletter card, partner links, first-visit welcome (site_config.json) */
+.nl-card { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 24px;
+  background: linear-gradient(120deg, color-mix(in oklab, var(--accent) 13%, var(--surface)), var(--surface) 65%);
+  border-color: color-mix(in oklab, var(--accent) 38%, var(--line)); padding-right: 40px; }
+.nl-copy h3 { font-size: 1.12rem; line-height: 1.25; margin: 3px 0 3px; }
+.nl-tag { font-family: var(--font-body); font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; font-size: 0.68rem; color: var(--accent); }
+.nl-form { display: flex; gap: 8px; }
+.nl-form input { min-width: 230px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg-2); color: var(--ink); font: inherit; }
+.nl-form input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.nl-form button, .nl-go { border: 0; cursor: pointer; text-decoration: none; background: var(--accent); color: var(--on-accent); font-family: var(--font-display);
+  font-weight: 700; font-size: 0.95rem; padding: 10px 18px; border-radius: 999px; white-space: nowrap; display: inline-block; }
+.nl-soon { display: inline-block; border: 1px dashed var(--line-strong); color: var(--muted); border-radius: 999px; padding: 9px 16px; font-size: 0.9rem; white-space: nowrap; }
+.nl-frame { width: min(100%, 400px); border: 0; background: transparent; display: block; }
+.nl-x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 4px; }
+.nl-x:hover { color: var(--ink); }
+@media (max-width: 640px) { .nl-card { grid-template-columns: 1fr; } .nl-form { flex-direction: column; } .nl-form input { min-width: 0; width: 100%; }
+  .nl-form button, .nl-go, .nl-soon { width: 100%; text-align: center; } }
+.pgrid, .wgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px; }
+.pcard, .wcard { display: grid; gap: 3px; align-content: start; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2);
+  text-decoration: none; color: var(--ink); transition: border-color 0.15s; }
+.pcard:hover, .wcard:hover { border-color: var(--accent); }
+.pcard b, .wcard b { font-family: var(--font-display); font-size: 1rem; }
+.pgo { color: var(--accent); font-weight: 700; font-size: 0.86rem; margin-top: 4px; }
+.pdisc { margin-top: 10px; }
+.partners .panel-head { margin-bottom: 10px; }
+.welcome { position: relative; padding-right: 40px; }
+.welcome h3 { font-size: 1.15rem; }
+.welcome > p { margin: 2px 0 12px; }
+@media (max-width: 560px) { .wgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .wcard { padding: 10px; text-align: center; } .wcard span { display: none; } }
 
 @media (max-width: 520px) {
   .brand h1 { font-size: 1.3rem; }
@@ -348,7 +404,7 @@ svg.chart .hit { fill: transparent; }
 /* Status to watch + copy pick */
 .watchstrip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 0.86rem; }
 .watchstrip .label { margin-right: 2px; }
-.witem { white-space: nowrap; }
+.witem { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .wchip { display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--ink-2); }
 .wchip.w-bad { background: color-mix(in oklab, var(--pen-pink) 18%, var(--surface)); color: var(--pen-pink); }
 .wchip.w-warn { background: color-mix(in oklab, var(--pen-orange) 18%, var(--surface)); color: var(--pen-orange); }
@@ -478,20 +534,10 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
       <p class="asof" id="asof"></p>
     </div>
     <nav class="tabs" aria-label="Sections">
-      <a href="#week" data-view="week">Games</a>
-      <a href="#pools" data-view="pools">Pools</a>
       <a href="#fantasy" data-view="fantasy">Fantasy</a>
-      <a href="#betting" data-view="betting">Betting</a>
-      <a href="#parlays" data-view="parlays">Parlays</a>
-      <a href="#college" data-view="college">College</a>
-      <a href="#draft" data-view="draft">Draft</a>
-      <a href="#news" data-view="news">News</a>
-      <a href="#rankings" data-view="rankings">Rankings</a>
-      <a href="#playoffs" data-view="playoffs">Playoffs</a>
-      <a href="#matchup" data-view="matchup">Matchup</a>
-      <a href="#teams" data-view="teams">Teams</a>
-      <a href="#stats" data-view="stats">Stats Lab</a>
-      <a href="#model" data-view="model">Model</a>
+      <a href="#pools" data-view="pools">Pools</a>
+      <a href="#week" data-view="week">Games</a>
+      <button type="button" class="morebtn" id="more-top" aria-expanded="false" aria-controls="more-sheet"><span class="morelbl">More</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     </nav>
   </div>
 </header>
@@ -512,27 +558,21 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <section class="view" id="view-stats" hidden></section>
   <section class="view" id="view-model" hidden></section>
   <section class="view" id="view-about" hidden></section>
-  <footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
+  <footer class="foot"><span id="foot-cta" class="footcta"></span><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
 </main>
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 <nav class="sheet" id="more-sheet" aria-label="More sections" hidden>
-  <a href="#parlays" data-view="parlays">Parlays</a>
-  <a href="#college" data-view="college">College</a>
-  <a href="#draft" data-view="draft">Draft</a>
-  <a href="#news" data-view="news">News</a>
-  <a href="#rankings" data-view="rankings">Rankings</a>
-  <a href="#playoffs" data-view="playoffs">Playoffs</a>
-  <a href="#matchup" data-view="matchup">Matchup</a>
-  <a href="#teams" data-view="teams">Teams</a>
-  <a href="#stats" data-view="stats">Stats Lab</a>
-  <a href="#model" data-view="model">Model</a>
-  <a href="#about" data-view="about">About</a>
+  <div class="sgroup"><p class="label">Picks &amp; betting</p>
+    <a href="#betting" data-view="betting">Betting</a><a href="#parlays" data-view="parlays">Parlays</a><a href="#matchup" data-view="matchup">Matchup</a></div>
+  <div class="sgroup"><p class="label">Season</p>
+    <a href="#rankings" data-view="rankings">Rankings</a><a href="#playoffs" data-view="playoffs">Playoffs</a><a href="#teams" data-view="teams">Teams</a><a href="#draft" data-view="draft">Draft</a><a href="#college" data-view="college">College</a></div>
+  <div class="sgroup"><p class="label">News &amp; data</p>
+    <a href="#news" data-view="news">News</a><a href="#stats" data-view="stats">Stats Lab</a><a href="#model" data-view="model">Model</a><a href="#about" data-view="about">About</a></div>
 </nav>
 <nav class="bottombar" aria-label="Main sections">
-  <a href="#week" data-view="week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Games</a>
-  <a href="#pools" data-view="pools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7"/></svg>Pools</a>
   <a href="#fantasy" data-view="fantasy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5 4 6l1.5 5H8v9.5h8V11h2.5L20 6l-4-2.5a4 4 0 0 1-8 0z"/></svg>Fantasy</a>
-  <a href="#betting" data-view="betting"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7.5v1.5M14 11.2v1.6M14 15v1.5"/></svg>Betting</a>
+  <a href="#pools" data-view="pools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7"/></svg>Pools</a>
+  <a href="#week" data-view="week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Games</a>
   <button type="button" id="more-btn" aria-expanded="false" aria-controls="more-sheet"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18.5" cy="12" r="1.8"/></svg>More</button>
 </nav>
 <div class="tip" id="tip" hidden></div>
@@ -9067,6 +9107,7 @@ const NEWS = {
   }
  ]
 };
+const CFG = {"nl": {"url": "", "headline": "Get Tuesday waiver targets + Sunday injury locks free", "blurb": "One short email before waivers clear and one before Sunday kickoff. Free, unsubscribe anytime."}, "aff": {"partners": [], "disclosure": "Partner links: Pocket Protector may earn a commission if you sign up through them. It never changes our picks or projections.", "responsible": "Must be of legal age in an eligible state (21+ for sportsbooks). Gambling problem? Call 1-800-GAMBLER."}};   // site_config.json: newsletter sign-up and partner links (build_site.py)
 const PICKS = {
 "2026_09_BUF_MIN": {
 "wk": 9,
@@ -14204,32 +14245,102 @@ function renderDraft() {
   el.querySelectorAll('tr[data-team]').forEach((r) => r.onclick = () => openTeam(r.dataset.team));
 }
 
+// ---------- growth: first-visit welcome, newsletter sign-up, partner links (all set in site_config.json) ----------
+const NL = CFG.nl || {}, AFF = CFG.aff || {};
+const nlKind = (u) => !u ? 'none' : /embeds\.beehiiv\.com/.test(u) ? 'beehiiv' : /substack\.com/.test(u) ? 'substack' : 'link';
+const NL_HIDE_DAYS = 30;
+const nlHidden = () => Date.now() - prefs.get('nlhide', 0) < NL_HIDE_DAYS * 864e5;
+function nlCard() {
+  const k = nlKind(NL.url);
+  let act;
+  if (k === 'beehiiv') act = '<iframe class="nl-frame" src="' + esc(NL.url + (NL.url.includes('?') ? '&' : '?') + 'slim=true') + '" title="Sign up for the free Pocket Protector email" height="52" frameborder="0" scrolling="no" loading="lazy"></iframe>';
+  else if (k === 'substack') {
+    const base = NL.url.replace(/^(https?:\/\/[^/]+).*$/, '$1');
+    act = '<form class="nl-form" action="' + esc(base) + '/api/v1/free?nojs=true" method="post" target="_blank"><input type="email" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email">' +
+      '<input type="hidden" name="first_url" value="' + esc(location.href.split('#')[0]) + '"><button type="submit">Sign up free</button></form>';
+  } else if (k === 'link') act = '<a class="nl-go" href="' + esc(NL.url) + '" target="_blank" rel="noopener">Sign up free</a>';
+  else act = '<span class="nl-soon">Sign-ups open soon</span>';
+  return '<div class="panel nl-card' + (k === 'none' ? ' soon' : '') + '"><button class="nl-x" type="button" aria-label="Hide for now">×</button>' +
+    '<div class="nl-copy"><span class="nl-tag">Free weekly email</span><h3>' + esc(NL.headline || '') + '</h3>' + (NL.blurb ? '<p class="muted small">' + esc(NL.blurb) + '</p>' : '') + '</div>' +
+    '<div class="nl-act">' + act + '</div></div>';
+}
+function partnerPanel(tab) {
+  const ps = (AFF.partners || []).filter((p) => /^https?:\/\//.test(p.url || '') && (p.tabs || []).includes(tab));
+  if (!ps.length) return '';
+  return '<div class="panel partners"><div class="panel-head"><h3>Partners</h3><span class="muted small">Sponsored</span></div><div class="pgrid">' +
+    ps.map((p) => '<a class="pcard" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener"><b>' + esc(p.name) + '</b>' +
+      (p.tagline ? '<span class="muted small">' + esc(p.tagline) + '</span>' : '') + '<span class="pgo">' + esc(p.cta || 'Visit') + ' →</span></a>').join('') +
+    '</div><p class="muted small pdisc">' + esc(AFF.disclosure || '') + (AFF.responsible ? ' ' + esc(AFF.responsible) : '') + '</p></div>';
+}
+function welcomeCard() {
+  if (prefs.get('welcomed', false)) return '';
+  const card = ([h, t, d]) => '<a class="wcard" href="' + h + '"><b>' + t + '</b><span class="muted small">' + d + '</span></a>';
+  return '<div class="panel welcome"><button class="nl-x" type="button" aria-label="Dismiss">×</button><h3>New here? Start with one of these</h3>' +
+    '<p class="muted small">Free picks and projections from a statistical model, updated through the week.</p><div class="wgrid">' +
+    [['#fantasy', 'Fantasy', 'This week’s PPR rankings, start/sit calls and waiver targets'], ['#pools', 'Pools', 'Pick’em confidence order and a survivor plan'],
+     ['#week', 'Games', 'Every game’s pick, win chance and projected score, right below']].map(card).join('') + '</div></div>';
+}
+function addExtras(name) {
+  const el = document.getElementById('view-' + name); if (!el) return;
+  el.querySelectorAll(':scope > .nl-card, :scope > .partners, :scope > .welcome').forEach((x) => x.remove());
+  if (name === 'week') el.insertAdjacentHTML('afterbegin', welcomeCard());
+  if ((name === 'fantasy' || name === 'pools') && (!nlHidden() || wantSignup) && el.firstElementChild) el.firstElementChild.insertAdjacentHTML('afterend', nlCard());
+  if (name === 'fantasy' || name === 'betting') el.insertAdjacentHTML('beforeend', partnerPanel(name));
+  el.querySelectorAll(':scope > .nl-card .nl-x').forEach((b) => b.onclick = () => { prefs.set('nlhide', Date.now()); b.closest('.nl-card').remove(); });
+  el.querySelectorAll(':scope > .welcome .nl-x, :scope > .welcome .wcard').forEach((b) => b.onclick = () => { prefs.set('welcomed', true); b.closest('.welcome').remove(); });
+}
+const withExtras = (name, fn) => function () { const r = fn.apply(this, arguments); try { addExtras(name); } catch (e) { /* never block a view */ } return r; };
+renderWeek = withExtras('week', renderWeek); renderFantasy = withExtras('fantasy', renderFantasy);
+renderPools = withExtras('pools', renderPools); renderBetting = withExtras('betting', renderBetting);
+let wantSignup = false;
+(() => {
+  const f = document.getElementById('foot-cta'); if (!f) return;
+  f.innerHTML = nlKind(NL.url) === 'none' ? '<span class="muted">Free weekly email: launching soon</span>'
+    : '<a href="#signup">' + esc(NL.headline || 'Get the free weekly email') + ' →</a>';
+})();
+
 // ---------- router ----------
-const moreBtn = document.getElementById('more-btn');
+const moreBtn = document.getElementById('more-btn'), moreTop = document.getElementById('more-top'), sheet = document.getElementById('more-sheet');
 function setSheet(open) {
-  document.getElementById('more-sheet').hidden = !open; document.getElementById('sheet-backdrop').hidden = !open;
-  moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  sheet.hidden = !open; document.getElementById('sheet-backdrop').hidden = !open;
+  for (const b of [moreBtn, moreTop]) if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open && moreTop && innerWidth > 720) {   // desktop: drop down under the More button
+    const r = moreTop.getBoundingClientRect(), w = Math.min(640, innerWidth - 24);
+    sheet.style.top = Math.round(r.bottom + 8) + 'px'; sheet.style.left = Math.round(Math.max(12, Math.min(r.left, innerWidth - w - 12))) + 'px'; sheet.style.width = w + 'px';
+  } else { sheet.style.top = sheet.style.left = sheet.style.width = ''; }
 }
 const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel };
-const BASE_TITLE = document.title;
+const BASE_TITLE = document.title, META_DESC = document.querySelector('meta[name="description"]'), BASE_DESC = META_DESC ? META_DESC.content : '';
+const TAB_META = {
+  fantasy: ['Fantasy Football Rankings, Start/Sit & Waiver Targets', 'Weekly PPR fantasy rankings, start/sit calls, waiver targets, rest-of-season values and a trade calculator from the Pocket Protector model.'],
+  pools: ['NFL Pick’em & Survivor Pool Picks', 'Pick’em confidence rankings and a survivor pool planner with the model’s win chance for every NFL game.'],
+  betting: ['NFL Model vs. the Line', 'How the Pocket Protector model’s sides, totals and player props have done against real betting lines, logged before kickoff.'],
+  news: ['NFL Injury & QB News for Fantasy', 'Injuries, starting quarterback changes and what they mean for this week’s picks and fantasy projections.'],
+};
 function route() {
-  const v = (location.hash || '#week').slice(1), name = VIEWS[v] ? v : 'week';
+  let v = (location.hash || '#week').slice(1);
+  wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
+  const name = VIEWS[v] ? v : 'week';
   for (const k of Object.keys(VIEWS)) document.getElementById('view-' + k).hidden = k !== name;
   document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  const inSheet = !!document.querySelector('.sheet a[data-view="' + name + '"]');
-  if (inSheet) moreBtn.setAttribute('aria-current', 'page'); else moreBtn.removeAttribute('aria-current');
+  const inSheet = document.querySelector('.sheet a[data-view="' + name + '"]');
+  for (const b of [moreBtn, moreTop]) if (b) { if (inSheet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  if (moreTop) moreTop.querySelector('.morelbl').textContent = inSheet ? inSheet.textContent : 'More';
   setSheet(false);
-  const active = document.querySelector('.tabs a[aria-current]');
-  if (active && active.scrollIntoView) active.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   tip.hidden = true;
   const navLink = document.querySelector('.tabs a[data-view="' + name + '"], .sheet a[data-view="' + name + '"]');
-  document.title = name === 'week' || !navLink ? BASE_TITLE : navLink.textContent + ' · Pocket Protector';
+  const meta = TAB_META[name];
+  document.title = name === 'week' || !navLink ? BASE_TITLE : (meta ? meta[0] : navLink.textContent) + ' · Pocket Protector';
+  if (META_DESC) META_DESC.content = meta ? meta[1] : BASE_DESC;
   VIEWS[name]();
+  if (wantSignup) { const c = document.querySelector('#view-fantasy .nl-card'); if (c) c.scrollIntoView({ block: 'center' }); wantSignup = false; }
 }
 window.addEventListener('hashchange', route);
-moreBtn.onclick = () => setSheet(moreBtn.getAttribute('aria-expanded') !== 'true');
+for (const b of [moreBtn, moreTop]) if (b) b.onclick = () => setSheet(b.getAttribute('aria-expanded') !== 'true');
+sheet.addEventListener('click', (e) => { if (e.target.closest('a')) setSheet(false); });
 document.getElementById('sheet-backdrop').onclick = () => setSheet(false);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSheet(false); });
+addEventListener('resize', () => { if (!sheet.hidden) setSheet(true); });
 route();
 setTimeout(() => {
   sim = simulate(5000);

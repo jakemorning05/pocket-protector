@@ -18,7 +18,19 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 TT, XD = f'{ROOT}/social/tiktok', f'{ROOT}/social/x'
 sys.path.insert(0, TT)
 OUT = os.environ.get('PP_PACK_OUT') or f'{ROOT}/social/pack/out'
-SITE = 'https://jakemorning05.github.io/pocket-protector/'
+def _site_url():
+    """Same rule as build_site.py: the custom domain in site_config.json (or docs/CNAME), else the GitHub Pages address."""
+    try:
+        dom = (json.load(open(f'{ROOT}/site_config.json')).get('custom_domain') or '').strip().lower()
+    except Exception:
+        dom = ''
+    dom = dom.removeprefix('https://').removeprefix('http://').strip('/')
+    if not dom and os.path.exists(f'{ROOT}/docs/CNAME'):
+        dom = open(f'{ROOT}/docs/CNAME').read().strip()
+    return f'https://{dom}/' if dom else 'https://jakemorning05.github.io/pocket-protector/'
+
+
+SITE = _site_url()
 ET = ZoneInfo('America/New_York')
 NOW = datetime.datetime.now(ET)
 TIKTOK_BAN = re.compile(r'https?://|www\.|\.(?:com|io|net|org|app)\b|github|kalshi|\bodds\b|\bbet(?:s|ting|tor)?\b|wager|parlay|'

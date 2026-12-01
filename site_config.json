@@ -1,0 +1,24 @@
+{
+ "_help": "Site settings in one place. Edit this file on GitHub (pencil icon) and commit: the Action rebuilds the site by itself. Empty strings mean 'not set yet' and hide that piece cleanly.",
+ "custom_domain": "",
+ "_custom_domain_help": "Leave empty until the domain works. Then set it to pocketprotector.live (no https, no slash) AND add the same domain under Settings -> Pages -> Custom domain. Every link, canonical tag, share card, sitemap and docs/CNAME switch to it on the next build.",
+ "newsletter": {
+  "form_url": "",
+  "_form_url_help": "Paste ONE of: your Beehiiv embed URL (https://embeds.beehiiv.com/...), your Substack address (https://yourname.substack.com), or any sign-up page URL. Empty shows a 'coming soon' card.",
+  "headline": "Get Tuesday waiver targets + Sunday injury locks free",
+  "blurb": "One short email before waivers clear and one before Sunday kickoff. Free, unsubscribe anytime."
+ },
+ "affiliates": {
+  "_help": "Paste your referral link into each partner's url. A partner only shows on the site once its url is filled in; 'tabs' says where (betting, fantasy).",
+  "disclosure": "Partner links: Pocket Protector may earn a commission if you sign up through them. It never changes our picks or projections.",
+  "responsible": "Must be of legal age in an eligible state (21+ for sportsbooks). Gambling problem? Call 1-800-GAMBLER.",
+  "partners": [
+   {"id": "kalshi", "name": "Kalshi", "tagline": "Trade NFL game and player markets", "cta": "Try Kalshi", "url": "", "tabs": ["betting"]},
+   {"id": "underdog", "name": "Underdog Fantasy", "tagline": "Pick'em and best ball fantasy", "cta": "Play Underdog", "url": "", "tabs": ["fantasy", "betting"]},
+   {"id": "prizepicks", "name": "PrizePicks", "tagline": "Daily fantasy pick'em", "cta": "Play PrizePicks", "url": "", "tabs": ["fantasy", "betting"]},
+   {"id": "fanduel", "name": "FanDuel Sportsbook", "tagline": "Sportsbook in legal states", "cta": "Open FanDuel", "url": "", "tabs": ["betting"]},
+   {"id": "draftkings", "name": "DraftKings Sportsbook", "tagline": "Sportsbook in legal states", "cta": "Open DraftKings", "url": "", "tabs": ["betting"]},
+   {"id": "betmgm", "name": "BetMGM", "tagline": "Sportsbook in legal states", "cta": "Open BetMGM", "url": "", "tabs": ["betting"]}
+  ]
+ }
+}

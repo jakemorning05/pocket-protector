@@ -134,3 +134,17 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   source before merging (a Lil Goat watch entry can trigger one).
 - **CI from a session**: a push whose message contains `[ci run]` makes the Action rebuild even though it's a Claude
   commit; `[ci saturday]` adds the Saturday steps, `[ci saturday-dry]` adds them without logging props.
+
+## Growth settings (site_config.json)
+One file holds everything Jacob pastes in; editing it on GitHub rebuilds the site (the Action watches it).
+- `newsletter.form_url`: a Beehiiv embed URL (iframe), a Substack address (native email form posting to Substack), or any
+  sign-up page (button). Empty shows "Sign-ups open soon". The card sits under the intro on Fantasy and Pools (dismissable
+  for 30 days), the footer links to it on every tab, `#signup` jumps straight to it, and game pages get a one-line CTA.
+- `affiliates.partners[].url`: Kalshi, Underdog, PrizePicks, FanDuel, DraftKings, BetMGM. A partner appears (Betting and/or
+  Fantasy tab, per `tabs`) only once its url is filled in, with rel="sponsored" and the disclosure + responsible-gaming
+  line from the same file.
+- `custom_domain`: empty until pocketprotector.live resolves to GitHub Pages; then set it AND Settings → Pages → Custom
+  domain. build_site.py writes docs/CNAME and switches SITE_URL (canonical, og/twitter tags, sitemap, robots.txt, share
+  links, social pack captions). An existing docs/CNAME is never deleted.
+- Navigation: Fantasy, Pools, Games up front; everything else under "More" (grouped dropdown on desktop, bottom sheet on
+  phones). First-time visitors get a dismissable "Start with one of these" card on Games.

@@ -83,6 +83,9 @@ def win_tag(p):
     return 'Strong' if p >= 0.75 else 'Solid' if p >= 0.65 else 'Lean' if p >= 0.55 else 'Toss-up'
 
 
+NL = {}   # site_config.json newsletter settings (set by build)
+
+
 def page(g, lock, fan, news, site_url, analytics=''):
     done = g['hs'] is not None
     if lock and (done or datetime.datetime.fromisoformat(lock['kick']) <= datetime.datetime.now(ET)):
@@ -153,6 +156,7 @@ def page(g, lock, fan, news, site_url, analytics=''):
 <title>{esc(title)} | Pocket Protector</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<meta property="og:site_name" content="Pocket Protector">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="article">
@@ -162,7 +166,10 @@ def page(g, lock, fan, news, site_url, analytics=''):
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{site_url}games/img/{slug(g)}.png">
+<meta name="twitter:image:alt" content="{esc(title)}">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#11162A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -173,7 +180,7 @@ def page(g, lock, fan, news, site_url, analytics=''):
 </head>
 <body>
 <header class="top"><div class="wrap"><div class="brand"><a class="logo" href="../" aria-label="Pocket Protector home">{LOGO}<span class="brandname">Pocket <span>Protector</span></span></a>
-<nav class="pagenav"><a href="../#week">All games</a><a href="../#pools">Pools</a><a href="../#fantasy">Fantasy</a></nav></div></div></header>
+<nav class="pagenav"><a href="../#fantasy">Fantasy</a><a href="../#pools">Pools</a><a href="../#week">All games</a></nav></div></div></header>
 <main class="wrap gamepage">
 <div><p class="label">Week {g['wk']} · {when}</p><h1>{esc(full(a))} at {esc(full(h))}: prediction and pick</h1></div>
 {tiles}
@@ -181,6 +188,7 @@ def page(g, lock, fan, news, site_url, analytics=''):
 {res}
 <div class="panel prose"><h2>{'How the model saw it' if done else 'The preview'}</h2>{paras}</div>
 {factors}{injuries}{early}{fantasy}
+{nl_cta(site_url)}
 <p class="notice">{note} Predictions are estimates, not betting advice. <a href="../#about">About the model</a> · <a href="../#week">See every game this week</a></p>
 <footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: nflverse · Not affiliated with the NFL</span></footer>
 </main>
@@ -188,6 +196,14 @@ def page(g, lock, fan, news, site_url, analytics=''):
 </body>
 </html>
 '''
+
+
+def nl_cta(site_url):
+    """A one-line newsletter pitch on every game page, pointing at the sign-up card on the main site."""
+    if not (NL.get('form_url') or '').strip():
+        return ''
+    return (f'<div class="panel nlrow"><div><b>{esc(NL.get("headline", ""))}</b><span class="muted small">{esc(NL.get("blurb", ""))}</span></div>'
+            f'<a class="btn" href="{site_url}#signup">Sign up free</a></div>')
 
 
 EXTRA_CSS = '''
@@ -205,11 +221,15 @@ body { padding-bottom: 40px; }
 .gamepage td { white-space: normal; }
 .gamepage td:last-child, .gamepage th:last-child { white-space: nowrap; }
 @media (max-width: 520px) { .gamepage table { font-size: 0.9rem; } .gamepage .tile b { font-size: 1.7rem; } }
+.nlrow { display: flex; align-items: center; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; }
+.nlrow > div { display: grid; gap: 4px; }
+.nlrow .btn { text-decoration: none; background: var(--accent); color: var(--on-accent); font-family: var(--font-display); font-weight: 700; padding: 10px 16px; border-radius: 999px; white-space: nowrap; }
 '''
 
 
-def build(site_url, analytics=''):
-    global EARLY, PROPS
+def build(site_url, analytics='', newsletter=None):
+    global EARLY, PROPS, NL
+    NL = newsletter or {}
     try:
         PROPS = json.load(open(P('data', 'prop_log.json')))
     except Exception:
