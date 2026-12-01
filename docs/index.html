@@ -512,7 +512,7 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <section class="view" id="view-stats" hidden></section>
   <section class="view" id="view-model" hidden></section>
   <section class="view" id="view-about" hidden></section>
-  <footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
+  <footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
 </main>
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 <nav class="sheet" id="more-sheet" aria-label="More sections" hidden>
@@ -14088,7 +14088,7 @@ function renderAbout() {
     '<div class="panel prose"><h3>How it works</h3><p>Every game gets a predicted margin from team efficiency (EPA per play and its splits), the starting quarterback, special teams, rest, travel and injuries, trained on ' + b.hist.games.toLocaleString() + ' games since 2017. Win chances come from that margin. Every past pick on the site was made before kickoff using only earlier data, and the full record is on the <a href="#model">Model</a> page, losses included.</p></div>' +
     '<div class="panel prose"><h3>Disclaimer</h3><p>Predictions are estimates, not guarantees, and nothing here is betting or financial advice. Over past seasons the model has not beaten point spreads. If you bet, do it only where it’s legal and you’re of age, and only with money you can afford to lose. Problem gambling help: 1-800-GAMBLER.</p><p>Pocket Protector is not affiliated with or endorsed by the NFL or any team. Team names are used only to identify them.</p></div>' +
     '<div class="panel prose"><h3>Privacy</h3><p>There are no accounts, ads or tracking cookies. The site counts visits with Cloudflare Web Analytics, which doesn’t use cookies or follow you to other sites. Your settings (scoring format, survivor teams you’ve used, trades you’re testing) are saved only in your own browser. The site host may log visitors’ IP addresses for security.</p></div>' +
-    '<div class="panel prose"><h3>Data</h3><p>Play-by-play, schedules, injury reports and snap counts come from <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a>. Betting lines shown are closing or current market numbers from the same source.</p></div>';
+    '<div class="panel prose"><h3>Data</h3><p>Play-by-play, schedules, injury reports and snap counts come from <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a>. Betting lines shown are closing or current market numbers from the same source. Game-time weather for outdoor games (temperature, wind, rain and snow) comes from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> forecasts (CC BY 4.0).</p></div>';
 }
 
 // ---------- Draft ----------
