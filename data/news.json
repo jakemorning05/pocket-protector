@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 6:15 PM ET",
+ "asof": "Wed, Dec 2, 6:45 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -30,7 +30,7 @@
   "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Joe Burrow": "Limited at Wednesday practice and expects to feel great Sunday, per PFT. That's his read, not an official clearance.",
-  "Justin Herbert": "Still in the concussion protocol; has to clear to start Week 13",
+  "Justin Herbert": "Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.",
   "Brock Purdy": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
   "Mac Jones": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
   "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
@@ -88,6 +88,13 @@
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
  },
  "items": [
+  {
+   "team": "LAC",
+   "tag": "QB",
+   "text": "Justin Herbert was a limited participant at Wednesday practice, his first work since entering the concussion protocol, per Pro Football Talk. He's moving closer to clearing it, and PFT says he should be back against the Bucs if he keeps progressing. That's not a clearance for Sunday; DJ Uiagalelei starts if he doesn't.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-returns-to-practice-as-a-limited-participant"
+  },
   {
    "team": "PHI",
    "tag": "Injury",
@@ -1523,9 +1530,9 @@
    "team": "LAC",
    "pos": "QB",
    "game": "2026_13_LAC_TB",
-   "status": "Protocol",
-   "note": "Still in the concussion protocol; DJ Uiagalelei starts if he doesn't clear",
-   "src": "RotoWire, Nov 30"
+   "status": "Limited",
+   "note": "Limited at Wednesday practice, still in the concussion protocol, per PFT. DJ Uiagalelei starts if he doesn't clear. Not a clearance for Sunday.",
+   "src": "Pro Football Talk, Dec 2"
   },
   {
    "player": "Joe Burrow",
