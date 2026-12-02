@@ -69,12 +69,12 @@
    "seen": "2026-12-01"
   },
   "Brock Purdy": {
-   "note": "Ankle; Shanahan says he'll get a chance to practice Wednesday; not a clearance",
-   "seen": "2026-12-01"
+   "note": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
+   "seen": "2026-12-02"
   },
   "Mac Jones": {
-   "note": "Led the Week 12 comeback over Seattle; starts again if Purdy can't go",
-   "seen": "2026-12-01"
+   "note": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
+   "seen": "2026-12-02"
   },
   "DJ Uiagalelei": {
    "note": "Starts again if Herbert doesn't clear the protocol",
@@ -149,8 +149,8 @@
    "seen": "2026-12-01"
   },
   "Jalen Milroe": {
-   "note": "Now Sam Darnold's backup after Drew Lock went on IR (elbow)",
-   "seen": "2026-12-01"
+   "note": "One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.",
+   "seen": "2026-12-02"
   },
   "Jameis Winston": {
    "note": "Hamstring; we'll see how he looks in practice today ahead of Sunday vs the 49ers, per Garafolo. Not an official designation yet.",
@@ -198,6 +198,22 @@
   },
   "Jeremiyah Love": {
    "note": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
+   "seen": "2026-12-02"
+  },
+  "J.K. Dobbins": {
+   "note": "Parting ways with Denver and expected to go on waivers, per Schefter.",
+   "seen": "2026-12-02"
+  },
+  "RJ Harvey": {
+   "note": "Poised to return as early as this week, per Schefter.",
+   "seen": "2026-12-02"
+  },
+  "Nick Mullens": {
+   "note": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
+   "seen": "2026-12-02"
+  },
+  "Jauan Jennings": {
+   "note": "Waived by the Vikings, per Garafolo.",
    "seen": "2026-12-02"
   }
  }
