@@ -594,6 +594,41 @@ tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .lplays li.score { font-weight: 600; }
 @keyframes pp-pulse { 50% { opacity: 0.3; } }
 @media (prefers-reduced-motion: reduce) { .livebadge::before { animation: none; } }
+/* Player Impact Ratings (src/impact.js) */
+.irb { display: inline-flex; align-items: center; justify-content: center; min-width: 2.1em; padding: 2px 6px; border-radius: 8px; font-family: var(--font-display); font-weight: 800; font-size: 0.82rem; line-height: 1.3; font-variant-numeric: tabular-nums; flex: none; }
+.irb.t-elite { background: color-mix(in oklab, var(--good) 26%, transparent); color: var(--good); }
+.irb.t-strong { background: color-mix(in oklab, var(--pen-sky) 24%, transparent); color: var(--pen-sky); }
+.irb.t-solid { background: var(--surface-2); color: var(--ink-2); }
+.irb.t-rough { background: color-mix(in oklab, var(--bad) 18%, transparent); color: var(--bad); }
+.perf { display: grid; gap: 5px; padding-top: 2px; }
+.perf-h { margin: 0; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.perf-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 8px; min-width: 0; font-size: 0.84rem; }
+.perf-row .irb { font-size: 0.74rem; min-width: 1.9em; padding: 1px 5px; grid-row: span 2; align-self: start; margin-top: 1px; }
+.perf-n { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.perf-l { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); font-size: 0.8rem; }
+.perf-e { font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+.impd { margin: 4px 0 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.impl { margin: 6px 0; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+.impl li { line-height: 1.45; }
+.top5 .t5 { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: t5; }
+.top5 .t5 li { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 10px; counter-increment: t5; }
+.top5 .t5 li::before { content: counter(t5); font-family: var(--font-display); font-weight: 800; color: var(--muted); width: 1em; text-align: right; }
+.t5-m { display: grid; min-width: 0; }
+.t5-m .small { color: var(--ink-2); }
+.t5-v { text-align: right; font-size: 0.8rem; font-weight: 700; line-height: 1.35; }
+.ilist { display: grid; }
+.irow { display: grid; grid-template-columns: 1.6em auto minmax(0, 1fr); gap: 4px 10px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
+.ilist > .irow:first-child { border-top: 0; }
+.irk { text-align: right; padding-top: 3px; font-size: 0.82rem; }
+.irow .irb { margin-top: 1px; }
+.irm p { margin: 0; }
+.irm .ppos { font-weight: 800; color: var(--ink-2); background: var(--surface-2); font-size: 0.64rem; letter-spacing: 0.06em; margin-left: 6px; padding: 2px 6px; border-radius: 999px; vertical-align: 1px; }
+.irm p + p { margin-top: 2px; }
+.impflag { display: inline-block; margin-left: 8px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.04em; padding: 1px 7px; border-radius: 999px; vertical-align: 1px; }
+.impflag.buy { background: color-mix(in oklab, var(--good) 20%, transparent); color: var(--good); }
+.impflag.sell { background: color-mix(in oklab, var(--pen-orange) 22%, transparent); color: var(--pen-orange); }
+.impmm { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+.impmm h3 { margin: 0 0 2px; }
 
 
 [hidden]{display:none!important} img{max-width:100%}
