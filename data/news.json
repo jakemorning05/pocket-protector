@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 2:20 PM ET",
+ "asof": "Wed, Dec 2, 2:50 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -13,7 +13,7 @@
   "Jeremiyah Love"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Now Minnesota’s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
@@ -30,8 +30,8 @@
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Joe Burrow": "Will practice Wednesday despite the ankle injury from Sunday, per Schefter.",
   "Justin Herbert": "Still in the concussion protocol; has to clear to start Week 13",
-  "Brock Purdy": "Ankle; Shanahan says he'll get a chance to practice Wednesday; not a clearance",
-  "Mac Jones": "Led the Week 12 comeback over Seattle; starts again if Purdy can't go",
+  "Brock Purdy": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
+  "Mac Jones": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
   "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
@@ -50,7 +50,7 @@
   "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
   "Derrick Harmon": "Placed on IR (foot)",
   "Drew Lock": "IR with elbow tendinitis; out at least four weeks",
-  "Jalen Milroe": "Now Sam Darnold's backup after Drew Lock went on IR (elbow)",
+  "Jalen Milroe": "One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.",
   "Jameis Winston": "Hamstring; we'll see how he looks in practice today ahead of Sunday vs the 49ers, per Garafolo. Not an official designation yet.",
   "Jake Haener": "Signed to the Giants' active roster yesterday; in the mix if Winston's hamstring keeps him out Sunday, per Garafolo.",
   "T.J. Bass": "Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.",
@@ -62,9 +62,41 @@
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Harold Fannin": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
   "Kedon Slovis": "Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.",
-  "Jeremiyah Love": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT."
+  "Jeremiyah Love": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
+  "J.K. Dobbins": "Parting ways with Denver and expected to go on waivers, per Schefter.",
+  "RJ Harvey": "Poised to return as early as this week, per Schefter.",
+  "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
+  "Jauan Jennings": "Waived by the Vikings, per Garafolo."
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "QB",
+   "text": "The Seahawks are signing veteran QB Nick Mullens off the Jaguars' practice squad, per Tom Pelissero. With Drew Lock on IR, Seattle now has Mullens and Jalen Milroe behind Sam Darnold.",
+   "src": "Tom Pelissero, Dec 2",
+   "url": "https://x.com/TomPelissero/status/2128213566264066061"
+  },
+  {
+   "team": "DEN",
+   "tag": "Roster",
+   "text": "The Broncos and RB J.K. Dobbins are parting ways, and he's expected to go on waivers, per Adam Schefter. Denver is also poised to get RB RJ Harvey back as early as this week. Jeremy Fowler and Ian Rapoport also have the Dobbins split.",
+   "src": "Adam Schefter, Dec 2",
+   "url": "https://x.com/AdamSchefter/status/2128212532812722615"
+  },
+  {
+   "team": "MIN",
+   "tag": "Roster",
+   "text": "The Vikings waived WR Jauan Jennings, per Mike Garafolo. Garafolo says the 49ers almost traded for him earlier, but he stayed in Minnesota, and San Francisco is all set for now.",
+   "src": "Mike Garafolo, Dec 2",
+   "url": "https://x.com/MikeGarafolo/status/2128210471786561584"
+  },
+  {
+   "team": "SF",
+   "tag": "QB",
+   "text": "Brock Purdy (ankle) will return to practice today and be limited, per Ian Rapoport. Mac Jones will also be limited after an ankle injury from Sunday. Adam Schefter and Mike Garafolo also have it. That's a confirmation of the earlier practice lean for Purdy, not a clearance for Sunday.",
+   "src": "Ian Rapoport, Dec 2",
+   "url": "https://x.com/RapSheet/status/2128209048159895724"
+  },
   {
    "team": "ARI",
    "tag": "Injury",
@@ -677,7 +709,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Baker Mayfield (foot) was limited Thursday but is \u201ctrending in the right direction\u201d for Sunday against Detroit.",
+   "text": "Baker Mayfield (foot) was limited Thursday but is “trending in the right direction” for Sunday against Detroit.",
    "src": "NFL.com, Nov 20",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
   },
@@ -796,21 +828,21 @@
   {
    "team": "SF",
    "tag": "Result",
-   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck\u2019s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
+   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck’s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "MIN",
    "tag": "Result",
-   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland\u2019s 27-24 upset of Houston. The model\u2019s Panthers pick at New Orleans (20-17) came through.",
+   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland’s 27-24 upset of Houston. The model’s Panthers pick at New Orleans (20-17) came through.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "LV",
    "tag": "Injury",
-   "text": "Brock Bowers was ruled out with an ankle injury during Sunday\u2019s game against Seattle.",
+   "text": "Brock Bowers was ruled out with an ankle injury during Sunday’s game against Seattle.",
    "src": "Yahoo Sports live updates, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
@@ -824,21 +856,21 @@
   {
    "team": "KC",
    "tag": "Injury",
-   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday\u2019s practice.",
+   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday’s practice.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "HOU",
    "tag": "Injury",
-   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston\u2019s lead back at Cleveland.",
+   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston’s lead back at Cleveland.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "The Saints activated Travis Etienne from injured reserve, and he\u2019ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs\u2019 carries.",
+   "text": "The Saints activated Travis Etienne from injured reserve, and he’ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs’ carries.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers"
   },
@@ -887,7 +919,7 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn\u2019t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
+   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn’t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
    "src": "Yahoo Sports, Nov 13",
    "url": "https://sports.yahoo.com/articles/kenneth-walker-travis-etienne-more-130000022.html"
   },
@@ -936,7 +968,7 @@
   {
    "team": "DET",
    "tag": "Injury",
-   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning\u2019s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
+   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning’s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
    "src": "NFL.com injury report, Nov 12",
    "url": "https://www.nfl.com/injuries/league/2026/reg10"
   },
@@ -1174,7 +1206,7 @@
   {
    "team": "JAX",
    "tag": "Trade",
-   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville\u2019s ratings catch up as they play.",
+   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville’s ratings catch up as they play.",
    "src": "ESPN, Nov 9",
    "url": "https://www.espn.com/nfl/story/_/id/50435639/jaguars-get-eagles-jordan-davis-blockbuster-trade"
   },
@@ -1358,9 +1390,9 @@
    "team": "SF",
    "pos": "QB",
    "game": "2026_13_SF_NYG",
-   "status": "Practice chance",
-   "note": "Ankle; Shanahan says he'll get a chance to practice Wednesday. Mac Jones starts if not",
-   "src": "Underdog NFL, Nov 30"
+   "status": "Limited practice",
+   "note": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
+   "src": "Ian Rapoport, Dec 2"
   },
   {
    "player": "Justin Herbert",
@@ -1568,6 +1600,15 @@
    "status": "Expected to start",
    "note": "Cardinals preparing as if he starts Sunday vs the Eagles with Beck not practicing Wednesday, per PFT. Coach lean, not official.",
    "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "Mac Jones",
+   "team": "SF",
+   "pos": "QB",
+   "game": "2026_13_SF_NYG",
+   "status": "Limited practice",
+   "note": "Ankle injury from Sunday; limited at Wednesday practice, per Rapoport. Still the starter if Purdy can't go.",
+   "src": "Ian Rapoport, Dec 2"
   }
  ]
 }
