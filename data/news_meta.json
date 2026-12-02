@@ -61,8 +61,8 @@
    "seen": "2026-12-01"
   },
   "Joe Burrow": {
-   "note": "Ankle; Burrow thinks it's good to go, per Rapoport (his read, not an official designation)",
-   "seen": "2026-12-01"
+   "note": "Will practice Wednesday despite the ankle injury from Sunday, per Schefter.",
+   "seen": "2026-12-02"
   },
   "Justin Herbert": {
    "note": "Still in the concussion protocol; has to clear to start Week 13",
@@ -89,16 +89,16 @@
    "seen": "2026-12-02"
   },
   "Tee Higgins": {
-   "note": "Hamstring; not expected to practice Wednesday",
-   "seen": "2026-12-01"
+   "note": "Hamstring; will not practice Wednesday, per Schefter.",
+   "seen": "2026-12-02"
   },
   "Carson Beck": {
    "note": "Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter",
    "seen": "2026-12-01"
   },
   "Kenneth Walker III": {
-   "note": "Expected to play Thursday vs the Rams (groin), per Andy Reid; not official inactives yet",
-   "seen": "2026-12-01"
+   "note": "Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.",
+   "seen": "2026-12-02"
   },
   "Trey Smith": {
    "note": "Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid",
@@ -125,8 +125,8 @@
    "seen": "2026-12-01"
   },
   "Jonathon Brooks": {
-   "note": "Groin; Canales says he'll be activated to the 53-man roster this week (not yet cleared to play)",
-   "seen": "2026-12-01"
+   "note": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
+   "seen": "2026-12-02"
   },
   "Tyler Shough": {
    "note": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
@@ -166,6 +166,18 @@
   },
   "Dyami Brown": {
    "note": "Back at practice, per PFT.",
+   "seen": "2026-12-02"
+  },
+  "Xavier Legette": {
+   "note": "IR (knee); expected out the rest of the regular season, per Garafolo.",
+   "seen": "2026-12-02"
+  },
+  "Isiah Pacheco": {
+   "note": "Lions opened his practice window, per Schefter.",
+   "seen": "2026-12-02"
+  },
+  "DeShon Elliott": {
+   "note": "Headed to IR and likely out for the season, per PFT. That's the report, not an official designation yet.",
    "seen": "2026-12-02"
   }
  }
