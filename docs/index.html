@@ -350,6 +350,8 @@ svg.chart .hit { fill: transparent; }
 .nl-form button, .nl-go { border: 0; cursor: pointer; text-decoration: none; background: var(--accent); color: var(--on-accent); font-family: var(--font-display);
   font-weight: 700; font-size: 0.95rem; padding: 10px 18px; border-radius: 999px; white-space: nowrap; display: inline-block; }
 .nl-soon { display: inline-block; border: 1px dashed var(--line-strong); color: var(--muted); border-radius: 999px; padding: 9px 16px; font-size: 0.9rem; white-space: nowrap; }
+.nl-done { margin: 0; color: var(--ink-2); max-width: 320px; }
+.nl-done b { color: var(--good, #3ddc97); }
 .nl-frame { width: min(100%, 400px); border: 0; background: transparent; display: block; }
 .nl-x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 4px; }
 .nl-x:hover { color: var(--ink); }
@@ -14257,7 +14259,8 @@ function nlCard() {
   if (k === 'beehiiv') act = '<iframe class="nl-frame" src="' + esc(NL.url + (NL.url.includes('?') ? '&' : '?') + 'slim=true') + '" title="Sign up for the free Pocket Protector email" height="52" frameborder="0" scrolling="no" loading="lazy"></iframe>';
   else if (k === 'substack') {
     const base = NL.url.replace(/^(https?:\/\/[^/]+).*$/, '$1');
-    act = '<form class="nl-form" action="' + esc(base) + '/api/v1/free?nojs=true" method="post" target="_blank"><input type="email" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email">' +
+    // posts in the background (hidden frame) so visitors stay here; Substack emails them a confirmation link
+    act = '<form class="nl-form" action="' + esc(base) + '/api/v1/free?nojs=true" method="post" target="pp-nl-sink"><input type="email" name="email" required placeholder="you@email.com" aria-label="Email address" autocomplete="email">' +
       '<input type="hidden" name="first_url" value="' + esc(location.href.split('#')[0]) + '"><button type="submit">Sign up free</button></form>';
   } else if (k === 'link') act = '<a class="nl-go" href="' + esc(NL.url) + '" target="_blank" rel="noopener">Sign up free</a>';
   else act = '<span class="nl-soon">Sign-ups open soon</span>';
@@ -14288,12 +14291,18 @@ function addExtras(name) {
   if ((name === 'fantasy' || name === 'pools') && (!nlHidden() || wantSignup) && el.firstElementChild) el.firstElementChild.insertAdjacentHTML('afterend', nlCard());
   if (name === 'fantasy' || name === 'betting') el.insertAdjacentHTML('beforeend', partnerPanel(name));
   el.querySelectorAll(':scope > .nl-card .nl-x').forEach((b) => b.onclick = () => { prefs.set('nlhide', Date.now()); b.closest('.nl-card').remove(); });
+  el.querySelectorAll(':scope > .nl-card .nl-form').forEach((f) => f.addEventListener('submit', () => {
+    if (!document.querySelector('iframe[name="pp-nl-sink"]')) document.body.insertAdjacentHTML('beforeend', '<iframe name="pp-nl-sink" title="Sign-up" hidden></iframe>');
+    setTimeout(() => { f.outerHTML = '<p class="nl-done"><b>You’re in.</b> Check your inbox for a confirmation email from Substack.</p>'; }, 60);
+    prefs.set('nlhide', Date.now() - (NL_HIDE_DAYS - 365) * 864e5);   // signed up: keep the card hidden for a year
+  }));
   el.querySelectorAll(':scope > .welcome .nl-x, :scope > .welcome .wcard').forEach((b) => b.onclick = () => { prefs.set('welcomed', true); b.closest('.welcome').remove(); });
 }
 const withExtras = (name, fn) => function () { const r = fn.apply(this, arguments); try { addExtras(name); } catch (e) { /* never block a view */ } return r; };
 renderWeek = withExtras('week', renderWeek); renderFantasy = withExtras('fantasy', renderFantasy);
 renderPools = withExtras('pools', renderPools); renderBetting = withExtras('betting', renderBetting);
 let wantSignup = false;
+document.body.insertAdjacentHTML('beforeend', '<iframe name="pp-nl-sink" title="Sign-up" hidden></iframe>');
 (() => {
   const f = document.getElementById('foot-cta'); if (!f) return;
   f.innerHTML = nlKind(NL.url) === 'none' ? '<span class="muted">Free weekly email: launching soon</span>'
