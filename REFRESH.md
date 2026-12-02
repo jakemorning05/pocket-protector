@@ -228,19 +228,24 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
 
 ## Play tab and My picks (src/play.js, pipeline/play_data.py, Dec 2026)
 Everything a visitor does here is stored in their own browser (localStorage), so there is no backend and nothing to
-moderate. Play's code (docs/play.js, styles included) and data (docs/data/play.json + impact.json) load only when someone
+moderate. Play's code (docs/play.js, built from src/play.js + src/play_fig.js + src/play.css) and data (docs/data/play.json + impact.json) load only when someone
 opens Play, so the main page stays fast. Links: `#daily`, `#packs`, `#binder`, `#mypicks` (`#mypicks?w=13` for a week).
 - **Data:** play_data.py runs after player_impact.py and writes data/play.json: jersey number, birth date and team for
   every rated player (from nflverse roster_2026.csv; falls back to play-by-play jerseys and draft-year ages if the roster
   download fails), the daily-guess pool (QB/RB/WR/TE with 9+ PPR per game, or QBs with 4+ games) and the answer for each
-  date. Answers for today and earlier never change; the next 30 days are redrawn each run from a date seed, with no repeat
+  date, plus each card's box score (`stats`, by week) and season totals for the daily pool (`season_stats`). If the roster
+  download fails, the last run's jersey numbers and birth dates are kept. Answers for today and earlier never change; the next 30 days are redrawn each run from a date seed, with no repeat
   within 45 days. Everyone gets the same player each day (Eastern date). If the schedule ever runs out, the page picks from
   the pool by date.
 - **Daily guess:** 6 tries with autocomplete. Clues: division (🟩 same division, 🟨 same conference), team, position (🟨
   WR↔TE, RB↔WR), age (🟨 within 2, ↑↓), jersey number (🟨 within 5, ↑↓), season Impact Rating (🟨 within 5, ↑↓). Stats:
   played, win %, streak (wins on consecutive days), best, guess distribution. Share copies a spoiler-free emoji grid.
-- **Card packs:** a card is one player's week from the Impact Ratings (team colors, jersey number, position, rating, that
-  week's line, EPA and WPA; no photos or logos). Rarity by rating: Bronze <65, Silver 65–79, Gold 80–89, Foil 90+ (animated
+- **Card packs:** a card is one player's week from the Impact Ratings: a cartoon player in his team's uniform colors and
+  jersey number, posed for his position (QB throwing, RB running, WR catching, TE stiff-arm, DL rushing, LB tackling, DB
+  picking one off), his rating and a 6-stat box score from that game. The cartoons are original drawings (src/play_fig.js:
+  a posed skeleton drawn with thick inked strokes, one SVG symbol per position, colored per card with CSS variables); faces
+  stay behind the helmet visor, and there are no photos or logos. Small touches (gloves, face mask, socks, towel, facing
+  left or right) come from the player id, so a player always looks the same. Box scores come from play.json `stats`. Rarity by rating: Bronze <65, Silver 65–79, Gold 80–89, Foil 90+ (animated
   shimmer, still when the visitor prefers reduced motion). Packs draw from the latest rated week: each slot rolls Foil 6%,
   Gold 14%, Silver 30%, Bronze 50%, and the third card is Silver or better. One free pack per local day, plus bonus packs.
 - **Binder:** every card collected (X / total, duplicates, per-week set bars), filters for week, position, rarity and

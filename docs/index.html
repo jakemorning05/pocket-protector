@@ -828,7 +828,7 @@ const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j
 // secondary tabs (College, Draft, Parlays, News headlines) load their data on first visit: docs/data/*.json via LAZY,
 // or from lz-* blocks in the Claude preview, which is a single file
 let COLLEGE = null, DRAFT = null, PARLAYS = null;
-const LAZY = {"college": "data/college.json?v=cd71ca82a7", "draft": "data/draft.json?v=e6291be48f", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=d534f4470c", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4", "play": "data/play.json?v=21853da3c1"};
+const LAZY = {"college": "data/college.json?v=cd71ca82a7", "draft": "data/draft.json?v=e6291be48f", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=d534f4470c", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4", "play": "data/play.json?v=05e73ec5fd"};
 const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; },
   impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; } };
 let PLAYD = null;   // Play tab: player details, the daily-guess pool and its answers (pipeline/play_data.py)
@@ -2915,7 +2915,7 @@ renderCollege = needsData('college', ['college'], renderCollege); renderDraft = 
 renderParlays = needsData('parlays', ['parlays'], renderParlays); renderNews = needsData('news', ['news_items'], renderNews);
 // ---------- Play: daily guess-the-player and Impact card packs. Its code (play.js) and data load on first visit ----------
 let playTab = prefs.get('playTab', 'daily'), playJsWait = null, playGift = '';
-const PLAY_JS = "play.js?v=5feb5cb85a";   // docs/play.js?v=<hash>; empty in the Claude preview, where play.js is inline
+const PLAY_JS = "play.js?v=2160a971f2";   // docs/play.js?v=<hash>; empty in the Claude preview, where play.js is inline
 function loadPlayJs() {
   if (window.PP_PLAY) return Promise.resolve();
   if (!PLAY_JS) return Promise.reject(new Error('no play.js'));

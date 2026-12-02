@@ -118,13 +118,25 @@ const wrong = (d, n) => PLAY.pool.filter((pid) => pid !== ANS(d)).slice(0, n);
     ok(pulled.every((c) => c.id.startsWith(IMP.thru + ':')), 'cards come from the latest rated week (Week ' + IMP.thru + ')');
     ok(pulled.every((c) => { const r = IMP.weeks[IMP.thru].find((x) => x[0] === c.id.split(':')[1]); const t = r[3] >= 90 ? 'foil' : r[3] >= 80 ? 'gold' : r[3] >= 65 ? 'silver' : 'bronze'; return c.cls.includes('r-' + t) && r[3] === c.rate; }), 'card rarity matches the Impact Rating (Bronze <65, Silver 65–79, Gold 80–89, Foil 90+)');
     ok(!(await p.$('#rip')) && (await p.textContent('.packbox')).includes('Next free pack in'), 'one free pack a day: the button is gone, with a countdown');
+    // cartoon player + box score on every card
+    const art = await p.$$eval('.pullgrid .pc', (c) => c.map((x) => ({ use: (x.querySelector('.pc-fig use') || { getAttribute: () => '' }).getAttribute('href'), num: (x.querySelector('.pc-fig text') || {}).textContent,
+      cells: [...x.querySelectorAll('.pc-box span')].map((s) => s.querySelector('small').textContent + '=' + s.querySelector('b').textContent), txt: x.textContent })));
+    const figOk = art.every((a, i) => { const pid = pulled[i].id.split(':')[1], pos = IMP.players[pid][1]; return a.use === '#ppf-' + pos && String(a.num) === String(PLAY.bio[pid][0]); });
+    ok(figOk, 'each card shows the cartoon for his position wearing his number: ' + art.map((a) => a.use + ' #' + a.num).join(', '));
+    const boxOk = art.every((a, i) => { const [wk, pid] = pulled[i].id.split(':'), st = PLAY.stats[wk][pid], pos = IMP.players[pid][1];
+      const want = pos === 'QB' ? 'C/Att=' + st[0] + '/' + st[1] : pos === 'RB' ? 'Car=' + st[0] : pos === 'WR' || pos === 'TE' ? 'Rec=' + st[0] : 'Tkl=' + st[0];
+      return a.cells.length === 6 && a.cells[0] === want; });
+    ok(boxOk, 'each card has a 6-stat box score from the week: ' + art.map((a) => a.cells.slice(0, 3).join(' ')).join(' | '));
+    ok(art.every((a) => !/EPA|WPA/.test(a.txt)), 'cards no longer show EPA or WPA');
+    ok(await p.$$eval('#pp-figs symbol', (s) => s.length) === 7, 'the 7 position cartoons are defined once and reused');
     const pullTxt = await copied('[data-share="pull"]');
     ok(pullTxt.startsWith('Pocket Protector pack pull: ') && pullTxt.split(' · ').length === 3 && pullTxt.trim().endsWith('#packs'), 'Share this pull lists the 3 cards: ' + pullTxt.split('\n')[0].slice(0, 90) + '…');
     // tap a card -> binder with that card and its own share
     await p.click('.pullgrid .pc >> nth=0'); await p.waitForTimeout(300);
     ok(await p.isVisible('.selcard') && (await p.$eval('[data-ptab="binder"]', (x) => x.getAttribute('aria-pressed'))) === 'true', 'tapping a pulled card opens it in the Binder');
     const cardTxt = await copied('[data-share="card"]');
-    ok(cardTxt.includes(name(pulled[0].id.split(':')[1])) && /EPA [+−]/.test(cardTxt) && cardTxt.includes('Impact card'), 'Share card names the player with his EPA/WPA: ' + cardTxt.split('\n')[0].slice(0, 100));
+    const r0 = IMP.weeks[IMP.thru].find((x) => x[0] === pulled[0].id.split(':')[1]);
+    ok(cardTxt.includes(name(r0[0])) && cardTxt.includes(r0[7]) && !/EPA|WPA/.test(cardTxt) && cardTxt.includes('Impact card'), 'Share card names the player with his statline: ' + cardTxt.split('\n')[0].slice(0, 110));
     let B = await ls('binder');
     ok(Object.keys(B).length === 3, 'binder saved 3 cards');
     const head = await p.textContent('.binderhead');

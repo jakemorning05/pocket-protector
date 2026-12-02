@@ -110,15 +110,26 @@ def body(inline, lazy_map, lazy_inline=None, play_url=''):
         assert out.count(key) == 1, key
         out = out.replace(key, text)
     assert out.count("'__PLAYJS__'") == 1 and out.count('<!--__PLAYSRC__-->') == 1
-    out = out.replace("'__PLAYJS__'", json.dumps(play_url)).replace('<!--__PLAYSRC__-->', '' if play_url else '<script>\n' + read('src', 'play.js') + '</script>')
+    out = out.replace("'__PLAYJS__'", json.dumps(play_url)).replace('<!--__PLAYSRC__-->', '' if play_url else '<script>\n' + play_js() + '</script>')
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'
     return out
 
 
+def play_js():
+    """The Play tab's code: src/play.js with the cartoon players (src/play_fig.js) and its styles (src/play.css, minified) folded in."""
+    css = re.sub(r'/\*.*?\*/', '', read('src', 'play.css'), flags=re.S)
+    css = re.sub(r'\s*([{};,>])\s*', r'\1', re.sub(r'\s+', ' ', css)).replace(';}', '}').strip()
+    assert '`' not in css and '${' not in css and '\\' not in css
+    text = read('src', 'play.js')
+    assert text.count('`__PLAYCSS__`') == 1 and text.count('/*__PLAYFIG__*/') == 1
+    text = text.replace('`__PLAYCSS__`', '`' + css + '`').replace('/*__PLAYFIG__*/', read('src', 'play_fig.js'))
+    assert '</script' not in text and '__PLAY' not in text
+    return text
+
+
 def write_play_js():
     """docs/play.js (the Play tab's code, fetched on first visit); returns its URL with a content hash."""
-    text = read('src', 'play.js')
-    assert '</script' not in text
+    text = play_js()
     open(P('docs', 'play.js'), 'w', encoding='utf-8').write(text)
     return 'play.js?v=' + hashlib.sha1(text.encode()).hexdigest()[:10]
 
