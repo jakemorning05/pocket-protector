@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 2:50 PM ET)
+# Model briefing (updated Wed, Dec 2, 3:15 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -12,7 +12,7 @@
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 60% | +0.3 | -3.0 | 48.4 | 45.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 75% | +10.3 | -7.0 | 39.8 | 40.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 73% | +10.3 | -6.5 | 39.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 43.6 | 45.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +4.5 | 44.2 | 44.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.9 | 36.5 |
@@ -83,9 +83,13 @@
 - RJ Harvey: Poised to return as early as this week, per Schefter.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
+- Tank Bigsby: Designated for return from IR; 21-day practice window is open, not a clearance he'll play Sunday vs the Cardinals, per PFT.
+- AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 
 ## Recent headlines
 
+- PHI: The Eagles designated RB Tank Bigsby for return, per Pro Football Talk. That opens the 21-day practice window; it is not a clearance he'll play Sunday vs the Cardinals. (Pro Football Talk, Dec 2)
+- PHI: The Eagles are signing RB AJ Dillon to the practice squad today, per Jordan Schultz. (Jordan Schultz, Dec 2)
 - SEA: The Seahawks are signing veteran QB Nick Mullens off the Jaguars' practice squad, per Tom Pelissero. With Drew Lock on IR, Seattle now has Mullens and Jalen Milroe behind Sam Darnold. (Tom Pelissero, Dec 2)
 - DEN: The Broncos and RB J.K. Dobbins are parting ways, and he's expected to go on waivers, per Adam Schefter. Denver is also poised to get RB RJ Harvey back as early as this week. Jeremy Fowler and Ian Rapoport also have the Dobbins split. (Adam Schefter, Dec 2)
 - MIN: The Vikings waived WR Jauan Jennings, per Mike Garafolo. Garafolo says the 49ers almost traded for him earlier, but he stayed in Minnesota, and San Francisco is all set for now. (Mike Garafolo, Dec 2)
@@ -96,8 +100,6 @@
 - DAL: Cowboys DT Quinnen Williams is dealing with an oblique strain, but Brian Schottenheimer expects him to do something at practice and play Monday against the Seahawks, per Todd Archer. That's a coach lean, not official inactives yet. (Todd Archer, Dec 2)
 - PHI: Eagles TE Dallas Goedert suffered a shoulder injury on Thanksgiving against the Cowboys, has been in a sling, and will miss this week's game, sources tell Ian Rapoport. He's considered week-to-week. (Ian Rapoport, Dec 2)
 - CLE: Browns TE Harold Fannin has been placed in concussion protocol and will not practice Wednesday, per Pro Football Talk. That's a Wednesday practice status, not an official Week 13 designation yet. (Pro Football Talk, Dec 2)
-- HOU: Will Anderson is officially back at practice, per Ian Rapoport. That's a step past the earlier report he was back at the facility with a positive outlook, and still not a clearance for Sunday vs the Steelers. (Ian Rapoport, Dec 2)
-- KC: Kenneth Walker III has no injury status for Thursday night vs the Rams and is good to go after missing the last three games with a groin injury, per Adam Schefter. That's a step past Andy Reid's earlier lean that he was expected to play. (Adam Schefter, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
