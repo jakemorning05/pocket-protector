@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 1:50 PM ET)
+# Model briefing (updated Wed, Dec 2, 2:20 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -7,10 +7,10 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 42.5 |
+| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 47% | +0.9 | +2.5 | 48.2 | 42.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 26% | -10.5 | +7.0 | 42.4 | 42.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 27% | -7.9 | +6.5 | 44.2 | 43.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 61% | +0.3 | -3.0 | 48.4 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 75% | +10.3 | -7.0 | 39.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 29% | -3.9 | +6.5 | 43.6 | 45.5 |
@@ -18,7 +18,7 @@
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.9 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 36% | -2.7 | +4.5 | 39.7 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 19% | -11.2 | +9.5 | 46.3 | 42.5 |
-| CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 71% | +4.9 | -6.5 | 45.3 | 44.5 |
+| CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 37.9 | 38.5 |
 | DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.8 | -6.5 | 50.1 | 51.5 |
 
@@ -52,7 +52,7 @@
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; will not practice Wednesday, per Schefter.
-- Carson Beck: Back spasms; if he can't go Week 13 vs the Eagles, Kedon Slovis starts, per Schefter
+- Carson Beck: Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.
 - Kenneth Walker III: Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.
 - Trey Smith: Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid
 - Deebo Samuel: Rapoport says he didn't suffer a major injury; good sign, not a clearance
@@ -77,9 +77,13 @@
 - Dallas Goedert: Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.
 - Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
 - Harold Fannin: Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.
+- Kedon Slovis: Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.
+- Jeremiyah Love: Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.
 
 ## Recent headlines
 
+- ARI: Cardinals RB Jeremiyah Love (ankle) will practice Wednesday, but Mike LaFleur said he will not play Sunday against the Eagles and is targeting a return against the Jets, per PFT's Josh Alper. Love has missed the last four games. (Pro Football Talk, Dec 2)
+- ARI: Carson Beck (back) will not practice Wednesday, and the Cardinals are preparing to face the Eagles as if Kedon Slovis starts, per PFT's Josh Alper. Beck has missed the last two games. That's a Wednesday practice report and a coach lean, not official inactives. (Pro Football Talk, Dec 2)
 - LA: Rams RB Kyren Williams and TE Tyler Higbee have no injury designation for Thursday night vs the Chiefs and are good to go, per Adam Schefter. That's a step past Monday's limited practice listings. (Adam Schefter, Dec 2)
 - DAL: Cowboys DT Quinnen Williams is dealing with an oblique strain, but Brian Schottenheimer expects him to do something at practice and play Monday against the Seahawks, per Todd Archer. That's a coach lean, not official inactives yet. (Todd Archer, Dec 2)
 - PHI: Eagles TE Dallas Goedert suffered a shoulder injury on Thanksgiving against the Cowboys, has been in a sling, and will miss this week's game, sources tell Ian Rapoport. He's considered week-to-week. (Ian Rapoport, Dec 2)
@@ -90,8 +94,6 @@
 - CIN: Joe Burrow will practice Wednesday despite the ankle injury he suffered Sunday, per Adam Schefter. Tee Higgins (hamstring) will not practice. Higgins sitting Wednesday matches the earlier expectation; Burrow practicing is a clearer step than his own read that the ankle was good to go. (Adam Schefter, Dec 2)
 - PIT: Steelers S DeShon Elliott is headed to IR and likely out for the season, per Pro Football Talk. That's the report, not an official IR or season-ending designation yet. (Pro Football Talk, Dec 2)
 - DET: The Lions have opened the practice window for RB Isiah Pacheco, per Adam Schefter. That starts the 21-day IR return clock, and is not a clearance that he'll play this week. (Adam Schefter, Dec 2)
-- WAS: Commanders WR Antonio Williams' recovery is "weeks and not months," Dan Quinn told reporters, per Ian Rapoport. Rapoport says that indicates Williams had his meniscus trimmed, not repaired. That's a clearer timeline than Monday's report that surgery was coming, with the hope he'd only miss a few weeks. ACL was already reported intact. (Ian Rapoport, Dec 2)
-- WAS: Commanders WR Dyami Brown is back at practice, per Pro Football Talk. (Pro Football Talk, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
