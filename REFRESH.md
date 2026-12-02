@@ -225,3 +225,31 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
   leaderboard.
 - The file is dated by the last game rated, so refreshes with no new games don't create a commit.
 - Test: `node scripts/test_impact.js` (server on 8765 in docs/).
+
+## Play tab and My picks (src/play.js, pipeline/play_data.py, Dec 2026)
+Everything a visitor does here is stored in their own browser (localStorage), so there is no backend and nothing to
+moderate. Play's code (docs/play.js, styles included) and data (docs/data/play.json + impact.json) load only when someone
+opens Play, so the main page stays fast. Links: `#daily`, `#packs`, `#binder`, `#mypicks` (`#mypicks?w=13` for a week).
+- **Data:** play_data.py runs after player_impact.py and writes data/play.json: jersey number, birth date and team for
+  every rated player (from nflverse roster_2026.csv; falls back to play-by-play jerseys and draft-year ages if the roster
+  download fails), the daily-guess pool (QB/RB/WR/TE with 9+ PPR per game, or QBs with 4+ games) and the answer for each
+  date. Answers for today and earlier never change; the next 30 days are redrawn each run from a date seed, with no repeat
+  within 45 days. Everyone gets the same player each day (Eastern date). If the schedule ever runs out, the page picks from
+  the pool by date.
+- **Daily guess:** 6 tries with autocomplete. Clues: division (🟩 same division, 🟨 same conference), team, position (🟨
+  WR↔TE, RB↔WR), age (🟨 within 2, ↑↓), jersey number (🟨 within 5, ↑↓), season Impact Rating (🟨 within 5, ↑↓). Stats:
+  played, win %, streak (wins on consecutive days), best, guess distribution. Share copies a spoiler-free emoji grid.
+- **Card packs:** a card is one player's week from the Impact Ratings (team colors, jersey number, position, rating, that
+  week's line, EPA and WPA; no photos or logos). Rarity by rating: Bronze <65, Silver 65–79, Gold 80–89, Foil 90+ (animated
+  shimmer, still when the visitor prefers reduced motion). Packs draw from the latest rated week: each slot rolls Foil 6%,
+  Gold 14%, Silver 30%, Bronze 50%, and the third card is Silver or better. One free pack per local day, plus bonus packs.
+- **Binder:** every card collected (X / total, duplicates, per-week set bars), filters for week, position, rarity and
+  owned/missing. Tap a card to share it.
+- **My picks (Pools):** tap a winner for each game; picks lock at kickoff and grade when the site gets final scores.
+  Weekly and season records, a hot streak (consecutive right picks, 🔥 at 3+), Share scorecard, and a "You" tag on Games
+  cards. A finished week with 5+ graded picks at 60%+ earns one bonus card pack (credited once per week, on the next visit).
+- Navigation: a Play group leads the More menu (Daily guess, Card packs) with a dot while today's puzzle or a pack is
+  waiting; the More button only shows the dot for people who have played before.
+- localStorage keys: gm:daily, gm:packs, gm:binder, gm:mypicks, gm:playTab.
+- Test: `node scripts/test_play.js` (server on 8765 in docs/): lazy loading, rollover with a fake clock, streaks, sharing,
+  packs and duplicates, bonus packs, kickoff locks, failures, desktop and phone.

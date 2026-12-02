@@ -122,7 +122,7 @@ button, select, input { font: inherit; color: inherit; }
 .sgroup { display: grid; gap: 4px; align-content: start; }
 .sgroup .label { padding: 0 10px 4px; }
 @media (min-width: 721px) {
-  .sheet:not([hidden]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 16px; position: fixed; z-index: 9;
+  .sheet:not([hidden]) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 16px; position: fixed; z-index: 9;
     background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; padding: 14px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }
   .sheet a { text-decoration: none; color: var(--ink-2); font-family: var(--font-display); font-weight: 500; padding: 8px 10px; border-radius: 10px; }
   .sheet a:hover { background: var(--surface-2); color: var(--ink); }
@@ -659,6 +659,49 @@ tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .impflag.sell { background: color-mix(in oklab, var(--pen-orange) 22%, transparent); color: var(--pen-orange); }
 .impmm { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
 .impmm h3 { margin: 0 0 2px; }
+/* ---------- Play: nav dots ---------- */
+.newtag { display: inline-block; margin-left: 6px; padding: 2px 6px; border-radius: 999px; background: var(--pen-pink); color: #1a0710; font: 800 0.58rem/1.2 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 1px; }
+.sheet a[data-dot].dot::after { content: ''; display: inline-block; width: 7px; height: 7px; margin-left: 7px; border-radius: 50%; background: var(--pen-pink); vertical-align: 2px; }
+#more-btn.dot, #more-top.dot { position: relative; }
+#more-btn.dot::after, #more-top.dot::after { content: ''; position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--pen-pink); box-shadow: 0 0 0 2px var(--bg-2); }
+#more-btn.dot::after { top: 5px; left: calc(50% + 9px); }
+#more-top.dot::after { top: -2px; right: -2px; }
+.sdot { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--pen-pink); vertical-align: 2px; }
+
+/* ---------- My picks (Pools) ---------- */
+.mptiles .tile b small { font-size: 1.1rem; font-weight: 700; }
+.tile.hot { border-color: var(--pen-orange); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--pen-orange) 45%, transparent); }
+.mpbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.mplist { display: grid; }
+.mprow { display: grid; grid-template-columns: 6.8em minmax(0, 1fr) auto minmax(0, 1fr) 3.4em; align-items: center; gap: 6px 8px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.mprow:last-child { border-bottom: 0; }
+.mprow.mine { box-shadow: inset 3px 0 0 var(--accent); padding-left: 8px; }
+.mpteam { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 44px; padding: 8px 10px; border-radius: 11px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink-2); cursor: pointer; font: inherit; text-align: left; }
+.mpteam .abbr { font: 700 0.95rem var(--font-display); color: var(--ink); }
+.mpteam .tn { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.9rem; }
+.mpteam .mpp, .mpteam .mpsc { margin-left: auto; }
+.mpteam .mpsc { font: 700 1rem var(--font-display); color: var(--ink); }
+.mpteam:hover:not(:disabled) { border-color: var(--ink-2); }
+.mpteam.on { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.mpteam.on .abbr, .mpteam.on .muted, .mpteam.on .mpsc { color: var(--on-accent); }
+.mpteam:disabled { cursor: default; }
+.mpteam:disabled:not(.on) { opacity: 0.6; }
+.mpteam.on.r-w { background: color-mix(in oklab, var(--good) 22%, var(--surface-2)); border-color: var(--good); color: var(--ink); }
+.mpteam.on.r-l { background: color-mix(in oklab, var(--bad) 18%, var(--surface-2)); border-color: var(--bad); color: var(--ink); }
+.mpteam.on.r-w .abbr, .mpteam.on.r-w .mpsc, .mpteam.on.r-l .abbr, .mpteam.on.r-l .mpsc { color: var(--ink); }
+.mpteam.on.r-t { opacity: 1; }
+.mpres { text-align: center; font-weight: 800; }
+.mpat { text-align: center; }
+@media (max-width: 560px) {
+  .mprow { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) 2.6em; gap: 4px 6px; }
+  .mpwhen { grid-column: 1 / -1; }
+  #view-pools .tiles.mptiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mpteam .tn { display: none; }
+  .mpteam { padding: 8px; }
+}
+.youtag { display: inline-block; margin-left: 4px; padding: 2px 6px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font: 800 0.58rem/1.2 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 2px; }
+.youtag.w { background: var(--good); color: #06150c; }
+.youtag.l { background: var(--bad); color: #1c0606; }
 </style>
 
 </head>
@@ -745,11 +788,14 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <section class="view" id="view-news" hidden></section>
   <section class="view" id="view-stats" hidden></section>
   <section class="view" id="view-model" hidden></section>
+  <section class="view" id="view-play" hidden></section>
   <section class="view" id="view-about" hidden></section>
   <footer class="foot"><span id="foot-cta" class="footcta"></span><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
 </main>
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 <nav class="sheet" id="more-sheet" aria-label="More sections" hidden>
+  <div class="sgroup"><p class="label">Play <span class="newtag">New</span></p>
+    <a href="#daily" data-view="play" data-sub="daily" data-dot="daily">Daily guess</a><a href="#packs" data-view="play" data-sub="packs" data-dot="packs">Card packs</a></div>
   <div class="sgroup"><p class="label">Picks &amp; betting</p>
     <a href="#betting" data-view="betting">Betting</a><a href="#parlays" data-view="parlays">Parlays</a><a href="#matchup" data-view="matchup">Matchup</a></div>
   <div class="sgroup"><p class="label">Season</p>
@@ -782,9 +828,10 @@ const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j
 // secondary tabs (College, Draft, Parlays, News headlines) load their data on first visit: docs/data/*.json via LAZY,
 // or from lz-* blocks in the Claude preview, which is a single file
 let COLLEGE = null, DRAFT = null, PARLAYS = null;
-const LAZY = {"college": "data/college.json?v=753c719a10", "draft": "data/draft.json?v=5573c33012", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=6ed30dc8fe", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4"};
+const LAZY = {"college": "data/college.json?v=753c719a10", "draft": "data/draft.json?v=5573c33012", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=6ed30dc8fe", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4", "play": "data/play.json?v=538c53d710"};
 const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; },
-  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; } };
+  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; } };
+let PLAYD = null;   // Play tab: player details, the daily-guess pool and its answers (pipeline/play_data.py)
 const lzHave = {}, lzWait = {};
 function lzInline(n) { const b = document.getElementById('lz-' + n); if (!b) return false; LZ_SET[n](JSON.parse(b.textContent)); b.remove(); return (lzHave[n] = true); }
 function loadData(n) {
@@ -1011,7 +1058,7 @@ function gameCard(g) {
   const mp = mkProb(g);
   const rowFor = (t, isHome) => {
     const sc = g.done ? (isHome ? g.hs : g.as) : null, opp = g.done ? (isHome ? g.as : g.hs) : null;
-    return '<div class="team-row' + (t === pickT ? ' picked' : '') + '"><span class="abbr"><span class="swatch ' + (isHome ? 'h' : 'a') + '"></span>' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + (t === myTeam ? ' <span class="mystar" title="Your team">★</span>' : '') + '</span>' +
+    return '<div class="team-row' + (t === pickT ? ' picked' : '') + '"><span class="abbr"><span class="swatch ' + (isHome ? 'h' : 'a') + '"></span>' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + (t === myTeam ? ' <span class="mystar" title="Your team">★</span>' : '') + (myPicks[g.id] === t ? ' <span class="youtag' + (g.done ? (myPickRes(g) === 'w' ? ' w' : myPickRes(g) === 'l' ? ' l' : '') : '') + '" title="Your pick (My picks in Pools)">You</span>' : '') + '</span>' +
       '<span class="trec num">' + fmtRec(recs[t]) + '</span><span class="tscore num' + (g.done && sc < opp ? ' lost' : '') + '">' + (g.done ? sc : '') + '</span></div>';
   };
   let chip, after = '';
@@ -1066,7 +1113,9 @@ function renderWeek() {
     '<button class="iconbtn" id="wk-next" aria-label="Next week"' + (viewWeek >= 18 ? ' disabled' : '') + '>›</button></div>' +
     '<p class="week-summary">' + summary + '</p>' +
     (() => { const mg = myTeam && wkGames.find(isMyGame);
-      return '<div class="myrow">' + teamPicker() + (mg ? '<button type="button" class="linkbtn small" data-mygame="' + mg.id + '">Jump to ' + esc(nick(myTeam)) + (mg.done ? ' result' : ' game') + ' ↓</button>' : myTeam ? '<span class="muted small">' + esc(nick(myTeam)) + ': bye in Week ' + viewWeek + '</span>' : '<span class="muted small">Pick your team to spot its games</span>') + '</div>'; })() +
+      const openN = wkGames.filter((g) => !gStarted(g)).length, mineN = wkGames.filter((g) => myPicks[g.id]).length;
+      const mp = openN || mineN ? '<a class="linkbtn small mplink" href="#mypicks?w=' + viewWeek + '">' + (mineN ? 'My picks: ' + mineN + '/' + wkGames.length : 'Make your picks') + ' →</a>' : '';
+      return '<div class="myrow">' + teamPicker() + mp + (mg ? '<button type="button" class="linkbtn small" data-mygame="' + mg.id + '">Jump to ' + esc(nick(myTeam)) + (mg.done ? ' result' : ' game') + ' ↓</button>' : myTeam ? '<span class="muted small">' + esc(nick(myTeam)) + ': bye in Week ' + viewWeek + '</span>' : '<span class="muted small">Pick your team to spot its games</span>') + '</div>'; })() +
     (() => { const ws = watchFor((w) => w.g.wk === viewWeek); return ws.length ? '<details class="watchbox"><summary><span class="label">Status to watch</span> <b>' + ws.length + ' player' + (ws.length > 1 ? 's' : '') + '</b> <span class="muted">' + ws.slice(0, 3).map((w) => esc(w.player.replace(/\s+(jr\.?|sr\.?|ii|iii|iv|v)$/i, '').split(' ').slice(-1)[0])).join(', ') + (ws.length > 3 ? '…' : '') + '</span></summary>' +
       '<div class="watchstrip">' + ws.map((w) => '<span class="witem">' + watchChip(w.status) + ' <b>' + esc(w.player) + '</b>' + myStar(w.player) + ' <span class="muted">' + w.team + ' · ' + kick(w.g) + '</span></span>').join('') + '<a class="small" href="#news">Details in News</a></div></details>' : ''; })() +
     '<div class="games">' + wkGames.map((g, i) => (i === 0 || g.day !== wkGames[i - 1].day ? '<h3 class="dayhead">' + longDay(g) + ' <span class="muted small">' + wkGames.filter((x) => x.day === g.day).length + ' game' + (wkGames.filter((x) => x.day === g.day).length > 1 ? 's' : '') + '</span></h3>' : '') + gameCard(g)).join('') + '</div>' +
@@ -2395,14 +2444,108 @@ function wireSurvivor(box) {
 
 function renderPools() {
   const el = document.getElementById('view-pools');
-  el.innerHTML = '<div><h2>Pools</h2><p class="intro">Office pool tools built on what the model does best: picking winners. Pick’em ranks every game for confidence pools. Survivor plans one team per week without reusing anyone.</p></div>' +
-    '<div class="controls">' + segBtns('pool', poolView, [['pickem', 'Pick’em'], ['survivor', 'Survivor']]) +
-    '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div>' + teamPicker() + '</div>' +
+  el.innerHTML = '<div><h2>Pools</h2><p class="intro">Office pool tools built on what the model does best: picking winners. My picks keeps your own picks and record. Pick’em ranks every game for confidence pools. Survivor plans one team per week without reusing anyone.</p></div>' +
+    '<div class="controls">' + segBtns('pool', poolView, [['mine', 'My picks'], ['pickem', 'Pick’em'], ['survivor', 'Survivor']]) +
+    (poolView === 'mine' ? '' : '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div>') + teamPicker() + '</div>' +
     '<div id="pool-body" style="display:grid;gap:16px;margin-top:4px"></div>';
   el.querySelectorAll('[data-pool]').forEach((b) => b.onclick = () => { poolView = b.dataset.pool; prefs.set('pool', poolView); renderPools(); });
   el.querySelectorAll('[data-psrc]').forEach((b) => b.onclick = () => { poolSrc = b.dataset.psrc; prefs.set('psrc', poolSrc); renderPools(); });
   const box = el.querySelector('#pool-body');
-  if (poolView === 'survivor') renderSurvivor(box); else renderPickem(box);
+  if (poolView === 'survivor') renderSurvivor(box); else if (poolView === 'mine') renderMyPicks(box); else renderPickem(box);
+}
+
+// ---------- My picks: the visitor's own winner picks, kept in this browser and graded against final scores ----------
+// gm:mypicks = { game id: team picked }. Picks lock at kickoff. A finished week with 5+ graded picks at 60%+ earns a bonus card pack (Play tab).
+let myPicks = prefs.get('mypicks', {}) || {};
+const BONUS_MIN = 5, BONUS_PCT = 0.6;
+const kickMs = (g) => kickDate(g).getTime();
+const gStarted = (g) => g.done || kickMs(g) <= Date.now();
+function myPickRes(g) { const t = myPicks[g.id]; if (!t || !g.done) return null; if (g.hs === g.as) return 't'; return (g.hs > g.as) === (t === g.h) ? 'w' : 'l'; }
+function setMyPick(g, t) {
+  if (gStarted(g) || (t !== g.a && t !== g.h)) return false;
+  if (myPicks[g.id] === t) delete myPicks[g.id]; else myPicks[g.id] = t;
+  prefs.set('mypicks', myPicks); return true;
+}
+function myPickStats() {
+  const wk = {}; let w = 0, l = 0, t = 0, run = 0, best = 0;
+  const picked = games.filter((g) => myPicks[g.id]).sort((a, b) => kickMs(a) - kickMs(b));
+  for (const g of picked) {
+    const s = wk[g.wk] || (wk[g.wk] = { w: 0, l: 0, t: 0, n: 0, open: 0, complete: games.filter((x) => x.wk === g.wk).every((x) => x.done) });
+    s.n++;
+    const r = myPickRes(g);
+    if (r === 'w') { s.w++; w++; run++; best = Math.max(best, run); } else if (r === 'l') { s.l++; l++; run = 0; } else if (r === 't') { s.t++; t++; } else s.open++;
+  }
+  return { wk, w, l, t, streak: run, best, n: picked.length };
+}
+const recTxt = (w, l, t, dash = '–') => w + dash + l + (t ? dash + t : '');
+const bonusOk = (s) => !!s && s.complete && s.w + s.l >= BONUS_MIN && s.w / (s.w + s.l) >= BONUS_PCT;
+const bonusWeeks = () => (prefs.get('packs', {}) || {}).bonusWeeks || [];
+// runs at load: credits one bonus pack for each newly finished week that qualifies (once per week)
+function myPicksAward() {
+  const st = myPickStats(), pk = prefs.get('packs', {}) || {}, got = pk.bonusWeeks || [];
+  const add = Object.keys(st.wk).map(Number).filter((w) => bonusOk(st.wk[w]) && !got.includes(w));
+  if (!add.length) return 0;
+  pk.bonus = (pk.bonus || 0) + add.length; pk.bonusWeeks = got.concat(add);
+  prefs.set('packs', pk);
+  const w = add[add.length - 1], s = st.wk[w];
+  toast('Week ' + w + ' picks ' + recTxt(s.w, s.l, s.t) + ': bonus card pack earned! Open it in Play.');
+  return add.length;
+}
+function renderMyPicks(box) {
+  const wkGames = games.filter((g) => g.wk === pkWeek), st = myPickStats();
+  const s = st.wk[pkWeek] || { w: 0, l: 0, t: 0, n: 0, open: 0, complete: wkGames.every((g) => g.done) };
+  const open = wkGames.filter((g) => !gStarted(g)), lastG = wkGames.slice().sort((a, b) => kickMs(a) - kickMs(b)).pop();
+  const graded = s.w + s.l, earned = bonusWeeks().includes(pkWeek);
+  SHARES.mypicks = () => {
+    const picks = wkGames.filter((g) => myPicks[g.id]);
+    const head = s.complete && (graded || s.t) ? 'I went ' + recTxt(s.w, s.l, s.t, '-') + ' in Week ' + pkWeek + ' on pocketprotector.live' :
+      graded || s.t ? 'I’m ' + recTxt(s.w, s.l, s.t, '-') + ' so far in Week ' + pkWeek + ' on pocketprotector.live' :
+        'My Week ' + pkWeek + ' picks on pocketprotector.live: ' + picks.map((g) => myPicks[g.id]).join(', ');
+    const extra = [st.w + st.l > graded ? 'Season ' + recTxt(st.w, st.l, st.t, '-') : '', st.streak >= 3 ? '🔥 ' + st.streak + ' straight right' : ''].filter(Boolean).join(' · ');
+    return { title: 'My Week ' + pkWeek + ' picks', text: head + (extra ? '\n' + extra : '') + '\nThink you can beat me?', url: SITE_ABS + '#mypicks' };
+  };
+  let h = '<div class="weekbar"><button class="iconbtn" id="pk-prev" aria-label="Previous week"' + (pkWeek <= 1 ? ' disabled' : '') + '>‹</button>' +
+    '<div><h2>Week ' + pkWeek + '</h2><p class="muted small">' + dayFmt(wkGames[0]) + ' – ' + dayFmt(lastG) + (pkWeek === planWeek ? ' · this week' : '') + '</p></div>' +
+    '<button class="iconbtn" id="pk-next" aria-label="Next week"' + (pkWeek >= 18 ? ' disabled' : '') + '>›</button></div>';
+  const wkTile = graded || s.t
+    ? '<b>' + recTxt(s.w, s.l, s.t) + '</b><span class="muted small">' + (s.open ? s.open + ' still to play' : s.complete ? 'Week complete' : 'More games to come') + '</span>'
+    : '<b>' + s.n + '<small class="muted">/' + wkGames.length + '</small></b><span class="muted small">' + (s.n ? 'games picked' : 'Tap a team below') + '</span>';
+  const bonusTile = earned ? '<b>✓</b><span class="muted small">Earned: <a href="#packs">open it in Play</a></span>'
+    : s.complete ? '<b>–</b><span class="muted small">' + (graded >= BONUS_MIN ? 'Missed 60% this week' : 'Needed ' + BONUS_MIN + '+ graded picks') + '</span>'
+      : '<b>' + (graded ? pct(s.w / graded) : '60%') + '</b><span class="muted small">' + (graded ? 'right so far · need 60%+ on ' + BONUS_MIN + '+' : 'Go 60%+ on ' + BONUS_MIN + '+ picks to earn one') + '</span>';
+  h += '<div class="tiles num mptiles">' +
+    '<div class="tile"><span class="label">This week</span>' + wkTile + '</div>' +
+    '<div class="tile"><span class="label">Season</span><b>' + recTxt(st.w, st.l, st.t) + '</b><span class="muted small">' + (st.w + st.l ? pct(st.w / (st.w + st.l)) + ' right' : 'No graded picks yet') + '</span></div>' +
+    '<div class="tile' + (st.streak >= 3 ? ' hot' : '') + '"><span class="label">Streak</span><b>' + (st.streak >= 3 ? '🔥' : '') + st.streak + '</b><span class="muted small">' + (st.streak >= 3 ? 'Hot streak · ' : '') + 'straight right · best ' + st.best + '</span></div>' +
+    '<div class="tile"><span class="label">Bonus pack</span>' + bonusTile + '</div></div>';
+  const lockedN = wkGames.length - open.length, emptyOpen = open.filter((g) => !myPicks[g.id]).length;
+  h += '<div class="panel"><div class="panel-head"><h3>Your picks</h3><span class="muted small">Tap the team you think wins. Picks lock at kickoff' + (lockedN && open.length ? ' (' + lockedN + ' locked)' : '') + '.</span></div>' +
+    (open.length ? '<div class="mpbar">' + (emptyOpen ? '<button type="button" class="btn small" id="mp-fill">Fill ' + emptyOpen + ' with the model’s picks</button>' : '') +
+      (open.some((g) => myPicks[g.id]) ? '<button type="button" class="btn small ghost" id="mp-clear">Clear open picks</button>' : '') + '</div>' : '') +
+    '<div class="mplist">' + wkGames.map((g) => {
+      const mine = myPicks[g.id], res = myPickRes(g), locked = gStarted(g);
+      const side = (t, home) => {
+        const on = mine === t, p = home ? g.p : 1 - g.p;
+        return '<button type="button" class="mpteam' + (on ? ' on' : '') + (on && res ? ' r-' + res : '') + '" data-mp="' + g.id + '" data-t="' + t + '" aria-pressed="' + on + '"' + (locked ? ' disabled' : '') +
+          ' aria-label="' + esc((on ? 'Your pick: ' : 'Pick ') + full(t) + (locked ? ', locked' : '')) + '"><span class="abbr">' + t + '</span><span class="tn">' + esc(nick(t)) + '</span>' +
+          (g.done ? '<span class="num mpsc">' + (home ? g.hs : g.as) + '</span>' : '<span class="muted small num mpp" title="Model win chance">' + pct(p) + '</span>') + '</button>';
+      };
+      const tag = res === 'w' ? '<span class="res w" title="Right">✓</span>' : res === 'l' ? '<span class="res l" title="Wrong">✗</span>' : res === 't' ? '<span class="res t">Tie</span>'
+        : locked ? (mine ? '<span class="muted small" title="Locked at kickoff">Locked</span>' : '<span class="muted small">No pick</span>') : '';
+      return '<div class="mprow' + (isMyGame(g) ? ' mine' : '') + '"><span class="mpwhen muted small">' + (g.done ? 'Final' : kick(g)) + '</span>' + side(g.a, false) + '<span class="mpat muted" aria-hidden="true">@</span>' + side(g.h, true) + '<span class="mpres">' + tag + '</span></div>';
+    }).join('') + '</div>' +
+    (s.n ? '<p class="shareline">' + shareBtn('mypicks', 'Share scorecard') + '</p>' : '') + '</div>';
+  const wks = Object.keys(st.wk).map(Number).sort((a, b) => b - a), got = bonusWeeks();
+  if (wks.length) h += '<div class="panel"><div class="panel-head"><h3>Your weeks</h3><span class="muted small">' + st.n + ' pick' + (st.n === 1 ? '' : 's') + ' · best streak ' + st.best + '</span></div><div class="tablewrap"><table><thead><tr><th class="l">Week</th><th>Record</th><th>Right</th><th class="l">Bonus</th></tr></thead><tbody>' +
+    wks.map((w) => { const x = st.wk[w]; return '<tr' + (w === pkWeek ? ' class="hl"' : '') + '><td class="l"><button type="button" class="linkbtn" data-mpwk="' + w + '">Week ' + w + '</button></td><td class="num">' + recTxt(x.w, x.l, x.t) + (x.open ? ' <span class="muted small">+' + x.open + ' to play</span>' : '') + '</td><td class="num">' + (x.w + x.l ? pct(x.w / (x.w + x.l)) : '–') + '</td><td class="l">' + (got.includes(w) ? '<span class="res w">Earned</span>' : x.complete ? '<span class="muted">–</span>' : '<span class="muted">Live</span>') + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
+  h += '<p class="muted small">Your picks and record are saved in this browser only. Results update with each site refresh after games go final.</p>';
+  box.innerHTML = h;
+  box.querySelector('#pk-prev').onclick = () => { pkWeek--; renderPools(); };
+  box.querySelector('#pk-next').onclick = () => { pkWeek++; renderPools(); };
+  box.querySelectorAll('[data-mp]').forEach((b) => b.onclick = () => { const g = gameById(b.dataset.mp); if (!g) return; if (!setMyPick(g, b.dataset.t)) toast('That game has kicked off, so its pick is locked.'); renderPools(); });
+  box.querySelectorAll('[data-mpwk]').forEach((b) => b.onclick = () => { pkWeek = +b.dataset.mpwk; renderPools(); });
+  const f = box.querySelector('#mp-fill'); if (f) f.onclick = () => { open.forEach((g) => { if (!myPicks[g.id]) myPicks[g.id] = g.p >= 0.5 ? g.h : g.a; }); prefs.set('mypicks', myPicks); renderPools(); };
+  const c = box.querySelector('#mp-clear'); if (c) c.onclick = () => { open.forEach((g) => { delete myPicks[g.id]; }); prefs.set('mypicks', myPicks); renderPools(); };
 }
 
 
@@ -2750,7 +2893,7 @@ function setSheet(open) {
   sheet.hidden = !open; document.getElementById('sheet-backdrop').hidden = !open;
   for (const b of [moreBtn, moreTop]) if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
   if (open && moreTop && innerWidth > 720) {   // desktop: drop down under the More button
-    const r = moreTop.getBoundingClientRect(), w = Math.min(640, innerWidth - 24);
+    const r = moreTop.getBoundingClientRect(), w = Math.min(760, innerWidth - 24);
     sheet.style.top = Math.round(r.bottom + 8) + 'px'; sheet.style.left = Math.round(Math.max(12, Math.min(r.left, innerWidth - w - 12))) + 'px'; sheet.style.width = w + 'px';
   } else { sheet.style.top = sheet.style.left = sheet.style.width = ''; }
 }
@@ -2770,6 +2913,39 @@ const needsData = (view, names, fn) => function () {
 };
 renderCollege = needsData('college', ['college'], renderCollege); renderDraft = needsData('draft', ['draft'], renderDraft);
 renderParlays = needsData('parlays', ['parlays'], renderParlays); renderNews = needsData('news', ['news_items'], renderNews);
+// ---------- Play: daily guess-the-player and Impact card packs. Its code (play.js) and data load on first visit ----------
+let playTab = prefs.get('playTab', 'daily'), playJsWait = null;
+const PLAY_JS = "play.js?v=c36dc628b2";   // docs/play.js?v=<hash>; empty in the Claude preview, where play.js is inline
+function loadPlayJs() {
+  if (window.PP_PLAY) return Promise.resolve();
+  if (!PLAY_JS) return Promise.reject(new Error('no play.js'));
+  return playJsWait || (playJsWait = new Promise((ok, no) => {
+    const sc = document.createElement('script'); sc.src = PLAY_JS; sc.async = true;
+    sc.onload = () => (window.PP_PLAY ? ok() : no(new Error('play.js')));
+    sc.onerror = () => { playJsWait = null; sc.remove(); no(new Error('play.js')); };
+    document.head.appendChild(sc);
+  }));
+}
+function renderPlay() {
+  const el = document.getElementById('view-play');
+  if (window.PP_PLAY && IMPACT && PLAYD) return PP_PLAY.render(el);
+  el.innerHTML = '<div><h2>Play</h2></div><div class="lzload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span>Loading today’s puzzle and cards…</div>';
+  Promise.all([loadPlayJs(), loadData('impact'), loadData('play')]).then(() => { if (curView === 'play') renderPlay(); }).catch(() => {
+    if (curView !== 'play') return;
+    el.innerHTML = '<div><h2>Play</h2></div><div class="panel lzfail" role="alert"><p><b>Couldn’t load Play.</b> Check your connection, then try again.</p><button class="btn" type="button">Try again</button></div>';
+    el.querySelector('.lzfail button').onclick = () => renderPlay();
+  });
+}
+// a dot on Daily guess / Card packs while today's puzzle or a pack is waiting (on More too, once someone has played)
+const ymdLocal = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const ymdET = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+function playDots() {
+  const pk = prefs.get('packs', {}) || {}, dl = prefs.get('daily', {}) || {};
+  const on = { packs: pk.daily !== ymdLocal() || (pk.bonus || 0) > 0, daily: !(((dl.games || {})[ymdET()] || {}).st) };
+  document.querySelectorAll('[data-dot]').forEach((a) => a.classList.toggle('dot', !!on[a.dataset.dot]));
+  const played = (pk.opened || 0) > 0 || (dl.played || 0) > 0 || (pk.bonus || 0) > 0;
+  for (const b of [moreBtn, moreTop]) if (b) b.classList.toggle('dot', played && (on.packs || on.daily));
+}
 // the 5,000-season simulation (playoff odds, draft order) only runs once someone opens a tab that uses it
 const SIM_VIEWS = ['rankings', 'playoffs', 'teams', 'draft'];
 let simQueued = false;
@@ -2778,9 +2954,10 @@ function ensureSim() {
   simQueued = true;
   setTimeout(() => { sim = simulate(5000); if (SIM_VIEWS.includes(curView)) VIEWS[curView](); }, 30);
 }
-const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel };
+const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel, play: renderPlay };
 const BASE_TITLE = document.title, META_DESC = document.querySelector('meta[name="description"]'), BASE_DESC = META_DESC ? META_DESC.content : '';
 const TAB_META = {
+  play: ['Daily NFL Player Guess & Impact Card Packs', 'Guess the daily NFL player in six tries and open a free pack of collectible Impact Rating cards every day.'],
   fantasy: ['Fantasy Football Rankings, Start/Sit & Waiver Targets', 'Weekly PPR fantasy rankings, start/sit calls, waiver targets, rest-of-season values and a trade calculator from the Pocket Protector model.'],
   pools: ['NFL Pick’em & Survivor Pool Picks', 'Pick’em confidence rankings and a survivor pool planner with the model’s win chance for every NFL game.'],
   betting: ['NFL Model vs. the Line', 'How the Pocket Protector model’s sides, totals and player props have done against real betting lines, logged before kickoff.'],
@@ -2792,15 +2969,17 @@ function route() {
   let v = v0;
   if (v === 'startsit' || v === 'trade') { applyFantasyLink(v, new URLSearchParams(qs || '')); v = 'fantasy'; history.replaceState(null, '', location.pathname + location.search + '#fantasy'); }
   if (v === 'impact') { statMode = 'impact'; prefs.set('statMode', statMode); v = 'stats'; history.replaceState(null, '', location.pathname + location.search + '#stats'); }
+  if (v === 'daily' || v === 'packs' || v === 'binder') { playTab = v; prefs.set('playTab', v); v = 'play'; }
+  if (v === 'mypicks') { poolView = 'mine'; prefs.set('pool', 'mine'); const w = +new URLSearchParams(qs || '').get('w'); if (w >= 1 && w <= 18) pkWeek = w; v = 'pools'; history.replaceState(null, '', location.pathname + location.search + '#pools'); }
   wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
   const name = VIEWS[v] ? v : 'week';
   curView = name;
   if (SIM_VIEWS.includes(name)) ensureSim();
   for (const k of Object.keys(VIEWS)) document.getElementById('view-' + k).hidden = k !== name;
-  document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name && (!a.dataset.sub || a.dataset.sub === (playTab === 'daily' ? 'daily' : 'packs'))) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const inSheet = document.querySelector('.sheet a[data-view="' + name + '"]');
   for (const b of [moreBtn, moreTop]) if (b) { if (inSheet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
-  if (moreTop) moreTop.querySelector('.morelbl').textContent = inSheet ? inSheet.textContent : 'More';
+  if (moreTop) moreTop.querySelector('.morelbl').textContent = name === 'play' ? 'Play' : inSheet ? inSheet.textContent : 'More';
   setSheet(false);
   tip.hidden = true;
   const navLink = document.querySelector('.tabs a[data-view="' + name + '"], .sheet a[data-view="' + name + '"]');
@@ -2817,8 +2996,10 @@ sheet.addEventListener('click', (e) => { if (e.target.closest('a')) setSheet(fal
 document.getElementById('sheet-backdrop').onclick = () => setSheet(false);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSheet(false); });
 addEventListener('resize', () => { if (!sheet.hidden) setSheet(true); });
+myPicksAward(); playDots();
 route();
 </script>
+
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e3ee1336a0f94ec090c00d5f60d35287"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

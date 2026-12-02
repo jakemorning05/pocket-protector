@@ -201,12 +201,106 @@ function wireSurvivor(box) {
 
 function renderPools() {
   const el = document.getElementById('view-pools');
-  el.innerHTML = '<div><h2>Pools</h2><p class="intro">Office pool tools built on what the model does best: picking winners. Pick’em ranks every game for confidence pools. Survivor plans one team per week without reusing anyone.</p></div>' +
-    '<div class="controls">' + segBtns('pool', poolView, [['pickem', 'Pick’em'], ['survivor', 'Survivor']]) +
-    '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div>' + teamPicker() + '</div>' +
+  el.innerHTML = '<div><h2>Pools</h2><p class="intro">Office pool tools built on what the model does best: picking winners. My picks keeps your own picks and record. Pick’em ranks every game for confidence pools. Survivor plans one team per week without reusing anyone.</p></div>' +
+    '<div class="controls">' + segBtns('pool', poolView, [['mine', 'My picks'], ['pickem', 'Pick’em'], ['survivor', 'Survivor']]) +
+    (poolView === 'mine' ? '' : '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div>') + teamPicker() + '</div>' +
     '<div id="pool-body" style="display:grid;gap:16px;margin-top:4px"></div>';
   el.querySelectorAll('[data-pool]').forEach((b) => b.onclick = () => { poolView = b.dataset.pool; prefs.set('pool', poolView); renderPools(); });
   el.querySelectorAll('[data-psrc]').forEach((b) => b.onclick = () => { poolSrc = b.dataset.psrc; prefs.set('psrc', poolSrc); renderPools(); });
   const box = el.querySelector('#pool-body');
-  if (poolView === 'survivor') renderSurvivor(box); else renderPickem(box);
+  if (poolView === 'survivor') renderSurvivor(box); else if (poolView === 'mine') renderMyPicks(box); else renderPickem(box);
+}
+
+// ---------- My picks: the visitor's own winner picks, kept in this browser and graded against final scores ----------
+// gm:mypicks = { game id: team picked }. Picks lock at kickoff. A finished week with 5+ graded picks at 60%+ earns a bonus card pack (Play tab).
+let myPicks = prefs.get('mypicks', {}) || {};
+const BONUS_MIN = 5, BONUS_PCT = 0.6;
+const kickMs = (g) => kickDate(g).getTime();
+const gStarted = (g) => g.done || kickMs(g) <= Date.now();
+function myPickRes(g) { const t = myPicks[g.id]; if (!t || !g.done) return null; if (g.hs === g.as) return 't'; return (g.hs > g.as) === (t === g.h) ? 'w' : 'l'; }
+function setMyPick(g, t) {
+  if (gStarted(g) || (t !== g.a && t !== g.h)) return false;
+  if (myPicks[g.id] === t) delete myPicks[g.id]; else myPicks[g.id] = t;
+  prefs.set('mypicks', myPicks); return true;
+}
+function myPickStats() {
+  const wk = {}; let w = 0, l = 0, t = 0, run = 0, best = 0;
+  const picked = games.filter((g) => myPicks[g.id]).sort((a, b) => kickMs(a) - kickMs(b));
+  for (const g of picked) {
+    const s = wk[g.wk] || (wk[g.wk] = { w: 0, l: 0, t: 0, n: 0, open: 0, complete: games.filter((x) => x.wk === g.wk).every((x) => x.done) });
+    s.n++;
+    const r = myPickRes(g);
+    if (r === 'w') { s.w++; w++; run++; best = Math.max(best, run); } else if (r === 'l') { s.l++; l++; run = 0; } else if (r === 't') { s.t++; t++; } else s.open++;
+  }
+  return { wk, w, l, t, streak: run, best, n: picked.length };
+}
+const recTxt = (w, l, t, dash = '–') => w + dash + l + (t ? dash + t : '');
+const bonusOk = (s) => !!s && s.complete && s.w + s.l >= BONUS_MIN && s.w / (s.w + s.l) >= BONUS_PCT;
+const bonusWeeks = () => (prefs.get('packs', {}) || {}).bonusWeeks || [];
+// runs at load: credits one bonus pack for each newly finished week that qualifies (once per week)
+function myPicksAward() {
+  const st = myPickStats(), pk = prefs.get('packs', {}) || {}, got = pk.bonusWeeks || [];
+  const add = Object.keys(st.wk).map(Number).filter((w) => bonusOk(st.wk[w]) && !got.includes(w));
+  if (!add.length) return 0;
+  pk.bonus = (pk.bonus || 0) + add.length; pk.bonusWeeks = got.concat(add);
+  prefs.set('packs', pk);
+  const w = add[add.length - 1], s = st.wk[w];
+  toast('Week ' + w + ' picks ' + recTxt(s.w, s.l, s.t) + ': bonus card pack earned! Open it in Play.');
+  return add.length;
+}
+function renderMyPicks(box) {
+  const wkGames = games.filter((g) => g.wk === pkWeek), st = myPickStats();
+  const s = st.wk[pkWeek] || { w: 0, l: 0, t: 0, n: 0, open: 0, complete: wkGames.every((g) => g.done) };
+  const open = wkGames.filter((g) => !gStarted(g)), lastG = wkGames.slice().sort((a, b) => kickMs(a) - kickMs(b)).pop();
+  const graded = s.w + s.l, earned = bonusWeeks().includes(pkWeek);
+  SHARES.mypicks = () => {
+    const picks = wkGames.filter((g) => myPicks[g.id]);
+    const head = s.complete && (graded || s.t) ? 'I went ' + recTxt(s.w, s.l, s.t, '-') + ' in Week ' + pkWeek + ' on pocketprotector.live' :
+      graded || s.t ? 'I’m ' + recTxt(s.w, s.l, s.t, '-') + ' so far in Week ' + pkWeek + ' on pocketprotector.live' :
+        'My Week ' + pkWeek + ' picks on pocketprotector.live: ' + picks.map((g) => myPicks[g.id]).join(', ');
+    const extra = [st.w + st.l > graded ? 'Season ' + recTxt(st.w, st.l, st.t, '-') : '', st.streak >= 3 ? '🔥 ' + st.streak + ' straight right' : ''].filter(Boolean).join(' · ');
+    return { title: 'My Week ' + pkWeek + ' picks', text: head + (extra ? '\n' + extra : '') + '\nThink you can beat me?', url: SITE_ABS + '#mypicks' };
+  };
+  let h = '<div class="weekbar"><button class="iconbtn" id="pk-prev" aria-label="Previous week"' + (pkWeek <= 1 ? ' disabled' : '') + '>‹</button>' +
+    '<div><h2>Week ' + pkWeek + '</h2><p class="muted small">' + dayFmt(wkGames[0]) + ' – ' + dayFmt(lastG) + (pkWeek === planWeek ? ' · this week' : '') + '</p></div>' +
+    '<button class="iconbtn" id="pk-next" aria-label="Next week"' + (pkWeek >= 18 ? ' disabled' : '') + '>›</button></div>';
+  const wkTile = graded || s.t
+    ? '<b>' + recTxt(s.w, s.l, s.t) + '</b><span class="muted small">' + (s.open ? s.open + ' still to play' : s.complete ? 'Week complete' : 'More games to come') + '</span>'
+    : '<b>' + s.n + '<small class="muted">/' + wkGames.length + '</small></b><span class="muted small">' + (s.n ? 'games picked' : 'Tap a team below') + '</span>';
+  const bonusTile = earned ? '<b>✓</b><span class="muted small">Earned: <a href="#packs">open it in Play</a></span>'
+    : s.complete ? '<b>–</b><span class="muted small">' + (graded >= BONUS_MIN ? 'Missed 60% this week' : 'Needed ' + BONUS_MIN + '+ graded picks') + '</span>'
+      : '<b>' + (graded ? pct(s.w / graded) : '60%') + '</b><span class="muted small">' + (graded ? 'right so far · need 60%+ on ' + BONUS_MIN + '+' : 'Go 60%+ on ' + BONUS_MIN + '+ picks to earn one') + '</span>';
+  h += '<div class="tiles num mptiles">' +
+    '<div class="tile"><span class="label">This week</span>' + wkTile + '</div>' +
+    '<div class="tile"><span class="label">Season</span><b>' + recTxt(st.w, st.l, st.t) + '</b><span class="muted small">' + (st.w + st.l ? pct(st.w / (st.w + st.l)) + ' right' : 'No graded picks yet') + '</span></div>' +
+    '<div class="tile' + (st.streak >= 3 ? ' hot' : '') + '"><span class="label">Streak</span><b>' + (st.streak >= 3 ? '🔥' : '') + st.streak + '</b><span class="muted small">' + (st.streak >= 3 ? 'Hot streak · ' : '') + 'straight right · best ' + st.best + '</span></div>' +
+    '<div class="tile"><span class="label">Bonus pack</span>' + bonusTile + '</div></div>';
+  const lockedN = wkGames.length - open.length, emptyOpen = open.filter((g) => !myPicks[g.id]).length;
+  h += '<div class="panel"><div class="panel-head"><h3>Your picks</h3><span class="muted small">Tap the team you think wins. Picks lock at kickoff' + (lockedN && open.length ? ' (' + lockedN + ' locked)' : '') + '.</span></div>' +
+    (open.length ? '<div class="mpbar">' + (emptyOpen ? '<button type="button" class="btn small" id="mp-fill">Fill ' + emptyOpen + ' with the model’s picks</button>' : '') +
+      (open.some((g) => myPicks[g.id]) ? '<button type="button" class="btn small ghost" id="mp-clear">Clear open picks</button>' : '') + '</div>' : '') +
+    '<div class="mplist">' + wkGames.map((g) => {
+      const mine = myPicks[g.id], res = myPickRes(g), locked = gStarted(g);
+      const side = (t, home) => {
+        const on = mine === t, p = home ? g.p : 1 - g.p;
+        return '<button type="button" class="mpteam' + (on ? ' on' : '') + (on && res ? ' r-' + res : '') + '" data-mp="' + g.id + '" data-t="' + t + '" aria-pressed="' + on + '"' + (locked ? ' disabled' : '') +
+          ' aria-label="' + esc((on ? 'Your pick: ' : 'Pick ') + full(t) + (locked ? ', locked' : '')) + '"><span class="abbr">' + t + '</span><span class="tn">' + esc(nick(t)) + '</span>' +
+          (g.done ? '<span class="num mpsc">' + (home ? g.hs : g.as) + '</span>' : '<span class="muted small num mpp" title="Model win chance">' + pct(p) + '</span>') + '</button>';
+      };
+      const tag = res === 'w' ? '<span class="res w" title="Right">✓</span>' : res === 'l' ? '<span class="res l" title="Wrong">✗</span>' : res === 't' ? '<span class="res t">Tie</span>'
+        : locked ? (mine ? '<span class="muted small" title="Locked at kickoff">Locked</span>' : '<span class="muted small">No pick</span>') : '';
+      return '<div class="mprow' + (isMyGame(g) ? ' mine' : '') + '"><span class="mpwhen muted small">' + (g.done ? 'Final' : kick(g)) + '</span>' + side(g.a, false) + '<span class="mpat muted" aria-hidden="true">@</span>' + side(g.h, true) + '<span class="mpres">' + tag + '</span></div>';
+    }).join('') + '</div>' +
+    (s.n ? '<p class="shareline">' + shareBtn('mypicks', 'Share scorecard') + '</p>' : '') + '</div>';
+  const wks = Object.keys(st.wk).map(Number).sort((a, b) => b - a), got = bonusWeeks();
+  if (wks.length) h += '<div class="panel"><div class="panel-head"><h3>Your weeks</h3><span class="muted small">' + st.n + ' pick' + (st.n === 1 ? '' : 's') + ' · best streak ' + st.best + '</span></div><div class="tablewrap"><table><thead><tr><th class="l">Week</th><th>Record</th><th>Right</th><th class="l">Bonus</th></tr></thead><tbody>' +
+    wks.map((w) => { const x = st.wk[w]; return '<tr' + (w === pkWeek ? ' class="hl"' : '') + '><td class="l"><button type="button" class="linkbtn" data-mpwk="' + w + '">Week ' + w + '</button></td><td class="num">' + recTxt(x.w, x.l, x.t) + (x.open ? ' <span class="muted small">+' + x.open + ' to play</span>' : '') + '</td><td class="num">' + (x.w + x.l ? pct(x.w / (x.w + x.l)) : '–') + '</td><td class="l">' + (got.includes(w) ? '<span class="res w">Earned</span>' : x.complete ? '<span class="muted">–</span>' : '<span class="muted">Live</span>') + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
+  h += '<p class="muted small">Your picks and record are saved in this browser only. Results update with each site refresh after games go final.</p>';
+  box.innerHTML = h;
+  box.querySelector('#pk-prev').onclick = () => { pkWeek--; renderPools(); };
+  box.querySelector('#pk-next').onclick = () => { pkWeek++; renderPools(); };
+  box.querySelectorAll('[data-mp]').forEach((b) => b.onclick = () => { const g = gameById(b.dataset.mp); if (!g) return; if (!setMyPick(g, b.dataset.t)) toast('That game has kicked off, so its pick is locked.'); renderPools(); });
+  box.querySelectorAll('[data-mpwk]').forEach((b) => b.onclick = () => { pkWeek = +b.dataset.mpwk; renderPools(); });
+  const f = box.querySelector('#mp-fill'); if (f) f.onclick = () => { open.forEach((g) => { if (!myPicks[g.id]) myPicks[g.id] = g.p >= 0.5 ? g.h : g.a; }); prefs.set('mypicks', myPicks); renderPools(); };
+  const c = box.querySelector('#mp-clear'); if (c) c.onclick = () => { open.forEach((g) => { delete myPicks[g.id]; }); prefs.set('mypicks', myPicks); renderPools(); };
 }

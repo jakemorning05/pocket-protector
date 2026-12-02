@@ -24,6 +24,7 @@ for y in $(seq $FIRST $SEASON); do
 done
 get "stats_player/stats_player_week_$SEASON.csv" "stats_player_week_$SEASON.csv"
 get draft_picks/draft_picks.csv draft_picks.csv   # rates quarterbacks with little NFL history by draft slot
+get "rosters/roster_$SEASON.csv" "roster_$SEASON.csv" || echo "roster download failed; Play tab keeps the last player details"   # jersey numbers + birth dates (Play tab)
 "${PYTHON:-python3}" pipeline/manual_results.py   # final scores nflverse hasn't posted yet (overrides.json)
 "${PYTHON:-python3}" pipeline/weather.py          # Open-Meteo kickoff forecasts for outdoor games -> data/weather.json
 
@@ -46,6 +47,7 @@ cd pipeline
 "$PY" players.py
 "$PY" fantasy.py
 "$PY" player_impact.py || echo "impact ratings failed; keeping the last player_impact.json"   # Player Impact Ratings (0-100) from play-by-play
+"$PY" play_data.py || echo "play data failed; keeping the last play.json"   # cards + daily game (bio, pool, daily answers)
 "$PY" injury_list.py
 if [ "$SAT" = 1 ]; then
   # Kalshi prices for Sunday/Monday games, logged after Friday's injury designations; on any failure the early leans stay up

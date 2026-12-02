@@ -1,6 +1,6 @@
 const { chromium, devices } = require('playwright');
 const OUT = require('os').tmpdir() + '/';
-const VIEWS = ['week', 'matchup', 'rankings', 'teams', 'playoffs', 'betting', 'parlays', 'college', 'draft', 'fantasy', 'pools', 'stats', 'news', 'model', 'about'];
+const VIEWS = ['week', 'matchup', 'rankings', 'teams', 'playoffs', 'betting', 'parlays', 'college', 'draft', 'fantasy', 'pools', 'stats', 'news', 'model', 'about', 'play'];
 (async () => {
   const b = await chromium.launch();
   for (const [label, opts] of [['desk', { viewport: { width: 1280, height: 900 } }], ['phone', devices['iPhone 13']]]) {

@@ -93,12 +93,15 @@ def datasets():
                                  'min_season': {}, 'players': {}, 'weeks': {}, 'season_rows': [], 'games': {}})
     lazy['impact_games'] = imp.pop('games', {})
     lazy['impact'] = imp
+    # Play tab (pipeline/play_data.py): player details, the daily-guess pool and its answers
+    lazy['play'] = load('play', {'season': 2026, 'start': '', 'roster': False, 'bio': {}, 'pool': [], 'daily': {}})
     return inline, lazy
 
 
-def body(inline, lazy_map, lazy_inline=None):
+def body(inline, lazy_map, lazy_inline=None, play_url=''):
     """The page body. lazy_map: name -> URL of its static JSON file (public site). lazy_inline: the same data embedded
-    instead (Claude preview, which is a single file and can't fetch neighbors)."""
+    instead (Claude preview, which is a single file and can't fetch neighbors). play_url: docs/play.js, loaded on the
+    first visit to Play; without one (the preview) play.js is inlined at the end."""
     blocks = ''.join(f'<script type="application/json" id="j-{k}">{jdump(v)}</script>\n' for k, v in inline.items())
     blocks += ''.join(f'<script type="application/json" id="lz-{k}">{jdump(v)}</script>\n' for k, v in (lazy_inline or {}).items())
     out = read('src', 'app2_body.html')
@@ -106,8 +109,18 @@ def body(inline, lazy_map, lazy_inline=None):
                       ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__LIVE__*/', read('src', 'live.js')), ('/*__IMPACT__*/', read('src', 'impact.js'))]:
         assert out.count(key) == 1, key
         out = out.replace(key, text)
+    assert out.count("'__PLAYJS__'") == 1 and out.count('<!--__PLAYSRC__-->') == 1
+    out = out.replace("'__PLAYJS__'", json.dumps(play_url)).replace('<!--__PLAYSRC__-->', '' if play_url else '<script>\n' + read('src', 'play.js') + '</script>')
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'
     return out
+
+
+def write_play_js():
+    """docs/play.js (the Play tab's code, fetched on first visit); returns its URL with a content hash."""
+    text = read('src', 'play.js')
+    assert '</script' not in text
+    open(P('docs', 'play.js'), 'w', encoding='utf-8').write(text)
+    return 'play.js?v=' + hashlib.sha1(text.encode()).hexdigest()[:10]
 
 
 def write_lazy(lazy):
@@ -130,7 +143,7 @@ def main():
     style = read('src', 'style.css.html')
     inline, lazy = datasets()
     urls = write_lazy(lazy)
-    page, preview = body(inline, urls), body(inline, {}, lazy)
+    page, preview = body(inline, urls, play_url=write_play_js()), body(inline, {}, lazy)
     # artifact fragment
     assert page.count("'__BASE__'") == 1
     frag = (f'<!DOCTYPE html>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{TITLE}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
@@ -162,9 +175,9 @@ def main():
     open(P('docs', 'CNAME'), 'w').write(DOMAIN)
     open(P('docs', 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n')
     # all inline scripts, for a syntax check with `node --check`
-    open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', page, re.S)))
+    open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', preview, re.S)))
     n = gamepages.build(SITE_URL, ANALYTICS, CFG.get('newsletter', {}))
-    lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy)
+    lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy) + os.path.getsize(P('docs', 'play.js'))
     print(f'{n} game pages · docs/index.html {len(doc.encode()):,} bytes (+{lz:,} loaded on demand) · pocket-protector.html {len(frag.encode()):,} bytes')
 
 
