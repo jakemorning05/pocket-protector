@@ -1436,7 +1436,7 @@ const needsData = (view, names, fn) => function () {
 renderCollege = needsData('college', ['college'], renderCollege); renderDraft = needsData('draft', ['draft'], renderDraft);
 renderParlays = needsData('parlays', ['parlays'], renderParlays); renderNews = needsData('news', ['news_items'], renderNews);
 // ---------- Play: daily guess-the-player and Impact card packs. Its code (play.js) and data load on first visit ----------
-let playTab = prefs.get('playTab', 'daily'), playJsWait = null;
+let playTab = prefs.get('playTab', 'daily'), playJsWait = null, playGift = '';
 const PLAY_JS = '__PLAYJS__';   // docs/play.js?v=<hash>; empty in the Claude preview, where play.js is inline
 function loadPlayJs() {
   if (window.PP_PLAY) return Promise.resolve();
@@ -1491,7 +1491,12 @@ function route() {
   let v = v0;
   if (v === 'startsit' || v === 'trade') { applyFantasyLink(v, new URLSearchParams(qs || '')); v = 'fantasy'; history.replaceState(null, '', location.pathname + location.search + '#fantasy'); }
   if (v === 'impact') { statMode = 'impact'; prefs.set('statMode', statMode); v = 'stats'; history.replaceState(null, '', location.pathname + location.search + '#stats'); }
-  if (v === 'daily' || v === 'packs' || v === 'binder') { playTab = v; prefs.set('playTab', v); v = 'play'; }
+  if (v === 'daily' || v === 'packs' || v === 'binder') {
+    playTab = v; prefs.set('playTab', v);
+    const gift = new URLSearchParams(qs || '').get('gift');   // private unlock link: play.js checks it, then the code leaves the address bar
+    if (gift) { playGift = gift; playTab = 'binder'; history.replaceState(null, '', location.pathname + location.search + '#binder'); }
+    v = 'play';
+  }
   if (v === 'mypicks') { poolView = 'mine'; prefs.set('pool', 'mine'); const w = +new URLSearchParams(qs || '').get('w'); if (w >= 1 && w <= 18) pkWeek = w; v = 'pools'; history.replaceState(null, '', location.pathname + location.search + '#pools'); }
   wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
   const name = VIEWS[v] ? v : 'week';

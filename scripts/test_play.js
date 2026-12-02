@@ -200,6 +200,29 @@ const wrong = (d, n) => PLAY.pool.filter((pid) => pid !== ANS(d)).slice(0, n);
     ok((await ls('packs')).bonus === 0 && !(await p.$('#rip')), 'opening it uses the bonus');
     await noOverflow('Packs');
 
+    // ---------- private unlock link (GIFT=<code> node scripts/test_play.js to check the real code) ----------
+    {
+      const c3 = await b.newContext(dev); const g = await c3.newPage(); const e3 = [];
+      g.on('pageerror', (e) => e3.push(e.message));
+      await g.route(/^https?:\/\/(?!localhost)/, (r) => r.abort());
+      await g.goto(URL + '?g=' + label + '#binder?gift=not-the-code'); await g.waitForTimeout(900);
+      ok((await g.textContent('#toast')).includes('isn’t valid') && !(await g.evaluate(() => localStorage.getItem('gm:binder'))), 'a wrong unlock code changes nothing');
+      ok((await g.evaluate(() => location.hash)) === '#binder', 'the code is removed from the address bar');
+      if (process.env.GIFT) {
+        await g.evaluate(() => localStorage.setItem('gm:binder', JSON.stringify({ x: 0 })));
+        const id0 = IMP.thru + ':' + IMP.weeks[IMP.thru][0][0];
+        await g.evaluate((id) => localStorage.setItem('gm:binder', JSON.stringify({ [id]: 3 })), id0);
+        await g.goto(URL + '?g2=' + label + '#binder?gift=' + encodeURIComponent(process.env.GIFT)); await g.waitForTimeout(900);
+        const bb = await g.evaluate(() => JSON.parse(localStorage.getItem('gm:binder')));
+        const allIds = Object.entries(IMP.weeks).flatMap(([w, rows]) => rows.map((r) => w + ':' + r[0]));
+        ok(allIds.every((id) => bb[id] >= 1) && bb[id0] === 3, 'the real code fills the binder with all ' + allIds.length + ' cards and keeps duplicates');
+        ok((await g.textContent('.binderhead')).replace(/\s+/g, ' ').includes(allIds.length + ' / ' + allIds.length), 'Binder reads ' + allIds.length + ' / ' + allIds.length);
+        ok((await g.textContent('#toast')).includes('Unlocked'), 'a toast confirms the unlock');
+      } else console.log('SKIP real unlock code (set GIFT=...)');
+      ok(!e3.length, 'no script errors on the unlock link' + (e3.length ? ': ' + e3.join(' | ') : ''));
+      await c3.close();
+    }
+
     // ---------- failures ----------
     const ctx2 = await b.newContext(dev); const q = await ctx2.newPage(); const e2 = [];
     q.on('pageerror', (e) => e2.push(e.message));

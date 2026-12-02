@@ -219,7 +219,22 @@
 
   // ---------- the tab ----------
   const DOT = '<i class="sdot" aria-hidden="true"></i>';
+  // private unlock link (#binder?gift=<code>): only the code's SHA-256 is stored here. Adds one of every card rated so far
+  // to this browser's binder, keeping duplicates already owned. Reusing the link later adds the newer weeks.
+  const GIFT_HASH = '1b685489bf3a9ff752a9a1abbee2adab728cab9a1f81676a7056bc280dcedfac';
+  async function giftCheck(code) {
+    let hex = '';
+    try { hex = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(code)))].map((x) => x.toString(16).padStart(2, '0')).join(''); } catch (e) { hex = ''; }
+    if (hex !== GIFT_HASH) { toast('That unlock link isn’t valid.'); return; }
+    const b = binder(); let added = 0;
+    for (const [wk, rows] of Object.entries(IMPACT.weeks)) for (const r of rows) { const id = wk + ':' + r[0]; if (!b[id]) { b[id] = 1; added++; } }
+    prefs.set('binder', b);
+    selCard = ''; bSet = 'all'; bPos = 'ALL'; bRar = 'all'; bOwn = 'own'; bMore = false;
+    toast(added ? 'Unlocked ' + added.toLocaleString() + ' cards: your binder is complete.' : 'You already have every card.');
+    if (curView === 'play') renderPlay();
+  }
   function render(el) {
+    if (playGift) { const code = playGift; playGift = ''; giftCheck(code); }
     const sub = ['daily', 'packs', 'binder'].includes(playTab) ? playTab : 'daily';
     const pk = packs(), D = daily(), today = etDay();
     const ready = { daily: !(D.games[today] && D.games[today].st), packs: pk.daily !== localDay() || pk.bonus > 0 };
