@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 5:15 PM ET)
+# Model briefing (updated Wed, Dec 2, 6:15 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -68,7 +68,7 @@
 - Drew Lock: IR with elbow tendinitis; out at least four weeks
 - Jalen Milroe: One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.
 - Jameis Winston: Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet.
-- Jake Haener: Signed to the Giants' active roster yesterday; in the mix if Winston's hamstring keeps him out Sunday, per Garafolo.
+- Jake Haener: Waived by the Giants to make room for Von Miller, per Pelissero.
 - T.J. Bass: Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.
 - Dyami Brown: Back at practice, per PFT.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
@@ -79,11 +79,11 @@
 - Harold Fannin: Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.
 - Kedon Slovis: Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.
 - Jeremiyah Love: Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.
-- J.K. Dobbins: Parting ways with Denver and expected to go on waivers, per Schefter.
-- RJ Harvey: Poised to return as early as this week, per Schefter.
+- J.K. Dobbins: Officially waived by Denver, per Pelissero and Schefter.
+- RJ Harvey: Designated for return from IR; 21-day practice window open, not yet a clearance he'll play Sunday vs Miami, per Schefter.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
-- Tank Bigsby: Designated for return from IR; 21-day practice window is open, not a clearance he'll play Sunday vs the Cardinals, per PFT.
+- Tank Bigsby: Designated for return from IR; limited at Wednesday practice (abdomen), per PFT. Not a clearance he'll play Sunday vs the Cardinals.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
@@ -99,9 +99,14 @@
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Jerry Jeudy: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 - KC Concepcion: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
+- DeVonta Smith: Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.
+- Saquon Barkley: Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 
 ## Recent headlines
 
+- PHI: Eagles WR DeVonta Smith missed Wednesday practice with glute and elbow injuries, per PFT's Josh Alper. In the same Eagles report, Saquon Barkley (neck), Tank Bigsby (abdomen), and Cooper DeJean (concussion) were limited. That's a Wednesday practice report only, not official Sunday designations yet. (Pro Football Talk, Dec 2)
+- DEN: The Broncos designated RB RJ Harvey for return from IR, per Adam Schefter. That opens his 21-day practice window; it is not yet a clearance he'll play Sunday against Miami. (Adam Schefter, Dec 2)
+- NYG: The Giants waived QB Jake Haener to make room for Von Miller, per Tom Pelissero. (Tom Pelissero, Dec 2)
 - NYG: The Giants claimed LB Von Miller off waivers, per Adam Schefter. Tom Pelissero says the Cowboys already paid most of his $5.5 million, so New York only owes the remaining $433,333 in prorated minimum salary plus $70,588.24 for each game he's active. Ian Rapoport and Mike Garafolo also have the claim. (Adam Schefter and Tom Pelissero, Dec 2)
 - NO: Tyler Shough is not going on IR, but Pro Football Talk says it's unclear if he'll return in 2026. That matches Kellen Moore's plan to avoid IR and see how the AC joint sprain responds, with more doubt on a 2026 return than the earlier few-weeks lean. (Pro Football Talk, Dec 2)
 - CLE: Browns WRs Jerry Jeudy and KC Concepcion were limited at Wednesday practice, per Pro Football Talk. That's a Wednesday practice report, not official Sunday designations. (Pro Football Talk, Dec 2)
@@ -111,9 +116,6 @@
 - KC: The Chiefs have officially ruled out OL Trey Smith and Jaylon Moore for Thursday night vs the Rams, per Jeremy Fowler. That confirms Andy Reid's earlier lean that Smith was a good chance to sit. (Jeremy Fowler, Dec 2)
 - JAX: Jaguars who didn't practice Wednesday: RB Bhayshul Tuten (ankle, foot), WR Parker Washington (shoulder), and TE Brenton Strange (concussion), per Adam Schefter. That's a Wednesday practice report, not official Week 13 designations yet. (Adam Schefter, Dec 2)
 - DET: Bobby Wagner is officially on the Lions practice squad, per Jeremy Fowler. (Jeremy Fowler, Dec 2)
-- TB: The Buccaneers placed RB Kenny Gainwell on injured reserve with a shoulder injury, sidelining him for at least four weeks, per Adam Schefter. Ian Rapoport also reports the club signed RB Craig Reynolds to the practice squad. (Adam Schefter and Ian Rapoport, Dec 2)
-- PHI: The Eagles designated RB Tank Bigsby for return, per Pro Football Talk. That opens the 21-day practice window; it is not a clearance he'll play Sunday vs the Cardinals. (Pro Football Talk, Dec 2)
-- PHI: The Eagles are signing RB AJ Dillon to the practice squad today, per Jordan Schultz. (Jordan Schultz, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
