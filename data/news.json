@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 5:15 PM ET",
+ "asof": "Wed, Dec 2, 6:15 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -14,7 +14,7 @@
   "Kenny Gainwell"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Now Minnesota’s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
@@ -53,7 +53,7 @@
   "Drew Lock": "IR with elbow tendinitis; out at least four weeks",
   "Jalen Milroe": "One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.",
   "Jameis Winston": "Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet.",
-  "Jake Haener": "Signed to the Giants' active roster yesterday; in the mix if Winston's hamstring keeps him out Sunday, per Garafolo.",
+  "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.",
   "Dyami Brown": "Back at practice, per PFT.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
@@ -64,11 +64,11 @@
   "Harold Fannin": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
   "Kedon Slovis": "Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.",
   "Jeremiyah Love": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
-  "J.K. Dobbins": "Parting ways with Denver and expected to go on waivers, per Schefter.",
-  "RJ Harvey": "Poised to return as early as this week, per Schefter.",
+  "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
+  "RJ Harvey": "Designated for return from IR; 21-day practice window open, not yet a clearance he'll play Sunday vs Miami, per Schefter.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
-  "Tank Bigsby": "Designated for return from IR; 21-day practice window is open, not a clearance he'll play Sunday vs the Cardinals, per PFT.",
+  "Tank Bigsby": "Designated for return from IR; limited at Wednesday practice (abdomen), per PFT. Not a clearance he'll play Sunday vs the Cardinals.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
@@ -83,9 +83,32 @@
   "Tyrone Tracy Jr.": "IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Jerry Jeudy": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
-  "KC Concepcion": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
+  "KC Concepcion": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
+  "DeVonta Smith": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
+  "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
  },
  "items": [
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles WR DeVonta Smith missed Wednesday practice with glute and elbow injuries, per PFT's Josh Alper. In the same Eagles report, Saquon Barkley (neck), Tank Bigsby (abdomen), and Cooper DeJean (concussion) were limited. That's a Wednesday practice report only, not official Sunday designations yet.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-missed-practice-on-wednesday"
+  },
+  {
+   "team": "DEN",
+   "tag": "Roster",
+   "text": "The Broncos designated RB RJ Harvey for return from IR, per Adam Schefter. That opens his 21-day practice window; it is not yet a clearance he'll play Sunday against Miami.",
+   "src": "Adam Schefter, Dec 2",
+   "url": "https://x.com/AdamSchefter/status/2128260868945444925"
+  },
+  {
+   "team": "NYG",
+   "tag": "Roster",
+   "text": "The Giants waived QB Jake Haener to make room for Von Miller, per Tom Pelissero.",
+   "src": "Tom Pelissero, Dec 2",
+   "url": "https://x.com/TomPelissero/status/2128264561153491214"
+  },
   {
    "team": "NYG",
    "tag": "Roster",
@@ -810,7 +833,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Baker Mayfield (foot) was limited Thursday but is \u201ctrending in the right direction\u201d for Sunday against Detroit.",
+   "text": "Baker Mayfield (foot) was limited Thursday but is “trending in the right direction” for Sunday against Detroit.",
    "src": "NFL.com, Nov 20",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
   },
@@ -929,21 +952,21 @@
   {
    "team": "SF",
    "tag": "Result",
-   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck\u2019s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
+   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck’s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "MIN",
    "tag": "Result",
-   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland\u2019s 27-24 upset of Houston. The model\u2019s Panthers pick at New Orleans (20-17) came through.",
+   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland’s 27-24 upset of Houston. The model’s Panthers pick at New Orleans (20-17) came through.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "LV",
    "tag": "Injury",
-   "text": "Brock Bowers was ruled out with an ankle injury during Sunday\u2019s game against Seattle.",
+   "text": "Brock Bowers was ruled out with an ankle injury during Sunday’s game against Seattle.",
    "src": "Yahoo Sports live updates, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
@@ -957,21 +980,21 @@
   {
    "team": "KC",
    "tag": "Injury",
-   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday\u2019s practice.",
+   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday’s practice.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "HOU",
    "tag": "Injury",
-   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston\u2019s lead back at Cleveland.",
+   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston’s lead back at Cleveland.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "The Saints activated Travis Etienne from injured reserve, and he\u2019ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs\u2019 carries.",
+   "text": "The Saints activated Travis Etienne from injured reserve, and he’ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs’ carries.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers"
   },
@@ -1020,7 +1043,7 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn\u2019t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
+   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn’t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
    "src": "Yahoo Sports, Nov 13",
    "url": "https://sports.yahoo.com/articles/kenneth-walker-travis-etienne-more-130000022.html"
   },
@@ -1069,7 +1092,7 @@
   {
    "team": "DET",
    "tag": "Injury",
-   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning\u2019s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
+   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning’s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
    "src": "NFL.com injury report, Nov 12",
    "url": "https://www.nfl.com/injuries/league/2026/reg10"
   },
@@ -1307,7 +1330,7 @@
   {
    "team": "JAX",
    "tag": "Trade",
-   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville\u2019s ratings catch up as they play.",
+   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville’s ratings catch up as they play.",
    "src": "ESPN, Nov 9",
    "url": "https://www.espn.com/nfl/story/_/id/50435639/jaguars-get-eagles-jordan-davis-blockbuster-trade"
   },
@@ -1790,6 +1813,33 @@
    "game": "2026_13_CIN_CLE",
    "status": "Limited",
    "note": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
+   "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "pos": "RB",
+   "game": "2026_13_MIA_DEN",
+   "status": "IR-DFR",
+   "note": "Designated for return from IR; 21-day practice window open, not yet a clearance for Sunday, per Schefter.",
+   "src": "Adam Schefter, Dec 2"
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "pos": "WR",
+   "game": "2026_13_PHI_ARI",
+   "status": "DNP",
+   "note": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
+   "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "pos": "RB",
+   "game": "2026_13_PHI_ARI",
+   "status": "Limited",
+   "note": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
    "src": "Pro Football Talk, Dec 2"
   }
  ]
