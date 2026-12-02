@@ -101,8 +101,8 @@
    "seen": "2026-12-02"
   },
   "Trey Smith": {
-   "note": "Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid",
-   "seen": "2026-12-01"
+   "note": "Officially ruled out Thursday vs the Rams, per Fowler.",
+   "seen": "2026-12-02"
   },
   "Deebo Samuel": {
    "note": "Rapoport says he didn't suffer a major injury; good sign, not a clearance",
@@ -129,12 +129,12 @@
    "seen": "2026-12-02"
   },
   "Tyler Shough": {
-   "note": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
-   "seen": "2026-12-01"
+   "note": "AC joint sprain; Kellen Moore says he'll be out a few weeks. They're avoiding IR for now and will see how he responds; Rapoport says he could play sooner than later if it goes well. Spencer Rattler is QB1.",
+   "seen": "2026-12-02"
   },
   "Spencer Rattler": {
-   "note": "Saints QB1 with Tyler Shough out (separated right shoulder, roughly six weeks)",
-   "seen": "2026-12-01"
+   "note": "Saints QB1 with Tyler Shough out a few weeks (AC joint sprain); the team is avoiding IR for now, per Rapoport.",
+   "seen": "2026-12-02"
   },
   "Jaycee Horn": {
    "note": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
@@ -153,7 +153,7 @@
    "seen": "2026-12-02"
   },
   "Jameis Winston": {
-   "note": "Hamstring; we'll see how he looks in practice today ahead of Sunday vs the 49ers, per Garafolo. Not an official designation yet.",
+   "note": "Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet.",
    "seen": "2026-12-02"
   },
   "Jake Haener": {
@@ -230,6 +230,42 @@
   },
   "Craig Reynolds": {
    "note": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
+   "seen": "2026-12-02"
+  },
+  "Jaylon Moore": {
+   "note": "Officially ruled out Thursday vs the Rams, per Fowler.",
+   "seen": "2026-12-02"
+  },
+  "Abdul Carter": {
+   "note": "DNP Wednesday (neck), per Schefter. Not an official Sunday designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Malik Nabers": {
+   "note": "DNP Wednesday (heel), per Schefter. Not an official Sunday designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Cam Skattebo": {
+   "note": "DNP Wednesday (calf), per Schefter. Not an official Sunday designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Bhayshul Tuten": {
+   "note": "DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Parker Washington": {
+   "note": "DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Brenton Strange": {
+   "note": "DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.",
+   "seen": "2026-12-02"
+  },
+  "Bobby Wagner": {
+   "note": "Officially on the Lions practice squad, per Fowler.",
+   "seen": "2026-12-02"
+  },
+  "Tyrone Tracy Jr.": {
+   "note": "IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.",
    "seen": "2026-12-02"
   }
  }
