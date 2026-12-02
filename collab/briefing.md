@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 9:20 AM ET)
+# Model briefing (updated Wed, Dec 2, 12:20 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -8,16 +8,16 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 46% | +0.9 | +2.5 | 48.2 | 42.5 |
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 27% | -10.5 | +6.5 | 42.7 | 42.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 28% | -10.5 | +6.5 | 42.7 | 42.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 28% | -7.9 | +6.5 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 62% | +0.3 | -3.5 | 49.0 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 75% | +10.3 | -7.0 | 40.3 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 29% | -3.9 | +6.5 | 44.8 | 45.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +4.5 | 44.6 | 44.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 92% | +17.8 | -16.5 | 37.6 | 36.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 33% | -6.5 | +4.5 | 44.6 | 44.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.6 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 35% | -2.7 | +4.5 | 39.7 | 38.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.6 | 42.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 18% | -11.2 | +9.5 | 46.6 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 70% | +4.9 | -6.5 | 45.3 | 43.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 38.2 | 39.5 |
 | DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.8 | -6.5 | 49.8 | 51.5 |
@@ -69,9 +69,11 @@
 - Jalen Milroe: Now Sam Darnold's backup after Drew Lock went on IR (elbow)
 - Jameis Winston: Hamstring; we'll see how he looks in practice today ahead of Sunday vs the 49ers, per Garafolo. Not an official designation yet.
 - Jake Haener: Signed to the Giants' active roster yesterday; in the mix if Winston's hamstring keeps him out Sunday, per Garafolo.
+- T.J. Bass: Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.
 
 ## Recent headlines
 
+- DAL: Cowboys G T.J. Bass will have arthroscopic surgery on his left knee Thursday and is likely to miss the rest of the regular season, per Todd Archer. That throws the offensive line into potential flux for Monday at Seattle. That's a lean, not an official IR designation. (Todd Archer, Dec 2)
 - NYG: Giants QB Jameis Winston is dealing with a hamstring injury, per Mike Garafolo. The team signed Jake Haener to the active roster yesterday, and we'll see how Winston looks in practice today ahead of Sunday vs the 49ers. That's not an official Week 13 designation yet. (Mike Garafolo, Dec 2)
 - SEA: The Seahawks placed QB Drew Lock on injured reserve with elbow tendinitis that has had him on the injury report since Week 6. He'll miss at least four weeks, and Jalen Milroe is now Sam Darnold's backup, per Tom Pelissero. Mike Garafolo also has the four-week minimum. (Tom Pelissero and Mike Garafolo, Dec 1)
 - KC: Kenneth Walker III (groin) is expected to play Thursday against the Rams, per Andy Reid via Nate Taylor. Reid said he did a nice job. In the same report, Reid said there's a good chance OG Trey Smith (left ankle) is out. Field Yates also has Walker set to return. That's a coach lean, not official inactives yet. (Nate Taylor and Field Yates, Dec 1)
@@ -83,7 +85,6 @@
 - CLE: Deshaun Watson is out for the season with a fractured left tibial plateau, ligament damage and a torn left ACL. He stayed in the hospital overnight, had surgery today, and another surgery is expected in the coming months. Tom Pelissero says he should have a chance to play at some point in 2027. Shedeur Sanders starts Week 13 against Cincinnati. (Adam Schefter and Tom Pelissero, Nov 30)
 - MIA: Dolphins WR Malik Washington tore his ACL and is out for the season, per Ian Rapoport and Mike Garafolo. That's a step past yesterday's downgrade to out with the knee. (Ian Rapoport and Mike Garafolo, Nov 30)
 - JAX: Liam Coen confirmed LT Walker Little and CB Jarrian Jones are both done for the season with knee injuries, per Ian Rapoport. That's firmer than yesterday's ruled-out-for-the-game word. (Ian Rapoport, Nov 30)
-- CAR: Jonathon Brooks has been downgraded to out for Week 12 with a groin injury, per Underdog NFL. He will miss tonight's game at Tampa Bay. (Underdog NFL, Nov 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
