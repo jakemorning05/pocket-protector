@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 1:20 PM ET",
+ "asof": "Wed, Dec 2, 1:50 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -8,10 +8,11 @@
   "Michael Wilson",
   "Rhamondre Stevenson",
   "Malik Washington",
-  "Xavier Legette"
+  "Xavier Legette",
+  "Dallas Goedert"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Now Minnesota’s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
@@ -22,7 +23,7 @@
   "Kyle McCord": "Starts at QB through Week 13 while Malik Willis is on IR",
   "Mason Rudolph": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
   "Christian Watson": "Concussion in Week 12; 11 days until Week 13 at New Orleans",
-  "Tyler Higbee": "Chest; limited at Monday practice, no Week 13 designation yet",
+  "Tyler Higbee": "Chest; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
   "Colston Loveland": "IR (knee); Ben Johnson says he should be back at some point this year",
   "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
@@ -39,9 +40,9 @@
   "Trey Smith": "Good chance he's out Thursday vs the Rams (left ankle), per Andy Reid",
   "Deebo Samuel": "Rapoport says he didn't suffer a major injury; good sign, not a clearance",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
-  "Kyren Williams": "Toe; limited at Monday practice, no designation yet",
+  "Kyren Williams": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
-  "Will Anderson": "Eye; back at the facility and the outlook is positive, not a clearance",
+  "Will Anderson": "Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.",
   "Jonathon Brooks": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
   "Tyler Shough": "Separated right shoulder, roughly a six-week injury that could end his season; Spencer Rattler is QB1",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (separated right shoulder, roughly six weeks)",
@@ -55,9 +56,47 @@
   "Dyami Brown": "Back at practice, per PFT.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
   "Isiah Pacheco": "Lions opened his practice window, per Schefter.",
-  "DeShon Elliott": "Headed to IR and likely out for the season, per PFT. That's the report, not an official designation yet."
+  "DeShon Elliott": "Headed to IR and likely out for the season, per PFT. That's the report, not an official designation yet.",
+  "Dallas Goedert": "Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.",
+  "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
+  "Harold Fannin": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet."
  },
  "items": [
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams RB Kyren Williams and TE Tyler Higbee have no injury designation for Thursday night vs the Chiefs and are good to go, per Adam Schefter. That's a step past Monday's limited practice listings.",
+   "src": "Adam Schefter, Dec 2",
+   "url": "https://x.com/AdamSchefter/status/2128197956033757233"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys DT Quinnen Williams is dealing with an oblique strain, but Brian Schottenheimer expects him to do something at practice and play Monday against the Seahawks, per Todd Archer. That's a coach lean, not official inactives yet.",
+   "src": "Todd Archer, Dec 2",
+   "url": "https://x.com/toddarcher/status/2128196254098219081"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles TE Dallas Goedert suffered a shoulder injury on Thanksgiving against the Cowboys, has been in a sling, and will miss this week's game, sources tell Ian Rapoport. He's considered week-to-week.",
+   "src": "Ian Rapoport, Dec 2",
+   "url": "https://x.com/RapSheet/status/2128192467165913430"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns TE Harold Fannin has been placed in concussion protocol and will not practice Wednesday, per Pro Football Talk. That's a Wednesday practice status, not an official Week 13 designation yet.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://x.com/ProFootballTalk/status/2128191825840320868"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Will Anderson is officially back at practice, per Ian Rapoport. That's a step past the earlier report he was back at the facility with a positive outlook, and still not a clearance for Sunday vs the Steelers.",
+   "src": "Ian Rapoport, Dec 2",
+   "url": "https://x.com/RapSheet/status/2128191260032995424"
+  },
   {
    "team": "KC",
    "tag": "Injury",
@@ -621,7 +660,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Baker Mayfield (foot) was limited Thursday but is \u201ctrending in the right direction\u201d for Sunday against Detroit.",
+   "text": "Baker Mayfield (foot) was limited Thursday but is “trending in the right direction” for Sunday against Detroit.",
    "src": "NFL.com, Nov 20",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
   },
@@ -740,21 +779,21 @@
   {
    "team": "SF",
    "tag": "Result",
-   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck\u2019s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
+   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck’s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "MIN",
    "tag": "Result",
-   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland\u2019s 27-24 upset of Houston. The model\u2019s Panthers pick at New Orleans (20-17) came through.",
+   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland’s 27-24 upset of Houston. The model’s Panthers pick at New Orleans (20-17) came through.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "LV",
    "tag": "Injury",
-   "text": "Brock Bowers was ruled out with an ankle injury during Sunday\u2019s game against Seattle.",
+   "text": "Brock Bowers was ruled out with an ankle injury during Sunday’s game against Seattle.",
    "src": "Yahoo Sports live updates, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
@@ -768,21 +807,21 @@
   {
    "team": "KC",
    "tag": "Injury",
-   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday\u2019s practice.",
+   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday’s practice.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "HOU",
    "tag": "Injury",
-   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston\u2019s lead back at Cleveland.",
+   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston’s lead back at Cleveland.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "The Saints activated Travis Etienne from injured reserve, and he\u2019ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs\u2019 carries.",
+   "text": "The Saints activated Travis Etienne from injured reserve, and he’ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs’ carries.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers"
   },
@@ -831,7 +870,7 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn\u2019t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
+   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn’t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
    "src": "Yahoo Sports, Nov 13",
    "url": "https://sports.yahoo.com/articles/kenneth-walker-travis-etienne-more-130000022.html"
   },
@@ -880,7 +919,7 @@
   {
    "team": "DET",
    "tag": "Injury",
-   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning\u2019s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
+   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning’s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
    "src": "NFL.com injury report, Nov 12",
    "url": "https://www.nfl.com/injuries/league/2026/reg10"
   },
@@ -1118,7 +1157,7 @@
   {
    "team": "JAX",
    "tag": "Trade",
-   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville\u2019s ratings catch up as they play.",
+   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville’s ratings catch up as they play.",
    "src": "ESPN, Nov 9",
    "url": "https://www.espn.com/nfl/story/_/id/50435639/jaguars-get-eagles-jordan-davis-blockbuster-trade"
   },
@@ -1356,18 +1395,18 @@
    "team": "LA",
    "pos": "RB",
    "game": "2026_13_KC_LA",
-   "status": "Limited",
-   "note": "Toe; limited at Monday practice, no designation yet",
-   "src": "Underdog NFL, Nov 30"
+   "status": "Good to go",
+   "note": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
+   "src": "Adam Schefter, Dec 2"
   },
   {
    "player": "Tyler Higbee",
    "team": "LA",
    "pos": "TE",
    "game": "2026_13_KC_LA",
-   "status": "Limited",
-   "note": "Chest; limited at Monday practice, no designation yet",
-   "src": "Underdog NFL, Nov 30"
+   "status": "Good to go",
+   "note": "Chest; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
+   "src": "Adam Schefter, Dec 2"
   },
   {
    "player": "Kenneth Walker III",
@@ -1401,9 +1440,9 @@
    "team": "HOU",
    "pos": "DE",
    "game": "2026_13_HOU_PIT",
-   "status": "Positive outlook",
-   "note": "Eye; back at the facility, outlook positive, not a clearance",
-   "src": "Aaron Wilson, Nov 30"
+   "status": "Back at practice",
+   "note": "Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.",
+   "src": "Ian Rapoport, Dec 2"
   },
   {
    "player": "Deebo Samuel",
@@ -1466,6 +1505,33 @@
    "game": "2026_13_HOU_PIT",
    "status": "Headed to IR",
    "note": "Likely out for the season, per PFT. Not an official designation yet.",
+   "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "pos": "TE",
+   "game": "2026_13_PHI_ARI",
+   "status": "Out this week",
+   "note": "Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.",
+   "src": "Ian Rapoport, Dec 2"
+  },
+  {
+   "player": "Quinnen Williams",
+   "team": "DAL",
+   "pos": "DT",
+   "game": "2026_13_DAL_SEA",
+   "status": "Expected to play",
+   "note": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
+   "src": "Todd Archer, Dec 2"
+  },
+  {
+   "player": "Harold Fannin",
+   "team": "CLE",
+   "pos": "TE",
+   "game": "2026_13_CIN_CLE",
+   "status": "Concussion protocol",
+   "note": "Will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
    "src": "Pro Football Talk, Dec 2"
   }
  ]
