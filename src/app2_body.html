@@ -1211,7 +1211,8 @@ function renderDraft() {
 
 // ---------- growth: first-visit welcome, newsletter sign-up, partner links (all set in site_config.json) ----------
 const NL = CFG.nl || {}, AFF = CFG.aff || {};
-const nlKind = (u) => !u ? 'none' : /embeds\.beehiiv\.com/.test(u) ? 'beehiiv' : /substack\.com/.test(u) ? 'substack' : 'link';
+// a publication address (name.substack.com) gets a built-in email box; a profile link (substack.com/@name) or any other URL gets a button
+const nlKind = (u) => !u ? 'none' : /embeds\.beehiiv\.com/.test(u) ? 'beehiiv' : /^https?:\/\/[a-z0-9-]+\.substack\.com/i.test(u) && !/^https?:\/\/(www\.)?substack\.com/i.test(u) ? 'substack' : 'link';
 const NL_HIDE_DAYS = 30;
 const nlHidden = () => Date.now() - prefs.get('nlhide', 0) < NL_HIDE_DAYS * 864e5;
 function nlCard() {
