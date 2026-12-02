@@ -512,6 +512,46 @@ svg.chart .hit { fill: transparent; }
 .watchbox[open] > summary::after { content: '▴'; }
 .watchbox .watchstrip { border: 0; border-top: 1px solid var(--line); border-radius: 0 0 14px 14px; margin: 0; background: none; }
 @media (max-width: 560px) { .recbar { justify-content: space-between; gap: 4px 10px; font-size: 0.78rem; } .recbar span { display: grid; text-align: center; } .recbar .muted { display: none; } }
+/* Betting at a glance */
+.bestgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 10px; margin-bottom: 12px; }
+.bestcard { border: 1px solid color-mix(in oklab, var(--accent) 45%, var(--line)); background: var(--surface-2); border-radius: 12px; padding: 12px 14px; display: grid; gap: 4px; }
+.bestcard .bbig { font-family: var(--font-display); font-weight: 800; font-size: 1.45rem; color: var(--ink); line-height: 1.15; }
+.bestcard .bnow { border-top: 1px solid var(--line); padding-top: 6px; margin-top: 2px; }
+.bestcard .bmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.folds { display: grid; }
+.fold > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 11px 26px 11px 0; border-top: 1px solid var(--line); position: relative; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: '▾'; position: absolute; right: 4px; top: 11px; color: var(--muted); }
+.fold[open] > summary::after { content: '▴'; }
+.fold .ftitle { font-weight: 700; color: var(--ink); }
+.fold[open] { padding-bottom: 8px; }
+.shopfold { padding: 4px 18px; }
+.shopfold > summary { border-top: 0; padding: 14px 26px 14px 0; }
+.shopfold > summary .ftitle { font-size: 1.05rem; }
+.shopfold[open] { padding-bottom: 16px; }
+.howto { margin-top: 10px; }
+.howto > summary { cursor: pointer; font-size: 0.82rem; color: var(--muted); width: max-content; }
+.howto > div { margin-top: 6px; max-width: 66ch; line-height: 1.5; }
+.blist { display: grid; }
+.brow { display: grid; grid-template-columns: minmax(78px, 0.8fr) 1fr 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); align-items: start; min-width: 0; }
+.brow.bhead { border-top: 0; padding: 0 0 4px; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.66rem; font-weight: 700; }
+.bgame { display: grid; min-width: 0; }
+.bcell { min-width: 0; }
+.bcell .bpick { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
+.bcell .bpick .res { font-size: 0.85rem; }
+.bcell:not(.edge) .bpick b { font-weight: 600; color: var(--ink-2); }
+.bcell .conf { font-size: 0.7rem; padding: 1px 6px; }
+.llist { display: grid; }
+.lrow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.llist > .lrow:first-child { border-top: 0; }
+.lrow .lmain { min-width: 0; }
+.lrow .pname { font-weight: 600; }
+.lrow .ppos { font-weight: 800; color: var(--ink-2); background: var(--surface-2); font-size: 0.64rem; letter-spacing: 0.06em; margin-left: 6px; padding: 2px 6px; border-radius: 999px; vertical-align: 1px; }
+.lrow.pass { opacity: 0.6; }
+.lrow .res { flex: none; }
+.lrow .conf { font-size: 0.7rem; padding: 1px 6px; }
+.lgame { padding: 10px 0 2px; }
+@media (max-width: 560px) { .brow { grid-template-columns: 1fr 1fr; } .brow .bgame { grid-column: 1 / -1; display: flex; gap: 8px; align-items: baseline; } .brow.bhead span:first-child { display: none; } }
 </style>
 
 </head>
@@ -12954,7 +12994,7 @@ const ui = { newsMore: false, betsMore: false, betsAhead: false, edgeOnly: false
 const groupRow = (n, title, sub) => '<tr class="grouprow"><td class="l" colspan="' + n + '"><b>' + title + '</b>' + (sub ? ' <span class="muted small">' + sub + '</span>' : '') + '</td></tr>';
 const showMoreBtn = (id, label) => '<button class="btn ghost small morebtn" id="' + id + '">' + label + '</button>';
 const jumpNav = (items) => '<nav class="jump" aria-label="On this page"><span class="muted small">Jump to</span>' + items.map(([id, label]) => '<button data-jump="' + id + '">' + label + '</button>').join('') + '</nav>';
-function wireJump(el) { el.querySelectorAll('[data-jump]').forEach((b) => b.onclick = () => { const t = document.getElementById(b.dataset.jump); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); }
+function wireJump(el) { el.querySelectorAll('[data-jump]').forEach((b) => b.onclick = () => { const t = document.getElementById(b.dataset.jump); if (t) { if (t.tagName === 'DETAILS') t.open = true; t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); }
 // players to watch: data/news.json "watch", each tied to a game id, shown only until that game is final
 const watchFor = (pred) => (NEWS.watch || []).map((w) => ({ ...w, g: gameById(w.game) })).filter((w) => w.g && !w.g.done && (!pred || pred(w))).sort((x, y) => gameKey(x.g).localeCompare(gameKey(y.g)));
 const watchChip = (st) => '<span class="wchip ' + (/protocol|dnp|doubtful|out/i.test(st) ? 'w-bad' : /questionable|limited/i.test(st) ? 'w-warn' : /expected|starter|cleared|full/i.test(st) ? 'w-good' : '') + '">' + esc(st) + '</span>';
@@ -13374,91 +13414,104 @@ function defaultLine(g, bet) {
 }
 function renderBetting() {
   const el = document.getElementById('view-betting');
-  // this week's logged picks
+  // remember which folded sections are open so a re-render (show more, passes) doesn't snap them shut
+  const wasOpen = new Set([...el.querySelectorAll('details[open][id]')].map((d) => d.id));
   const open = BETS.filter((b) => b.result == null);
   const done = BETS.filter((b) => b.result != null && b.result !== 'push');
   const clvDone = BETS.filter((b) => b.clv != null);
   const avgClv = clvDone.length ? clvDone.reduce((s, b) => s + b.clv, 0) / clvDone.length : null;
   const betGame = (b) => gameById(b.game) || games.find((g) => g.wk === b.wk && g.a === b.a && g.h === b.h);
-  const betRow = (b) => {
-    const gap = b.kind === 'spread' ? b.model - b.line : b.model - b.line;
-    const trp = b.conf != null ? b.conf : confFor(b.kind, gap);
-    const ev = trp * 100 / 110 - (1 - trp);
-    const sideLine = (t, v) => t + ' ' + (v === 0 ? 'PK' : v < 0 ? '−' + Math.abs(v) : '+' + v);
-    const lineTxt = b.kind === 'spread' ? (b.side === b.h ? sideLine(b.h, -b.line) : sideLine(b.a, b.line)) : b.side + ' ' + b.line;
-    const res = b.result == null ? '<span class="muted">Pending</span>' : '<span class="res ' + (b.result === 'win' ? 'w' : b.result === 'loss' ? 'l' : 't') + '">' + b.result + (b.clv != null ? ' · CLV ' + signed(b.clv) : '') + '</span>';
-    const bg = betGame(b);
-    return '<tr><td class="l">' + b.a + ' @ ' + b.h + (bg ? ' <span class="muted small">' + (b.result == null ? kick(bg) : dayFmt(bg)) + '</span>' : '') + '</td><td class="l"><b>' + lineTxt + '</b></td><td>' + (b.kind === 'spread' ? fmtLine(b.a, b.h, b.model) : b.model.toFixed(1)) + '</td><td>' + confPill(trp, betTag(trp)) + '</td><td>' + (ev >= 0 ? '+' : '−') + '$' + Math.abs(ev * 100).toFixed(1) + '</td><td>' + res + '</td></tr>';
-  };
-  // soonest games first, then graded weeks newest first
-  const byKick = (dir) => (x, y) => dir * gameKey(betGame(x)).localeCompare(gameKey(betGame(y))) || (x.kind === y.kind ? 0 : x.kind === 'spread' ? -1 : 1);
   const edgeOf = (b) => (b.conf != null ? b.conf : confFor(b.kind, b.model - b.line));
-  const shown = BETS.filter((b) => !ui.edgeOnly || edgeOf(b) >= 0.524), openShown = shown.filter((b) => b.result == null);
-  const upAll = [...new Set(open.map((b) => b.wk))].sort((a, b) => a - b), upWeeks = ui.betsAhead ? upAll : upAll.slice(0, 1);
-  const aheadN = open.filter((b) => b.wk !== upAll[0] && shown.includes(b)).length;
+  const sideLine = (t, v) => t + ' ' + (v === 0 ? 'PK' : v < 0 ? '−' + Math.abs(v) : '+' + v);
+  const pickTxt = (b) => b.kind === 'spread' ? (b.side === b.h ? sideLine(b.h, -b.line) : sideLine(b.a, b.line)) : b.side + ' ' + b.line;
+  const modelTxt = (b) => 'model ' + (b.kind === 'spread' ? fmtLine(b.a, b.h, b.model) : b.model.toFixed(1));
+  const valTxt = (c) => { const ev = c * 100 / 110 - (1 - c); return (ev >= 0 ? '+' : '−') + '$' + Math.abs(ev * 100).toFixed(1) + ' per $100'; };
+  const resTxt = (b) => b.result == null ? '' : '<span class="res ' + (b.result === 'win' ? 'w' : b.result === 'loss' ? 'l' : 't') + '">' + (b.result === 'win' ? '✓' : b.result === 'loss' ? '✗' : 'Push') + '</span>';
+  const wl = (xs) => wlTxt(xs, (b) => b.result === 'win' ? true : b.result === 'loss' ? false : null);
+  // one cell per bet: the pick, its confidence (only pills for real edges) and the model's number
+  const cell = (b) => { if (!b) return '<div class="bcell muted small">–</div>'; const c = edgeOf(b), tag = betTag(c);
+    return '<div class="bcell' + (c >= 0.524 ? ' edge' : '') + '"><div class="bpick">' + resTxt(b) + '<b>' + pickTxt(b) + '</b> ' + (c >= 0.524 ? confPill(c, tag) : '<span class="muted small">' + pct(c) + '</span>') + '</div>' +
+      '<div class="muted small">' + modelTxt(b) + (b.clv != null ? ' · CLV ' + signed(b.clv) : '') + '</div></div>'; };
+  // a list with one row per game: spread pick and total pick side by side
+  const gameList = (xs, dir) => {
+    const keys = [...new Set(xs.map((b) => b.game || b.wk + b.a + b.h))];
+    const rows = keys.map((k) => xs.filter((b) => (b.game || b.wk + b.a + b.h) === k)).sort((x, y) => dir * gameKey(betGame(x[0])).localeCompare(gameKey(betGame(y[0]))));
+    return '<div class="blist"><div class="brow bhead small muted"><span>Game</span><span>Spread</span><span>Total</span></div>' + rows.map((bs) => { const b0 = bs[0], g = betGame(b0);
+      return '<div class="brow"><div class="bgame"><b>' + b0.a + ' @ ' + b0.h + '</b><span class="muted small">' + (g ? (b0.result == null ? kick(g) : dayFmt(g)) : '') + '</span></div>' + cell(bs.find((b) => b.kind === 'spread')) + cell(bs.find((b) => b.kind !== 'spread')) + '</div>'; }).join('') + '</div>';
+  };
+  const fold = (id, title, sub, body) => '<details class="fold" id="' + id + '"' + (wasOpen.has(id) ? ' open' : '') + '><summary><span class="ftitle">' + title + '</span>' + (sub ? '<span class="muted small">' + sub + '</span>' : '') + '</summary>' + body + '</details>';
+  const how = (id, body) => '<details class="howto" id="' + id + '"' + (wasOpen.has(id) ? ' open' : '') + '><summary>How this works</summary><div class="muted small">' + body + '</div></details>';
+  // this week's best bets, then every game folded, then later weeks and graded weeks folded
+  const upAll = [...new Set(open.map((b) => b.wk))].sort((a, b) => a - b), thisWk = upAll[0];
+  const wkOpen = open.filter((b) => b.wk === thisWk), best = wkOpen.filter((b) => edgeOf(b) >= 0.524).sort((x, y) => edgeOf(y) - edgeOf(x));
+  // picks are logged once, as soon as a line exists, and never changed: show where the line and the model are now
+  const nowTxt = (b, g) => !g ? '' : b.kind === 'spread' ? (g.mk_spread != null ? 'Now: Vegas ' + fmtLine(g.a, g.h, g.mk_spread) + ' · model ' + fmtLine(g.a, g.h, g.m) : '')
+    : (g.mk_total != null ? 'Now: Vegas ' + g.mk_total + ' · model ' + g.tot.toFixed(1) : '');
+  const bestCards = best.length ? '<div class="bestgrid">' + best.map((b) => { const g = betGame(b), c = edgeOf(b), nw = nowTxt(b, g);
+      return '<div class="bestcard"><div class="muted small">' + b.a + ' @ ' + b.h + (g ? ' · ' + kick(g) : '') + ' · ' + (b.kind === 'spread' ? 'Spread' : 'Total') + '</div><div class="bbig">' + pickTxt(b) + '</div><div class="bmeta">' + confPill(c, betTag(c)) + '<span class="muted small">' + modelTxt(b).replace(/^model/, 'Model') + ' · ' + valTxt(c) + '</span></div>' +
+        '<div class="small bnow"><span class="muted">Logged ' + esc((b.logged || '').replace(/,.*$/, '')) + '.</span> ' + nw + '</div></div>'; }).join('') + '</div>'
+    : '<p class="small muted">No pick clears the 52.4% break-even' + (thisWk ? ' in Week ' + thisWk : '') + ' yet. Every line is in the list below.</p>';
   const doneWeeks = [...new Set(BETS.filter((b) => b.result != null).map((b) => b.wk))].sort((a, b) => b - a);
-  const shownWeeks = ui.betsMore ? doneWeeks : doneWeeks.slice(0, 2), hiddenWeeks = doneWeeks.slice(shownWeeks.length);
-  const rows = upWeeks.map((w) => { const xs = openShown.filter((b) => b.wk === w).sort(byKick(1)); return xs.length ? groupRow(6, 'Week ' + w + ' · still to play', xs.length + ' pick' + (xs.length === 1 ? '' : 's')) + xs.map(betRow).join('') : ''; }).join('') +
-    (upAll.length > 1 ? '<tr class="btnrow"><td class="l" colspan="6">' + showMoreBtn('bets-ahead', ui.betsAhead ? 'Hide Week ' + upAll.slice(1).join(', ') + ' picks' : 'Show Week ' + upAll.slice(1).join(', ') + ' picks (' + aheadN + ')') + '</td></tr>' : '') +
-    shownWeeks.map((w) => { const all = BETS.filter((b) => b.wk === w && b.result != null), xs = all.filter((b) => shown.includes(b)).sort(byKick(-1)); const pu = xs.filter((b) => b.result === 'push').length;
-      return xs.length ? groupRow(6, 'Week ' + w + ' results', wlTxt(xs, (b) => b.result === 'win' ? true : b.result === 'loss' ? false : null) + (pu ? '–' + pu : '') + (ui.edgeOnly ? ' with an edge' : '')) + xs.map(betRow).join('') : ''; }).join('');
-  const edgeN = BETS.filter((b) => edgeOf(b) >= 0.524).length;
-  const edgeWins = BETS.filter((b) => edgeOf(b) >= 0.524 && b.result != null);
-  const betMore = hiddenWeeks.length ? showMoreBtn('bets-more', 'Show Weeks ' + hiddenWeeks[hiddenWeeks.length - 1] + '–' + hiddenWeeks[0]) : ui.betsMore && doneWeeks.length > 2 ? showMoreBtn('bets-more', 'Show fewer weeks') : '';
-  // props
+  const edgeDone = BETS.filter((b) => edgeOf(b) >= 0.524 && b.result != null);
+  const picksPanel = '<div class="panel" id="bt-picks"><div class="panel-head"><h3>Model picks vs. the line</h3><span class="muted small">' +
+      (thisWk ? 'Week ' + thisWk + ': ' + best.length + ' of ' + wkOpen.length + ' picks have an edge' : 'Last logged ' + esc((BETS[BETS.length - 1] || {}).logged || '')) + '</span></div>' + (thisWk ? bestCards : '') +
+    '<div class="folds">' +
+    (thisWk ? fold('bt-wk-' + thisWk, 'Every Week ' + thisWk + ' pick', wkOpen.length + ' picks · ' + new Set(wkOpen.map((b) => b.game)).size + ' games', gameList(wkOpen, 1)) : '') +
+    upAll.slice(1).map((w) => { const xs = open.filter((b) => b.wk === w), e = xs.filter((b) => edgeOf(b) >= 0.524).length;
+      return fold('bt-wk-' + w, 'Week ' + w + ' early picks', xs.length + ' picks · ' + e + ' with an edge', gameList(xs, 1)); }).join('') +
+    doneWeeks.map((w) => { const xs = BETS.filter((b) => b.wk === w && b.result != null), pu = xs.filter((b) => b.result === 'push').length, ex = xs.filter((b) => edgeOf(b) >= 0.524);
+      return fold('bt-res-' + w, 'Week ' + w + ' results', wl(xs) + (pu ? '–' + pu : '') + (ex.length ? ' · with an edge ' + wl(ex) : ''), gameList(xs, -1)); }).join('') +
+    '</div><p class="small" style="margin-top:10px">Season: <b>' + (done.length ? wl(done) : '0–0') + '</b> on every pick' + (edgeDone.length ? ' · <b>' + wl(edgeDone) + '</b> on picks with an edge' : '') + '. Last logged ' + esc((BETS[BETS.length - 1] || {}).logged || '') + '.</p>' +
+    how('bt-how-picks', 'Each pick is logged once, as soon as a game has a line, and never changed, so the line and model shown are from that moment (the “Now” line on a card shows where both stand today). Confidence is how often picks like this one actually won in 2017–2025 seasons the model hadn’t seen, based on how far it disagrees with the line. You need 52.4% to profit at −110, so only picks above that get a colored tag; the rest show their percentage in gray. Value is that rate on a $100 bet at −110. CLV (closing line value) is how many points the line moved toward the pick before kickoff, the early sign of a real edge.') + '</div>';
+  // early player leans: the strongest few across the week, the full list by game folded
+  const earlyGames = (EARLY.games || []).filter((g) => !PROPS.some((p) => p.game === g.id));
+  const leanConf = (c) => (c.conf != null ? c.conf : Math.max(c.p_over, 1 - c.p_over));
+  const leanRow = (c, g) => { const gm = g && games.find((x) => x.id === g.id), k = leanConf(c);
+    return '<div class="lrow"><div class="lmain"><span class="pname">' + esc(c.player) + '</span><span class="ppos pos-' + c.pos + '">' + c.pos + ' · ' + c.team + '</span>' +
+      '<div class="small"><b>' + c.side + ' ' + c.line + '</b> ' + STAT_LABEL[c.stat] + '<span class="muted"> · proj ' + c.proj.toFixed(0) + (gm && !g.inGroup ? ' · ' + g.a + ' @ ' + g.h + ' ' + kick(gm) : '') + '</span></div></div>' + confPill(k, propTag(k)) + '</div>'; };
+  const allLeans = earlyGames.flatMap((g) => g.leans.map((c) => [c, g])).sort((x, y) => leanConf(y[0]) - leanConf(x[0]));
+  const earlyPanel = earlyGames.length ? '<div class="panel" id="bt-early"><div class="panel-head"><h3>Week ' + EARLY.week + ' player leans</h3><span class="muted small">Updated ' + esc(EARLY.asof) + '</span></div>' +
+    '<div class="llist">' + allLeans.slice(0, 6).map(([c, g]) => leanRow(c, g)).join('') + '</div>' +
+    '<div class="folds">' + fold('bt-early-all', 'All ' + allLeans.length + ' leans by game', earlyGames.length + ' games · with touchdown odds',
+      earlyGames.map((g) => { const gm = games.find((x) => x.id === g.id), gi = Object.assign({}, g, { inGroup: true });
+        return '<div class="lgame"><b>' + g.a + ' @ ' + g.h + '</b> <span class="muted small">' + (gm ? kick(gm) : '') + (g.td.length ? ' · most likely TD: ' + g.td.map((t) => esc(t.player) + ' ' + pct(t.p)).join(', ') : '') + '</span></div>' +
+          '<div class="llist">' + (g.leans.length ? g.leans.map((c) => leanRow(c, gi)).join('') : '<p class="small muted">No lean above 55% in this game.</p>') + '</div>'; }).join('')) + '</div>' +
+    how('bt-how-early', 'Until real prices are logged for a game (usually the day before kickoff), each player’s line here is his season median for that stat, which is roughly where books open. The leans update with every refresh as injuries and starters change, and games with logged Kalshi prices move to the prop test. Confidence uses the same pricing as the prop test, blended 50/50 with a line at the player’s median; leans under 55% aren’t shown. The prop test hasn’t beaten Kalshi’s prices yet, so treat these as a starting point, not locks.') + '</div>' : '';
+  // prop test: one folded row per game
   const graded = PROPS.filter((p) => p.won != null), wins = graded.filter((p) => p.won).length;
   const g2 = graded.filter((p) => p.rules === 'v2'), w2 = g2.filter((p) => p.won).length;
   const g1 = graded.filter((p) => p.rules !== 'v2'), w1 = g1.filter((p) => p.won).length;
-  const propRow = (p) => '<tr' + (p.pick === 'PASS' ? ' class="passrow"' : '') + '><td class="l"><span class="pname">' + esc(p.player) + '</span> <span class="muted small">' + p.thr + '+ ' + STAT_LABEL[p.stat] + '</span></td><td>' + pct(p.price) + (p.close != null ? '<span class="muted small"> → ' + pct(p.close) + '</span>' : '') + '</td><td><b>' + (p.pick === 'PASS' ? '<span class="muted">Pass</span>' : p.pick) + '</b></td><td>' +
-      (p.conf != null && p.pick !== 'PASS' ? confPill(p.conf, propTag(p.conf)) : '<span class="muted">' + (p.rules === 'v2' || p.p_over == null ? '–' : pct(p.pick === 'NO' ? 1 - p.p_over : p.p_over)) + '</span>') + '</td><td>' +
-      (p.actual == null ? '<span class="muted">Pending</span>' : p.pick === 'PASS' ? '<span class="muted">' + p.actual + '</span>' : '<span class="res ' + (p.won ? 'w' : 'l') + '">' + (p.won ? '✓ ' : '✗ ') + p.actual + '</span>') + '</td></tr>';
+  const cents = (x) => Math.round(x * 100) + '¢';
+  const propRow = (p) => '<div class="lrow' + (p.pick === 'PASS' ? ' pass' : '') + '"><div class="lmain"><span class="pname">' + esc(p.player) + '</span> <span class="muted small">' + p.thr + '+ ' + STAT_LABEL[p.stat] + '</span>' +
+      '<div class="small">' + (p.pick === 'PASS' ? '<span class="muted">Passed at ' + cents(p.price) + '</span>' : '<b>' + p.pick + '</b> <span class="muted">at ' + cents(p.price) + (p.close != null ? ' → closed ' + cents(p.close) : '') + '</span>') +
+      (p.conf != null && p.pick !== 'PASS' ? ' ' + confPill(p.conf, propTag(p.conf)) : '') + '</div></div>' +
+      (p.actual == null ? '<span class="muted small">Pending</span>' : p.pick === 'PASS' ? '<span class="muted small">' + p.actual + '</span>' : '<span class="res ' + (p.won ? 'w' : 'l') + '">' + (p.won ? '✓ ' : '✗ ') + p.actual + '</span>') + '</div>';
   const pGames = [...new Set(PROPS.map((p) => p.game))].sort((a, b) => gameKey(gameById(b)).localeCompare(gameKey(gameById(a))));
-  const pShown = ui.propsMore ? pGames : pGames.slice(0, 2), passN = PROPS.filter((p) => p.pick === 'PASS').length;
-  const propRows = pShown.map((id) => {
+  const pShown = ui.propsMore ? pGames : pGames.slice(0, 4), passN = PROPS.filter((p) => p.pick === 'PASS').length;
+  const propFolds = pShown.map((id) => {
     const xs = PROPS.filter((p) => p.game === id), g = gameById(id), bets = xs.filter((p) => p.pick !== 'PASS'), gr = bets.filter((p) => p.won != null);
     const pr = gr.reduce((a, p) => a + p.profit, 0), passes = xs.length - bets.length;
-    return groupRow(5, (g ? 'Week ' + g.wk + ' · ' + g.a + ' @ ' + g.h : esc(id)), (g ? dayFmt(g) : '') + (gr.length ? ' · ' + wlTxt(gr, (p) => p.won) + ' · ' + (pr >= 0 ? '+' : '−') + '$' + Math.abs(pr).toFixed(2) : bets.length ? ' · pending' : '') + (passes && !ui.passes ? ' · ' + passes + ' passed' : '')) +
-      xs.filter((p) => ui.passes || p.pick !== 'PASS').map(propRow).join('');
+    return fold('bt-pg-' + id, (g ? 'Week ' + g.wk + ' · ' + g.a + ' @ ' + g.h : esc(id)), (gr.length ? wlTxt(gr, (p) => p.won) + ' · ' + (pr >= 0 ? '+' : '−') + '$' + Math.abs(pr).toFixed(2) : bets.length ? bets.length + ' pending' : 'all passed') + (passes && !ui.passes ? ' · ' + passes + ' passed' : ''),
+      '<div class="llist">' + xs.filter((p) => ui.passes || p.pick !== 'PASS').map(propRow).join('') + '</div>');
   }).join('');
-  const propMore = '<div class="tablefoot">' + (pGames.length > 2 ? showMoreBtn('props-more', ui.propsMore ? 'Show recent games only' : 'Show all ' + pGames.length + ' games') : '') +
+  const propMore = '<div class="tablefoot" style="margin-top:8px">' + (pGames.length > 4 ? showMoreBtn('props-more', ui.propsMore ? 'Show recent games only' : 'Show all ' + pGames.length + ' games') : '') +
     (passN ? showMoreBtn('props-pass', ui.passes ? 'Hide passes' : 'Show ' + passN + ' passes') : '') + '</div>';
-  // closing-line value: how far Kalshi's price moved toward our side between logging and kickoff (props.py close)
   const clvP = PROPS.filter((p) => p.clv != null), avgPClv = clvP.length ? clvP.reduce((a, p) => a + p.clv, 0) / clvP.length : 0;
   const profit = graded.reduce((s, p) => s + p.profit, 0), staked = graded.reduce((s, p) => s + (p.pick === 'YES' ? (p.ask ?? p.price) : 1 - (p.bid ?? p.price)), 0);
   const propPanel = PROPS.length ? '<div class="panel" id="bt-props"><div class="panel-head"><h3>Player prop test vs. Kalshi</h3><span class="muted small">' +
     (graded.length ? wins + '–' + (graded.length - wins) + ' · ' + (profit >= 0 ? '+' : '−') + '$' + Math.abs(profit).toFixed(2) + ' on $' + staked.toFixed(2) + ' risked' : 'Logged before kickoff, not graded yet') +
     (clvP.length ? ' · closing-line value ' + (avgPClv >= 0 ? '+' : '−') + Math.abs(avgPClv * 100).toFixed(1) + '¢ a pick (' + clvP.length + ')' : '') + '</span></div>' +
-    '<p class="muted small" style="max-width:66ch;margin-bottom:8px">Each row is a Kalshi “X or more” market, one contract per pick, graded at the price actually paid. The first ' + g1.length + ' went ' + w1 + '–' + (g1.length - w1) + ' under the old rules, which bet every market. Under the new rules (from Nov 25' + (g2.length ? ', ' + w2 + '–' + (g2.length - w2) + ' so far' : '') + '), the model’s chance comes from how often similar projections actually cleared the line in 2024–25, blended 50/50 with Kalshi’s price, and a pick has to beat the price by 5¢ (at most 4 per game). Everything else is a pass. Confidence is that blended chance for the side taken. Gray numbers on older rows are the old model’s chance, which ran overconfident.</p>' +
-    '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Market</th><th>Price</th><th>Pick</th><th>Confidence</th><th>Result</th></tr></thead><tbody>' +
-    propRows + '</tbody></table></div>' + propMore + '<p class="muted small" style="margin-top:8px">Prices: ' + esc([...new Set(PROPS.map((p) => p.source))].join('; ')) + '. Kalshi fees not included. Where a price shows an arrow, the second number is Kalshi’s last price before kickoff; closing-line value is how far it moved toward the side picked, a quicker read on the model than wins and losses.</p></div>' : '';
-  const earlyGames = (EARLY.games || []).filter((g) => !PROPS.some((p) => p.game === g.id));
-  const earlyPanel = earlyGames.length ? '<div class="panel" id="bt-early"><div class="panel-head"><h3>Week ' + EARLY.week + ' early player leans</h3><span class="muted small">Updated ' + esc(EARLY.asof) + '</span></div>' +
-    '<p class="muted small" style="max-width:64ch;margin-bottom:8px">Until real prices are logged for a game (usually the day before kickoff), each player’s line here is his season median for that stat, which is roughly where books open. The picks update with every refresh as injuries and starters change. Games with logged Kalshi prices move to the prop test below.</p>' +
-    '<div class="tablewrap"><table class="ptable early"><thead><tr><th class="l">Player</th><th class="l">Lean</th><th>Confidence</th><th>Proj.</th></tr></thead><tbody>' +
-    earlyGames.slice(0, ui.earlyMore ? 99 : 6).map((g) => { const gm = games.find((x) => x.id === g.id);
-      return '<tr><td class="l" colspan="4" style="padding-top:14px;white-space:normal"><b>' + g.a + ' @ ' + g.h + '</b> <span class="muted small">' + (gm ? kick(gm) : '') + (g.td.length ? ' · most likely TD: ' + g.td.map((t) => esc(t.player) + ' ' + pct(t.p)).join(', ') : '') + '</span></td></tr>' +
-        g.leans.map((c) => '<tr><td class="l"><span class="pname">' + esc(c.player) + '</span><span class="ppos pos-' + c.pos + '">' + c.pos + ' · ' + c.team + '</span></td><td class="l"><b>' + c.side + ' ' + c.line + '</b> <span class="muted small">' + STAT_LABEL[c.stat] + '</span></td><td>' + (() => { const k = c.conf != null ? c.conf : Math.max(c.p_over, 1 - c.p_over); return confPill(k, propTag(k)); })() + '</td><td class="muted">' + c.proj.toFixed(0) + '</td></tr>').join('') +
-        (g.leans.length ? '' : '<tr><td class="l muted" colspan="4">No lean above 55% in this game.</td></tr>'); }).join('') +
-    '</tbody></table></div>' + (earlyGames.length > 6 ? showMoreBtn('early-more', ui.earlyMore ? 'Show the next 6 games only' : 'Show all ' + earlyGames.length + ' games') : '') + '<p class="muted small" style="margin-top:8px">Confidence uses the same pricing as the prop test, blended 50/50 with a line at the player’s median, and leans under 55% aren’t shown. The prop test hasn’t beaten Kalshi’s prices yet (see below), so treat these as a starting point, not locks.</p></div>' : '';
-  el.innerHTML = '<div><h2>Betting</h2><p class="intro">A test bench, not a tip sheet. Over nine past seasons the model’s sides and totals won about 49% against closing lines, below the 52.4% needed at −110. These tools are here to find out whether that changes when it bets earlier numbers, shops prices and plays props.</p></div>' +
-    '<div class="tiles num"><div class="tile"><span class="label">Picks logged</span><b>' + BETS.length + '</b><span class="muted small">' + open.length + ' waiting on games</span></div>' +
-    '<div class="tile"><span class="label">Record</span><b>' + (done.length ? done.filter((b) => b.result === 'win').length + '–' + done.filter((b) => b.result === 'loss').length : '–') + '</b><span class="muted small">At the line when logged</span></div>' +
-    '<div class="tile"><span class="label">Closing line value</span><b>' + (avgClv == null ? '–' : signed(avgClv)) + '</b><span class="muted small">Avg points the line moved toward our side</span></div>' +
-    '<div class="tile"><span class="label">Prop test</span><b>' + (graded.length ? wins + '–' + (graded.length - wins) : '–') + '</b><span class="muted small">' + PROPS.length + ' markets logged</span></div></div>' +
-    jumpNav([['bt-picks', 'Model picks'], ...(earlyGames.length ? [['bt-early', 'Early leans']] : []), ['shop', 'Price checker'], ...(PROPS.length ? [['bt-props', 'Prop test']] : [])]) +
-    '<div class="panel" id="bt-picks"><div class="panel-head"><h3>Model picks vs. the line</h3><span class="muted small">Last logged ' + esc((BETS[BETS.length - 1] || {}).logged || '') + '</span></div>' +
-    '<div class="seg" role="group" aria-label="Which picks" style="margin-bottom:10px"><button data-edge="0" aria-pressed="' + !ui.edgeOnly + '">All picks</button><button data-edge="1" aria-pressed="' + ui.edgeOnly + '">With an edge (' + edgeN + ')</button></div>' +
-    (ui.edgeOnly ? '<p class="small" style="margin-bottom:8px"><b>Picks at 52.4%+ confidence:</b> ' + wlTxt(edgeWins, (b) => b.result === 'win' ? true : b.result === 'loss' ? false : null) + ' so far this season.</p>' : '') +
-    '<p class="muted small" style="max-width:64ch;margin-bottom:8px">Confidence is how often picks like this one actually won in 2017–2025 seasons the model hadn’t seen, based on how far it disagrees with the line. You need 52.4% to profit at −110, so anything below that is marked “No edge.” Value is that rate on a $100 bet at −110. Positive closing line value after kickoff is the early sign of a real edge.</p>' +
-    '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Game</th><th class="l">Pick</th><th>Model line</th><th>Confidence</th><th>Value</th><th>Result</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + betMore + '</div>' + earlyPanel +
-    '<div class="panel" id="shop"></div>' + propPanel +
+    '<div class="folds">' + propFolds + '</div>' + propMore +
+    how('bt-how-props', 'Each row is a Kalshi “X or more” market, one contract per pick, graded at the price actually paid. The first ' + g1.length + ' went ' + w1 + '–' + (g1.length - w1) + ' under the old rules, which bet every market. Under the new rules (from Nov 25' + (g2.length ? ', ' + w2 + '–' + (g2.length - w2) + ' so far' : '') + '), the model’s chance comes from how often similar projections actually cleared the line in 2024–25, blended 50/50 with Kalshi’s price, and a pick has to beat the price by 5¢ (at most 4 per game). Everything else is a pass. Confidence is that blended chance for the side taken.<br><br>Prices: ' + esc([...new Set(PROPS.map((p) => p.source))].join('; ')) + '. Kalshi fees not included. “Closed” is Kalshi’s last price before kickoff; closing-line value is how far it moved toward the side picked, a quicker read on the model than wins and losses.') + '</div>' : '';
+  el.innerHTML = '<div><h2>Betting</h2><p class="intro">A test bench, not a tip sheet. Over nine past seasons the model’s sides and totals won about 49% against closing lines, short of the 52.4% needed at −110.</p></div>' +
+    '<div class="recbar num"><span><b>' + (done.length ? wl(done) : '–') + '</b> record</span><span><b>' + (avgClv == null ? '–' : signed(avgClv)) + '</b> closing line <span class="muted">value</span></span>' +
+    '<span><b>' + (graded.length ? wins + '–' + (graded.length - wins) : '–') + '</b> prop test</span><span><b>' + BETS.length + '</b> picks logged</span></div>' +
+    jumpNav([['bt-picks', 'Model picks'], ...(earlyGames.length ? [['bt-early', 'Player leans']] : []), ...(PROPS.length ? [['bt-props', 'Prop test']] : []), ['shop-fold', 'Price checker']]) +
+    picksPanel + earlyPanel + propPanel +
+    '<details class="panel fold shopfold" id="shop-fold"' + (wasOpen.has('shop-fold') ? ' open' : '') + '><summary><span class="ftitle">Price checker</span><span class="muted small">Compare one bet’s price at up to three books</span></summary><div id="shop"></div></details>' +
     '<p class="notice">Set a budget you’re fine losing and keep bets small and even. If betting stops being fun, the National Problem Gambling Helpline is 1-800-GAMBLER.</p>';
   renderShop(); wireJump(el);
   const keepPlace = (id, f) => { const b = el.querySelector('#' + id); if (b) b.onclick = () => { const y = b.getBoundingClientRect().top; f(); renderBetting(); const nb = el.querySelector('#' + id); if (nb) window.scrollBy(0, nb.getBoundingClientRect().top - y); }; };
-  keepPlace('bets-more', () => { ui.betsMore = !ui.betsMore; });
-  keepPlace('bets-ahead', () => { ui.betsAhead = !ui.betsAhead; });
-  keepPlace('early-more', () => { ui.earlyMore = !ui.earlyMore; });
-  el.querySelectorAll('[data-edge]').forEach((b) => b.onclick = () => { ui.edgeOnly = b.dataset.edge === '1'; renderBetting(); });
   keepPlace('props-more', () => { ui.propsMore = !ui.propsMore; });
   keepPlace('props-pass', () => { ui.passes = !ui.passes; });
 }
@@ -13477,8 +13530,7 @@ function renderShop() {
     return { imp, evModel: ev(mp.p), evTrack: mp.track != null ? ev(mp.track) : null };
   });
   const best = evals.reduce((bi, e, i) => e && (bi < 0 || e.imp < evals[bi].imp) ? i : bi, -1);
-  box.innerHTML = '<div class="panel-head"><h3>Price checker</h3><span class="muted small">Line shopping</span></div>' +
-    '<p class="muted small" style="max-width:62ch;margin-bottom:10px">Enter the same bet’s price from up to three places. The cheapest price is marked, and each row shows the expected result on $100.</p>' +
+  box.innerHTML = '<p class="muted small" style="max-width:62ch;margin:4px 0 10px">Enter the same bet’s price from up to three places. The cheapest price is marked, and each row shows the expected result on $100.</p>' +
     '<div class="controls"><label class="field"><span class="label">Game</span><select id="sh-game">' + opts + '</select></label>' +
     '<label class="field"><span class="label">Bet</span><select id="sh-bet">' + bets.map(([k, l]) => '<option value="' + k + '"' + (k === shop.bet ? ' selected' : '') + '>' + l + '</option>').join('') + '</select></label>' +
     (needsLine ? '<label class="field" style="min-width:120px"><span class="label">' + (/spread/.test(shop.bet) ? 'Line (e.g. −3.5)' : 'Total') + '</span><input id="sh-line" type="number" step="0.5" value="' + shop.line + '" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface)"></label>' : '') +
