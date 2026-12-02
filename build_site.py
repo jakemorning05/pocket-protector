@@ -88,6 +88,11 @@ def datasets():
             'draft': load('draft', {'board': [], 'needs': {}, 'trades': {'owner': {}, 'earlier_of': {'picks': ['DAL', 'GB'], 'to': 'NYJ', 'other_to': 'DAL'}, 'deals': [], 'sources': []},
                                     'boards': [], 'needs_source': {'name': '', 'url': ''}, 'updated': ''}),
             'parlays': load('parlays', {'runs': [], 'slips': []}), 'news_items': news_items}
+    # Player Impact Ratings (pipeline/player_impact.py): the leaderboard for Stats, and the per-game top 3 for Games cards
+    imp = load('player_impact', {'season': 2026, 'thru': 0, 'asof': '', 'ref': '2023–2025', 'tiers': [], 'weights': {'off': {}, 'def': {}}, 'min_game': {},
+                                 'min_season': {}, 'players': {}, 'weeks': {}, 'season_rows': [], 'games': {}})
+    lazy['impact_games'] = imp.pop('games', {})
+    lazy['impact'] = imp
     return inline, lazy
 
 
@@ -98,7 +103,7 @@ def body(inline, lazy_map, lazy_inline=None):
     blocks += ''.join(f'<script type="application/json" id="lz-{k}">{jdump(v)}</script>\n' for k, v in (lazy_inline or {}).items())
     out = read('src', 'app2_body.html')
     for key, text in [('<!--__JSON__-->', blocks), ('/*__LAZY__*/', json.dumps(lazy_map)), ('/*__POOLS__*/', read('src', 'pools.js')),
-                      ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__LIVE__*/', read('src', 'live.js'))]:
+                      ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__LIVE__*/', read('src', 'live.js')), ('/*__IMPACT__*/', read('src', 'impact.js'))]:
         assert out.count(key) == 1, key
         out = out.replace(key, text)
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'

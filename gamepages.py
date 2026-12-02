@@ -86,7 +86,24 @@ def win_tag(p):
 NL = {}   # site_config.json newsletter settings (set by build)
 
 
-def page(g, lock, fan, news, site_url, analytics=''):
+def tier_name(r):
+    return 'elite' if r >= 90 else 'strong' if r >= 75 else 'solid' if r >= 50 else 'rough'
+
+
+def performers(x):
+    """Top performers panel for a finished game (pipeline/player_impact.py)."""
+    if not x or not x.get('top'):
+        return ''
+    sg = lambda v, d=1: ('+' if v > 0 else '−' if v < 0 else '') + f'{abs(v):.{d}f}'
+    row = lambda e, lab='': (f'<tr><td class="l"><b>{esc(e[1])}</b> <span class="muted small">{esc(e[2])} · {esc(e[3])}{lab}</span></td>'
+                             f'<td><span class="irb t-{tier_name(e[4])}">{e[4]}</span></td><td class="l small">{esc(e[5])}</td><td>{sg(e[6])}</td><td>{sg(e[7], 0)}%</td></tr>')
+    return ('<div class="panel"><h2>Top performers</h2><div class="tablewrap"><table><thead><tr><th class="l">Player</th><th>Impact</th><th class="l">Line</th><th>EPA</th><th>WPA</th></tr></thead><tbody>' +
+            ''.join(row(e) for e in x['top']) + (row(x['dud'], ' · rough day') if x.get('dud') else '') + '</tbody></table></div>'
+            '<p class="muted small">Impact Rating (0–100) grades each game on EPA, win probability added, success rate and usage against qualified 2023–25 games at the same position: 90+ Elite, 75–89 Strong, 50–74 Solid, under 50 Rough. '
+            'Top performers added the most value (EPA plus win probability). <a href="../#impact">Full Impact leaderboard</a></p></div>')
+
+
+def page(g, lock, fan, news, site_url, analytics='', imp=None):
     done = g['hs'] is not None
     if lock and (done or datetime.datetime.fromisoformat(lock['kick']) <= datetime.datetime.now(ET)):
         g = {**g, 'p': lock['p'], 'm': lock['m'], 'tot': lock['tot'], 'c': lock.get('c') or g['c']}
@@ -186,6 +203,7 @@ def page(g, lock, fan, news, site_url, analytics=''):
 {tiles}
 <div class="panel">{bar}</div>
 {res}
+{performers(imp) if done else ''}
 <div class="panel prose"><h2>{'How the model saw it' if done else 'The preview'}</h2>{paras}</div>
 {factors}{injuries}{early}{fantasy}
 {nl_cta(site_url)}
@@ -244,6 +262,10 @@ def build(site_url, analytics='', newsletter=None):
         locks = json.load(open(P('data', 'pick_log.json')))
     except FileNotFoundError:
         locks = {}
+    try:
+        impact = json.load(open(P('data', 'player_impact.json'))).get('games', {})
+    except (FileNotFoundError, ValueError):
+        impact = {}
     out = P('docs', 'games'); os.makedirs(out, exist_ok=True)
     css = open(P('src', 'style.css.html'), encoding='utf-8').read().replace('<style>', '').replace('</style>', '')
     open(os.path.join(out, 'site.css'), 'w', encoding='utf-8').write(css + EXTRA_CSS)
@@ -252,7 +274,7 @@ def build(site_url, analytics='', newsletter=None):
     from social.game_card import make_card, write_if_changed
     changed = 0
     for g in site['games']:
-        open(os.path.join(out, slug(g) + '.html'), 'w', encoding='utf-8').write(page(g, locks.get(g['id']), fan, news, site_url, analytics))
+        open(os.path.join(out, slug(g) + '.html'), 'w', encoding='utf-8').write(page(g, locks.get(g['id']), fan, news, site_url, analytics, impact.get(g['id'])))
         changed += write_if_changed(os.path.join(imgdir, slug(g) + '.png'), make_card(g, nick, (locks.get(g['id']) or {}).get('p')))
         urls.append(f'{site_url}games/{slug(g)}.html')
     today = datetime.date.today().isoformat()

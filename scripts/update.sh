@@ -45,6 +45,7 @@ cd pipeline
 "$PY" picks.py            # lock picks: refresh games not yet kicked off, grade finished ones
 "$PY" players.py
 "$PY" fantasy.py
+"$PY" player_impact.py || echo "impact ratings failed; keeping the last player_impact.json"   # Player Impact Ratings (0-100) from play-by-play
 "$PY" injury_list.py
 if [ "$SAT" = 1 ]; then
   # Kalshi prices for Sunday/Monday games, logged after Friday's injury designations; on any failure the early leans stay up

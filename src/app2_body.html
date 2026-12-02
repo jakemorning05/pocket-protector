@@ -109,7 +109,8 @@ const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j
 // or from lz-* blocks in the Claude preview, which is a single file
 let COLLEGE = null, DRAFT = null, PARLAYS = null;
 const LAZY = /*__LAZY__*/;
-const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; } };
+const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; },
+  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; } };
 const lzHave = {}, lzWait = {};
 function lzInline(n) { const b = document.getElementById('lz-' + n); if (!b) return false; LZ_SET[n](JSON.parse(b.textContent)); b.remove(); return (lzHave[n] = true); }
 function loadData(n) {
@@ -399,7 +400,7 @@ function renderWeek() {
     '<p class="notice">From Week ' + LOCK_START + ' on, every pick is locked at kickoff and never changed afterward. Earlier games show the pick the model would have made before kickoff, using only earlier data. Market lines are closing spreads and totals. Upcoming games use today’s starting quarterbacks, injuries and the latest news (see the <a href="#news">News</a> tab).' + (viewWeek > DATA.cw ? ' Win chances this far out are pulled toward 50%, because ratings, quarterbacks and injuries will change before kickoff.' : '') + '</p>';
   el.querySelector('#wk-prev').onclick = () => { viewWeek--; renderWeek(); };
   el.querySelector('#wk-next').onclick = () => { viewWeek++; renderWeek(); };
-  liveApply();
+  liveApply(); impactCards();
 }
 /*__LIVE__*/
 
@@ -906,7 +907,7 @@ function renderFantasy() {
       rows.map((r) => '<tr><td class="muted">' + r.rk + '</td><td class="l">' + starBtn(r) + '<span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + ' · ' + r.team + '</span>' + (r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : '') + '</td><td>' + r.n + '</td><td><b>' + r.tot.toFixed(0) + '</b></td><td>' + (r.n ? (r.tot / r.n).toFixed(1) : '–') + '</td></tr>').join('') +
       '</tbody></table></div><p class="muted small" style="margin-top:8px">Each remaining game is projected against that opponent’s defense, so a soft schedule shows up here. Byes are already left out.</p></div>';
   } else if (fanView === 'value') {
-    body = marketHtml();
+    body = marketHtml() + '<p class="small" style="margin-top:10px"><a href="#impact">Impact Ratings</a> show a second take: players whose 0–100 play-by-play rating sits far above or below their fantasy points.</p>';
   } else if (fanView === 'trade') {
     body = tradeHtml();
   } else if (fanView === 'startsit') {
@@ -986,17 +987,23 @@ const STAT_NOTES = {
   sack: 'Sacks per dropback.', to: 'Turnovers are mostly luck from week to week, which is why the model gives them little weight.',
   st_epa: 'Expected points gained on kicks, punts and returns, per game.',
 };
+/*__IMPACT__*/
+let statMode = prefs.get('statMode', 'impact');
 function renderStats() {
   const el = document.getElementById('view-stats'), st = STATS[statIdx] || STATS[0];
+  const head = '<div><h2>Stats Lab</h2></div><div class="controls">' + segBtns('smode', statMode, [['impact', 'Player Impact'], ['teams', 'Team stats']]) + '</div>';
+  const wireMode = () => el.querySelectorAll('[data-smode]').forEach((b) => b.onclick = () => { statMode = b.dataset.smode; prefs.set('statMode', statMode); renderStats(); });
+  if (statMode === 'impact') { renderImpact(el, head); wireMode(); return; }
   const rows = TEAMS.map((t) => ({ t, v: statVal(t, st) })).filter((r) => r.v != null).sort((a, b) => st.hi ? b.v - a.v : a.v - b.v);
   const vals = rows.map((r) => r.v), avgv = vals.reduce((a, b) => a + b, 0) / vals.length, span = Math.max(...vals.map((v) => Math.abs(v - avgv))) || 1;
-  el.innerHTML = '<div><h2>Stats Lab</h2><p class="intro">The efficiency numbers analysts and sportsbooks lean on, straight from play-by-play data. These are raw 2026 averages; the model uses opponent-adjusted versions.</p></div>' +
+  el.innerHTML = head + '<p class="intro">The efficiency numbers analysts and sportsbooks lean on, straight from play-by-play data. These are raw 2026 averages; the model uses opponent-adjusted versions.</p>' +
     '<label class="field" style="max-width:420px"><span class="label">Stat</span><select id="stat-sel">' + STATS.map((s, i) => '<option value="' + i + '"' + (i === statIdx ? ' selected' : '') + '>' + s.label + '</option>').join('') + '</select></label>' +
     '<p class="muted" style="max-width:62ch">' + (STAT_NOTES[st.k] || '') + ' ' + (st.hi ? 'Higher is better.' : 'Lower is better.') + '</p>' +
     '<div class="panel"><div class="tablewrap"><table><thead><tr><th>#</th><th class="l">Team</th><th>Value</th><th class="l">vs. league average</th></tr></thead><tbody>' +
     rows.map((r, i) => { const d = r.v - avgv, good = st.hi ? d >= 0 : d <= 0, w = Math.abs(d) / span * 90; return '<tr class="click" data-team="' + r.t + '"><td class="muted">' + (i + 1) + '</td><td class="l"><span class="teamcell"><span class="abbr">' + r.t + '</span><span class="hide-sm">' + esc(nick(r.t)) + '</span></span></td><td>' + fmtStat(r.v, st.f) + '</td><td class="l"><span class="mbar' + (good ? '' : ' bad') + '" style="width:' + w.toFixed(0) + 'px" aria-hidden="true"></span></td></tr>'; }).join('') +
     '</tbody></table></div><p class="legend" style="margin-top:10px"><span><span class="swatch" style="background:var(--pos)"></span>Better than average</span><span><span class="swatch" style="background:var(--neg)"></span>Worse than average</span></p></div>';
   el.querySelector('#stat-sel').onchange = (e) => { statIdx = +e.target.value; prefs.set('stat', statIdx); renderStats(); };
+  wireMode();
   el.querySelectorAll('tr[data-team]').forEach((r) => r.onclick = () => openTeam(r.dataset.team));
 }
 
@@ -1443,6 +1450,7 @@ function route() {
   const [v0, qs] = (location.hash || '#week').slice(1).split('?');
   let v = v0;
   if (v === 'startsit' || v === 'trade') { applyFantasyLink(v, new URLSearchParams(qs || '')); v = 'fantasy'; history.replaceState(null, '', location.pathname + location.search + '#fantasy'); }
+  if (v === 'impact') { statMode = 'impact'; prefs.set('statMode', statMode); v = 'stats'; history.replaceState(null, '', location.pathname + location.search + '#stats'); }
   wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
   const name = VIEWS[v] ? v : 'week';
   curView = name;

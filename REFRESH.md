@@ -197,3 +197,31 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
 - Test: `node scripts/test_live.js` (needs `python3 -m http.server 8765` in docs/). It fakes ESPN payloads and a game-day
   clock: live, halftime, OT, red zone, final, polling cadence, hidden tab, other tab, kickoff check, CORS block, 429,
   junk, network error, play-by-play down, the preview file.
+
+## Player Impact Ratings (pipeline/player_impact.py, Dec 2026)
+- **What it is:** a 0–100 rating for every qualified player-game and season to date, built from nflverse play-by-play
+  that update.sh already downloads. It runs right after fantasy.py in update.sh; if it fails, the last
+  data/player_impact.json stays up.
+- **Offense (QB/RB/WR/TE):** EPA 45% (QBs use qb_epa), WPA 25%, success rate 15%, share of team plays 15%, over every pass,
+  run and target the player was part of.
+- **Defense (DL/LB/DB):** impact plays 30% (sack 1, half sack 0.5, INT 1.5, FF 1.25, TFL 0.5, PD 0.5), EPA taken away on
+  those plays 30%, WPA taken away 15%, stop rate on tackles 10%, defensive snap share 15%.
+- **Scoring:** each part is z-scored against qualified 2023–2025 regular-season games (or seasons) at the same position.
+  The rating is the percentile of that 2023–25 distribution: 90+ Elite, 75–89 Strong, 50–74 Solid, under 50 Rough.
+  - Minimums per game: QB 15 plays, RB 8, WR 4, TE 3, defenders 15 snaps (or 4 tackles + impact plays when snap counts
+    don't match). Season minimums are in MIN_SEASON.
+  - The 2023–25 reference is cached in data/impact_ref.json. Bump REF_VERSION to rebuild it (about 10 s from the cached
+    play-by-play).
+- **Positions:** 2026 positions come from stats_player_week. Past seasons and defensive snap share come from snap counts,
+  matched to play-by-play's short names ("Mi.Wilson") by game, team, last name and first-name prefix (~99% matched).
+- **Top 3 / Top 5:** a game's Top 3 and the weekly Top 5 rank by value added, EPA + 10 × WPA, so a cornerback's one
+  interception (rare for his position) doesn't automatically outrank a 4-TD quarterback. Each still shows his rating.
+- **Rough day:** a QB or featured skill player (≥18% of team plays) rated 20 or lower.
+- **Buy low / sell high:** offensive players whose rating sits 20+ points (season) or 30+ (week) above or below their
+  fantasy-points percentile at the position. Buy flags also need 8+ PPR/game (season) or 5+ (week).
+- **On the site:** docs/data/impact.json (Stats → Player Impact: Top 5 with Share, week/season, position, buy/sell, My
+  roster) and docs/data/impact_games.json (Top performers on finished Games cards; the full list and the rough day sit in
+  Details). Both load only when needed. Static game pages get a Top performers table. `#impact` links straight to the
+  leaderboard.
+- The file is dated by the last game rated, so refreshes with no new games don't create a commit.
+- Test: `node scripts/test_impact.js` (server on 8765 in docs/).
