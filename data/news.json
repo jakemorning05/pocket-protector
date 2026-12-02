@@ -10,7 +10,7 @@
   "Malik Washington"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota’s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
@@ -559,7 +559,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Baker Mayfield (foot) was limited Thursday but is “trending in the right direction” for Sunday against Detroit.",
+   "text": "Baker Mayfield (foot) was limited Thursday but is \u201ctrending in the right direction\u201d for Sunday against Detroit.",
    "src": "NFL.com, Nov 20",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
   },
@@ -678,21 +678,21 @@
   {
    "team": "SF",
    "tag": "Result",
-   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck’s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
+   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck\u2019s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "MIN",
    "tag": "Result",
-   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland’s 27-24 upset of Houston. The model’s Panthers pick at New Orleans (20-17) came through.",
+   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland\u2019s 27-24 upset of Houston. The model\u2019s Panthers pick at New Orleans (20-17) came through.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "LV",
    "tag": "Injury",
-   "text": "Brock Bowers was ruled out with an ankle injury during Sunday’s game against Seattle.",
+   "text": "Brock Bowers was ruled out with an ankle injury during Sunday\u2019s game against Seattle.",
    "src": "Yahoo Sports live updates, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
@@ -706,21 +706,21 @@
   {
    "team": "KC",
    "tag": "Injury",
-   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday’s practice.",
+   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday\u2019s practice.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "HOU",
    "tag": "Injury",
-   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston’s lead back at Cleveland.",
+   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston\u2019s lead back at Cleveland.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "The Saints activated Travis Etienne from injured reserve, and he’ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs’ carries.",
+   "text": "The Saints activated Travis Etienne from injured reserve, and he\u2019ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs\u2019 carries.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers"
   },
@@ -769,7 +769,7 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn’t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
+   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn\u2019t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
    "src": "Yahoo Sports, Nov 13",
    "url": "https://sports.yahoo.com/articles/kenneth-walker-travis-etienne-more-130000022.html"
   },
@@ -818,7 +818,7 @@
   {
    "team": "DET",
    "tag": "Injury",
-   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning’s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
+   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning\u2019s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
    "src": "NFL.com injury report, Nov 12",
    "url": "https://www.nfl.com/injuries/league/2026/reg10"
   },
@@ -1056,7 +1056,7 @@
   {
    "team": "JAX",
    "tag": "Trade",
-   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville’s ratings catch up as they play.",
+   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville\u2019s ratings catch up as they play.",
    "src": "ESPN, Nov 9",
    "url": "https://www.espn.com/nfl/story/_/id/50435639/jaguars-get-eagles-jordan-davis-blockbuster-trade"
   },
@@ -1120,115 +1120,11 @@
  "injuries": [
   {
    "team": "ARI",
-   "name": "Carson Beck",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Back",
-   "snap": 1.0
-  },
-  {
-   "team": "ARI",
    "name": "Michael Wilson",
    "pos": "WR",
    "status": "Out",
    "injury": "Fractured vertebra (late news)",
    "snap": 0.9
-  },
-  {
-   "team": "ARI",
-   "name": "Jon Gaines II",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.86
-  },
-  {
-   "team": "ATL",
-   "name": "Matthew Bergeron",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Back",
-   "snap": 1.0
-  },
-  {
-   "team": "ATL",
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.76
-  },
-  {
-   "team": "BAL",
-   "name": "Olaivavega Ioane",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Hand",
-   "snap": 0.84
-  },
-  {
-   "team": "BAL",
-   "name": "Jaylinn Hawkins",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.72
-  },
-  {
-   "team": "BAL",
-   "name": "Nnamdi Madubuike",
-   "pos": "DT",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.63
-  },
-  {
-   "team": "BUF",
-   "name": "O'Cyrus Torrence",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.98
-  },
-  {
-   "team": "BUF",
-   "name": "Christian Benford",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Groin",
-   "snap": 0.74
-  },
-  {
-   "team": "BUF",
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "status": "Questionable",
-   "injury": "Thumb",
-   "snap": 0.51
-  },
-  {
-   "team": "CAR",
-   "name": "Bobby Okereke",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Foot",
-   "snap": 0.96
-  },
-  {
-   "team": "CAR",
-   "name": "Patrick Jones II",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.73
-  },
-  {
-   "team": "CHI",
-   "name": "Tyrique Stevenson",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Groin",
-   "snap": 0.8
   },
   {
    "team": "CHI",
@@ -1239,126 +1135,6 @@
    "snap": 0.74
   },
   {
-   "team": "CHI",
-   "name": "Kyler Gordon",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.65
-  },
-  {
-   "team": "CIN",
-   "name": "Dalton Risner",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.83
-  },
-  {
-   "team": "CIN",
-   "name": "Tee Higgins",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.81
-  },
-  {
-   "team": "CIN",
-   "name": "Jalen Davis",
-   "pos": "CB",
-   "status": "Doubtful",
-   "injury": "Hamstring",
-   "snap": 0.61
-  },
-  {
-   "team": "CIN",
-   "name": "Andrei Iosivas",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Thumb",
-   "snap": 0.57
-  },
-  {
-   "team": "CLE",
-   "name": "Austin Barber",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 1.0
-  },
-  {
-   "team": "CLE",
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Quadricep",
-   "snap": 0.87
-  },
-  {
-   "team": "DAL",
-   "name": "Jalen Thompson",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.81
-  },
-  {
-   "team": "DAL",
-   "name": "Tyler Booker",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.8
-  },
-  {
-   "team": "DAL",
-   "name": "P.J. Locke",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Concussion",
-   "snap": 0.52
-  },
-  {
-   "team": "DEN",
-   "name": "Taylor Rapp",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Quadricep",
-   "snap": 0.66
-  },
-  {
-   "team": "DET",
-   "name": "Chuck Clark",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.99
-  },
-  {
-   "team": "DET",
-   "name": "DJ Wonnum",
-   "pos": "DE",
-   "status": "Questionable",
-   "injury": "Back",
-   "snap": 0.59
-  },
-  {
-   "team": "GB",
-   "name": "Travis Glover",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "snap": 1.0
-  },
-  {
-   "team": "GB",
-   "name": "Zaire Franklin",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Shin",
-   "snap": 0.98
-  },
-  {
    "team": "GB",
    "name": "Josh Jacobs",
    "pos": "RB",
@@ -1367,36 +1143,12 @@
    "snap": 0.71
   },
   {
-   "team": "GB",
-   "name": "Sean Rhyan",
-   "pos": "C",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.69
-  },
-  {
-   "team": "HOU",
-   "name": "Keylan Rutledge",
-   "pos": "G",
+   "team": "IND",
+   "name": "Jalen Travis",
+   "pos": "T",
    "status": "Out",
-   "injury": "Neck",
-   "snap": 0.94
-  },
-  {
-   "team": "HOU",
-   "name": "Danielle Hunter",
-   "pos": "DE",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.72
-  },
-  {
-   "team": "HOU",
-   "name": "Kayshon Boutte",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Hip",
-   "snap": 0.52
+   "injury": "Knee (late news)",
+   "snap": 1.0
   },
   {
    "team": "IND",
@@ -1405,62 +1157,6 @@
    "status": "Out",
    "injury": "Released by the Colts (late news)",
    "snap": 1.0
-  },
-  {
-   "team": "IND",
-   "name": "Jalen Travis",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.8
-  },
-  {
-   "team": "IND",
-   "name": "Charvarius Ward",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.78
-  },
-  {
-   "team": "JAX",
-   "name": "Robert Hainsey",
-   "pos": "C",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.79
-  },
-  {
-   "team": "JAX",
-   "name": "Parker Washington",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.76
-  },
-  {
-   "team": "KC",
-   "name": "Kenneth Walker III",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Groin",
-   "snap": 0.73
-  },
-  {
-   "team": "KC",
-   "name": "Jaylon Moore",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.72
-  },
-  {
-   "team": "KC",
-   "name": "Noah Gray",
-   "pos": "TE",
-   "status": "Questionable",
-   "injury": "Rib",
-   "snap": 0.71
   },
   {
    "team": "KC",
@@ -1479,78 +1175,6 @@
    "snap": 0.96
   },
   {
-   "team": "LA",
-   "name": "Coleman Shelton",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.74
-  },
-  {
-   "team": "LA",
-   "name": "Steve Avila",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.73
-  },
-  {
-   "team": "LAC",
-   "name": "Tarheeb Still",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 1.0
-  },
-  {
-   "team": "LAC",
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Concussion",
-   "snap": 0.93
-  },
-  {
-   "team": "LAC",
-   "name": "Tuli Tuipulotu",
-   "pos": "DE",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.83
-  },
-  {
-   "team": "LAC",
-   "name": "Daiyan Henley",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.82
-  },
-  {
-   "team": "LAC",
-   "name": "Dalvin Tomlinson",
-   "pos": "DT",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.54
-  },
-  {
-   "team": "LAC",
-   "name": "Akheem Mesidor",
-   "pos": "DE",
-   "status": "Doubtful",
-   "injury": "Ankle",
-   "snap": 0.53
-  },
-  {
-   "team": "LV",
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.68
-  },
-  {
    "team": "MIA",
    "name": "Zach Sieler",
    "pos": "DL",
@@ -1559,148 +1183,12 @@
    "snap": 0.83
   },
   {
-   "team": "MIA",
-   "name": "Julius Brents",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Neck",
-   "snap": 0.69
-  },
-  {
    "team": "MIN",
    "name": "Jordan Addison",
    "pos": "WR",
    "status": "Out",
-   "injury": "Thumb",
-   "snap": 0.92
-  },
-  {
-   "team": "MIN",
-   "name": "Christian Darrisaw",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.89
-  },
-  {
-   "team": "MIN",
-   "name": "Isaiah Rodgers",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Thigh",
-   "snap": 0.71
-  },
-  {
-   "team": "MIN",
-   "name": "Harrison Smith",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Thigh",
-   "snap": 0.54
-  },
-  {
-   "team": "NE",
-   "name": "Carlton Davis III",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.83
-  },
-  {
-   "team": "NE",
-   "name": "Alijah Vera-Tucker",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.77
-  },
-  {
-   "team": "NE",
-   "name": "A.J. Brown",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.71
-  },
-  {
-   "team": "NE",
-   "name": "Drake Maye",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Fibula",
-   "snap": 0.66
-  },
-  {
-   "team": "NE",
-   "name": "Walter Rouse",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Concussion",
-   "snap": 0.65
-  },
-  {
-   "team": "NE",
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.5
-  },
-  {
-   "team": "NO",
-   "name": "Taliese Fuaga",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 1.0
-  },
-  {
-   "team": "NO",
-   "name": "Asim Richards",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.6
-  },
-  {
-   "team": "NO",
-   "name": "Noah Fant",
-   "pos": "TE",
-   "status": "Questionable",
-   "injury": "Calf",
-   "snap": 0.53
-  },
-  {
-   "team": "NO",
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.53
-  },
-  {
-   "team": "NYG",
-   "name": "Andru Phillips",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Neck",
-   "snap": 0.82
-  },
-  {
-   "team": "NYG",
-   "name": "Shelby Harris",
-   "pos": "DT",
-   "status": "Out",
-   "injury": "Illness",
-   "snap": 0.59
-  },
-  {
-   "team": "NYJ",
-   "name": "Omar Cooper Jr.",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.55
+   "injury": "Thumb surgery (late news)",
+   "snap": 0.98
   },
   {
    "team": "PIT",
@@ -1709,30 +1197,6 @@
    "status": "Out",
    "injury": "Released by the Steelers (late news)",
    "snap": 1.0
-  },
-  {
-   "team": "SEA",
-   "name": "Quenton Nelson",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 1.0
-  },
-  {
-   "team": "SEA",
-   "name": "Abraham Lucas",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.74
-  },
-  {
-   "team": "SEA",
-   "name": "Jarran Reed",
-   "pos": "DT",
-   "status": "Out",
-   "injury": "Toe",
-   "snap": 0.5
   },
   {
    "team": "SF",
@@ -1744,86 +1208,14 @@
   },
   {
    "team": "SF",
-   "name": "Brock Purdy",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.94
-  },
-  {
-   "team": "SF",
-   "name": "Dre Greenlaw",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Neck",
-   "snap": 0.92
-  },
-  {
-   "team": "SF",
-   "name": "Upton Stout",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "snap": 0.74
-  },
-  {
-   "team": "SF",
-   "name": "Jordan Watkins",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Groin",
-   "snap": 0.66
-  },
-  {
-   "team": "SF",
    "name": "Gracen Halton",
    "pos": "DL",
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
-  },
-  {
-   "team": "TB",
-   "name": "Antoine Winfield Jr.",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.79
-  },
-  {
-   "team": "TEN",
-   "name": "Dan Moore Jr.",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.87
-  },
-  {
-   "team": "TEN",
-   "name": "Cordale Flott",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Neck",
-   "snap": 0.85
-  },
-  {
-   "team": "TEN",
-   "name": "Fernando Carmona",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.67
-  },
-  {
-   "team": "WAS",
-   "name": "Amik Robertson",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.98
   }
  ],
- "injury_week": 12,
+ "injury_week": 13,
  "watch": [
   {
    "player": "Tyler Shough",

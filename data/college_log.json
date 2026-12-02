@@ -2312,5 +2312,65 @@
   "pick": "New Mexico",
   "line": -7.0,
   "logged": "Tue Dec 1, 9:04 AM ET"
+ },
+ {
+  "id": 401858318,
+  "wk": 14,
+  "day": "2026-12-05",
+  "a": "Wake Forest",
+  "h": "Miami",
+  "m": 1.7,
+  "p": 0.543,
+  "pick": "Miami",
+  "line": -3.5,
+  "logged": "Wed Dec 2, 9:20 AM ET"
+ },
+ {
+  "id": 401869536,
+  "wk": 14,
+  "day": "2026-12-05",
+  "a": "Toledo",
+  "h": "Buffalo",
+  "m": -9.7,
+  "p": 0.266,
+  "pick": "Toledo",
+  "line": 7.5,
+  "logged": "Wed Dec 2, 9:20 AM ET"
+ },
+ {
+  "id": 401869545,
+  "wk": 14,
+  "day": "2026-12-05",
+  "a": "Texas",
+  "h": "Georgia",
+  "m": 8.9,
+  "p": 0.717,
+  "pick": "Georgia",
+  "line": -9.5,
+  "logged": "Wed Dec 2, 9:20 AM ET"
+ },
+ {
+  "id": 401869534,
+  "wk": 14,
+  "day": "2026-12-05",
+  "a": "Indiana",
+  "h": "UCLA",
+  "m": -12.1,
+  "p": 0.217,
+  "pick": "Indiana",
+  "line": -14.0,
+  "logged": "Wed Dec 2, 9:20 AM ET"
+ },
+ {
+  "id": 401869532,
+  "wk": 14,
+  "day": "2026-12-05",
+  "a": "North Texas",
+  "h": "UTSA",
+  "m": -0.2,
+  "p": 0.496,
+  "pick": "North Texas",
+  "line": -7.0,
+  "logged": "Wed Dec 2, 9:20 AM ET"
  }
 ]
