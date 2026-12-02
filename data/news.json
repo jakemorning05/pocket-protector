@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 2:50 PM ET",
+ "asof": "Wed, Dec 2, 3:15 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -13,7 +13,7 @@
   "Jeremiyah Love"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Now Minnesota’s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
@@ -66,9 +66,25 @@
   "J.K. Dobbins": "Parting ways with Denver and expected to go on waivers, per Schefter.",
   "RJ Harvey": "Poised to return as early as this week, per Schefter.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
-  "Jauan Jennings": "Waived by the Vikings, per Garafolo."
+  "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
+  "Tank Bigsby": "Designated for return from IR; 21-day practice window is open, not a clearance he'll play Sunday vs the Cardinals, per PFT.",
+  "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz."
  },
  "items": [
+  {
+   "team": "PHI",
+   "tag": "Roster",
+   "text": "The Eagles designated RB Tank Bigsby for return, per Pro Football Talk. That opens the 21-day practice window; it is not a clearance he'll play Sunday vs the Cardinals.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-designate-rb-tank-bigsby-for-return-sign-s-cole-wisniewski-to-active-roster"
+  },
+  {
+   "team": "PHI",
+   "tag": "Roster",
+   "text": "The Eagles are signing RB AJ Dillon to the practice squad today, per Jordan Schultz.",
+   "src": "Jordan Schultz, Dec 2",
+   "url": "https://x.com/Schultz_Report/status/2128214864724173134"
+  },
   {
    "team": "SEA",
    "tag": "QB",
@@ -709,7 +725,7 @@
   {
    "team": "TB",
    "tag": "Injury",
-   "text": "Baker Mayfield (foot) was limited Thursday but is \u201ctrending in the right direction\u201d for Sunday against Detroit.",
+   "text": "Baker Mayfield (foot) was limited Thursday but is “trending in the right direction” for Sunday against Detroit.",
    "src": "NFL.com, Nov 20",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
   },
@@ -828,21 +844,21 @@
   {
    "team": "SF",
    "tag": "Result",
-   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck\u2019s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
+   "text": "Late window: the 49ers outlasted Dallas 46-40, the Rams beat Arizona 34-6 in Carson Beck’s first start, and Drew Lock led Seattle past Las Vegas 21-13. The model had all three winners.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "MIN",
    "tag": "Result",
-   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland\u2019s 27-24 upset of Houston. The model\u2019s Panthers pick at New Orleans (20-17) came through.",
+   "text": "Kirk Cousins won his first start back in Minnesota, 30-10 at Green Bay, one of two games the model missed in the early window. The other was Cleveland’s 27-24 upset of Houston. The model’s Panthers pick at New Orleans (20-17) came through.",
    "src": "Yahoo Sports scores / Sportradar finals, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
   {
    "team": "LV",
    "tag": "Injury",
-   "text": "Brock Bowers was ruled out with an ankle injury during Sunday\u2019s game against Seattle.",
+   "text": "Brock Bowers was ruled out with an ankle injury during Sunday’s game against Seattle.",
    "src": "Yahoo Sports live updates, Nov 15",
    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-10-schedule-inactives-highlights-stats-where-to-watch-141718993.html"
   },
@@ -856,21 +872,21 @@
   {
    "team": "KC",
    "tag": "Injury",
-   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday\u2019s practice.",
+   "text": "Kenneth Walker III (groin) was downgraded to out Saturday, so Emmett Johnson starts at Atlanta. Kansas City called it caution after a minor strain in Thursday’s practice.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "HOU",
    "tag": "Injury",
-   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston\u2019s lead back at Cleveland.",
+   "text": "David Montgomery was downgraded to out Saturday after all, so Woody Marks stays Houston’s lead back at Cleveland.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-14"
   },
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "The Saints activated Travis Etienne from injured reserve, and he\u2019ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs\u2019 carries.",
+   "text": "The Saints activated Travis Etienne from injured reserve, and he’ll play Sunday against Carolina for the first time since Week 3. The model adds him back and trims the other backs’ carries.",
    "src": "NFL.com, Nov 14",
    "url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers"
   },
@@ -919,7 +935,7 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn\u2019t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
+   "text": "Travis Etienne returned to a full practice Friday and is questionable to come off IR; he hasn’t played since Week 3, so New Orleans may ease him in. The model leaves him out until he plays.",
    "src": "Yahoo Sports, Nov 13",
    "url": "https://sports.yahoo.com/articles/kenneth-walker-travis-etienne-more-130000022.html"
   },
@@ -968,7 +984,7 @@
   {
    "team": "DET",
    "tag": "Injury",
-   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning\u2019s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
+   "text": "Jared Goff and Amon-Ra St. Brown were both limited in practice ahead of Sunday morning’s game against New England in Munich (9:30 AM ET kickoff, so lineups lock early).",
    "src": "NFL.com injury report, Nov 12",
    "url": "https://www.nfl.com/injuries/league/2026/reg10"
   },
@@ -1206,7 +1222,7 @@
   {
    "team": "JAX",
    "tag": "Trade",
-   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville\u2019s ratings catch up as they play.",
+   "text": "Jacksonville made three defensive trades in one day: DT Jordan Davis from Philadelphia (2027 first-round and 2029 second-round picks), S Jessie Bates from Atlanta (2027 second, 2028 fifth) and DT Davon Godchaux from New Orleans. Their old teams now count them as missing; Jacksonville’s ratings catch up as they play.",
    "src": "ESPN, Nov 9",
    "url": "https://www.espn.com/nfl/story/_/id/50435639/jaguars-get-eagles-jordan-davis-blockbuster-trade"
   },
@@ -1609,6 +1625,15 @@
    "status": "Limited practice",
    "note": "Ankle injury from Sunday; limited at Wednesday practice, per Rapoport. Still the starter if Purdy can't go.",
    "src": "Ian Rapoport, Dec 2"
+  },
+  {
+   "player": "Tank Bigsby",
+   "team": "PHI",
+   "pos": "RB",
+   "game": "2026_13_PHI_ARI",
+   "status": "Designated for return",
+   "note": "21-day practice window is open; not a clearance he'll play Sunday vs the Cardinals, per PFT.",
+   "src": "Pro Football Talk, Dec 2"
   }
  ]
 }
