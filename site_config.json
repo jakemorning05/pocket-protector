@@ -1,7 +1,7 @@
 {
  "_help": "Site settings in one place. Edit this file on GitHub (pencil icon) and commit: the Action rebuilds the site by itself. Empty strings mean 'not set yet' and hide that piece cleanly.",
- "custom_domain": "",
- "_custom_domain_help": "Leave empty until the domain works. Then set it to pocketprotector.live (no https, no slash) AND add the same domain under Settings -> Pages -> Custom domain. Every link, canonical tag, share card, sitemap and docs/CNAME switch to it on the next build.",
+ "custom_domain": "pocketprotector.live",
+ "_custom_domain_help": "The site's address (no https, no slash). It matches Settings -> Pages -> Custom domain and docs/CNAME; every link, canonical tag, share card and the sitemap use it. Change all three together if the domain ever changes.",
  "newsletter": {
   "form_url": "https://jacobm05.substack.com",
   "_form_url_help": "Paste ONE of: your Beehiiv embed URL (https://embeds.beehiiv.com/...), your Substack address (https://yourname.substack.com), or any sign-up page URL. Empty shows a 'coming soon' card.",

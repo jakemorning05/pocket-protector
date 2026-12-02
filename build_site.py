@@ -13,11 +13,12 @@ read = lambda *a: open(P(*a), encoding='utf-8').read()
 import gamepages
 
 # ---- site settings (site_config.json): custom domain, newsletter sign-up, partner links ----
-GITHUB_URL = 'https://jakemorning05.github.io/pocket-protector/'
+SITE_DOMAIN = 'pocketprotector.live'   # the live address (GitHub Pages custom domain). Used if the config and docs/CNAME are both blank.
 CFG = json.load(open(P('site_config.json'), encoding='utf-8'))
 _cname = open(P('docs', 'CNAME')).read().strip() if os.path.exists(P('docs', 'CNAME')) else ''
 DOMAIN = (CFG.get('custom_domain') or '').strip().lower().removeprefix('https://').removeprefix('http://').strip('/') or _cname
-SITE_URL = f'https://{DOMAIN}/' if DOMAIN else GITHUB_URL   # every canonical, share card and sitemap URL follows this
+DOMAIN = DOMAIN or SITE_DOMAIN
+SITE_URL = f'https://{DOMAIN}/'   # every canonical, share card and sitemap URL follows this
 TITLE = 'Pocket Protector'
 # visit counter for the public site only (the Claude preview blocks outside scripts anyway); cookie-free
 ANALYTICS = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e3ee1336a0f94ec090c00d5f60d35287"}'></script><!-- End Cloudflare Web Analytics -->'''
@@ -105,9 +106,9 @@ def main():
     os.makedirs(P('docs'), exist_ok=True)
     open(P('docs', 'index.html'), 'w', encoding='utf-8').write(doc)
     open(P('docs', '.nojekyll'), 'w').write('')
-    # custom domain: GitHub Pages reads docs/CNAME. Written from site_config.json; an existing CNAME is never removed.
-    if DOMAIN:
-        open(P('docs', 'CNAME'), 'w').write(DOMAIN + '\n')
+    # custom domain: GitHub Pages reads docs/CNAME, and the site falls back to github.io if it ever goes missing.
+    # It is rewritten on every build (just the domain, as GitHub writes it) and never deleted.
+    open(P('docs', 'CNAME'), 'w').write(DOMAIN)
     open(P('docs', 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n')
     # all inline scripts, for a syntax check with `node --check`
     open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', page, re.S)))

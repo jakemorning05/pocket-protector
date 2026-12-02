@@ -4,7 +4,7 @@ NFL game predictions, pick'em and survivor pool tools, fantasy projections and a
 
 ## One-time setup
 
-1. **Turn on GitHub Pages.** Repository **Settings → Pages**. Under *Build and deployment*, set *Source* to **Deploy from a branch**, branch **main**, folder **/docs**, and save. The site appears at `https://<your-username>.github.io/pocket-protector/` within a minute or two.
+1. **Turn on GitHub Pages.** Repository **Settings → Pages**. Under *Build and deployment*, set *Source* to **Deploy from a branch**, branch **main**, folder **/docs**, and save. The site appears at `https://<your-username>.github.io/pocket-protector/` within a minute or two (this one now lives at https://pocketprotector.live, see Custom domain below).
 2. **Run the first update.** Open the **Actions** tab, pick **Update site**, and click **Run workflow**. It takes about 5 minutes.
 3. **If that run fails at "Publish changes"** with a permission error: **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, save, and run it again.
 
@@ -45,7 +45,9 @@ Run it yourself with Python 3.13: `pip install -r requirements.txt`, then `bash 
 
 ## Custom domain
 
-Buy the domain from any registrar, then **Settings → Pages → Custom domain**, enter it, and add the DNS records GitHub shows ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)). Tick **Enforce HTTPS** once it's available. Then change `SITE_URL` at the top of `build_site.py` to the new address.
+Buy the domain from any registrar, then **Settings → Pages → Custom domain**, enter it, and add the DNS records GitHub shows ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)). Tick **Enforce HTTPS** once it's available. Then set `custom_domain` in `site_config.json` to the new address; `build_site.py` writes `docs/CNAME` and points every canonical tag, share card and the sitemap at it.
+
+This site uses **pocketprotector.live**. Keep `docs/CNAME`, `custom_domain` in `site_config.json` and the Pages setting identical. Deleting `docs/CNAME` would send the site back to the github.io address, so the build rewrites it every run and never removes it.
 
 ## Next season
 

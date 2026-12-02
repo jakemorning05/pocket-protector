@@ -143,8 +143,9 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
 - `affiliates.partners[].url`: Kalshi, Underdog, PrizePicks, FanDuel, DraftKings, BetMGM. A partner appears (Betting and/or
   Fantasy tab, per `tabs`) only once its url is filled in, with rel="sponsored" and the disclosure + responsible-gaming
   line from the same file.
-- `custom_domain`: empty until pocketprotector.live resolves to GitHub Pages; then set it AND Settings → Pages → Custom
-  domain. build_site.py writes docs/CNAME and switches SITE_URL (canonical, og/twitter tags, sitemap, robots.txt, share
-  links, social pack captions). An existing docs/CNAME is never deleted.
+- `custom_domain`: pocketprotector.live (live since Dec 1, 2026, matching Settings → Pages → Custom domain). build_site.py
+  rewrites docs/CNAME with it on every build (never deletes it) and uses it for SITE_URL (canonical, og/twitter tags,
+  sitemap, robots.txt, share links, social pack captions, X image footers). If it's ever blank, the build still uses
+  docs/CNAME, then pocketprotector.live, so the site can't fall back to the github.io address by accident.
 - Navigation: Fantasy, Pools, Games up front; everything else under "More" (grouped dropdown on desktop, bottom sheet on
   phones). First-time visitors get a dismissable "Start with one of these" card on Games.

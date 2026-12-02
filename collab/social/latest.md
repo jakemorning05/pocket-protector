@@ -49,9 +49,9 @@ Week 13 fantasy rankings 🏈 Our model’s top projected players at every posit
 
 ## X cards
 
-- **week13_picks.png**: Week 13 picks from the Pocket Protector model: every game, the side it likes and how sure it is. Season record: 126-52. Full breakdown: https://jakemorning05.github.io/pocket-protector/
-- **week13_kc_la.png**: Thursday night: Chiefs at Rams. The model likes the Rams (53%) and projects 24-25. Full preview: https://jakemorning05.github.io/pocket-protector/
-- **week13_hou_pit.png**: Sunday night: Texans at Steelers. The model likes the Texans (54%) and projects 20-18. Full preview: https://jakemorning05.github.io/pocket-protector/
-- **week13_dal_sea.png**: Monday night: Cowboys at Seahawks. The model likes the Seahawks (67%) and projects 22-28. Full preview: https://jakemorning05.github.io/pocket-protector/
+- **week13_picks.png**: Week 13 picks from the Pocket Protector model: every game, the side it likes and how sure it is. Season record: 126-52. Full breakdown: https://pocketprotector.live/
+- **week13_kc_la.png**: Thursday night: Chiefs at Rams. The model likes the Rams (53%) and projects 24-25. Full preview: https://pocketprotector.live/
+- **week13_hou_pit.png**: Sunday night: Texans at Steelers. The model likes the Texans (54%) and projects 20-18. Full preview: https://pocketprotector.live/
+- **week13_dal_sea.png**: Monday night: Cowboys at Seahawks. The model likes the Seahawks (67%) and projects 22-28. Full preview: https://pocketprotector.live/
 
 The images are in the GitHub Actions run (Actions tab → the Saturday "Update site" run → Artifacts → social-pack).

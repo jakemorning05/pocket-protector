@@ -61,7 +61,7 @@ doc = f'''<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style><
   <p class="rec">Model record picking winners: <b>{won}-{len(done) - won}</b> ({won / len(done):.0%}) · Week {WEEK - 1}: <b>{won_last}-{len(last) - won_last}</b></p>
   <div class="list">{''.join(rows)}</div>
   <div class="foot"><span>Model win chance · <span style="color:var(--pink);font-weight:800">UPSET</span> = model picks the betting underdog</span><span class="url">{{URL}}</span></div>
-</div></body></html>'''.replace('{URL}', 'jakemorning05.github.io/pocket-protector')
+</div></body></html>'''.replace('{URL}', 'pocketprotector.live')
 os.makedirs(OUT, exist_ok=True)
 open(os.path.join(OUT, f'week{WEEK}_picks.html'), 'w').write(doc)
 from playwright.sync_api import sync_playwright

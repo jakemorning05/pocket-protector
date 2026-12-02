@@ -82,7 +82,7 @@ doc = f'''<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style><
   <div class="box sec"><div class="head"><span class="lab">Player props vs. Kalshi prices · {len(props)} logged</span><b>{pw}–{len(props) - pw}</b></div>
     {''.join(prow(p) for p in show)}</div>
   <p class="sm" style="margin-top:16px">Season: <b style="color:var(--ink)">{won}–{len(done) - won}</b> picking winners · prop test since Week 9: {aw}–{len(allp) - aw}</p>
-  <div class="foot"><span>Every pick logged before kickoff</span><span class="url">jakemorning05.github.io/pocket-protector</span></div>
+  <div class="foot"><span>Every pick logged before kickoff</span><span class="url">pocketprotector.live</span></div>
 </div></body></html>'''
 os.makedirs(OUT, exist_ok=True)
 fn = os.path.join(OUT, f'week{g["wk"]}_{a.lower()}_{h.lower()}_recap')

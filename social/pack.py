@@ -19,7 +19,7 @@ TT, XD = f'{ROOT}/social/tiktok', f'{ROOT}/social/x'
 sys.path.insert(0, TT)
 OUT = os.environ.get('PP_PACK_OUT') or f'{ROOT}/social/pack/out'
 def _site_url():
-    """Same rule as build_site.py: the custom domain in site_config.json (or docs/CNAME), else the GitHub Pages address."""
+    """Same rule as build_site.py: the custom domain in site_config.json, else docs/CNAME, else pocketprotector.live."""
     try:
         dom = (json.load(open(f'{ROOT}/site_config.json')).get('custom_domain') or '').strip().lower()
     except Exception:
@@ -27,13 +27,13 @@ def _site_url():
     dom = dom.removeprefix('https://').removeprefix('http://').strip('/')
     if not dom and os.path.exists(f'{ROOT}/docs/CNAME'):
         dom = open(f'{ROOT}/docs/CNAME').read().strip()
-    return f'https://{dom}/' if dom else 'https://jakemorning05.github.io/pocket-protector/'
+    return f'https://{dom or "pocketprotector.live"}/'
 
 
 SITE = _site_url()
 ET = ZoneInfo('America/New_York')
 NOW = datetime.datetime.now(ET)
-TIKTOK_BAN = re.compile(r'https?://|www\.|\.(?:com|io|net|org|app)\b|github|kalshi|\bodds\b|\bbet(?:s|ting|tor)?\b|wager|parlay|'
+TIKTOK_BAN = re.compile(r'https?://|www\.|\.(?:com|io|net|org|app|live)\b|github|kalshi|\bodds\b|\bbet(?:s|ting|tor)?\b|wager|parlay|'
                         r'\blocks?\b|\bpicks?\b|sportsbook|moneyline|\bspread\b|over/under|\bATS\b|\bvig\b|\bplus money\b', re.I)
 SAFE_BOTTOM, SAFE_RIGHT = 1600, 940
 TAGS = '#fantasyfootball #fantasyfootballadvice #nfl #fantasy'

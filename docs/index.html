@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions</title>
 <meta name="description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
-<link rel="canonical" href="https://jakemorning05.github.io/pocket-protector/">
+<link rel="canonical" href="https://pocketprotector.live/">
 <meta name="theme-color" content="#11162A">
 <meta property="og:site_name" content="Pocket Protector">
 <meta property="og:title" content="Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions">
 <meta property="og:description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://jakemorning05.github.io/pocket-protector/">
-<meta property="og:image" content="https://jakemorning05.github.io/pocket-protector/share.png">
+<meta property="og:url" content="https://pocketprotector.live/">
+<meta property="og:image" content="https://pocketprotector.live/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pocket Protector: NFL picks, pools and fantasy">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pocket Protector: NFL Fantasy Rankings, Pick’em &amp; Survivor Picks, Game Predictions">
 <meta name="twitter:description" content="Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores.">
-<meta name="twitter:image" content="https://jakemorning05.github.io/pocket-protector/share.png">
+<meta name="twitter:image" content="https://pocketprotector.live/share.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='8' y='3.5' width='3.4' height='12' rx='1.7' fill='%23FF5D8F'/%3E%3Cpath d='M17 15.5V9.5M13.4 9.5h7.2M13.4 9.5V3M20.6 9.5V3' stroke='%233DDC97' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Crect x='22.4' y='5.5' width='3.4' height='10' rx='1.7' fill='%234DA3FF'/%3E%3Cpath d='M5.5 13.5h21v11.5a4 4 0 0 1-4 4h-13a4 4 0 0 1-4-4z' fill='%23FFD23F'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Pocket Protector", "url": "https://jakemorning05.github.io/pocket-protector/", "description": "Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Pocket Protector", "url": "https://pocketprotector.live/", "description": "Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, and a prediction for every game with win chances and projected scores."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">
@@ -7498,7 +7498,7 @@ const NEWS = {
    "tag": "Result",
    "text": "Sunday: the model went 6-4, with Jacksonville, Cincinnati, Houston, Minnesota, Washington and the Jets right, and misses on Indianapolis, the Chargers, Seattle and Cleveland. Week 12 is 8-7 with Monday night left.",
    "src": "Pocket Protector pick log, Nov 30",
-   "url": "https://jakemorning05.github.io/pocket-protector/"
+   "url": "https://pocketprotector.live/"
   },
   {
    "team": "SF",
@@ -7582,7 +7582,7 @@ const NEWS = {
    "tag": "Result",
    "text": "Thanksgiving: the Bears won 39-35 in Detroit, the Eagles beat Dallas 39-38, and the Bills held off Kansas City 13-10. The model went 1-2: it had Buffalo right but picked Detroit (60%) and Dallas (75%). An earlier version of this note said 2-1.",
    "src": "NFL final scores, Nov 26",
-   "url": "https://jakemorning05.github.io/pocket-protector/games/week-12-eagles-at-cowboys-prediction.html"
+   "url": "https://pocketprotector.live/games/week-12-eagles-at-cowboys-prediction.html"
   },
   {
    "team": "PIT",
@@ -12998,7 +12998,7 @@ function wireJump(el) { el.querySelectorAll('[data-jump]').forEach((b) => b.oncl
 // players to watch: data/news.json "watch", each tied to a game id, shown only until that game is final
 const watchFor = (pred) => (NEWS.watch || []).map((w) => ({ ...w, g: gameById(w.game) })).filter((w) => w.g && !w.g.done && (!pred || pred(w))).sort((x, y) => gameKey(x.g).localeCompare(gameKey(y.g)));
 const watchChip = (st) => '<span class="wchip ' + (/protocol|dnp|doubtful|out/i.test(st) ? 'w-bad' : /questionable|limited/i.test(st) ? 'w-warn' : /expected|starter|cleared|full/i.test(st) ? 'w-good' : '') + '">' + esc(st) + '</span>';
-const SITE_ABS = 'https://jakemorning05.github.io/pocket-protector/';
+const SITE_ABS = 'https://pocketprotector.live/';
 function pickText(g) {
   const pH = g.p, c = Math.max(pH, 1 - pH), pick = pH >= 0.5 ? g.h : g.a;
   return 'Week ' + g.wk + ': ' + nick(g.a) + ' at ' + nick(g.h) + ', ' + kick(g) + ' ET\nModel pick: ' + pick + ' (' + pct(c) + ', ' + winTag(c) + ')\nModel line ' + fmtLine(g.a, g.h, g.m).replace(/<[^>]+>/g, '') + ', total ' + half(g.tot).toFixed(1) + '\n' + SITE_ABS + 'games/' + gameSlug(g) + '.html';

@@ -79,7 +79,7 @@ doc = f'''<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style><
   </div>
   <div class="notes">{''.join(f'<div class="note">{e(n)}</div>' for n in NOTES)}</div>
   <div class="box fan"><div class="lab" style="margin-bottom:8px">Top fantasy projections · PPR</div>{rows}</div>
-  <div class="foot"><span>Model projections, not guarantees</span><span class="url">jakemorning05.github.io/pocket-protector</span></div>
+  <div class="foot"><span>Model projections, not guarantees</span><span class="url">pocketprotector.live</span></div>
 </div></body></html>'''
 os.makedirs(OUT, exist_ok=True)
 fn = os.path.join(OUT, f'week{g["wk"]}_{a.lower()}_{h.lower()}')
