@@ -15,7 +15,7 @@
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 74% | +10.3 | -6.5 | 39.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 43.6 | 45.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +4.5 | 44.2 | 44.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.9 | 36.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 37.9 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 36% | -2.7 | +4.5 | 39.7 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 19% | -11.2 | +9.5 | 46.3 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
