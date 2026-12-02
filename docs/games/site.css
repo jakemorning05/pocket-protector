@@ -147,9 +147,9 @@ main { padding-top: 22px; }
 .iconbtn:hover:not(:disabled) { background: var(--surface-2); }
 .iconbtn:disabled { opacity: 0.35; cursor: default; }
 .week-summary { text-align: center; color: var(--ink-2); }
-.games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
-.game { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 10px; min-width: 0; }
-.game-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 0.82rem; color: var(--muted); }
+.games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 12px; align-items: start; }
+.game { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px 6px; display: grid; gap: 8px; min-width: 0; }
+.game-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--muted); }
 .tag { font-family: var(--font-body); font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; font-size: 0.66rem; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); color: var(--ink-2); }
 .tag.live { background: color-mix(in oklab, var(--pen-mint) 18%, var(--surface)); color: var(--pen-mint); }
 .tag.strong { background: var(--accent); color: var(--on-accent); }
@@ -444,6 +444,45 @@ svg.chart .hit { fill: transparent; }
 @media (prefers-reduced-motion: no-preference) {
   .probbar span, .pbar i { transition: width 0.3s ease; }
 }
+
+/* Games at a glance (compact cards) */
+.game { grid-template-columns: minmax(0, 1fr); }
+.game > * { min-width: 0; }
+.gmore { min-width: 0; }
+.gmore > summary > * { min-width: 0; }
+.teams { display: grid; gap: 2px; }
+.game .team-row { grid-template-columns: 4.2em minmax(0, 1fr) auto auto; }
+.game .team-row .tname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.team-row .abbr { display: inline-flex; align-items: center; gap: 6px; }
+.team-row .abbr .swatch { width: 8px; height: 8px; border-radius: 2px; margin: 0; flex: none; }
+.team-row:not(.picked) .abbr, .game:not(.done) .team-row:not(.picked) .tname { color: var(--ink-2); font-weight: 500; }
+.team-row.picked .tname { color: var(--ink); font-weight: 600; }
+.probbar.slim { height: 6px; }
+.gline { margin: 0; font-size: 0.84rem; color: var(--ink-2); }
+.gline b { color: var(--ink); }
+.game .verdict { font-size: 0.8rem; }
+.gmore { border-top: 1px solid var(--line); margin: 2px -16px 0; padding: 0 16px; }
+.gmore > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; padding: 9px 0; font-size: 0.82rem; color: var(--muted); min-width: 0; }
+.gmore > summary::-webkit-details-marker { display: none; }
+.gmore > summary::after { content: '▾'; margin-left: auto; padding-left: 6px; flex: none; }
+.gmore[open] > summary::after { content: '▴'; }
+.gwhy { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.gnews, .gwx { flex: none; font-size: 0.7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.gnews { background: color-mix(in oklab, var(--accent) 18%, transparent); color: var(--accent); }
+.gwx { background: var(--surface-2); color: var(--ink-2); }
+.gmore[open] { padding-bottom: 10px; }
+.gmore[open] > summary .gwhy { white-space: normal; }
+.gmore .qbline { margin: 0 0 6px; }
+.gmore .small { margin: 6px 0; }
+.recbar { display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: center; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 0.86rem; color: var(--ink-2); }
+.recbar b { color: var(--ink); font-family: var(--font-display); font-size: 1.05rem; }
+.watchbox { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.watchbox > summary { list-style: none; cursor: pointer; padding: 10px 14px; font-size: 0.88rem; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.watchbox > summary::-webkit-details-marker { display: none; }
+.watchbox > summary::after { content: '▾'; margin-left: auto; color: var(--muted); }
+.watchbox[open] > summary::after { content: '▴'; }
+.watchbox .watchstrip { border: 0; border-top: 1px solid var(--line); border-radius: 0 0 14px 14px; margin: 0; background: none; }
+@media (max-width: 560px) { .recbar { justify-content: space-between; gap: 4px 10px; font-size: 0.78rem; } .recbar span { display: grid; text-align: center; } .recbar .muted { display: none; } }
 
 
 [hidden]{display:none!important} img{max-width:100%}

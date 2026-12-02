@@ -293,36 +293,52 @@ function wxWet(g) {
   const wet = w.pp != null ? w.pp >= 50 : (w.precip || 0) >= 0.05;
   return wet ? ' · ' + (w.snow ? 'snow' : 'rain') + (w.pp != null ? ' ' + w.pp + '%' : '') : '';
 }
+// short note for weather that matters (wind, cold, rain/snow)
+function wxShort(g) {
+  if (g.dome) return '';
+  const out = [];
+  if (g.wind >= 12) out.push('wind ' + Math.round(g.wind) + ' mph');
+  if (g.temp != null && g.temp <= 32) out.push(Math.round(g.temp) + '°F');
+  const w = wxWet(g); if (w) out.push(w.replace(/^ · /, ''));
+  return out.join(' · ');
+}
+// A game at a glance: the pick, the two teams, the win-chance bar and one line of numbers.
+// Everything else (quarterbacks, news, the full lines, why, links) opens under "Details".
 function gameCard(g) {
   const recs = g.done ? records(g.wk - 1) : recNow;
-  const pH = g.p, strong = Math.max(pH, 1 - pH) >= 0.7;
+  const pH = g.p, conf = Math.max(pH, 1 - pH), pickT = pH >= 0.5 ? g.h : g.a, tag = winTag(conf);
   const mp = mkProb(g);
   const rowFor = (t, isHome) => {
     const sc = g.done ? (isHome ? g.hs : g.as) : null, opp = g.done ? (isHome ? g.as : g.hs) : null;
-    return '<div class="team-row"><span class="abbr">' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + '</span>' +
+    return '<div class="team-row' + (t === pickT ? ' picked' : '') + '"><span class="abbr"><span class="swatch ' + (isHome ? 'h' : 'a') + '"></span>' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + '</span>' +
       '<span class="trec num">' + fmtRec(recs[t]) + '</span><span class="tscore num' + (g.done && sc < opp ? ' lost' : '') + '">' + (g.done ? sc : '') + '</span></div>';
   };
-  let h = '<article class="game"><div class="game-meta"><span>' + kick(g) + '</span><span class="tags">' +
-    (strong ? '<span class="tag strong">Strong pick</span>' : '') + (g.done ? '<span class="tag">Final</span>' : '<span class="tag live">Upcoming</span>') + '</span></div>' +
-    '<div>' + rowFor(g.a, false) + rowFor(g.h, true) + '</div>' +
-    '<p class="qbline">QBs: ' + esc(g.qa || '?') + ' vs ' + esc(g.qh || '?') + (g.wind >= 12 ? ' · wind ' + Math.round(g.wind) + ' mph' : '') + (g.temp != null && g.temp <= 32 && !g.dome ? ' · ' + Math.round(g.temp) + '°F' : '') + wxWet(g) + '</p>' +
-    (g.done ? '' : [g.qa, g.qh].filter((q) => q && NEWS.flags && NEWS.flags[q]).map((q) => '<p class="qbnote"><b>' + esc(q) + ':</b> ' + esc(NEWS.flags[q]) + '</p>').join('')) +
-    probBar(g.a, g.h, pH) +
-    (g.done ? '' : '<div class="pickrow">Model pick <b>' + (pH >= 0.5 ? g.h : g.a) + '</b> ' + confPill(Math.max(pH, 1 - pH), winTag(Math.max(pH, 1 - pH))) + '</div>') +
-    '<div class="mkrow num"><span>Model <b>' + fmtLine(g.a, g.h, g.m) + '</b>, total <b>' + half(g.tot).toFixed(1) + '</b></span>' +
-    (g.mk_spread != null ? '<span>Market <b>' + fmtLine(g.a, g.h, g.mk_spread) + '</b>, total <b>' + g.mk_total + '</b>' + (mp != null ? ' (' + (mp >= 0.5 ? g.h + ' ' + pct(mp) : g.a + ' ' + pct(1 - mp)) + ')' : '') + '</span>' : '') + '</div>';
-  const kf = keyFactors(g.c, g.a, g.h);
-  h += '<p class="small cardlinks"><a href="' + BASE + 'games/' + gameSlug(g) + '.html"' + (BASE ? ' target="_blank" rel="noopener"' : '') + '>Full preview</a>' + (g.done ? '' : '<button class="copybtn" data-copy="' + g.id + '" title="Copy a short post with the pick and a link">Copy pick</button>') + '</p>';
-  h += '<details class="factors"><summary><span>' + (kf ? esc(kf) : 'Why the model leans this way') + '</span></summary>' + factorList(g.c, g.a, g.h) + '</details>';
-  if (g.done) {
-    const pickHome = pH >= 0.5, tie = g.hs === g.as, homeWon = g.hs > g.as;
-    const pick = pickHome ? g.h : g.a, conf = pct(Math.max(pH, 1 - pH));
-    const mkNote = hasFav(g) ? ((favHome(g) === homeWon) ? ' · market right' : ' · market wrong') : '';
-    if (tie) h += '<div class="verdict none">Tie · model had ' + pick + ' at ' + conf + '</div>';
-    else if (pickHome === homeWon) h += '<div class="verdict good"><span aria-hidden="true">✓</span> Model picked ' + pick + ' (' + conf + ')<span class="muted" style="font-weight:500">' + mkNote + '</span></div>';
-    else h += '<div class="verdict bad"><span aria-hidden="true">✗</span> Model picked ' + pick + ' (' + conf + ')<span class="muted" style="font-weight:500">' + mkNote + '</span></div>';
+  let chip, after = '';
+  if (!g.done) chip = '<span class="conf c-' + tag.toLowerCase().replace(/[^a-z]/g, '') + '" title="Model pick and win chance">' + pickT + ' ' + pct(conf) + ' · ' + tag + '</span>';
+  else {
+    const tie = g.hs === g.as, right = !tie && (pH >= 0.5) === (g.hs > g.as);
+    chip = '<span class="verdict ' + (tie ? 'none' : right ? 'good' : 'bad') + '">' + (tie ? 'Tie' : (right ? '✓' : '✗') + ' Picked ' + pickT + ' ' + pct(conf)) + '</span>';
+    if (hasFav(g)) after = '<p class="small muted">Betting favorite ' + ((favHome(g) === (g.hs > g.as)) ? 'won' : 'lost') + '.</p>';
   }
-  return h + '</article>';
+  const wx = wxShort(g);
+  const qbNews = g.done ? [] : [g.qa, g.qh].filter((q) => q && NEWS.flags && NEWS.flags[q]);
+  const kf = keyFactors(g.c, g.a, g.h);
+  const line = '<p class="gline num">Model <b>' + fmtLine(g.a, g.h, g.m) + '</b>' + (g.mk_spread != null ? ' · Vegas <b>' + fmtLine(g.a, g.h, g.mk_spread) + '</b>' : '') +
+    ' · O/U <b>' + half(g.tot).toFixed(1) + '</b>' + (g.mk_total != null ? '<span class="muted"> (' + g.mk_total + ')</span>' : '') + '</p>';
+  const kf1 = kf ? kf.split(' · ')[0] : '';
+  const details = '<details class="gmore"><summary>' + (qbNews.length ? '<span class="gnews" title="Quarterback news">QB news</span>' : '') + (wx ? '<span class="gwx" title="Weather at kickoff">' + esc(wx) + '</span>' : '') +
+    '<span class="gwhy">' + (kf1 ? esc(kf1) : 'Details') + '</span></summary>' +
+    '<p class="qbline">QBs: ' + esc(g.qa || '?') + ' vs ' + esc(g.qh || '?') + '</p>' +
+    qbNews.map((q) => '<p class="qbnote"><b>' + esc(q) + ':</b> ' + esc(NEWS.flags[q]) + '</p>').join('') +
+    '<p class="small num">Win chance: ' + g.a + ' ' + pct(1 - pH) + ', ' + g.h + ' ' + pct(pH) + (mp != null ? ' · betting market ' + (mp >= 0.5 ? g.h + ' ' + pct(mp) : g.a + ' ' + pct(1 - mp)) : '') + '</p>' +
+    factorList(g.c, g.a, g.h) + after +
+    '<p class="small cardlinks"><a href="' + BASE + 'games/' + gameSlug(g) + '.html"' + (BASE ? ' target="_blank" rel="noopener"' : '') + '>Full preview</a>' +
+    (g.done ? '' : '<button class="copybtn" data-copy="' + g.id + '" title="Copy a short post with the pick and a link">Copy pick</button>') + '</p></details>';
+  const probOnly = '<div class="probbar slim" role="img" aria-label="Model win chance: ' + g.a + ' ' + pct(1 - pH) + ', ' + g.h + ' ' + pct(pH) + '">' +
+    '<span class="a" style="width:' + ((1 - pH) * 100).toFixed(1) + '%" data-tip="' + full(g.a) + ': ' + pct(1 - pH) + ' to win"></span>' +
+    '<span class="h" style="width:' + (pH * 100).toFixed(1) + '%" data-tip="' + full(g.h) + ': ' + pct(pH) + ' to win"></span></div>';
+  return '<article class="game' + (g.done ? ' done' : '') + '"><div class="game-meta"><span>' + kick(g) + '</span>' + chip + '</div>' +
+    '<div class="teams">' + rowFor(g.a, false) + rowFor(g.h, true) + '</div>' + probOnly + line + details + '</article>';
 }
 function renderWeek() {
   const el = document.getElementById('view-week');
@@ -340,14 +356,15 @@ function renderWeek() {
   const allMk = allDec.filter(hasFav), allMkRight = allMk.filter((g) => favHome(g) === (g.hs > g.as)).length;
   const lockDec = allDec.filter((g) => g.locked), lockRight = lockDec.filter((g) => (g.p >= 0.5) === (g.hs > g.as)).length;
   const lockedOpen = games.filter((g) => g.locked && !g.done).length;
-  const recordStrip = '<div class="tiles num"><div class="tile"><span class="label">Model this season</span><b>' + allRight + '–' + (allDec.length - allRight) + '</b><span class="muted small">' + pct(allRight / Math.max(1, allDec.length)) + ' of winners picked</span></div>' +
-    '<div class="tile"><span class="label">Betting favorites</span><b>' + allMkRight + '–' + (allMk.length - allMkRight) + '</b><span class="muted small">Same games</span></div>' +
-    '<div class="tile"><span class="label">Locked picks</span><b>' + (lockDec.length ? lockRight + '–' + (lockDec.length - lockRight) : '0–0') + '</b><span class="muted small">Since Week ' + LOCK_START + (lockedOpen ? ' · ' + lockedOpen + ' in progress' : '') + '</span></div></div>';
+  const recordStrip = '<div class="recbar num"><span><b>' + allRight + '–' + (allDec.length - allRight) + '</b> model this season <span class="muted">(' + pct(allRight / Math.max(1, allDec.length)) + ')</span></span>' +
+    '<span><b>' + allMkRight + '–' + (allMk.length - allMkRight) + '</b> betting favorites</span>' +
+    '<span><b>' + (lockDec.length ? lockRight + '–' + (lockDec.length - lockRight) : '0–0') + '</b> locked picks <span class="muted">since Wk ' + LOCK_START + '</span></span></div>';
   el.innerHTML = recordStrip + '<div class="weekbar"><button class="iconbtn" id="wk-prev" aria-label="Previous week"' + (viewWeek <= 1 ? ' disabled' : '') + '>‹</button>' +
     '<div><h2>Week ' + viewWeek + '</h2><p class="muted small">' + dayFmt(first) + ' – ' + dayFmt(last) + (viewWeek === currentWeek ? ' · this week' : '') + '</p></div>' +
     '<button class="iconbtn" id="wk-next" aria-label="Next week"' + (viewWeek >= 18 ? ' disabled' : '') + '>›</button></div>' +
     '<p class="week-summary">' + summary + '</p>' +
-    (() => { const ws = watchFor((w) => w.g.wk === viewWeek); return ws.length ? '<div class="watchstrip"><span class="label">Status to watch</span>' + ws.map((w) => '<span class="witem">' + watchChip(w.status) + ' <b>' + esc(w.player) + '</b> <span class="muted">' + w.team + ' · ' + kick(w.g) + '</span></span>').join('') + '<a class="small" href="#news">Details in News</a></div>' : ''; })() +
+    (() => { const ws = watchFor((w) => w.g.wk === viewWeek); return ws.length ? '<details class="watchbox"><summary><span class="label">Status to watch</span> <b>' + ws.length + ' player' + (ws.length > 1 ? 's' : '') + '</b> <span class="muted">' + ws.slice(0, 3).map((w) => esc(w.player.replace(/\s+(jr\.?|sr\.?|ii|iii|iv|v)$/i, '').split(' ').slice(-1)[0])).join(', ') + (ws.length > 3 ? '…' : '') + '</span></summary>' +
+      '<div class="watchstrip">' + ws.map((w) => '<span class="witem">' + watchChip(w.status) + ' <b>' + esc(w.player) + '</b> <span class="muted">' + w.team + ' · ' + kick(w.g) + '</span></span>').join('') + '<a class="small" href="#news">Details in News</a></div></details>' : ''; })() +
     '<div class="games">' + wkGames.map((g, i) => (i === 0 || g.day !== wkGames[i - 1].day ? '<h3 class="dayhead">' + longDay(g) + ' <span class="muted small">' + wkGames.filter((x) => x.day === g.day).length + ' game' + (wkGames.filter((x) => x.day === g.day).length > 1 ? 's' : '') + '</span></h3>' : '') + gameCard(g)).join('') + '</div>' +
     (byes.length ? '<p class="muted small">Bye: ' + byes.join(', ') + '</p>' : '') +
     '<p class="notice">From Week ' + LOCK_START + ' on, every pick is locked at kickoff and never changed afterward. Earlier games show the pick the model would have made before kickoff, using only earlier data. Market lines are closing spreads and totals. Upcoming games use today’s starting quarterbacks, injuries and the latest news (see the <a href="#news">News</a> tab).' + (viewWeek > DATA.cw ? ' Win chances this far out are pulled toward 50%, because ratings, quarterbacks and injuries will change before kickoff.' : '') + '</p>';
