@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 3:15 PM ET)
+# Model briefing (updated Wed, Dec 2, 4:20 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -11,7 +11,7 @@
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 26% | -10.5 | +7.0 | 42.4 | 42.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 60% | +0.3 | -3.0 | 48.4 | 45.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 48.4 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 73% | +10.3 | -6.5 | 39.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 43.6 | 45.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +4.5 | 44.2 | 44.5 |
@@ -85,9 +85,12 @@
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
 - Tank Bigsby: Designated for return from IR; 21-day practice window is open, not a clearance he'll play Sunday vs the Cardinals, per PFT.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
+- Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
+- Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
 
 ## Recent headlines
 
+- TB: The Buccaneers placed RB Kenny Gainwell on injured reserve with a shoulder injury, sidelining him for at least four weeks, per Adam Schefter. Ian Rapoport also reports the club signed RB Craig Reynolds to the practice squad. (Adam Schefter and Ian Rapoport, Dec 2)
 - PHI: The Eagles designated RB Tank Bigsby for return, per Pro Football Talk. That opens the 21-day practice window; it is not a clearance he'll play Sunday vs the Cardinals. (Pro Football Talk, Dec 2)
 - PHI: The Eagles are signing RB AJ Dillon to the practice squad today, per Jordan Schultz. (Jordan Schultz, Dec 2)
 - SEA: The Seahawks are signing veteran QB Nick Mullens off the Jaguars' practice squad, per Tom Pelissero. With Drew Lock on IR, Seattle now has Mullens and Jalen Milroe behind Sam Darnold. (Tom Pelissero, Dec 2)
@@ -99,7 +102,6 @@
 - LA: Rams RB Kyren Williams and TE Tyler Higbee have no injury designation for Thursday night vs the Chiefs and are good to go, per Adam Schefter. That's a step past Monday's limited practice listings. (Adam Schefter, Dec 2)
 - DAL: Cowboys DT Quinnen Williams is dealing with an oblique strain, but Brian Schottenheimer expects him to do something at practice and play Monday against the Seahawks, per Todd Archer. That's a coach lean, not official inactives yet. (Todd Archer, Dec 2)
 - PHI: Eagles TE Dallas Goedert suffered a shoulder injury on Thanksgiving against the Cowboys, has been in a sling, and will miss this week's game, sources tell Ian Rapoport. He's considered week-to-week. (Ian Rapoport, Dec 2)
-- CLE: Browns TE Harold Fannin has been placed in concussion protocol and will not practice Wednesday, per Pro Football Talk. That's a Wednesday practice status, not an official Week 13 designation yet. (Pro Football Talk, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
