@@ -175,3 +175,25 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
 - Tests (Playwright): start `python3 -m http.server 8765` in docs/, then `node scripts/test_features.js` (share links,
   deep links, My team/roster, lazy tabs incl. a failed load, the preview file) and `node scripts/test_tabs.js` (every tab,
   desktop + phone: errors, overflow, NaN).
+
+## Live scores on Games (src/live.js, Dec 2026)
+- Each visitor's browser reads ESPN's public scoreboard
+  (`site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard`) directly. There's no server, and the Action is unchanged.
+- **When it asks:**
+  - Only while the Games tab is on screen and the browser tab is visible.
+  - On opening Games, once if a game is on or ended in the last 6 hours.
+  - Every 25 s while any game is in progress, plus one check about 15 s after each kickoff.
+  - Nothing at other times. A hidden tab pauses; coming back mid-game refreshes at once.
+- **Matching:** ESPN games match our cards by team codes (ESPN LAR→LA, WSH→WAS) and a kickoff within 36 h.
+- **On the card:** live score in the team rows, a football icon by the team with the ball, a LIVE badge, quarter and clock
+  (Halftime / End of 1st / OT handled), "<team> ball · down & distance", red zone, the last play, and "Updated Xs ago".
+  ESPN finals show "Final" until the Action records the official result. Our own final always wins over ESPN.
+- **Details on a live card:** opening it fetches `.../summary?event=<id>` for the last 5 plays and ESPN's live win
+  chance (labeled as ESPN's). It refreshes at most every 20 s while open.
+- **Failures:** offline, CORS-blocked, 429, junk or timeout (8 s). The page backs off (50 s, 100 s, 200 s) and after 4 failed
+  tries stays quiet for the rest of the visit. Cards are never changed by a failure, and nothing is logged to the visitor.
+- **Unofficial feed:** ESPN can change or block it at any time. If live scores stop showing during games, check the
+  browser console on pocketprotector.live for a blocked request to site.api.espn.com.
+- Test: `node scripts/test_live.js` (needs `python3 -m http.server 8765` in docs/). It fakes ESPN payloads and a game-day
+  clock: live, halftime, OT, red zone, final, polling cadence, hidden tab, other tab, kickoff check, CORS block, 429,
+  junk, network error, play-by-play down, the preview file.

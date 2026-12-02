@@ -98,7 +98,7 @@ def body(inline, lazy_map, lazy_inline=None):
     blocks += ''.join(f'<script type="application/json" id="lz-{k}">{jdump(v)}</script>\n' for k, v in (lazy_inline or {}).items())
     out = read('src', 'app2_body.html')
     for key, text in [('<!--__JSON__-->', blocks), ('/*__LAZY__*/', json.dumps(lazy_map)), ('/*__POOLS__*/', read('src', 'pools.js')),
-                      ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js'))]:
+                      ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__LIVE__*/', read('src', 'live.js'))]:
         assert out.count(key) == 1, key
         out = out.replace(key, text)
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'

@@ -399,7 +399,9 @@ function renderWeek() {
     '<p class="notice">From Week ' + LOCK_START + ' on, every pick is locked at kickoff and never changed afterward. Earlier games show the pick the model would have made before kickoff, using only earlier data. Market lines are closing spreads and totals. Upcoming games use today’s starting quarterbacks, injuries and the latest news (see the <a href="#news">News</a> tab).' + (viewWeek > DATA.cw ? ' Win chances this far out are pulled toward 50%, because ratings, quarterbacks and injuries will change before kickoff.' : '') + '</p>';
   el.querySelector('#wk-prev').onclick = () => { viewWeek--; renderWeek(); };
   el.querySelector('#wk-next').onclick = () => { viewWeek++; renderWeek(); };
+  liveApply();
 }
+/*__LIVE__*/
 
 // ---------- Rankings ----------
 let rankSort = 'rating';
@@ -1457,6 +1459,7 @@ function route() {
   document.title = name === 'week' || !navLink ? BASE_TITLE : (meta ? meta[0] : navLink.textContent) + ' · Pocket Protector';
   if (META_DESC) META_DESC.content = meta ? meta[1] : BASE_DESC;
   VIEWS[name]();
+  livePlan();   // live scores: start, keep going or stop depending on the tab and the clock
   if (wantSignup) { const c = document.querySelector('#view-fantasy .nl-card'); if (c) c.scrollIntoView({ block: 'center' }); wantSignup = false; }
 }
 window.addEventListener('hashchange', route);
