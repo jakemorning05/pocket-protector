@@ -413,7 +413,18 @@ def build(params=None, out_path=None, write_extras=True):
         q, db = qb_quality(qid, s, w)
         qcur[t] = {'qb': nm, 'q': q, 'db': db, 'base': team_baseline(t, s, w)}
     inj_now = {t: inj_load.get((2026, nxt.get(t, last_report + 1), t), ZERO) for t in TEAMS}
-    json.dump({'qb': qcur, 'inj': inj_now, 'overrides': active_overrides, 'injury_week': last_report}, open(f'{D}/current.json', 'w'))
+    # every QB who has thrown for each team this season, with his current rating (Injury impact: starter vs. backup)
+    team_qbs = {}
+    try:
+        q26 = qb[qb.season == s].groupby(['team', 'qb_id']).agg(name=('name', 'last'), db=('db', 'sum')).reset_index()
+        for r_ in q26.itertuples():
+            q_, _ = qb_quality(r_.qb_id, s, w)
+            team_qbs.setdefault(r_.team, []).append({'id': r_.qb_id, 'short': r_.name, 'q': round(float(q_), 4), 'db': int(r_.db)})
+        for t in team_qbs: team_qbs[t].sort(key=lambda x: -x['db'])
+    except Exception as e:  # never block the model run for this
+        print('note: team QB list for the injury tab failed:', e)
+    json.dump({'qb': qcur, 'inj': inj_now, 'overrides': active_overrides, 'injury_week': last_report, 'team_qbs': team_qbs, 'qb_prior': QB_PRIOR},
+              open(f'{D}/current.json', 'w'))
     import pickle
     pickle.dump({'qb_hist': qb_hist, 'inj_load': inj_load}, open(f'{D}/aux.pkl', 'wb'))
     return F

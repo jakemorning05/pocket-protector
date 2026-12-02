@@ -258,3 +258,39 @@ opens Play, so the main page stays fast. Links: `#daily`, `#packs`, `#binder`, `
 - localStorage keys: gm:daily, gm:packs, gm:binder, gm:mypicks, gm:playTab.
 - Test: `node scripts/test_play.js` (server on 8765 in docs/): lazy loading, rollover with a fake clock, streaks, sharing,
   packs and duplicates, bonus packs, kickoff locks, failures, desktop and phone.
+
+## Playoff Machine (src/machine.js, Dec 2026)
+Playoffs → Playoff Machine (`#machine`, also in the More menu). Visitors pick a winner for every remaining game (or fill with
+Model favorites / Home teams, or Reset); both conferences' seeds 1–7, division titles, the Wild Card matchups and the next
+three teams update on every tap. Picks are saved in the browser (gm:machine). The code loads on first use (docs/machine.js),
+and the 5,000-season simulation isn't run unless someone opens Playoff odds.
+- **Tiebreakers** (pure function `standings(results, DIVS, coin)`): division ties use head-to-head, division record, common
+  games, conference record, strength of victory, strength of schedule. Wild cards and seeding first keep only the
+  highest-ranked team of each division, then use head-to-head (a sweep for 3+ teams), conference record, common games (min
+  4), SOV, SOS. Whenever a team drops out of a tie, the steps restart with those left. The NFL's points-based steps can't be
+  known for picked games, so a coin toss (the model's rating stands in) settles anything still tied. Ties count half.
+  "Tiebreakers in play" lists each title or seed (through the 8th) a tiebreaker decided and which step did it.
+- **Share my bracket** copies both conferences' seeds plus `#machine?p=<code>`: 2 bits per game (none/away/home), 3 games per
+  character, over all games sorted by id, starting at the first picked game (about 30–40 characters). Games that have
+  finished since are ignored when the link is opened. The code is removed from the address bar after loading.
+- Tests: `node scripts/test_machine_engine.js` (hand-built seasons, one rule each) and `node scripts/test_december.js`.
+
+## Injury impact (pipeline/injury_impact.py, src/injuries.js, Dec 2026)
+News → Injury impact (`#injuries`, linked from Fantasy and Betting): every injured or questionable regular (50%+ of snaps
+over the last 3 games, plus starting QBs) for each team's next game, with the player stepping in, the model's point swing
+and the fantasy angle, sorted by biggest swing (or by game). Data: data/injury_impact.json, built after injury_list.py.
+- **Who counts** mirrors features.py: Out/Doubtful on the team's report for its next game; if that report lists nobody out
+  yet, last week's outs carry forward ("last week's report"); late outs from overrides.json players_out. Questionable
+  players are assumed to play, so their swing is "if he sits".
+- **Swing:** snap share × the model's injury coefficient (offense ~0.72, defense ~0.79 points for a full-time starter). QBs:
+  (d_qb + 35 × d_qb_x) × (starter's rating − backup's rating), about 3 points per 0.1 EPA/dropback. QB ratings come from
+  current.json `team_qbs` (features.py now writes every QB who has thrown for each team, with his rating). An injured QB is
+  listed when the team's regular (most dropbacks) isn't the model's starter and he's on a report, on the News watch list,
+  or an overrides.json note names him with an injury (so benchings and trades aren't listed as injuries).
+- **Stepping in:** most snaps among the position's non-starters over the last 3 games; QBs: the model's starter, else the
+  next QB by dropbacks, else the roster's QB2.
+- **Fantasy:** if the player missed games this season, the teammate whose targets (RB: carries + targets) rose most
+  without him; otherwise the next back or pass-catcher in line. Defensive injuries point to the opponent (DB → their WR1,
+  DL/LB → their RB1); O-line → the opposing D/ST. Projections from fantasy.json.
+- The top strip ranks games by the net swing from both teams' injuries (the model's whole injury load, not just regulars,
+  plus QB changes).

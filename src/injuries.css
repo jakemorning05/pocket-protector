@@ -1,0 +1,30 @@
+/* News > Injury impact (folded into docs/injuries.js) */
+.ijgames ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 0 18px; }
+.ijgames li { display: flex; align-items: center; gap: 6px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.ijnet { margin-left: auto; font: 800 0.92rem var(--font-display); white-space: nowrap; }
+.ijlist { display: grid; }
+.ijrow { display: grid; grid-template-columns: 6.6em minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.3fr); gap: 6px 18px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.ijrow:last-child { border-bottom: 0; }
+.ijrow.mine { box-shadow: inset 3px 0 0 var(--accent); padding-left: 10px; }
+.ijpts b { display: block; font: 800 1.45rem/1 var(--font-display); }
+.ijrow.maybe .ijpts b { color: var(--ink-2); }
+.ijpts small { display: block; margin-top: 4px; font-size: 0.68rem; color: var(--muted); }
+.ijbar { display: block; height: 6px; margin-top: 6px; border-radius: 3px; background: var(--mid); overflow: hidden; }
+.ijbar i { display: block; height: 100%; border-radius: 0 3px 3px 0; background: var(--neg); }
+.ijrow.maybe .ijbar i { background: repeating-linear-gradient(135deg, var(--neg) 0 4px, transparent 4px 7px); }
+.ijwho p { margin: 0; }
+.ijwho p + p { margin-top: 4px; }
+.ijcell { display: grid; gap: 3px; align-content: start; min-width: 0; }
+.ijcell .label { margin: 0; }
+.ijwhy { display: block; }
+.ijnote { grid-column: 2 / -1; margin: 2px 0 0; color: var(--ink-2); }
+.ijst { display: inline-block; padding: 2px 7px; border-radius: 999px; font: 800 0.62rem/1.35 var(--font-body); letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 1px; }
+.ijst.out { background: color-mix(in oklab, var(--bad) 24%, transparent); color: #FFB8B8; }
+.ijst.dbt { background: color-mix(in oklab, var(--pen-orange) 24%, transparent); color: #FFD3A8; }
+.ijst.q { background: color-mix(in oklab, var(--accent) 18%, transparent); color: var(--accent); }
+@media (max-width: 720px) {
+  .ijrow { grid-template-columns: 4.8em minmax(0, 1fr); gap: 8px 12px; }
+  .ijcell { grid-column: 2; }
+  .ijnote { grid-column: 1 / -1; }
+  .ijpts b { font-size: 1.25rem; }
+}

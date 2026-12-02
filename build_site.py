@@ -95,13 +95,15 @@ def datasets():
     lazy['impact'] = imp
     # Play tab (pipeline/play_data.py): player details, the daily-guess pool and its answers
     lazy['play'] = load('play', {'season': 2026, 'start': '', 'roster': False, 'bio': {}, 'pool': [], 'daily': {}})
+    # News > Injury impact (pipeline/injury_impact.py)
+    lazy['injuries'] = load('injury_impact', {'asof': '', 'report_week': 0, 'k': {'off': 0, 'def': 0, 'qb': 0}, 'games': [], 'rows': []})
     return inline, lazy
 
 
-def body(inline, lazy_map, lazy_inline=None, play_url=''):
+def body(inline, lazy_map, lazy_inline=None, mods=None):
     """The page body. lazy_map: name -> URL of its static JSON file (public site). lazy_inline: the same data embedded
-    instead (Claude preview, which is a single file and can't fetch neighbors). play_url: docs/play.js, loaded on the
-    first visit to Play; without one (the preview) play.js is inlined at the end."""
+    instead (Claude preview, which is a single file and can't fetch neighbors). mods: name -> URL of the lazy code modules
+    (docs/play.js, machine.js, injuries.js), loaded on first use; without them (the preview) the modules are inlined at the end."""
     blocks = ''.join(f'<script type="application/json" id="j-{k}">{jdump(v)}</script>\n' for k, v in inline.items())
     blocks += ''.join(f'<script type="application/json" id="lz-{k}">{jdump(v)}</script>\n' for k, v in (lazy_inline or {}).items())
     out = read('src', 'app2_body.html')
@@ -109,17 +111,28 @@ def body(inline, lazy_map, lazy_inline=None, play_url=''):
                       ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__LIVE__*/', read('src', 'live.js')), ('/*__IMPACT__*/', read('src', 'impact.js'))]:
         assert out.count(key) == 1, key
         out = out.replace(key, text)
-    assert out.count("'__PLAYJS__'") == 1 and out.count('<!--__PLAYSRC__-->') == 1
-    out = out.replace("'__PLAYJS__'", json.dumps(play_url)).replace('<!--__PLAYSRC__-->', '' if play_url else '<script>\n' + play_js() + '</script>')
+    assert out.count("'__MODS__'") == 1 and out.count('<!--__PLAYSRC__-->') == 1
+    out = out.replace("'__MODS__'", json.dumps(mods or {})).replace('<!--__PLAYSRC__-->', '' if mods else ''.join('<script>\n' + t + '</script>\n' for t in modules().values()))
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'
     return out
 
 
-def play_js():
-    """The Play tab's code: src/play.js with the cartoon players (src/play_fig.js) and its styles (src/play.css, minified) folded in."""
-    css = re.sub(r'/\*.*?\*/', '', read('src', 'play.css'), flags=re.S)
+def mini_css(path):
+    css = re.sub(r'/\*.*?\*/', '', read(*path), flags=re.S)
     css = re.sub(r'\s*([{};,>])\s*', r'\1', re.sub(r'\s+', ' ', css)).replace(';}', '}').strip()
     assert '`' not in css and '${' not in css and '\\' not in css
+    return css
+
+
+def with_css(js, css):
+    """A module whose styles travel with it: injected once when the module loads."""
+    return ("(() => { const s = document.createElement('style'); s.textContent = `" + mini_css(('src', css)) + "`; document.head.appendChild(s); })();\n"
+            + read('src', js))
+
+
+def play_js():
+    """The Play tab's code: src/play.js with the cartoon players (src/play_fig.js) and its styles (src/play.css, minified) folded in."""
+    css = mini_css(('src', 'play.css'))
     text = read('src', 'play.js')
     assert text.count('`__PLAYCSS__`') == 1 and text.count('/*__PLAYFIG__*/') == 1
     text = text.replace('`__PLAYCSS__`', '`' + css + '`').replace('/*__PLAYFIG__*/', read('src', 'play_fig.js'))
@@ -127,11 +140,21 @@ def play_js():
     return text
 
 
-def write_play_js():
-    """docs/play.js (the Play tab's code, fetched on first visit); returns its URL with a content hash."""
-    text = play_js()
-    open(P('docs', 'play.js'), 'w', encoding='utf-8').write(text)
-    return 'play.js?v=' + hashlib.sha1(text.encode()).hexdigest()[:10]
+def modules():
+    """Code loaded on first use: the Play tab, the Playoff Machine and News > Injury impact."""
+    out = {'play': play_js(), 'machine': with_css('machine.js', 'machine.css'), 'injuries': with_css('injuries.js', 'injuries.css')}
+    for k, t in out.items():
+        assert '</script' not in t, k
+    return out
+
+
+def write_modules():
+    """docs/<module>.js; returns name -> URL with a content hash."""
+    urls = {}
+    for k, text in modules().items():
+        open(P('docs', k + '.js'), 'w', encoding='utf-8').write(text)
+        urls[k] = k + '.js?v=' + hashlib.sha1(text.encode()).hexdigest()[:10]
+    return urls
 
 
 def write_lazy(lazy):
@@ -154,7 +177,7 @@ def main():
     style = read('src', 'style.css.html')
     inline, lazy = datasets()
     urls = write_lazy(lazy)
-    page, preview = body(inline, urls, play_url=write_play_js()), body(inline, {}, lazy)
+    page, preview = body(inline, urls, mods=write_modules()), body(inline, {}, lazy)
     # artifact fragment
     assert page.count("'__BASE__'") == 1
     frag = (f'<!DOCTYPE html>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{TITLE}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
@@ -188,7 +211,7 @@ def main():
     # all inline scripts, for a syntax check with `node --check`
     open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', preview, re.S)))
     n = gamepages.build(SITE_URL, ANALYTICS, CFG.get('newsletter', {}))
-    lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy) + os.path.getsize(P('docs', 'play.js'))
+    lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy) + sum(os.path.getsize(P('docs', k + '.js')) for k in modules())
     print(f'{n} game pages · docs/index.html {len(doc.encode()):,} bytes (+{lz:,} loaded on demand) · pocket-protector.html {len(frag.encode()):,} bytes')
 
 

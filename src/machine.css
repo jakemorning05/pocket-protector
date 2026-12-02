@@ -1,0 +1,28 @@
+/* Playoff Machine (folded into docs/machine.js) */
+.mseedgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.mseeds { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.mseed { display: grid; grid-template-columns: 1.8em minmax(0, 1fr) auto 3.4em; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 10px; background: var(--surface-2); }
+.mseed.hunt { background: none; border: 1px dashed var(--line-strong); color: var(--ink-2); padding: 5px 10px; }
+.mseed.mine { box-shadow: inset 3px 0 0 var(--accent); }
+.mseed .teamcell { min-width: 0; }
+.mnum { font: 800 1.05rem var(--font-display); text-align: center; }
+.mseeds:first-of-type .mseed:first-child .mnum { color: var(--accent); }
+.mnick { color: var(--ink-2); font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mrec { font-weight: 700; }
+.mtag { font: 800 0.6rem/1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-align: right; }
+.mconf .panel-head { margin-bottom: 10px; }
+.mnotes h3 { margin: 0; }
+.mnotes ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 5px; }
+.mstand > summary { cursor: pointer; }
+.mstgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px 20px; margin-top: 8px; }
+.mst { width: 100%; font-size: 0.9rem; }
+.mst th, .mst td { padding: 5px 6px; }
+.mst tr.mine td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
+.mpbar .sharebtn { margin-left: auto; }
+@media (max-width: 560px) { .mseed { grid-template-columns: 1.6em minmax(0, 1fr) auto 2.8em; gap: 6px; padding: 6px 8px; } .mpbar .sharebtn { margin-left: 0; } }
+.mwkseg .seg button small { opacity: 0.7; }
+@media (max-width: 560px) {
+  .mwkseg .seg { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); width: 100%; }
+  .mwkseg .seg button { padding: 6px 2px; line-height: 1.15; }
+  .mwkseg .seg button small { display: block; margin: 1px 0 0; }
+}

@@ -49,6 +49,7 @@ cd pipeline
 "$PY" player_impact.py || echo "impact ratings failed; keeping the last player_impact.json"   # Player Impact Ratings (0-100) from play-by-play
 "$PY" play_data.py || echo "play data failed; keeping the last play.json"   # cards + daily game (bio, pool, daily answers)
 "$PY" injury_list.py
+"$PY" injury_impact.py || echo "injury impact failed; keeping the last injury_impact.json"   # News > Injury impact (after fantasy, news and current.json)
 if [ "$SAT" = 1 ]; then
   # Kalshi prices for Sunday/Monday games, logged after Friday's injury designations; on any failure the early leans stay up
   "$PY" props.py saturday $([ "${PP_PROPS_DRY:-0}" = 1 ] && echo --dry) || echo "Kalshi props step failed; keeping the early leans"

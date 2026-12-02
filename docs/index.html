@@ -702,6 +702,8 @@ tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
 .youtag { display: inline-block; margin-left: 4px; padding: 2px 6px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font: 800 0.58rem/1.2 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 2px; }
 .youtag.w { background: var(--good); color: #06150c; }
 .youtag.l { background: var(--bad); color: #1c0606; }
+.injlink { white-space: nowrap; }
+.seg button small { font-size: 0.72em; margin-left: 4px; }
 </style>
 
 </head>
@@ -799,9 +801,9 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <div class="sgroup"><p class="label">Picks &amp; betting</p>
     <a href="#betting" data-view="betting">Betting</a><a href="#parlays" data-view="parlays">Parlays</a><a href="#matchup" data-view="matchup">Matchup</a></div>
   <div class="sgroup"><p class="label">Season</p>
-    <a href="#rankings" data-view="rankings">Rankings</a><a href="#playoffs" data-view="playoffs">Playoffs</a><a href="#teams" data-view="teams">Teams</a><a href="#draft" data-view="draft">Draft</a><a href="#college" data-view="college">College</a></div>
+    <a href="#rankings" data-view="rankings">Rankings</a><a href="#playoffs" data-view="playoffs" data-sub="odds">Playoffs</a><a href="#machine" data-view="playoffs" data-sub="machine">Playoff Machine</a><a href="#teams" data-view="teams">Teams</a><a href="#draft" data-view="draft">Draft</a><a href="#college" data-view="college">College</a></div>
   <div class="sgroup"><p class="label">News &amp; data</p>
-    <a href="#news" data-view="news">News</a><a href="#stats" data-view="stats">Stats Lab</a><a href="#model" data-view="model">Model</a><a href="#about" data-view="about">About</a></div>
+    <a href="#news" data-view="news" data-sub="news">News</a><a href="#injuries" data-view="news" data-sub="injuries">Injury impact</a><a href="#stats" data-view="stats">Stats Lab</a><a href="#model" data-view="model">Model</a><a href="#about" data-view="about">About</a></div>
 </nav>
 <nav class="bottombar" aria-label="Main sections">
   <a href="#fantasy" data-view="fantasy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5 4 6l1.5 5H8v9.5h8V11h2.5L20 6l-4-2.5a4 4 0 0 1-8 0z"/></svg>Fantasy</a>
@@ -828,9 +830,10 @@ const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j
 // secondary tabs (College, Draft, Parlays, News headlines) load their data on first visit: docs/data/*.json via LAZY,
 // or from lz-* blocks in the Claude preview, which is a single file
 let COLLEGE = null, DRAFT = null, PARLAYS = null;
-const LAZY = {"college": "data/college.json?v=cd4bfacce1", "draft": "data/draft.json?v=e6291be48f", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=d534f4470c", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4", "play": "data/play.json?v=05e73ec5fd"};
+const LAZY = {"college": "data/college.json?v=cd4bfacce1", "draft": "data/draft.json?v=e6291be48f", "parlays": "data/parlays.json?v=6a3ab2350f", "news_items": "data/news_items.json?v=d534f4470c", "impact_games": "data/impact_games.json?v=92334f131c", "impact": "data/impact.json?v=39701b84f4", "play": "data/play.json?v=05e73ec5fd", "injuries": "data/injuries.json?v=82c274b697"};
 const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; },
-  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; } };
+  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; }, injuries: (d) => { INJ = d; } };
+let INJ = null;   // News > Injury impact (pipeline/injury_impact.py)
 let PLAYD = null;   // Play tab: player details, the daily-guess pool and its answers (pipeline/play_data.py)
 const lzHave = {}, lzWait = {};
 function lzInline(n) { const b = document.getElementById('lz-' + n); if (!b) return false; LZ_SET[n](JSON.parse(b.textContent)); b.remove(); return (lzHave[n] = true); }
@@ -1391,9 +1394,19 @@ function simulate(n = 5000, ratingSd = 2.0, seed = 11) {
 }
 let conf = prefs.get('conf', 'AFC');
 const heat = (p) => '<span class="heatcell" style="background:color-mix(in oklab, var(--pos) ' + Math.round(Math.min(1, p) * 70) + '%, transparent)">' + pct(p) + '</span>';
+let poMode = prefs.get('poMode', 'odds'), machineCode = '';
+const poSeg = () => '<div class="controls">' + segBtns('pomode', poMode, [['odds', 'Playoff odds'], ['machine', 'Playoff Machine']]) + '</div>';
+function wirePo(el) { el.querySelectorAll('[data-pomode]').forEach((b) => b.onclick = () => { poMode = b.dataset.pomode; prefs.set('poMode', poMode); if (poMode === 'odds') ensureSim(); try { history.replaceState(null, '', location.pathname + location.search + (poMode === 'machine' ? '#machine' : '#playoffs')); } catch (e) { /* preview */ } markNav('playoffs'); renderPlayoffs(); }); }
 function renderPlayoffs() {
   const el = document.getElementById('view-playoffs');
-  let html = '<div><h2>Playoff Odds</h2><p class="intro">The rest of the season played out 5,000 times using the model’s game predictions. Each run nudges every team’s strength a little, since ratings are uncertain. Seven teams per conference make it: four division winners and three wild cards.</p></div>' +
+  if (poMode === 'machine') {
+    const head = '<div><h2>Playoff Machine</h2><p class="intro">Pick a winner for every game left and watch both conferences’ seeds, division titles and wild cards update, with the NFL’s tiebreakers. Share your bracket with one tap.</p></div>' + poSeg();
+    if (window.PP_MACHINE) { if (machineCode) { PP_MACHINE.load(machineCode); machineCode = ''; } PP_MACHINE.render(el, head); wirePo(el); return; }
+    el.innerHTML = head + modLoading('the Playoff Machine'); wirePo(el);
+    loadMod('machine').then(() => { if (curView === 'playoffs' && poMode === 'machine') renderPlayoffs(); }).catch(() => { if (curView === 'playoffs' && poMode === 'machine') { modFail(el, head, 'the Playoff Machine', renderPlayoffs); wirePo(el); } });
+    return;
+  }
+  let html = poSeg() + '<div><h2>Playoff Odds</h2><p class="intro">The rest of the season played out 5,000 times using the model’s game predictions. Each run nudges every team’s strength a little, since ratings are uncertain. Seven teams per conference make it: four division winners and three wild cards.</p></div>' +
     '<div class="seg" role="group" aria-label="Conference"><button data-conf="AFC" aria-pressed="' + (conf === 'AFC') + '">AFC</button><button data-conf="NFC" aria-pressed="' + (conf === 'NFC') + '">NFC</button></div>';
   if (!sim) html += '<p class="loading">Running season simulations…</p>';
   else {
@@ -1409,6 +1422,7 @@ function renderPlayoffs() {
   el.innerHTML = html;
   el.querySelectorAll('[data-conf]').forEach((b) => b.onclick = () => { conf = b.dataset.conf; prefs.set('conf', conf); renderPlayoffs(); });
   el.querySelectorAll('tr[data-team]').forEach((r) => r.onclick = () => openTeam(r.dataset.team));
+  wirePo(el);
 }
 
 // ---------- Matchup ----------
@@ -1669,7 +1683,7 @@ function renderBetting() {
     (clvP.length ? ' · closing-line value ' + (avgPClv >= 0 ? '+' : '−') + Math.abs(avgPClv * 100).toFixed(1) + '¢ a pick (' + clvP.length + ')' : '') + '</span></div>' +
     '<div class="folds">' + propFolds + '</div>' + propMore +
     how('bt-how-props', 'Each row is a Kalshi “X or more” market, one contract per pick, graded at the price actually paid. The first ' + g1.length + ' went ' + w1 + '–' + (g1.length - w1) + ' under the old rules, which bet every market. Under the new rules (from Nov 25' + (g2.length ? ', ' + w2 + '–' + (g2.length - w2) + ' so far' : '') + '), the model’s chance comes from how often similar projections actually cleared the line in 2024–25, blended 50/50 with Kalshi’s price, and a pick has to beat the price by 5¢ (at most 4 per game). Everything else is a pass. Confidence is that blended chance for the side taken.<br><br>Prices: ' + esc([...new Set(PROPS.map((p) => p.source))].join('; ')) + '. Kalshi fees not included. “Closed” is Kalshi’s last price before kickoff; closing-line value is how far it moved toward the side picked, a quicker read on the model than wins and losses.') + '</div>' : '';
-  el.innerHTML = '<div><h2>Betting</h2><p class="intro">A test bench, not a tip sheet. Over nine past seasons the model’s sides and totals won about 49% against closing lines, short of the 52.4% needed at −110.</p></div>' +
+  el.innerHTML = '<div><h2>Betting</h2><p class="intro">A test bench, not a tip sheet. Over nine past seasons the model’s sides and totals won about 49% against closing lines, short of the 52.4% needed at −110. <a href="#injuries" class="injlink">How injuries move this week’s lines →</a></p></div>' +
     '<div class="recbar num"><span><b>' + (done.length ? wl(done) : '–') + '</b> record</span><span><b>' + (avgClv == null ? '–' : signed(avgClv)) + '</b> closing line <span class="muted">value</span></span>' +
     '<span><b>' + (graded.length ? wins + '–' + (graded.length - wins) : '–') + '</b> prop test</span><span><b>' + BETS.length + '</b> picks logged</span></div>' +
     jumpNav([['bt-picks', 'Model picks'], ...(earlyGames.length ? [['bt-early', 'Player leans']] : []), ...(PROPS.length ? [['bt-props', 'Prop test']] : []), ['shop-fold', 'Price checker']]) +
@@ -1998,7 +2012,7 @@ function renderFantasy() {
     };
     body = '<label class="field" style="max-width:360px"><span class="label">Game</span><select id="fan-game">' + gl.map((x) => '<option value="' + x.id + '"' + (x.id === g.id ? ' selected' : '') + '>Wk ' + x.wk + ': ' + x.a + ' @ ' + x.h + '</option>').join('') + '</select></label>' + team(g.a) + team(g.h);
   }
-  el.innerHTML = '<div><h2>Fantasy</h2><p class="intro">Projections from each player’s recent workload and efficiency, adjusted for the opponent and pulled toward realistic ranges. Players ruled out on the injury report or in the latest news are left off.</p></div>' +
+  el.innerHTML = '<div><h2>Fantasy</h2><p class="intro">Projections from each player’s recent workload and efficiency, adjusted for the opponent and pulled toward realistic ranges. Players ruled out on the injury report or in the latest news are left off. <a href="#injuries" class="injlink">Who’s hurt and who benefits: Injury impact →</a></p></div>' +
     '<div class="controls">' + seg('fview', fanView, [['rank', 'This week'], ['startsit', 'Start / sit'], ['ros', 'Rest of season'], ['value', 'Buy low / sell high'], ['trade', 'Trade calculator'], ['waiver', 'Waivers'], ['game', 'By game']]) + seg('fmt', fmt, [['ppr', 'PPR'], ['half', 'Half'], ['std', 'Std']]) + '</div>' + myBoxHtml() + body +
     '<p class="notice">Tested on Weeks 4–9, the projections missed by about ' + PL.bt.rec_yds.model_mae + ' receiving yards per player (a plain season average missed by ' + PL.bt.rec_yds.naive_mae + ') and ' + PL.bt.rush_yds.model_mae + ' rushing yards (vs ' + PL.bt.rush_yds.naive_mae + '). Single-game fantasy scores swing a lot, so use these for close calls, not as locks.</p>';
   el.querySelectorAll('[data-fview]').forEach((b) => b.onclick = () => { fanView = b.dataset.fview; renderFantasy(); });
@@ -2010,7 +2024,19 @@ function renderFantasy() {
 }
 
 // ---------- News ----------
-let newsTeam = 'ALL';
+let newsTeam = 'ALL', newsMode = prefs.get('newsMode', 'news');
+const newsSeg = () => segBtns('nmode', newsMode, [['news', 'Headlines & QBs'], ['injuries', 'Injury impact']]);
+function wireNewsSeg(el) { el.querySelectorAll('[data-nmode]').forEach((b) => b.onclick = () => { newsMode = b.dataset.nmode; prefs.set('newsMode', newsMode); try { history.replaceState(null, '', location.pathname + location.search + (newsMode === 'injuries' ? '#injuries' : '#news')); } catch (e) { /* preview */ } markNav('news'); renderNews(); }); }
+function renderInjuries() {
+  const el = document.getElementById('view-news');
+  const head = '<div><h2>Injury impact</h2><p class="intro">Every injured or questionable regular for each team’s next game: who steps in, how many points it moves the model’s line, and who gains in fantasy.</p></div>' +
+    '<div class="controls">' + newsSeg() + '<label class="field" style="max-width:300px"><span class="label">Team</span><select id="news-team"><option value="ALL">All teams</option>' + TEAMS.map((t) => '<option value="' + t + '"' + (t === newsTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>' + myToggle() + '</div>';
+  const wire = () => { wireNewsSeg(el); const s = el.querySelector('#news-team'); if (s) s.onchange = (e) => { newsTeam = e.target.value; renderNews(); }; };
+  if (window.PP_INJURIES && INJ) { PP_INJURIES.render(el, head); wire(); return; }
+  el.innerHTML = head + modLoading('injury impact'); wire();
+  Promise.all([loadMod('injuries'), loadData('injuries')]).then(() => { if (curView === 'news' && newsMode === 'injuries') renderNews(); })
+    .catch(() => { if (curView === 'news' && newsMode === 'injuries') { modFail(el, head, 'injury impact', renderNews); wire(); } });
+}
 function renderNews() {
   const el = document.getElementById('view-news');
   const mf = myFilterOn();
@@ -2023,7 +2049,7 @@ function renderNews() {
     return '<tr><td class="l"><b>' + t + '</b></td><td class="l">' + esc(T[t].qb) + (DATA.overrides[t] ? ' <span class="qbchip">Change</span>' : '') + '</td><td>' + signed(T[t].q, 2) + '</td><td class="l muted small">' + esc(flag || '') + '</td></tr>';
   }).join('');
   el.innerHTML = '<div><h2>News</h2><p class="intro">What changed since the last games, and how the model is handling it. As of ' + esc(NEWS.asof) + '.</p></div>' +
-    '<div class="controls"><label class="field" style="max-width:300px"><span class="label">Team</span><select id="news-team"><option value="ALL">All teams</option>' + TEAMS.map((t) => '<option value="' + t + '"' + (t === newsTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>' +
+    '<div class="controls">' + newsSeg() + '<label class="field" style="max-width:300px"><span class="label">Team</span><select id="news-team"><option value="ALL">All teams</option>' + TEAMS.map((t) => '<option value="' + t + '"' + (t === newsTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>' +
     (myRoster.length ? myToggle() : '<p class="muted small" style="margin:0 0 6px">Tip: tap ☆ next to players in Fantasy to filter this page to your roster.</p>') + '</div>' +
     jumpNav([...(watchFor().length ? [['nw-watch', 'Status to watch']] : []), ['nw-head', 'Headlines'], ['nw-qb', 'Starting QBs'], ['nw-inj', 'Injured regulars']]) +
     (() => { const ws = watchFor((w) => (newsTeam === 'ALL' || w.team === newsTeam || w.g.a === newsTeam || w.g.h === newsTeam) && (!mf || isMine(w.player))); return ws.length ? '<div class="panel" id="nw-watch"><div class="panel-head"><h3>Status to watch</h3><span class="muted small">Open questions before kickoff</span></div>' +
@@ -2038,6 +2064,7 @@ function renderNews() {
       inj.map((r) => '<tr' + (isMine(r.name) ? ' class="mine"' : '') + '><td class="l"><b>' + r.team + '</b></td><td class="l">' + esc(r.name) + myStar(r.name) + '<span class="ppos pos-' + esc(r.pos) + '">' + esc(r.pos) + '</span></td><td class="l"><span class="' + (r.status === 'Out' ? 'rank-bad' : r.status === 'Doubtful' ? 'rank-bad' : 'muted') + '">' + r.status + '</span></td><td class="l muted">' + esc(r.injury) + '</td><td>' + pct(r.snap) + '</td></tr>').join('') + '</tbody></table></div>' : '<p class="muted">' + (mf ? 'None of your players are injured regulars on the last report.' : 'No injured regulars on the last report.') + '</p>') +
     '<p class="muted small" style="margin-top:8px">Players out or doubtful count against their team in the model, weighted by snap share. Questionable players are assumed to play. Next week’s report usually lands Wednesday through Friday.</p></div>';
   el.querySelector('#news-team').onchange = (e) => { newsTeam = e.target.value; renderNews(); };
+  wireNewsSeg(el);
   wireJump(el);
   const nm = el.querySelector('#news-more'); if (nm) nm.onclick = () => { ui.newsMore = !ui.newsMore; renderNews(); if (!ui.newsMore) document.getElementById('nw-head').scrollIntoView({ block: 'start' }); };
 }
@@ -2913,24 +2940,32 @@ const needsData = (view, names, fn) => function () {
 };
 renderCollege = needsData('college', ['college'], renderCollege); renderDraft = needsData('draft', ['draft'], renderDraft);
 renderParlays = needsData('parlays', ['parlays'], renderParlays); renderNews = needsData('news', ['news_items'], renderNews);
+{ const headlines = renderNews; renderNews = function () { return newsMode === 'injuries' ? renderInjuries() : headlines(); }; }
 // ---------- Play: daily guess-the-player and Impact card packs. Its code (play.js) and data load on first visit ----------
-let playTab = prefs.get('playTab', 'daily'), playJsWait = null, playGift = '';
-const PLAY_JS = "play.js?v=2160a971f2";   // docs/play.js?v=<hash>; empty in the Claude preview, where play.js is inline
-function loadPlayJs() {
-  if (window.PP_PLAY) return Promise.resolve();
-  if (!PLAY_JS) return Promise.reject(new Error('no play.js'));
-  return playJsWait || (playJsWait = new Promise((ok, no) => {
-    const sc = document.createElement('script'); sc.src = PLAY_JS; sc.async = true;
-    sc.onload = () => (window.PP_PLAY ? ok() : no(new Error('play.js')));
-    sc.onerror = () => { playJsWait = null; sc.remove(); no(new Error('play.js')); };
+let playTab = prefs.get('playTab', 'daily'), playGift = '';
+// code for the heavier extras loads on first use: docs/<name>.js?v=<hash> (inline in the Claude preview, so MODS is empty there)
+const MODS = {"play": "play.js?v=2160a971f2", "machine": "machine.js?v=3ab259980b", "injuries": "injuries.js?v=3b2b7818ed"}, modWait = {};
+function loadMod(n) {
+  const G = 'PP_' + n.toUpperCase();
+  if (window[G]) return Promise.resolve();
+  if (!MODS[n]) return Promise.reject(new Error('no ' + n + '.js'));
+  return modWait[n] || (modWait[n] = new Promise((ok, no) => {
+    const sc = document.createElement('script'); sc.src = MODS[n]; sc.async = true;
+    sc.onload = () => (window[G] ? ok() : (delete modWait[n], no(new Error(n))));
+    sc.onerror = () => { delete modWait[n]; sc.remove(); no(new Error(n)); };
     document.head.appendChild(sc);
   }));
 }
+const modFail = (el, head, what, retry) => {
+  el.innerHTML = head + '<div class="panel lzfail" role="alert"><p><b>Couldn’t load ' + what + '.</b> Check your connection, then try again.</p><button class="btn" type="button">Try again</button></div>';
+  el.querySelector('.lzfail button').onclick = retry;
+};
+const modLoading = (what) => '<div class="lzload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span>Loading ' + what + '…</div>';
 function renderPlay() {
   const el = document.getElementById('view-play');
   if (window.PP_PLAY && IMPACT && PLAYD) return PP_PLAY.render(el);
   el.innerHTML = '<div><h2>Play</h2></div><div class="lzload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span>Loading today’s puzzle and cards…</div>';
-  Promise.all([loadPlayJs(), loadData('impact'), loadData('play')]).then(() => { if (curView === 'play') renderPlay(); }).catch(() => {
+  Promise.all([loadMod('play'), loadData('impact'), loadData('play')]).then(() => { if (curView === 'play') renderPlay(); }).catch(() => {
     if (curView !== 'play') return;
     el.innerHTML = '<div><h2>Play</h2></div><div class="panel lzfail" role="alert"><p><b>Couldn’t load Play.</b> Check your connection, then try again.</p><button class="btn" type="button">Try again</button></div>';
     el.querySelector('.lzfail button').onclick = () => renderPlay();
@@ -2957,18 +2992,31 @@ function ensureSim() {
 const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel, play: renderPlay };
 const BASE_TITLE = document.title, META_DESC = document.querySelector('meta[name="description"]'), BASE_DESC = META_DESC ? META_DESC.content : '';
 const TAB_META = {
+  playoffs: ['NFL Playoff Picture, Odds & Playoff Machine', 'Playoff odds for every team from 5,000 simulated seasons, plus a Playoff Machine: pick the remaining games and see the seeds with NFL tiebreakers.'],
   play: ['Daily NFL Player Guess & Impact Card Packs', 'Guess the daily NFL player in six tries and open a free pack of collectible Impact Rating cards every day.'],
   fantasy: ['Fantasy Football Rankings, Start/Sit & Waiver Targets', 'Weekly PPR fantasy rankings, start/sit calls, waiver targets, rest-of-season values and a trade calculator from the Pocket Protector model.'],
   pools: ['NFL Pick’em & Survivor Pool Picks', 'Pick’em confidence rankings and a survivor pool planner with the model’s win chance for every NFL game.'],
   betting: ['NFL Model vs. the Line', 'How the Pocket Protector model’s sides, totals and player props have done against real betting lines, logged before kickoff.'],
   news: ['NFL Injury & QB News for Fantasy', 'Injuries, starting quarterback changes and what they mean for this week’s picks and fantasy projections.'],
 };
+// which nav link is current: tabs with modes (Play, Playoffs, News) mark the link for the mode on screen
+function markNav(name) {
+  const sub = name === 'play' ? (playTab === 'daily' ? 'daily' : 'packs') : name === 'playoffs' ? poMode : name === 'news' ? newsMode : null;
+  document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name && (!a.dataset.sub || a.dataset.sub === sub)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const inSheet = document.querySelector('.sheet a[aria-current="page"]');
+  for (const b of [moreBtn, moreTop]) if (b) { if (inSheet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  if (moreTop) moreTop.querySelector('.morelbl').textContent = name === 'play' ? 'Play' : inSheet ? inSheet.textContent : 'More';
+}
 function route() {
   // shared links carry their state after a '?': #startsit?p=ID,ID&w=14&f=ppr and #trade?give=ID&get=ID,ID&f=half
   const [v0, qs] = (location.hash || '#week').slice(1).split('?');
   let v = v0;
   if (v === 'startsit' || v === 'trade') { applyFantasyLink(v, new URLSearchParams(qs || '')); v = 'fantasy'; history.replaceState(null, '', location.pathname + location.search + '#fantasy'); }
   if (v === 'impact') { statMode = 'impact'; prefs.set('statMode', statMode); v = 'stats'; history.replaceState(null, '', location.pathname + location.search + '#stats'); }
+  if (v === 'machine') { poMode = 'machine'; prefs.set('poMode', 'machine'); machineCode = new URLSearchParams(qs || '').get('p') || ''; v = 'playoffs'; if (qs) history.replaceState(null, '', location.pathname + location.search + '#machine'); }
+  if (v === 'injuries') { newsMode = 'injuries'; prefs.set('newsMode', 'injuries'); v = 'news'; }
+  else if (v === 'news') newsMode = 'news';
+  if (v0 === 'playoffs') poMode = 'odds';   // #playoffs is the odds view, #machine the Playoff Machine
   if (v === 'daily' || v === 'packs' || v === 'binder') {
     playTab = v; prefs.set('playTab', v);
     const gift = new URLSearchParams(qs || '').get('gift');   // private unlock link: play.js checks it, then the code leaves the address bar
@@ -2979,12 +3027,9 @@ function route() {
   wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
   const name = VIEWS[v] ? v : 'week';
   curView = name;
-  if (SIM_VIEWS.includes(name)) ensureSim();
+  if (SIM_VIEWS.includes(name) && !(name === 'playoffs' && poMode === 'machine')) ensureSim();   // the machine doesn't need the simulation
   for (const k of Object.keys(VIEWS)) document.getElementById('view-' + k).hidden = k !== name;
-  document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name && (!a.dataset.sub || a.dataset.sub === (playTab === 'daily' ? 'daily' : 'packs'))) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  const inSheet = document.querySelector('.sheet a[data-view="' + name + '"]');
-  for (const b of [moreBtn, moreTop]) if (b) { if (inSheet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
-  if (moreTop) moreTop.querySelector('.morelbl').textContent = name === 'play' ? 'Play' : inSheet ? inSheet.textContent : 'More';
+  markNav(name);
   setSheet(false);
   tip.hidden = true;
   const navLink = document.querySelector('.tabs a[data-view="' + name + '"], .sheet a[data-view="' + name + '"]');
