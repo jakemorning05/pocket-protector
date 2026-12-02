@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 4:50 PM ET)
+# Model briefing (updated Wed, Dec 2, 5:15 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 47% | +0.9 | +2.5 | 48.2 | 42.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 26% | -10.5 | +7.0 | 42.4 | 42.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 30% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 48.4 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 74% | +10.3 | -6.5 | 39.8 | 40.5 |
@@ -44,7 +44,7 @@
 - Colston Loveland: IR (knee); Ben Johnson says he should be back at some point this year
 - Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
-- Joe Burrow: Will practice Wednesday despite the ankle injury from Sunday, per Schefter.
+- Joe Burrow: Limited at Wednesday practice and expects to feel great Sunday, per PFT. That's his read, not an official clearance.
 - Justin Herbert: Still in the concussion protocol; has to clear to start Week 13
 - Brock Purdy: Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.
 - Mac Jones: Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.
@@ -61,8 +61,8 @@
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
 - Will Anderson: Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.
 - Jonathon Brooks: Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.
-- Tyler Shough: AC joint sprain; Kellen Moore says he'll be out a few weeks. They're avoiding IR for now and will see how he responds; Rapoport says he could play sooner than later if it goes well. Spencer Rattler is QB1.
-- Spencer Rattler: Saints QB1 with Tyler Shough out a few weeks (AC joint sprain); the team is avoiding IR for now, per Rapoport.
+- Tyler Shough: AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.
+- Spencer Rattler: Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.
 - Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: IR with elbow tendinitis; out at least four weeks
@@ -96,9 +96,16 @@
 - Brenton Strange: DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.
 - Bobby Wagner: Officially on the Lions practice squad, per Fowler.
 - Tyrone Tracy Jr.: IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.
+- Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
+- Jerry Jeudy: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
+- KC Concepcion: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 
 ## Recent headlines
 
+- NYG: The Giants claimed LB Von Miller off waivers, per Adam Schefter. Tom Pelissero says the Cowboys already paid most of his $5.5 million, so New York only owes the remaining $433,333 in prorated minimum salary plus $70,588.24 for each game he's active. Ian Rapoport and Mike Garafolo also have the claim. (Adam Schefter and Tom Pelissero, Dec 2)
+- NO: Tyler Shough is not going on IR, but Pro Football Talk says it's unclear if he'll return in 2026. That matches Kellen Moore's plan to avoid IR and see how the AC joint sprain responds, with more doubt on a 2026 return than the earlier few-weeks lean. (Pro Football Talk, Dec 2)
+- CLE: Browns WRs Jerry Jeudy and KC Concepcion were limited at Wednesday practice, per Pro Football Talk. That's a Wednesday practice report, not official Sunday designations. (Pro Football Talk, Dec 2)
+- CIN: Joe Burrow was limited at Wednesday practice and expects to feel great Sunday, per Pro Football Talk. That's his read after today's session, not an official clearance. (Pro Football Talk, Dec 2)
 - NO: Saints coach Kellen Moore described Tyler Shough's AC joint sprain as one that will keep him out a few weeks, per Ian Rapoport. The plan is to avoid IR for now and see how he responds; if it goes well, Rapoport says Shough could be healthy enough to play sooner than later. Spencer Rattler remains QB1. That's a softer timeline than the earlier six-week report that said the injury could end his season. (Ian Rapoport, Dec 2)
 - NYG: Giants who didn't practice Wednesday: OLB Abdul Carter (neck), WR Malik Nabers (heel), and RB Cam Skattebo (calf), per Adam Schefter. QB Jameis Winston (hamstring) was limited, per Mike Garafolo. The official Giants report also lists RB Tyrone Tracy Jr. (IR, designated for return) as limited with a hamstring. (Adam Schefter and Mike Garafolo, Dec 2)
 - KC: The Chiefs have officially ruled out OL Trey Smith and Jaylon Moore for Thursday night vs the Rams, per Jeremy Fowler. That confirms Andy Reid's earlier lean that Smith was a good chance to sit. (Jeremy Fowler, Dec 2)
@@ -107,10 +114,6 @@
 - TB: The Buccaneers placed RB Kenny Gainwell on injured reserve with a shoulder injury, sidelining him for at least four weeks, per Adam Schefter. Ian Rapoport also reports the club signed RB Craig Reynolds to the practice squad. (Adam Schefter and Ian Rapoport, Dec 2)
 - PHI: The Eagles designated RB Tank Bigsby for return, per Pro Football Talk. That opens the 21-day practice window; it is not a clearance he'll play Sunday vs the Cardinals. (Pro Football Talk, Dec 2)
 - PHI: The Eagles are signing RB AJ Dillon to the practice squad today, per Jordan Schultz. (Jordan Schultz, Dec 2)
-- SEA: The Seahawks are signing veteran QB Nick Mullens off the Jaguars' practice squad, per Tom Pelissero. With Drew Lock on IR, Seattle now has Mullens and Jalen Milroe behind Sam Darnold. (Tom Pelissero, Dec 2)
-- DEN: The Broncos and RB J.K. Dobbins are parting ways, and he's expected to go on waivers, per Adam Schefter. Denver is also poised to get RB RJ Harvey back as early as this week. Jeremy Fowler and Ian Rapoport also have the Dobbins split. (Adam Schefter, Dec 2)
-- MIN: The Vikings waived WR Jauan Jennings, per Mike Garafolo. Garafolo says the 49ers almost traded for him earlier, but he stayed in Minnesota, and San Francisco is all set for now. (Mike Garafolo, Dec 2)
-- SF: Brock Purdy (ankle) will return to practice today and be limited, per Ian Rapoport. Mac Jones will also be limited after an ankle injury from Sunday. Adam Schefter and Mike Garafolo also have it. That's a confirmation of the earlier practice lean for Purdy, not a clearance for Sunday. (Ian Rapoport, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
