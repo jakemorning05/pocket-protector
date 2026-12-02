@@ -4,7 +4,7 @@ Writes two copies of the same page:
   docs/index.html          full HTML document for GitHub Pages (the public site)
   pocket-protector.html    the Claude artifact preview (a complete document; browsers infer <html>/<head>/<body>)
 """
-import os, re, json, html as _html
+import os, re, json, glob, hashlib, html as _html
 
 B = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(B, *a)
@@ -20,13 +20,29 @@ DOMAIN = (CFG.get('custom_domain') or '').strip().lower().removeprefix('https://
 DOMAIN = DOMAIN or SITE_DOMAIN
 SITE_URL = f'https://{DOMAIN}/'   # every canonical, share card and sitemap URL follows this
 TITLE = 'Pocket Protector'
-# visit counter for the public site only (the Claude preview blocks outside scripts anyway); cookie-free
-ANALYTICS = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e3ee1336a0f94ec090c00d5f60d35287"}'></script><!-- End Cloudflare Web Analytics -->'''
+# Cloudflare Web Analytics site token (Cloudflare dashboard -> Web Analytics -> Manage site). Cookie-free visit counts on the
+# public site and every game page. Set to '' to turn the beacon off everywhere; nothing else needs to change.
+CF_ANALYTICS_TOKEN = 'e3ee1336a0f94ec090c00d5f60d35287'
+
+
+def analytics_tag(token=CF_ANALYTICS_TOKEN):
+    t = (token or '').strip()
+    if not t:
+        return ''
+    assert re.fullmatch(r'[A-Za-z0-9]{8,64}', t), 'CF_ANALYTICS_TOKEN should be the plain token from Cloudflare'
+    return ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+            f"data-cf-beacon='{{\"token\": \"{t}\"}}'></script><!-- End Cloudflare Web Analytics -->")
+
+
+ANALYTICS = analytics_tag()
 DESC = ('Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, '
         'and a prediction for every game with win chances and projected scores.')
 HEAD_TITLE = f'{TITLE}: NFL Fantasy Rankings, Pick’em & Survivor Picks, Game Predictions'
+# web fonts load without blocking the first paint (or the page script): text shows in the system font, then swaps
+FONT_CSS = 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap'
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">\n')
+         f'<link rel="preload" as="style" href="{FONT_CSS}" onload="this.onload=null;this.rel=\'stylesheet\'">\n'
+         f'<noscript><link rel="stylesheet" href="{FONT_CSS}"></noscript>\n')
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
            "%3Crect x='8' y='3.5' width='3.4' height='12' rx='1.7' fill='%23FF5D8F'/%3E"
            "%3Cpath d='M17 15.5V9.5M13.4 9.5h7.2M13.4 9.5V3M20.6 9.5V3' stroke='%233DDC97' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E"
@@ -43,47 +59,77 @@ def page_cfg():
             'aff': {'partners': partners, 'disclosure': aff.get('disclosure', ''), 'responsible': aff.get('responsible', '')}}
 
 
-def body():
+def load(name, default=None):
     try:
-        props = read('data', 'prop_log.json')
+        return json.load(open(P('data', name + '.json'), encoding='utf-8'))
     except FileNotFoundError:
-        props = '[]'
-    try:
-        picks = read('data', 'pick_log.json')
-    except FileNotFoundError:
-        picks = '{}'
-    try:
-        early = read('data', 'early_props.json')
-    except FileNotFoundError:
-        early = '{}'
-    try:
-        college = read('data', 'college.json')
-    except FileNotFoundError:
-        college = '{"games": [], "rank": []}'
-    try:
-        draft = read('data', 'draft.json')
-    except FileNotFoundError:
-        draft = '{"board": [], "needs": {}, "trades": {"owner": {}, "earlier_of": {"picks": ["DAL", "GB"], "to": "NYJ", "other_to": "DAL"}, "deals": [], "sources": []}, "boards": [], "needs_source": {"name": "", "url": ""}, "updated": ""}'
-    try:
-        parlays = read('data', 'parlays.json')
-    except FileNotFoundError:
-        parlays = '{"runs": [], "slips": []}'
+        if default is None:
+            raise
+        return default
+
+
+def jdump(o):
+    """Compact JSON that is safe inside a <script> block ('<' only ever appears inside strings)."""
+    return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+
+
+def datasets():
+    """(inline, lazy): the data every primary tab needs at load, and the secondary-tab data fetched on first visit."""
+    site = load('site_data')
+    left = [g['wk'] for g in site['games'] if g.get('hs') is None]
+    cur = min(left) if left else 18
+    # locked picks: only games that could kick off before the next refresh matter (weeks further out are never "started")
+    picks = {k: v for k, v in load('pick_log', {}).items() if v.get('wk', 0) <= cur + 1}
+    news = dict(load('news'))
+    news_items = news.pop('items', [])
+    inline = {'data': site, 'pl': {'bt': load('players').get('bt', {})}, 'props': load('prop_log', []), 'early': load('early_props', {}),
+              'fan': load('fantasy'), 'bets': load('bet_log'), 'track': load('bet_track'), 'news': news, 'picks': picks}
+    lazy = {'college': load('college', {'games': [], 'rank': []}),
+            'draft': load('draft', {'board': [], 'needs': {}, 'trades': {'owner': {}, 'earlier_of': {'picks': ['DAL', 'GB'], 'to': 'NYJ', 'other_to': 'DAL'}, 'deals': [], 'sources': []},
+                                    'boards': [], 'needs_source': {'name': '', 'url': ''}, 'updated': ''}),
+            'parlays': load('parlays', {'runs': [], 'slips': []}), 'news_items': news_items}
+    return inline, lazy
+
+
+def body(inline, lazy_map, lazy_inline=None):
+    """The page body. lazy_map: name -> URL of its static JSON file (public site). lazy_inline: the same data embedded
+    instead (Claude preview, which is a single file and can't fetch neighbors)."""
+    blocks = ''.join(f'<script type="application/json" id="j-{k}">{jdump(v)}</script>\n' for k, v in inline.items())
+    blocks += ''.join(f'<script type="application/json" id="lz-{k}">{jdump(v)}</script>\n' for k, v in (lazy_inline or {}).items())
     out = read('src', 'app2_body.html')
-    for key, text in [('/*__DATA__*/', read('data', 'site_data.json')), ('/*__PLAYERS__*/', read('data', 'players.json')),
-                      ('/*__PROPS__*/', props), ('/*__FAN__*/', read('data', 'fantasy.json')), ('/*__BETS__*/', read('data', 'bet_log.json')),
-                      ('/*__TRACK__*/', read('data', 'bet_track.json')), ('/*__NEWS__*/', read('data', 'news.json')), ('/*__PICKS__*/', picks),
-                      ('/*__POOLS__*/', read('src', 'pools.js')), ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js')), ('/*__EARLY__*/', early), ('/*__PARLAYS__*/', parlays), ('/*__COLLEGE__*/', college), ('/*__DRAFT__*/', draft)]:
+    for key, text in [('<!--__JSON__-->', blocks), ('/*__LAZY__*/', json.dumps(lazy_map)), ('/*__POOLS__*/', read('src', 'pools.js')),
+                      ('/*__CFG__*/', json.dumps(page_cfg(), ensure_ascii=False)), ('/*__FANX__*/', read('src', 'fantasy_extra.js'))]:
+        assert out.count(key) == 1, key
         out = out.replace(key, text)
-    assert '/*__' not in out, 'unfilled placeholder'
+    assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'
     return out
 
 
+def write_lazy(lazy):
+    """docs/data/<name>.json for the secondary tabs; the ?v= content hash makes browsers refetch only when the data changed."""
+    d = P('docs', 'data')
+    os.makedirs(d, exist_ok=True)
+    keep, urls = set(), {}
+    for k, v in lazy.items():
+        text = jdump(v)
+        open(os.path.join(d, k + '.json'), 'w', encoding='utf-8').write(text)
+        keep.add(k + '.json')
+        urls[k] = f'data/{k}.json?v=' + hashlib.sha1(text.encode()).hexdigest()[:10]
+    for f in glob.glob(os.path.join(d, '*.json')):
+        if os.path.basename(f) not in keep:
+            os.remove(f)
+    return urls
+
+
 def main():
-    style, page = read('src', 'style.css.html'), body()
+    style = read('src', 'style.css.html')
+    inline, lazy = datasets()
+    urls = write_lazy(lazy)
+    page, preview = body(inline, urls), body(inline, {}, lazy)
     # artifact fragment
     assert page.count("'__BASE__'") == 1
     frag = (f'<!DOCTYPE html>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{TITLE}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
-            + FONTS + style + '\n' + page.replace("'__BASE__'", repr(SITE_URL)).replace("'__SITE__'", repr(SITE_URL)))
+            + FONTS + style + '\n' + preview.replace("'__BASE__'", repr(SITE_URL)).replace("'__SITE__'", repr(SITE_URL)))
     open(P('pocket-protector.html'), 'w', encoding='utf-8').write(frag)
     # standalone document
     e = lambda t: _html.escape(t, quote=True)
@@ -113,7 +159,8 @@ def main():
     # all inline scripts, for a syntax check with `node --check`
     open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', page, re.S)))
     n = gamepages.build(SITE_URL, ANALYTICS, CFG.get('newsletter', {}))
-    print(f'{n} game pages · docs/index.html {len(doc):,} bytes · pocket-protector.html {len(frag):,} bytes')
+    lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy)
+    print(f'{n} game pages · docs/index.html {len(doc.encode()):,} bytes (+{lz:,} loaded on demand) · pocket-protector.html {len(frag.encode()):,} bytes')
 
 
 if __name__ == '__main__':

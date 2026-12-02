@@ -70,7 +70,7 @@ function renderPickem(box) {
       const tags = (r.mFav && r.mFav !== r.pick ? ' <span class="tag">Upset pick</span>' : '') + (r.p < 0.55 ? ' <span class="tag">Coin flip</span>' : '');
       const sc = r.home ? r.g.hs + '–' + r.g.as : r.g.as + '–' + r.g.hs; // pick's score first
       const res = r.res === 'w' ? '<span class="res w">✓ ' + sc + '</span>' : r.res === 'l' ? '<span class="res l">✗ ' + sc + '</span>' : r.res === 'tie' ? '<span class="res t">Tie</span>' : '<span class="muted">Not played</span>';
-      return '<tr><td class="pk-pts">' + r.pts + '</td><td class="l" style="white-space:normal"><span class="teamcell"><span class="abbr">' + r.pick + '</span><span class="hide-sm">' + esc(nick(r.pick)) + '</span></span> <span class="muted small">' + (r.home ? 'vs ' : '@ ') + r.opp + (r.res ? '' : ' · ' + kick(r.g)) + '</span>' + tags + '</td>' +
+      return '<tr' + (isMyGame(r.g) ? ' class="mine"' : '') + '><td class="pk-pts">' + r.pts + '</td><td class="l" style="white-space:normal">' + (isMyGame(r.g) ? '<span class="mystar" title="Your team’s game">★</span> ' : '') + '<span class="teamcell"><span class="abbr">' + r.pick + '</span><span class="hide-sm">' + esc(nick(r.pick)) + '</span></span> <span class="muted small">' + (r.home ? 'vs ' : '@ ') + r.opp + (r.res ? '' : ' · ' + kick(r.g)) + '</span>' + tags + '</td>' +
         '<td class="l num">' + winBar(r.p) + ' ' + pct(r.p) + (usesMarket(r.g, poolSrc) || poolSrc === 'model' ? '' : ' <span class="muted small">model</span>') + '</td>' + (done.length ? '<td class="l">' + res + '</td>' : '') + '</tr>';
     }).join('') + '</tbody></table></div>' +
     (byes.length ? '<p class="muted small" style="margin-top:8px">Bye: ' + byes.join(', ') + '</p>' : '') +
@@ -175,14 +175,14 @@ function renderSurvivor(box) {
   h += '<div class="panel"><div class="panel-head"><h3>Week ' + svStart + ' options</h3><span class="muted small">' + SRC_LABEL[poolSrc] + ' odds' + (poolSrc !== 'model' ? ' this week, model after' : '') + '</span></div>' +
     '<p class="muted small" style="max-width:64ch;margin-bottom:8px">“Survive” is the chance of making it through Week ' + end + ' if you take this team now and then follow the best path with the teams you have left. The highest win chance this week isn’t always the best pick, because a strong team may be worth more later.</p>' +
     '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Team</th><th class="l">Win now</th><th>Survive</th><th class="l">Later</th></tr></thead><tbody>' +
-    shown.map((o, i) => '<tr' + (i === 0 ? ' class="hl"' : '') + '><td class="l"><span class="teamcell"><span class="abbr">' + o.t + '</span><span class="hide-sm">' + esc(nick(o.t)) + '</span></span> <span class="muted small">' + (o.x.home ? 'vs ' : '@ ') + o.x.opp + '</span></td>' +
+    shown.map((o, i) => '<tr class="' + (i === 0 ? 'hl' : '') + (o.t === myTeam ? ' mine' : '') + '"><td class="l"><span class="teamcell"><span class="abbr">' + o.t + '</span><span class="hide-sm">' + esc(nick(o.t)) + '</span></span> <span class="muted small">' + (o.x.home ? 'vs ' : '@ ') + o.x.opp + '</span></td>' +
       '<td class="l num">' + winBar(o.x.p) + ' ' + pct(o.x.p) + '</td><td>' + pct1(o.surv) + '</td>' +
       '<td class="l" style="white-space:normal">' + (o.later ? pct(o.later.p) + ' <span class="muted small">Wk&nbsp;' + o.later.w + ' ' + (o.later.home ? 'vs&nbsp;' : '@&nbsp;') + o.later.opp + '</span>' : '<span class="muted small">–</span>') + '</td></tr>').join('') +
     '</tbody></table></div>' + (opts.length > 10 ? '<p style="margin-top:8px"><button class="linkbtn" id="sv-more">' + (svShowAll ? 'Show top 10' : 'Show all ' + opts.length) + '</button></p>' : '') + '</div>';
   h += '<div class="panel"><div class="panel-head"><h3>Best path</h3><span class="muted small">Weeks ' + svStart + '–' + end + '</span></div>' +
     '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Week</th><th class="l">Pick</th><th class="l">Win chance</th><th>Still alive</th></tr></thead><tbody>' +
     (() => { let alive = 1; return plan.picks.map((pk) => { alive *= pk.x ? pk.x.p : 0;
-      return '<tr><td class="l">' + pk.w + '</td><td class="l"><span class="teamcell"><span class="abbr">' + pk.t + '</span><span class="hide-sm">' + esc(nick(pk.t)) + '</span></span> <span class="muted small">' + (pk.x.home ? 'vs ' : '@ ') + pk.x.opp + '</span></td>' +
+      return '<tr' + (pk.t === myTeam ? ' class="mine"' : '') + '><td class="l">' + pk.w + '</td><td class="l"><span class="teamcell"><span class="abbr">' + pk.t + '</span><span class="hide-sm">' + esc(nick(pk.t)) + '</span></span> <span class="muted small">' + (pk.x.home ? 'vs ' : '@ ') + pk.x.opp + '</span></td>' +
         '<td class="l num">' + winBar(pk.x.p) + ' ' + pct(pk.x.p) + '</td><td>' + pct1(alive) + '</td></tr>'; }).join(''); })() +
     '</tbody></table></div><p class="muted small" style="margin-top:8px">The path is re-solved every time the odds update, so treat later weeks as a sketch. Odds for later weeks are pulled toward 50% because ratings, quarterbacks and injuries will change before then' + (end === 18 ? ', and some teams rest starters in Week 18' : '') + '.</p></div>';
   h += '<p class="notice">Not included: how many people in your pool are on each team. In a big pool, a slightly riskier team that few others pick can be worth it, since a popular favorite losing knocks out much of the field.</p>';
@@ -203,7 +203,7 @@ function renderPools() {
   const el = document.getElementById('view-pools');
   el.innerHTML = '<div><h2>Pools</h2><p class="intro">Office pool tools built on what the model does best: picking winners. Pick’em ranks every game for confidence pools. Survivor plans one team per week without reusing anyone.</p></div>' +
     '<div class="controls">' + segBtns('pool', poolView, [['pickem', 'Pick’em'], ['survivor', 'Survivor']]) +
-    '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div></div>' +
+    '<div class="field" style="min-width:0"><span class="label">Odds from</span>' + segBtns('psrc', poolSrc, [['model', 'Model'], ['market', 'Market'], ['blend', 'Blend']]) + '</div>' + teamPicker() + '</div>' +
     '<div id="pool-body" style="display:grid;gap:16px;margin-top:4px"></div>';
   el.querySelectorAll('[data-pool]').forEach((b) => b.onclick = () => { poolView = b.dataset.pool; prefs.set('pool', poolView); renderPools(); });
   el.querySelectorAll('[data-psrc]').forEach((b) => b.onclick = () => { poolSrc = b.dataset.psrc; prefs.set('psrc', poolSrc); renderPools(); });

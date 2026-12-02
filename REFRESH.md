@@ -149,3 +149,29 @@ One file holds everything Jacob pastes in; editing it on GitHub rebuilds the sit
   docs/CNAME, then pocketprotector.live, so the site can't fall back to the github.io address by accident.
 - Navigation: Fantasy, Pools, Games up front; everything else under "More" (grouped dropdown on desktop, bottom sheet on
   phones). First-time visitors get a dismissable "Start with one of these" card on Games.
+
+## Speed, sharing and My team (Dec 2026)
+- **How the page loads.** build_site.py puts the primary-tab data (Games, Fantasy, Pools, Betting) in the page as
+  compact `<script type="application/json" id="j-...">` blocks that the script `JSON.parse`s. The secondary-tab data goes
+  to `docs/data/` (college.json, draft.json, parlays.json, news_items.json = the News headlines), fetched the first time
+  someone opens that tab, then kept for the visit. URLs carry `?v=<content hash>`, so browsers refetch only when a file
+  changes. The Claude preview (pocket-protector.html) embeds those files as `lz-*` blocks because it is a single file.
+  build_site.py deletes stale files in docs/data/ on every build; don't put anything else there.
+- **The 5,000-season simulation** (playoff odds, draft order) runs only when Rankings, Playoffs, Teams or Draft is opened.
+  It used to run on every page load and was most of the phone load time.
+- **Trimmed data:** players.json ships only its backtest numbers (the player list wasn't used by the page). pick_log.json
+  ships only weeks up to next week (later weeks can't kick off before the next refresh). Google Fonts load without
+  blocking the first paint.
+- **Analytics:** `CF_ANALYTICS_TOKEN` at the top of build_site.py. Empty string = no Cloudflare beacon on any page.
+- **Share links:** game cards share the game page (rich preview image). Start/Sit and the trade calculator share deep links
+  that rebuild the exact comparison: `#startsit?p=<player id>,<player id>&w=<week>&f=ppr|half|std` and
+  `#trade?give=<ids>&get=<ids>&f=...` (nflverse gsis ids). Opening one replaces that visitor's saved start/sit or trade, then
+  the address bar shows `#fantasy`. On phones the share sheet opens; elsewhere text + link are copied.
+- **My team / My roster:** stored only in the visitor's browser (localStorage keys `gm:myTeam`, `gm:myRoster` = list of
+  {id, name, team, pos}, `gm:myOnly` = the "My roster" filter). Team: highlighted game card + jump link on Games, highlighted
+  rows on Pools. Roster: ☆/★ on Fantasy rankings, rest of season and by-game tables. There is also a roster card at the top
+  of Fantasy, quick-add buttons in Start/Sit and a "★ My roster" group in the trade calculator's "You give" list. News
+  stars and can filter to the roster (player names matched loosely: case, accents, Jr./III ignored).
+- Tests (Playwright): start `python3 -m http.server 8765` in docs/, then `node scripts/test_features.js` (share links,
+  deep links, My team/roster, lazy tabs incl. a failed load, the preview file) and `node scripts/test_tabs.js` (every tab,
+  desktop + phone: errors, overflow, NaN).

@@ -396,7 +396,7 @@ svg.chart .hit { fill: transparent; }
 /* Start / sit */
 .ssgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 6px 0 14px; }
 .sscard { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
-.sscard.top { border-color: var(--accent); }
+.sscard.best { border-color: var(--accent); }
 .sshead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
 .ssbadge { margin-left: auto; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
 .ssbadge.start { background: var(--accent); color: var(--on-accent); }
@@ -523,6 +523,55 @@ svg.chart .hit { fill: transparent; }
 .lrow .conf { font-size: 0.7rem; padding: 1px 6px; }
 .lgame { padding: 10px 0 2px; }
 @media (max-width: 560px) { .brow { grid-template-columns: 1fr 1fr; } .brow .bgame { grid-column: 1 / -1; display: flex; gap: 8px; align-items: baseline; } .brow.bhead span:first-child { display: none; } }
+/* Share buttons + toast */
+.sharebtn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-strong); background: none; color: var(--ink-2); border-radius: 999px; padding: 5px 12px; font-weight: 700; font-size: 0.8rem; cursor: pointer; line-height: 1.2; }
+.sharebtn svg { width: 14px; height: 14px; flex: none; }
+.sharebtn:hover { color: var(--ink); border-color: var(--ink-2); }
+.sharebtn.done { border-color: var(--pen-mint); color: var(--pen-mint); }
+.sharebtn.icon { width: 30px; height: 30px; padding: 0; justify-content: center; border-color: var(--line); flex: none; }
+.sharebtn.icon svg { width: 15px; height: 15px; }
+.gm-r { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.game-meta > span:first-child { white-space: nowrap; }
+.shareline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 12px; }
+.toast { position: fixed; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 80; max-width: min(92vw, 420px); background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.88rem; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); text-align: center; }
+@media (min-width: 721px) { .toast { bottom: 28px; } }
+/* My team & My roster */
+.star { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 1.05rem; line-height: 1; padding: 4px 6px 4px 0; margin: -4px 2px -4px 0; vertical-align: -1px; }
+.star:hover { color: var(--ink); }
+.star.on, .mystar { color: var(--accent); }
+.mystar { margin: 0 2px 0 4px; font-size: 0.9em; }
+.mytoggle { border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 7px 14px; font-family: var(--font-display); font-weight: 600; font-size: 0.9rem; cursor: pointer; align-self: end; }
+.mytoggle .cnt { font-size: 0.78em; opacity: 0.75; margin-left: 2px; }
+.mytoggle[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.mypick { display: inline-flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--ink-2); font-weight: 600; align-self: end; }
+.mypick select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); max-width: 13em; }
+.myrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.linkbtn.small { font-size: 0.86rem; }
+.mybox > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding-right: 22px; position: relative; }
+.mybox > summary::-webkit-details-marker { display: none; }
+.mybox > summary::after { content: '▾'; position: absolute; right: 0; top: 0; color: var(--muted); }
+.mybox[open] > summary::after { content: '▴'; }
+.mybox[open] > summary { margin-bottom: 10px; }
+.mybox-act { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 16px; margin: 12px 0 8px; }
+.mybox-act .field { min-width: min(100%, 260px); flex: 1 1 260px; max-width: 420px; }
+.game.mine { border-color: color-mix(in oklab, var(--accent) 75%, var(--line)); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--accent) 55%, transparent); }
+tr.mine td { background: color-mix(in oklab, var(--accent) 8%, var(--surface)); }
+tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.prow.minerow { box-shadow: inset 3px 0 0 var(--accent); padding-left: 10px; }
+.ssmine { margin: 2px 0 12px; display: grid; gap: 6px; }
+.ssmine-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.ssq { border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-weight: 600; font-size: 0.86rem; cursor: pointer; }
+.ssq:hover { border-color: var(--accent); }
+/* secondary tabs loading their data */
+.lzload { display: flex; align-items: center; gap: 12px; padding: 48px 4px; color: var(--muted); font-size: 0.95rem; }
+.spin { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--line-strong); border-top-color: var(--accent); animation: pp-spin 0.8s linear infinite; flex: none; }
+@keyframes pp-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin { animation-duration: 2.4s; } }
+.lzfail { display: grid; gap: 10px; justify-items: start; }
+.ptable .sub { display: block; font-size: 0.78rem; color: var(--muted); font-weight: 400; margin-top: 2px; padding-left: 22px; }
+.only-sm { display: none; }
+@media (max-width: 520px) { .ptable .sub.only-sm { display: block; } }
+.myrow { justify-content: center; }
 
 
 [hidden]{display:none!important} img{max-width:100%}

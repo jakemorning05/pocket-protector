@@ -52,15 +52,18 @@ function tradeHtml() {
   const score = (x) => Math.round(x.value / max * 100);
   trade.give = trade.give.filter((id) => V[id]); trade.get = trade.get.filter((id) => V[id]);
   const taken = new Set([...trade.give, ...trade.get]);
+  const opt = (x) => '<option value="' + x.id + '">' + esc(x.name) + ' (' + x.team + ') · ' + score(x) + '</option>';
   const options = ['QB', 'RB', 'WR', 'TE'].map((pos) => '<optgroup label="' + pos + '">' + Object.values(V).filter((x) => x.pos === pos && !taken.has(x.id)).sort((a, b) => b.value - a.value)
-    .map((x) => '<option value="' + x.id + '">' + esc(x.name) + ' (' + x.team + ') · ' + score(x) + '</option>').join('') + '</optgroup>').join('');
+    .map(opt).join('') + '</optgroup>').join('');
+  const mineOpts = myRoster.map((p) => V[p.id]).filter((x) => x && !taken.has(x.id)).sort((a, b) => b.value - a.value);
   const side = (key, title) => {
     const list = trade[key].map((id) => V[id]), tot = list.reduce((s, x) => s + x.value, 0);
     return '<div class="panel"><div class="panel-head"><h3>' + title + '</h3><span class="muted small">Value ' + Math.round(list.reduce((s, x) => s + score(x), 0)) + '</span></div>' +
       (list.length ? '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Player</th><th>Pts/game</th><th>Value</th><th></th></tr></thead><tbody>' +
         list.map((x) => '<tr><td class="l"><span class="pname">' + esc(x.name) + '</span><span class="ppos pos-' + x.pos + '">' + x.pos + ' · ' + x.team + '</span></td><td>' + x.pg.toFixed(1) + '</td><td><b>' + score(x) + '</b></td><td><button class="linkbtn" data-trm="' + key + ':' + x.id + '" aria-label="Remove ' + esc(x.name) + '" style="text-decoration:none;font-size:1.1rem;padding:0 4px">✕</button></td></tr>').join('') + '</tbody></table></div>'
         : '<p class="muted small">No players yet.</p>') +
-      '<label class="field" style="margin-top:10px"><span class="label">Add a player</span><select id="tr-add-' + key + '"><option value="">Choose…</option>' + options + '</select></label></div>';
+      '<label class="field" style="margin-top:10px"><span class="label">Add a player</span><select id="tr-add-' + key + '"><option value="">Choose…</option>' +
+      (key === 'give' && mineOpts.length ? '<optgroup label="★ My roster">' + mineOpts.map(opt).join('') + '</optgroup>' : '') + options + '</select></label></div>';
   };
   const g = trade.give.map((id) => V[id]), r = trade.get.map((id) => V[id]);
   const gv = g.reduce((s, x) => s + x.value, 0), rv = r.reduce((s, x) => s + x.value, 0), diff = rv - gv;
@@ -73,8 +76,13 @@ function tradeHtml() {
       : 'You ' + (diff > 0 ? 'gain' : 'give up') + ' about ' + Math.abs(diff).toFixed(0) + ' points of starter value over the rest of the season, roughly ' + (Math.abs(diff) / weeks).toFixed(1) + ' a week.';
     const slots = r.length < g.length ? ' You also get ' + (g.length - r.length) + ' roster spot' + (g.length - r.length > 1 ? 's' : '') + ' back for waiver pickups, and the side that gets the single best player usually does better than the totals show.'
       : r.length > g.length ? ' You’d have to drop ' + (r.length - g.length) + ' player' + (r.length - g.length > 1 ? 's' : '') + ' to make room, so count what you’d lose there too.' : '';
+    const names = (xs) => xs.map((x) => x.name).join(' + ');
+    SHARES.trade = () => ({ title: 'Trade check: ' + names(g) + ' for ' + names(r),
+      text: 'Trade check (' + FMT_LABEL[fmt] + ' scoring): giving ' + names(g) + ', getting ' + names(r) + '. Verdict: ' + head.toLowerCase() + (even ? '' : ', about ' + Math.abs(diff).toFixed(0) + ' points of rest-of-season value') + '. Values from Pocket Protector.',
+      url: SITE_ABS + '#trade?give=' + trade.give.join(',') + '&get=' + trade.get.join(',') + '&f=' + fmt });
     verdict = '<div class="panel"><div class="result"><div class="side"><span class="label">You give</span><span class="bigpct num">' + Math.round(g.reduce((s, x) => s + score(x), 0)) + '</span></div><div class="side r"><span class="label">You get</span><span class="bigpct num">' + Math.round(r.reduce((s, x) => s + score(x), 0)) + '</span></div></div>' +
-      '<p style="margin-top:10px"><b class="' + (even ? '' : diff > 0 ? 'rank-good' : 'rank-bad') + '">' + head + '.</b> ' + detail + slots + '</p></div>';
+      '<p style="margin-top:10px"><b class="' + (even ? '' : diff > 0 ? 'rank-good' : 'rank-bad') + '">' + head + '.</b> ' + detail + slots + '</p>' +
+      '<p class="shareline">' + shareBtn('trade', 'Share this trade') + '<span class="muted small">Sends a link that opens this exact trade</span></p></div>';
   }
   return '<div class="tradegrid">' + side('give', 'You give') + side('get', 'You get') + '</div>' + verdict +
     (g.length || r.length ? '<p><button class="linkbtn" id="tr-clear">Clear trade</button></p>' : '') +
@@ -94,7 +102,7 @@ function startSitHtml() {
   const card = (r) => {
     const rank = order.indexOf(r), home = r.g && r.g.h === r.team, started = r.g && (r.g.done || kickDate(r.g) <= new Date());
     const work = r.pos === 'QB' ? Math.round(r.att || 0) + ' pass att' : (r.targets ? r.targets.toFixed(1) + ' targets' : '') + (r.targets && r.carries ? ', ' : '') + (r.carries ? r.carries.toFixed(1) + ' carries' : '');
-    return '<div class="sscard' + (rank === 0 && order.length > 1 ? ' top' : '') + '">' +
+    return '<div class="sscard' + (rank === 0 && order.length > 1 ? ' best' : '') + '">' +
       '<div class="sshead"><span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + ' · ' + r.team + '</span>' +
       (order.length > 1 ? '<span class="ssbadge ' + (rank === 0 ? 'start' : '') + '">' + (rank === 0 ? 'Start' : 'Sit') + '</span>' : '') + '</div>' +
       '<div class="sspts num"><b>' + r.pts.toFixed(1) + '</b><span class="muted small">projected pts</span></div>' +
@@ -107,22 +115,44 @@ function startSitHtml() {
   let verdict = '';
   if (order.length >= 2) {
     const [a, b] = order, d = a.pts - b.pts;
+    SHARES.startsit = () => ({ title: 'Start/sit: ' + order.map((r) => r.name).join(' or ') + '?',
+      text: 'Start/sit, Week ' + fanWeek + ' (' + FMT_LABEL[fmt] + '): ' + (d < 1.5 ? 'close call, ' + a.name + ' ' + a.pts.toFixed(1) + ' vs ' + b.name + ' ' + b.pts.toFixed(1) + ' projected points'
+        : 'start ' + a.name + ' (' + a.pts.toFixed(1) + ' projected points) over ' + b.name + ' (' + b.pts.toFixed(1) + ')') + (order.length > 2 ? '. Full order: ' + order.map((r) => r.name + ' ' + r.pts.toFixed(1)).join(', ') : '') + '. Projections from Pocket Protector.',
+      url: SITE_ABS + '#startsit?p=' + picked.map((r) => r.id).join(',') + '&w=' + fanWeek + '&f=' + fmt });
     verdict = '<div class="panel"><p><b>' + (d < 1.5 ? 'Close call.' : 'Start ' + esc(a.name) + '.') + '</b> ' +
       (d < 1.5 ? esc(a.name) + ' projects just ' + d.toFixed(1) + ' more points than ' + esc(b.name) + ', which is well inside a normal week’s swing. Go with the better matchup, the safer role, or the one with less injury risk.'
-        : esc(a.name) + ' projects ' + d.toFixed(1) + ' more points than ' + esc(b.name) + ' in ' + ({ ppr: 'PPR', half: 'half-PPR', std: 'standard' })[fmt] + ' scoring.') +
-      (order.length > 2 ? ' Best to worst: ' + order.map((r) => esc(r.name) + ' ' + r.pts.toFixed(1)).join(', ') + '.' : '') + '</p></div>';
+        : esc(a.name) + ' projects ' + d.toFixed(1) + ' more points than ' + esc(b.name) + ' in ' + FMT_LABEL[fmt] + ' scoring.') +
+      (order.length > 2 ? ' Best to worst: ' + order.map((r) => esc(r.name) + ' ' + r.pts.toFixed(1)).join(', ') + '.' : '') + '</p>' +
+      '<p class="shareline">' + shareBtn('startsit', 'Share this call') + '<span class="muted small">Sends a link that opens this exact comparison</span></p></div>';
   }
+  const quick = picked.length < 4 ? myRoster.filter((p) => byId[p.id] && !taken.has(p.id)).map((p) => ({ ...byId[p.id], pts: fp(byId[p.id]) })).sort((x, y) => y.pts - x.pts) : [];
   return '<div class="controls">' + '<div class="seg" role="group" aria-label="fwk">' + (FAN_LATE ? [[FAN.cw + 1, 'Week ' + (FAN.cw + 1)], [FAN.cw, 'Wk ' + FAN.cw + ' (MNF)']] : [[FAN.cw, 'Week ' + FAN.cw], [FAN.cw + 1, 'Week ' + (FAN.cw + 1)]]).map(([k, l]) => '<button data-fwk="' + k + '" aria-pressed="' + (k === fanWeek) + '">' + l + '</button>').join('') + '</div></div>' +
     (picked.length ? '<div class="ssgrid">' + picked.map(card).join('') + '</div>' : '<p class="muted" style="margin:6px 0 12px">Pick two to four players to compare for Week ' + fanWeek + '.</p>') +
     (missing ? '<p class="muted small">' + missing + ' of your players ' + (missing > 1 ? 'aren’t' : 'isn’t') + ' projected in Week ' + fanWeek + ' (bye, ruled out or traded).</p>' : '') +
     verdict +
+    (quick.length ? '<div class="ssmine"><span class="label">★ From my roster</span><div class="ssmine-list">' + quick.map((r) => '<button type="button" class="ssq" data-ssq="' + r.id + '">' + esc(r.name) + ' <span class="muted">' + r.pos + ' · ' + r.pts.toFixed(1) + '</span></button>').join('') + '</div></div>' : '') +
     (picked.length < 4 ? '<label class="field" style="max-width:420px"><span class="label">' + (picked.length ? 'Add another player' : 'Add a player') + '</span><select id="ss-add"><option value="">Choose…</option>' + options + '</select></label>' : '') +
     (ss.length ? '<p><button class="linkbtn" id="ss-clear">Clear</button></p>' : '') +
     '<p class="muted small" style="margin-top:8px;max-width:64ch">Projected points follow the scoring format above and work across positions, so it handles flex and superflex calls too. Projections are averages: when two players are within about a point and a half, the matchup and the news matter more than the gap.</p>';
 }
+const FMT_LABEL = { ppr: 'PPR', half: 'half-PPR', std: 'standard' };
+// a shared link (#startsit?... or #trade?...) opens that exact comparison; it replaces what was saved here before
+function applyFantasyLink(kind, q) {
+  const ids = (k, n) => [...new Set((q.get(k) || '').split(',').map((s) => s.trim()).filter((s) => /^[\w.-]{2,24}$/.test(s)))].slice(0, n);
+  const f = q.get('f'); if (f && REC_PTS[f] != null) { fmt = f; prefs.set('fmt', fmt); }
+  if (kind === 'startsit') {
+    const w = +q.get('w'); if (FAN.games.some((r) => r.wk === w)) fanWeek = w;
+    ss = ids('p', 4); prefs.set('ss', ss); fanView = 'startsit';
+  } else {
+    const give = ids('give', 8), get = ids('get', 8).filter((id) => !give.includes(id));
+    trade = { give, get }; prefs.set('trade', trade); fanView = 'trade';
+  }
+}
 function wireFantasyExtra(el) {
   const ssAdd = el.querySelector('#ss-add');
-  if (ssAdd) ssAdd.onchange = (e) => { if (e.target.value) { ss = [...ss.filter((id) => FAN.games.some((r) => r.id === id && r.wk === fanWeek)), e.target.value].slice(-4); prefs.set('ss', ss); renderFantasy(); } };
+  const addSS = (id) => { ss = [...ss.filter((x) => FAN.games.some((r) => r.id === x && r.wk === fanWeek)), id].slice(-4); prefs.set('ss', ss); renderFantasy(); };
+  if (ssAdd) ssAdd.onchange = (e) => { if (e.target.value) addSS(e.target.value); };
+  el.querySelectorAll('[data-ssq]').forEach((b) => b.onclick = () => addSS(b.dataset.ssq));
   el.querySelectorAll('[data-ssrm]').forEach((b) => b.onclick = () => { ss = ss.filter((x) => x !== b.dataset.ssrm); prefs.set('ss', ss); renderFantasy(); });
   const ssc = el.querySelector('#ss-clear'); if (ssc) ssc.onclick = () => { ss = []; prefs.set('ss', ss); renderFantasy(); };
   for (const key of ['give', 'get']) {

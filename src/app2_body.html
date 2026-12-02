@@ -100,20 +100,24 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
 </nav>
 <div class="tip" id="tip" hidden></div>
 
+<!--__JSON__-->
 <script>
-const DATA = /*__DATA__*/;
-const PL = /*__PLAYERS__*/;
-const PROPS = /*__PROPS__*/;
-const EARLY = /*__EARLY__*/;
-const PARLAYS = /*__PARLAYS__*/;
-const COLLEGE = /*__COLLEGE__*/;
-const DRAFT = /*__DRAFT__*/;
-const FAN = /*__FAN__*/;
-const BETS = /*__BETS__*/;
-const TRACK = /*__TRACK__*/;
-const NEWS = /*__NEWS__*/;
+// data for the primary tabs ships inside the page as JSON blocks (JSON.parse is much quicker than parsing it as code)
+const JD = (id) => JSON.parse(document.getElementById(id).textContent);
+const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j-early'), FAN = JD('j-fan'), BETS = JD('j-bets'), TRACK = JD('j-track'), NEWS = JD('j-news'), PICKS = JD('j-picks');
+// secondary tabs (College, Draft, Parlays, News headlines) load their data on first visit: docs/data/*.json via LAZY,
+// or from lz-* blocks in the Claude preview, which is a single file
+let COLLEGE = null, DRAFT = null, PARLAYS = null;
+const LAZY = /*__LAZY__*/;
+const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; } };
+const lzHave = {}, lzWait = {};
+function lzInline(n) { const b = document.getElementById('lz-' + n); if (!b) return false; LZ_SET[n](JSON.parse(b.textContent)); b.remove(); return (lzHave[n] = true); }
+function loadData(n) {
+  if (lzHave[n] || lzInline(n)) return Promise.resolve();
+  return lzWait[n] || (lzWait[n] = fetch(LAZY[n]).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then((d) => { LZ_SET[n](d); lzHave[n] = true; }).catch((e) => { delete lzWait[n]; throw e; }));
+}
 const CFG = /*__CFG__*/;   // site_config.json: newsletter sign-up and partner links (build_site.py)
-const PICKS = /*__PICKS__*/;
 const BASE = '__BASE__'; // '' on the public site; the full site address inside the Claude preview
 const NAMES = {
   ARI: ['Arizona', 'Cardinals'], ATL: ['Atlanta', 'Falcons'], BAL: ['Baltimore', 'Ravens'], BUF: ['Buffalo', 'Bills'],
@@ -228,9 +232,30 @@ function wireJump(el) { el.querySelectorAll('[data-jump]').forEach((b) => b.oncl
 const watchFor = (pred) => (NEWS.watch || []).map((w) => ({ ...w, g: gameById(w.game) })).filter((w) => w.g && !w.g.done && (!pred || pred(w))).sort((x, y) => gameKey(x.g).localeCompare(gameKey(y.g)));
 const watchChip = (st) => '<span class="wchip ' + (/protocol|dnp|doubtful|out/i.test(st) ? 'w-bad' : /questionable|limited/i.test(st) ? 'w-warn' : /expected|starter|cleared|full/i.test(st) ? 'w-good' : '') + '">' + esc(st) + '</span>';
 const SITE_ABS = '__SITE__';
-function pickText(g) {
+// ---------- sharing: the phone share sheet where there is one, otherwise copy text + link ----------
+const kickET = (g) => kickDate(g).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: '2-digit' }) + ' ET';
+function gameShare(g) {
   const pH = g.p, c = Math.max(pH, 1 - pH), pick = pH >= 0.5 ? g.h : g.a;
-  return 'Week ' + g.wk + ': ' + nick(g.a) + ' at ' + nick(g.h) + ', ' + kick(g) + ' ET\nModel pick: ' + pick + ' (' + pct(c) + ', ' + winTag(c) + ')\nModel line ' + fmtLine(g.a, g.h, g.m).replace(/<[^>]+>/g, '') + ', total ' + half(g.tot).toFixed(1) + '\n' + SITE_ABS + 'games/' + gameSlug(g) + '.html';
+  return { title: nick(g.a) + ' at ' + nick(g.h) + ': Pocket Protector pick',
+    text: 'Week ' + g.wk + ': ' + nick(g.a) + ' at ' + nick(g.h) + ', ' + kickET(g) + '\nModel pick: ' + pick + ' (' + pct(c) + ', ' + winTag(c) + ')\nModel line ' + fmtLine(g.a, g.h, g.m) + ', total ' + half(g.tot).toFixed(1),
+    url: SITE_ABS + 'games/' + gameSlug(g) + '.html' };
+}
+const SHARE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8"/><path d="M5 12v6.5A2 2 0 0 0 7 20.5h10a2 2 0 0 0 2-2V12"/></svg>';
+const shareBtn = (key, label, cls) => '<button type="button" class="sharebtn' + (cls ? ' ' + cls : '') + '" data-share="' + esc(key) + '"' + (label ? '' : ' aria-label="Share this pick" title="Share or copy this pick"') + '>' + SHARE_ICON + (label ? '<span>' + label + '</span>' : '') + '</button>';
+const nativeShare = () => typeof navigator.share === 'function' && matchMedia('(pointer: coarse)').matches;
+function toast(msg) {
+  let t = document.getElementById('toast');
+  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+  t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 1800);
+}
+const SHARES = {};   // key -> () => { title, text, url }; start/sit and trade register theirs when they render
+async function shareOrCopy(btn, s) {
+  if (nativeShare()) {
+    try { await navigator.share({ title: s.title, text: s.text, url: s.url }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  const ok = await copyText(s.text + '\n' + s.url);
+  toast(ok ? 'Copied: paste it anywhere' : 'Couldn’t copy. Long-press the link instead.');
+  btn.classList.add('done'); setTimeout(() => btn.classList.remove('done'), 1600);
 }
 async function copyText(t) {
   try { await navigator.clipboard.writeText(t); return true; } catch (e) {
@@ -238,11 +263,12 @@ async function copyText(t) {
     let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } ta.remove(); return ok;
   }
 }
-document.addEventListener('click', async (e) => {
-  const b = e.target.closest('[data-copy]'); if (!b) return;
-  const g = gameById(b.dataset.copy); if (!g) return;
-  const ok = await copyText(pickText(g)), old = b.textContent;
-  b.textContent = ok ? 'Copied ✓' : 'Couldn’t copy'; b.classList.add('done'); setTimeout(() => { b.textContent = old; b.classList.remove('done'); }, 1600);
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-share]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const k = b.dataset.share, g = k.startsWith('game:') ? gameById(k.slice(5)) : null;
+  const s = g ? gameShare(g) : SHARES[k] && SHARES[k]();
+  if (s) shareOrCopy(b, s);
 });
 const wlTxt = (xs, winKey) => { const w = xs.filter((x) => winKey(x) === true).length, l = xs.filter((x) => winKey(x) === false).length; return w + '–' + l; };
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -310,7 +336,7 @@ function gameCard(g) {
   const mp = mkProb(g);
   const rowFor = (t, isHome) => {
     const sc = g.done ? (isHome ? g.hs : g.as) : null, opp = g.done ? (isHome ? g.as : g.hs) : null;
-    return '<div class="team-row' + (t === pickT ? ' picked' : '') + '"><span class="abbr"><span class="swatch ' + (isHome ? 'h' : 'a') + '"></span>' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + '</span>' +
+    return '<div class="team-row' + (t === pickT ? ' picked' : '') + '"><span class="abbr"><span class="swatch ' + (isHome ? 'h' : 'a') + '"></span>' + t + '</span><span class="tname">' + (isHome ? '@ ' : '') + esc(nick(t)) + (t === myTeam ? ' <span class="mystar" title="Your team">★</span>' : '') + '</span>' +
       '<span class="trec num">' + fmtRec(recs[t]) + '</span><span class="tscore num' + (g.done && sc < opp ? ' lost' : '') + '">' + (g.done ? sc : '') + '</span></div>';
   };
   let chip, after = '';
@@ -333,11 +359,12 @@ function gameCard(g) {
     '<p class="small num">Win chance: ' + g.a + ' ' + pct(1 - pH) + ', ' + g.h + ' ' + pct(pH) + (mp != null ? ' · betting market ' + (mp >= 0.5 ? g.h + ' ' + pct(mp) : g.a + ' ' + pct(1 - mp)) : '') + '</p>' +
     factorList(g.c, g.a, g.h) + after +
     '<p class="small cardlinks"><a href="' + BASE + 'games/' + gameSlug(g) + '.html"' + (BASE ? ' target="_blank" rel="noopener"' : '') + '>Full preview</a>' +
-    (g.done ? '' : '<button class="copybtn" data-copy="' + g.id + '" title="Copy a short post with the pick and a link">Copy pick</button>') + '</p></details>';
+    (g.done ? '' : shareBtn('game:' + g.id, 'Share pick')) + '</p></details>';
   const probOnly = '<div class="probbar slim" role="img" aria-label="Model win chance: ' + g.a + ' ' + pct(1 - pH) + ', ' + g.h + ' ' + pct(pH) + '">' +
     '<span class="a" style="width:' + ((1 - pH) * 100).toFixed(1) + '%" data-tip="' + full(g.a) + ': ' + pct(1 - pH) + ' to win"></span>' +
     '<span class="h" style="width:' + (pH * 100).toFixed(1) + '%" data-tip="' + full(g.h) + ': ' + pct(pH) + ' to win"></span></div>';
-  return '<article class="game' + (g.done ? ' done' : '') + '"><div class="game-meta"><span>' + kick(g) + '</span>' + chip + '</div>' +
+  const mine = isMyGame(g);
+  return '<article class="game' + (g.done ? ' done' : '') + (mine ? ' mine' : '') + '" id="g-' + g.id + '"><div class="game-meta"><span>' + kick(g) + '</span><span class="gm-r">' + (g.done ? '' : shareBtn('game:' + g.id, '', 'icon')) + chip + '</span></div>' +
     '<div class="teams">' + rowFor(g.a, false) + rowFor(g.h, true) + '</div>' + probOnly + line + details + '</article>';
 }
 function renderWeek() {
@@ -363,8 +390,10 @@ function renderWeek() {
     '<div><h2>Week ' + viewWeek + '</h2><p class="muted small">' + dayFmt(first) + ' – ' + dayFmt(last) + (viewWeek === currentWeek ? ' · this week' : '') + '</p></div>' +
     '<button class="iconbtn" id="wk-next" aria-label="Next week"' + (viewWeek >= 18 ? ' disabled' : '') + '>›</button></div>' +
     '<p class="week-summary">' + summary + '</p>' +
+    (() => { const mg = myTeam && wkGames.find(isMyGame);
+      return '<div class="myrow">' + teamPicker() + (mg ? '<button type="button" class="linkbtn small" data-mygame="' + mg.id + '">Jump to ' + esc(nick(myTeam)) + (mg.done ? ' result' : ' game') + ' ↓</button>' : myTeam ? '<span class="muted small">' + esc(nick(myTeam)) + ': bye in Week ' + viewWeek + '</span>' : '<span class="muted small">Pick your team to spot its games</span>') + '</div>'; })() +
     (() => { const ws = watchFor((w) => w.g.wk === viewWeek); return ws.length ? '<details class="watchbox"><summary><span class="label">Status to watch</span> <b>' + ws.length + ' player' + (ws.length > 1 ? 's' : '') + '</b> <span class="muted">' + ws.slice(0, 3).map((w) => esc(w.player.replace(/\s+(jr\.?|sr\.?|ii|iii|iv|v)$/i, '').split(' ').slice(-1)[0])).join(', ') + (ws.length > 3 ? '…' : '') + '</span></summary>' +
-      '<div class="watchstrip">' + ws.map((w) => '<span class="witem">' + watchChip(w.status) + ' <b>' + esc(w.player) + '</b> <span class="muted">' + w.team + ' · ' + kick(w.g) + '</span></span>').join('') + '<a class="small" href="#news">Details in News</a></div></details>' : ''; })() +
+      '<div class="watchstrip">' + ws.map((w) => '<span class="witem">' + watchChip(w.status) + ' <b>' + esc(w.player) + '</b>' + myStar(w.player) + ' <span class="muted">' + w.team + ' · ' + kick(w.g) + '</span></span>').join('') + '<a class="small" href="#news">Details in News</a></div></details>' : ''; })() +
     '<div class="games">' + wkGames.map((g, i) => (i === 0 || g.day !== wkGames[i - 1].day ? '<h3 class="dayhead">' + longDay(g) + ' <span class="muted small">' + wkGames.filter((x) => x.day === g.day).length + ' game' + (wkGames.filter((x) => x.day === g.day).length > 1 ? 's' : '') + '</span></h3>' : '') + gameCard(g)).join('') + '</div>' +
     (byes.length ? '<p class="muted small">Bye: ' + byes.join(', ') + '</p>' : '') +
     '<p class="notice">From Week ' + LOCK_START + ' on, every pick is locked at kickoff and never changed afterward. Earlier games show the pick the model would have made before kickoff, using only earlier data. Market lines are closing spreads and totals. Upcoming games use today’s starting quarterbacks, injuries and the latest news (see the <a href="#news">News</a> tab).' + (viewWeek > DATA.cw ? ' Win chances this far out are pulled toward 50%, because ratings, quarterbacks and injuries will change before kickoff.' : '') + '</p>';
@@ -791,25 +820,88 @@ const STARTERS = { QB: 12, RB: 24, WR: 30, TE: 12 };
 const statLine = (r) => r.pos === 'QB' ? Math.round(r.pass_yds) + ' pass yds, ' + (r.pass_td || 0).toFixed(1) + ' TD, ' + Math.round(r.rush_yds) + ' rush'
   : (r.rush_yds >= 5 ? Math.round(r.rush_yds) + ' rush, ' : '') + (r.rec || 0).toFixed(1) + ' rec, ' + Math.round(r.rec_yds || 0) + ' yds';
 /*__FANX__*/
+// ---------- My team & My roster: saved in this browser only (localStorage), never sent anywhere ----------
+const ROSTER_MAX = 30;
+const normName = (n) => String(n || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[.'’]/g, '').replace(/\s+(jr|sr|ii|iii|iv|v)$/, '').replace(/[^a-z0-9]+/g, ' ').trim();
+let myTeam = prefs.get('myTeam', ''); if (!NAMES[myTeam]) myTeam = '';
+let myRoster = (Array.isArray(prefs.get('myRoster', [])) ? prefs.get('myRoster', []) : []).filter((p) => p && p.id && p.name).slice(0, ROSTER_MAX);
+let myOnly = !!prefs.get('myOnly', false), myBoxOpen = false;
+let myNames = new Set(myRoster.map((p) => normName(p.name)));
+const onRoster = (id) => myRoster.some((p) => p.id === id);
+const isMine = (name) => myNames.has(normName(name));
+const isMyGame = (g) => !!myTeam && (g.a === myTeam || g.h === myTeam);
+const myFilterOn = () => myOnly && myRoster.length > 0;
+const mentionsMine = (text) => { const t = ' ' + normName(text) + ' '; return myRoster.some((p) => t.includes(' ' + normName(p.name) + ' ')); };
+function setRoster(list) { myRoster = list.slice(0, ROSTER_MAX); myNames = new Set(myRoster.map((p) => normName(p.name))); prefs.set('myRoster', myRoster); }
+function toggleRoster(id) {
+  if (onRoster(id)) { const p = myRoster.find((x) => x.id === id); setRoster(myRoster.filter((x) => x.id !== id)); toast('Removed ' + p.name + ' from your roster'); return; }
+  const r = FAN.games.find((x) => x.id === id); if (!r) return;
+  if (myRoster.length >= ROSTER_MAX) { toast('Your roster is full (' + ROSTER_MAX + ' players)'); return; }
+  setRoster([...myRoster, { id, name: r.name, team: r.team, pos: r.pos }]); toast('★ ' + r.name + ' added to your roster');
+}
+const starBtn = (r) => { const on = onRoster(r.id); return '<button type="button" class="star' + (on ? ' on' : '') + '" data-star="' + esc(r.id) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Remove ' + esc(r.name) + ' from' : 'Add ' + esc(r.name) + ' to') + ' my roster" title="' + (on ? 'On your roster (tap to remove)' : 'Add to my roster') + '">' + (on ? '★' : '☆') + '</button>'; };
+const myStar = (name) => isMine(name) ? '<span class="mystar" title="On your roster" aria-label="On your roster">★</span>' : '';
+const myToggle = () => myRoster.length ? '<button type="button" class="mytoggle" data-myonly aria-pressed="' + myFilterOn() + '">★ My roster <span class="cnt">' + myRoster.length + '</span></button>' : '';
+const teamPicker = () => '<label class="mypick"><span>★ My team</span><select data-myteam aria-label="My team"><option value="">None</option>' +
+  TEAMS.slice().sort((a, b) => full(a).localeCompare(full(b))).map((t) => '<option value="' + t + '"' + (t === myTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>';
+const rerender = () => { if (VIEWS[curView]) VIEWS[curView](); };
+document.addEventListener('click', (e) => {
+  const s = e.target.closest('[data-star]'); if (s) { toggleRoster(s.dataset.star); rerender(); return; }
+  if (e.target.closest('[data-myonly]')) { myOnly = !myFilterOn(); prefs.set('myOnly', myOnly); rerender(); return; }
+  const j = e.target.closest('[data-mygame]'); if (j) { const c = document.getElementById('g-' + j.dataset.mygame); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+});
+document.addEventListener('change', (e) => { const s = e.target.closest('[data-myteam]'); if (s) { myTeam = NAMES[s.value] ? s.value : ''; prefs.set('myTeam', myTeam); rerender(); } });
+// the roster card at the top of Fantasy: your players' projections this week, add/remove, and your team
+function myBoxHtml() {
+  const wk = Object.fromEntries(FAN.games.filter((r) => r.wk === fanWeek).map((r) => [r.id, r]));
+  const rows = myRoster.map((p) => ({ p, r: wk[p.id] })).sort((a, b) => (b.r ? fp(b.r) : -1) - (a.r ? fp(a.r) : -1));
+  const tot = rows.reduce((s, x) => s + (x.r ? fp(x.r) : 0), 0), taken = new Set(myRoster.map((p) => p.id));
+  const opts = ['QB', 'RB', 'WR', 'TE'].map((pos) => '<optgroup label="' + pos + '">' + Object.values(wk).filter((r) => r.pos === pos && !taken.has(r.id)).map((r) => [r, fp(r)]).sort((a, b) => b[1] - a[1])
+    .map(([r, pts]) => '<option value="' + r.id + '">' + esc(r.name) + ' (' + r.team + ') · ' + pts.toFixed(1) + '</option>').join('') + '</optgroup>').join('');
+  return '<details class="panel mybox" id="mybox"' + (myBoxOpen ? ' open' : '') + '><summary>' +
+    (myRoster.length ? '<b>★ My roster</b><span class="muted small">' + myRoster.length + ' player' + (myRoster.length > 1 ? 's' : '') + ' · ' + tot.toFixed(1) + ' projected pts in Week ' + fanWeek + '</span>'
+      : '<b>☆ My roster</b><span class="muted small">Save your players to spot them across the site</span>') + '</summary>' +
+    (rows.length ? '<div class="tablewrap"><table class="ptable myroster"><thead><tr><th class="l">Player · Week ' + fanWeek + '</th><th>Pts</th></tr></thead><tbody>' +
+      rows.map(({ p, r }) => { const g = r && gameById(r.game);
+        return '<tr><td class="l">' + starBtn(p) + '<span class="pname">' + esc(p.name) + '</span><span class="ppos pos-' + esc(p.pos) + '">' + esc(p.pos) + ' · ' + esc(r ? r.team : p.team) + '</span>' + (r && r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : r && r.q ? ' <span class="qbchip">Q</span>' : '') +
+          '<span class="sub">' + (r ? (g && g.h === r.team ? 'vs ' : '@ ') + r.opp + (g ? ' · ' + kick(g) : '') : 'Not projected this week (bye or out)') + '</span></td><td>' + (r ? '<b>' + fp(r).toFixed(1) + '</b>' : '–') + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      : '<p class="muted small" style="margin:8px 0 0">Tap ☆ next to any player in the rankings, or add players here.</p>') +
+    '<div class="mybox-act"><label class="field"><span class="label">Add a player</span><select id="my-add"><option value="">Choose…</option>' + opts + '</select></label>' + teamPicker() +
+    (myRoster.length ? '<button type="button" class="linkbtn" id="my-clear">Clear roster</button>' : '') + '</div>' +
+    '<p class="muted small">Saved on this device only. ★ marks your players in Fantasy and News, and your team’s games stand out in Games and Pools.</p></details>';
+}
+function wireMyBox(el) {
+  const mb = el.querySelector('#mybox'); if (mb) mb.addEventListener('toggle', () => { myBoxOpen = mb.open; });
+  const ma = el.querySelector('#my-add'); if (ma) ma.onchange = (e) => { if (e.target.value) { toggleRoster(e.target.value); myBoxOpen = true; renderFantasy(); } };
+  const mc = el.querySelector('#my-clear');
+  if (mc) mc.onclick = () => {
+    if (!mc.dataset.arm) { mc.dataset.arm = '1'; mc.textContent = 'Tap again to clear all ' + myRoster.length; setTimeout(() => { if (mc.isConnected) { delete mc.dataset.arm; mc.textContent = 'Clear roster'; } }, 3000); return; }
+    setRoster([]); myOnly = false; prefs.set('myOnly', false); renderFantasy();
+  };
+}
 function renderFantasy() {
   const el = document.getElementById('view-fantasy');
   const seg = (name, cur, items) => '<div class="seg" role="group" aria-label="' + name + '">' + items.map(([k, l]) => '<button data-' + name + '="' + k + '" aria-pressed="' + (k === cur) + '">' + l + '</button>').join('') + '</div>';
   let body = '';
   if (fanView === 'rank') {
     const rows = FAN.games.filter((r) => r.wk === fanWeek && (fanPos === 'ALL' || r.pos === fanPos)).map((r) => ({ ...r, pts: fp(r) })).sort((a, b) => b.pts - a.pts);
-    const posRank = {}; const ranked = rows.map((r) => { posRank[r.pos] = (posRank[r.pos] || 0) + 1; return { ...r, pr: posRank[r.pos] }; });
-    body = '<div class="controls">' + seg('fwk', String(fanWeek), FAN_LATE ? [[String(FAN.cw + 1), 'Week ' + (FAN.cw + 1)], [String(FAN.cw), 'Wk ' + FAN.cw + ' (MNF)']] : [[String(FAN.cw), 'Week ' + FAN.cw], [String(FAN.cw + 1), 'Week ' + (FAN.cw + 1)]]) + seg('fpos', fanPos, [['ALL', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE']]) + '</div>' +
-      '<div class="panel"><div class="tablewrap"><table class="ptable"><thead><tr><th>#</th><th class="l">Player</th><th class="l">Matchup</th><th>Pts</th><th class="l hide-sm">Projection</th></tr></thead><tbody>' +
-      ranked.map((r, i) => '<tr' + (r.pr === STARTERS[r.pos] && fanPos !== 'ALL' ? ' style="border-bottom:2px solid var(--accent)"' : '') + '><td class="muted">' + (fanPos === 'ALL' ? r.pos + r.pr : i + 1) + '</td><td class="l"><span class="pname">' + esc(r.name) + '</span>' +
-        (r.flag ? ' <span class="qbchip" title="' + esc(r.flag) + '" data-tip="' + esc(r.flag) + '">News</span>' : r.q ? ' <span class="qbchip">Q</span>' : '') + '</td><td class="l">' + r.team + (games.find((g) => g.id === r.game).h === r.team ? ' vs ' : ' @ ') + r.opp + '</td>' +
+    const posRank = {}; const ranked = rows.map((r) => { posRank[r.pos] = (posRank[r.pos] || 0) + 1; return { ...r, pr: posRank[r.pos] }; }).filter((r) => !myFilterOn() || onRoster(r.id));
+    body = '<div class="controls">' + seg('fwk', String(fanWeek), FAN_LATE ? [[String(FAN.cw + 1), 'Week ' + (FAN.cw + 1)], [String(FAN.cw), 'Wk ' + FAN.cw + ' (MNF)']] : [[String(FAN.cw), 'Week ' + FAN.cw], [String(FAN.cw + 1), 'Week ' + (FAN.cw + 1)]]) + seg('fpos', fanPos, [['ALL', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE']]) + myToggle() + '</div>' +
+      '<div class="panel"><div class="tablewrap"><table class="ptable"><thead><tr><th>#</th><th class="l">Player</th><th class="l hide-sm">Matchup</th><th>Pts</th><th class="l hide-sm">Projection</th></tr></thead><tbody>' +
+      (ranked.length ? '' : '<tr><td colspan="5" class="muted">None of your players are projected' + (fanPos === 'ALL' ? '' : ' at ' + fanPos) + ' in Week ' + fanWeek + '.</td></tr>') +
+      ranked.map((r, i) => '<tr' + (r.pr === STARTERS[r.pos] && fanPos !== 'ALL' && !myFilterOn() ? ' style="border-bottom:2px solid var(--accent)"' : '') + '><td class="muted">' + (fanPos === 'ALL' || myFilterOn() ? r.pos + r.pr : i + 1) + '</td><td class="l">' + starBtn(r) + '<span class="pname">' + esc(r.name) + '</span>' +
+        (r.flag ? ' <span class="qbchip" title="' + esc(r.flag) + '" data-tip="' + esc(r.flag) + '">News</span>' : r.q ? ' <span class="qbchip">Q</span>' : '') +
+        '<span class="sub only-sm">' + r.team + (games.find((g) => g.id === r.game).h === r.team ? ' vs ' : ' @ ') + r.opp + '</span></td><td class="l hide-sm">' + r.team + (games.find((g) => g.id === r.game).h === r.team ? ' vs ' : ' @ ') + r.opp + '</td>' +
         '<td><b>' + r.pts.toFixed(1) + '</b></td><td class="l hide-sm muted small">' + statLine(r) + '</td></tr>').join('') +
       '</tbody></table></div><p class="muted small" style="margin-top:8px">' + (fanPos !== 'ALL' ? 'The green line marks the usual starter cutoff in a 12-team league. ' : '') + '“News” marks players with injury or trade news since the last report (tap it). “Q” means questionable on the last report.</p></div>';
   } else if (fanView === 'ros') {
     const base = {}; for (const r of FAN.games) if (!base[r.id] || r.wk === FAN_WK) base[r.id] = r;
-    const rows = Object.entries(FAN.ros).filter(([id]) => base[id] && (fanPos === 'ALL' || base[id].pos === fanPos)).map(([id, t]) => ({ ...base[id], tot: fp(t), n: t.n })).sort((a, b) => b.tot - a.tot).slice(0, 60);
-    body = '<div class="controls">' + seg('fpos', fanPos, [['ALL', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE']]) + '</div>' +
+    const rows = Object.entries(FAN.ros).filter(([id]) => base[id] && (fanPos === 'ALL' || base[id].pos === fanPos)).map(([id, t]) => ({ ...base[id], tot: fp(t), n: t.n })).sort((a, b) => b.tot - a.tot)
+      .map((r, i) => ({ ...r, rk: i + 1 })).filter((r, i) => myFilterOn() ? onRoster(r.id) : i < 60);
+    body = '<div class="controls">' + seg('fpos', fanPos, [['ALL', 'All'], ['QB', 'QB'], ['RB', 'RB'], ['WR', 'WR'], ['TE', 'TE']]) + myToggle() + '</div>' +
       '<div class="panel"><div class="tablewrap"><table class="ptable"><thead><tr><th>#</th><th class="l">Player</th><th>Games left</th><th>Total pts</th><th>Per game</th></tr></thead><tbody>' +
-      rows.map((r, i) => '<tr><td class="muted">' + (i + 1) + '</td><td class="l"><span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + ' · ' + r.team + '</span>' + (r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : '') + '</td><td>' + r.n + '</td><td><b>' + r.tot.toFixed(0) + '</b></td><td>' + (r.n ? (r.tot / r.n).toFixed(1) : '–') + '</td></tr>').join('') +
+      (rows.length ? '' : '<tr><td colspan="5" class="muted">None of your players have rest-of-season projections' + (fanPos === 'ALL' ? '' : ' at ' + fanPos) + '.</td></tr>') +
+      rows.map((r) => '<tr><td class="muted">' + r.rk + '</td><td class="l">' + starBtn(r) + '<span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + ' · ' + r.team + '</span>' + (r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : '') + '</td><td>' + r.n + '</td><td><b>' + r.tot.toFixed(0) + '</b></td><td>' + (r.n ? (r.tot / r.n).toFixed(1) : '–') + '</td></tr>').join('') +
       '</tbody></table></div><p class="muted small" style="margin-top:8px">Each remaining game is projected against that opponent’s defense, so a soft schedule shows up here. Byes are already left out.</p></div>';
   } else if (fanView === 'value') {
     body = marketHtml();
@@ -830,18 +922,18 @@ function renderFantasy() {
     const team = (t) => {
       const ps = FAN.games.filter((r) => r.game === g.id && r.team === t).sort((a, b) => fp(b) - fp(a));
       return '<div class="panel"><div class="panel-head"><h3>' + esc(full(t)) + '</h3><span class="muted small">vs ' + (t === g.h ? g.a : g.h) + '</span></div><div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Player</th><th>Pts</th><th class="l">Projection</th><th>Any TD</th></tr></thead><tbody>' +
-        ps.map((r) => '<tr><td class="l"><span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + '</span>' + (r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : '') + '</td><td><b>' + fp(r).toFixed(1) + '</b></td><td class="l muted small">' + statLine(r) + '</td><td>' + pct(r.td_p) + '</td></tr>').join('') + '</tbody></table></div></div>';
+        ps.map((r) => '<tr><td class="l">' + starBtn(r) + '<span class="pname">' + esc(r.name) + '</span><span class="ppos pos-' + r.pos + '">' + r.pos + '</span>' + (r.flag ? ' <span class="qbchip" data-tip="' + esc(r.flag) + '">News</span>' : '') + '</td><td><b>' + fp(r).toFixed(1) + '</b></td><td class="l muted small">' + statLine(r) + '</td><td>' + pct(r.td_p) + '</td></tr>').join('') + '</tbody></table></div></div>';
     };
     body = '<label class="field" style="max-width:360px"><span class="label">Game</span><select id="fan-game">' + gl.map((x) => '<option value="' + x.id + '"' + (x.id === g.id ? ' selected' : '') + '>Wk ' + x.wk + ': ' + x.a + ' @ ' + x.h + '</option>').join('') + '</select></label>' + team(g.a) + team(g.h);
   }
   el.innerHTML = '<div><h2>Fantasy</h2><p class="intro">Projections from each player’s recent workload and efficiency, adjusted for the opponent and pulled toward realistic ranges. Players ruled out on the injury report or in the latest news are left off.</p></div>' +
-    '<div class="controls">' + seg('fview', fanView, [['rank', 'This week'], ['startsit', 'Start / sit'], ['ros', 'Rest of season'], ['value', 'Buy low / sell high'], ['trade', 'Trade calculator'], ['waiver', 'Waivers'], ['game', 'By game']]) + seg('fmt', fmt, [['ppr', 'PPR'], ['half', 'Half'], ['std', 'Std']]) + '</div>' + body +
+    '<div class="controls">' + seg('fview', fanView, [['rank', 'This week'], ['startsit', 'Start / sit'], ['ros', 'Rest of season'], ['value', 'Buy low / sell high'], ['trade', 'Trade calculator'], ['waiver', 'Waivers'], ['game', 'By game']]) + seg('fmt', fmt, [['ppr', 'PPR'], ['half', 'Half'], ['std', 'Std']]) + '</div>' + myBoxHtml() + body +
     '<p class="notice">Tested on Weeks 4–9, the projections missed by about ' + PL.bt.rec_yds.model_mae + ' receiving yards per player (a plain season average missed by ' + PL.bt.rec_yds.naive_mae + ') and ' + PL.bt.rush_yds.model_mae + ' rushing yards (vs ' + PL.bt.rush_yds.naive_mae + '). Single-game fantasy scores swing a lot, so use these for close calls, not as locks.</p>';
   el.querySelectorAll('[data-fview]').forEach((b) => b.onclick = () => { fanView = b.dataset.fview; renderFantasy(); });
   el.querySelectorAll('[data-fmt]').forEach((b) => b.onclick = () => { fmt = b.dataset.fmt; prefs.set('fmt', fmt); renderFantasy(); });
   el.querySelectorAll('[data-fwk]').forEach((b) => b.onclick = () => { fanWeek = +b.dataset.fwk; renderFantasy(); });
   el.querySelectorAll('[data-fpos]').forEach((b) => b.onclick = () => { fanPos = b.dataset.fpos; renderFantasy(); });
-  wireFantasyExtra(el);
+  wireFantasyExtra(el); wireMyBox(el);
   const gs = el.querySelector('#fan-game'); if (gs) gs.onchange = (e) => { fanGame = e.target.value; renderFantasy(); };
 }
 
@@ -849,27 +941,29 @@ function renderFantasy() {
 let newsTeam = 'ALL';
 function renderNews() {
   const el = document.getElementById('view-news');
-  const inj = NEWS.injuries.filter((r) => newsTeam === 'ALL' || r.team === newsTeam);
+  const mf = myFilterOn();
+  const inj = NEWS.injuries.filter((r) => (newsTeam === 'ALL' || r.team === newsTeam) && (!mf || isMine(r.name)));
   const MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
   const itemDay = (n) => { const m = /(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.? (\d{1,2})/.exec(n.src || ''); return m ? MON[m[1]] * 40 + +m[2] : -1; };
-  const items = NEWS.items.filter((r) => newsTeam === 'ALL' || r.team === newsTeam).map((n, i) => [n, i]).sort((x, y) => itemDay(y[0]) - itemDay(x[0]) || x[1] - y[1]).map(([n]) => n);
+  const items = NEWS.items.filter((r) => (newsTeam === 'ALL' || r.team === newsTeam) && (!mf || mentionsMine(r.text))).map((n, i) => [n, i]).sort((x, y) => itemDay(y[0]) - itemDay(x[0]) || x[1] - y[1]).map(([n]) => n);
   const qbRows = TEAMS.filter((t) => newsTeam === 'ALL' || t === newsTeam).map((t) => {
     const flag = NEWS.flags[T[t].qb];
     return '<tr><td class="l"><b>' + t + '</b></td><td class="l">' + esc(T[t].qb) + (DATA.overrides[t] ? ' <span class="qbchip">Change</span>' : '') + '</td><td>' + signed(T[t].q, 2) + '</td><td class="l muted small">' + esc(flag || '') + '</td></tr>';
   }).join('');
   el.innerHTML = '<div><h2>News</h2><p class="intro">What changed since the last games, and how the model is handling it. As of ' + esc(NEWS.asof) + '.</p></div>' +
-    '<label class="field" style="max-width:300px"><span class="label">Team</span><select id="news-team"><option value="ALL">All teams</option>' + TEAMS.map((t) => '<option value="' + t + '"' + (t === newsTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>' +
+    '<div class="controls"><label class="field" style="max-width:300px"><span class="label">Team</span><select id="news-team"><option value="ALL">All teams</option>' + TEAMS.map((t) => '<option value="' + t + '"' + (t === newsTeam ? ' selected' : '') + '>' + esc(full(t)) + '</option>').join('') + '</select></label>' +
+    (myRoster.length ? myToggle() : '<p class="muted small" style="margin:0 0 6px">Tip: tap ☆ next to players in Fantasy to filter this page to your roster.</p>') + '</div>' +
     jumpNav([...(watchFor().length ? [['nw-watch', 'Status to watch']] : []), ['nw-head', 'Headlines'], ['nw-qb', 'Starting QBs'], ['nw-inj', 'Injured regulars']]) +
-    (() => { const ws = watchFor((w) => newsTeam === 'ALL' || w.team === newsTeam || w.g.a === newsTeam || w.g.h === newsTeam); return ws.length ? '<div class="panel" id="nw-watch"><div class="panel-head"><h3>Status to watch</h3><span class="muted small">Open questions before kickoff</span></div>' +
-      '<div class="wlist">' + ws.map((w) => '<div class="wrow">' + watchChip(w.status) + '<div><p><span class="pname">' + esc(w.player) + '</span><span class="ppos pos-' + esc(w.pos) + '">' + esc(w.pos) + ' · ' + w.team + '</span> <span class="muted small nw">' + w.g.a + ' @ ' + w.g.h + ' · ' + kick(w.g) + '</span></p>' +
+    (() => { const ws = watchFor((w) => (newsTeam === 'ALL' || w.team === newsTeam || w.g.a === newsTeam || w.g.h === newsTeam) && (!mf || isMine(w.player))); return ws.length ? '<div class="panel" id="nw-watch"><div class="panel-head"><h3>Status to watch</h3><span class="muted small">Open questions before kickoff</span></div>' +
+      '<div class="wlist">' + ws.map((w) => '<div class="wrow">' + watchChip(w.status) + '<div><p><span class="pname">' + esc(w.player) + '</span>' + myStar(w.player) + '<span class="ppos pos-' + esc(w.pos) + '">' + esc(w.pos) + ' · ' + w.team + '</span> <span class="muted small nw">' + w.g.a + ' @ ' + w.g.h + ' · ' + kick(w.g) + '</span></p>' +
         '<p class="small">' + esc(w.note) + ' <span class="muted">(' + esc(w.src) + ')</span></p></div></div>').join('') +
       '</div><p class="muted small" style="margin-top:8px">Each player drops off once his game is final. The model assumes questionable players play.</p></div>' : ''; })() +
     '<div class="panel" id="nw-head"><div class="panel-head"><h3>Headlines that move the numbers</h3><span class="muted small">Newest first</span></div>' +
-    (items.length ? items.slice(0, ui.newsMore ? 999 : 15).map((n) => '<div class="prow" style="display:block"><p><span class="tag" style="margin-right:6px">' + esc(n.tag) + '</span><b>' + n.team + '</b> ' + esc(n.text) + '</p><p class="muted small" style="margin-top:4px"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.src) + '</a></p></div>').join('') + (items.length > 15 ? showMoreBtn('news-more', ui.newsMore ? 'Show the latest 15 only' : 'Show ' + (items.length - 15) + ' older headlines') : '') : '<p class="muted">No headlines for this team.</p>') + '</div>' +
+    (items.length ? items.slice(0, ui.newsMore ? 999 : 15).map((n) => '<div class="prow' + (mentionsMine(n.text) ? ' minerow' : '') + '" style="display:block"><p>' + (mentionsMine(n.text) ? '<span class="mystar" title="About your roster">★</span> ' : '') + '<span class="tag" style="margin-right:6px">' + esc(n.tag) + '</span><b>' + n.team + '</b> ' + esc(n.text) + '</p><p class="muted small" style="margin-top:4px"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.src) + '</a></p></div>').join('') + (items.length > 15 ? showMoreBtn('news-more', ui.newsMore ? 'Show the latest 15 only' : 'Show ' + (items.length - 15) + ' older headlines') : '') : '<p class="muted">' + (mf ? 'No headlines about your players' + (newsTeam === 'ALL' ? '' : ' on this team') + '.' : 'No headlines for this team.') + '</p>') + '</div>' +
     '<div class="panel" id="nw-qb"><div class="panel-head"><h3>Starting quarterbacks</h3><span class="muted small">What the model assumes</span></div><div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Team</th><th class="l">Starter</th><th>EPA/db</th><th class="l">Note</th></tr></thead><tbody>' + qbRows + '</tbody></table></div></div>' +
     '<div class="panel" id="nw-inj"><div class="panel-head"><h3>Injured regulars</h3><span class="muted small">Week ' + NEWS.injury_week + ' report, players with 50%+ of snaps</span></div>' +
     (inj.length ? '<div class="tablewrap"><table class="ptable"><thead><tr><th class="l">Team</th><th class="l">Player</th><th class="l">Status</th><th class="l">Injury</th><th>Snaps</th></tr></thead><tbody>' +
-      inj.map((r) => '<tr><td class="l"><b>' + r.team + '</b></td><td class="l">' + esc(r.name) + '<span class="ppos pos-' + esc(r.pos) + '">' + esc(r.pos) + '</span></td><td class="l"><span class="' + (r.status === 'Out' ? 'rank-bad' : r.status === 'Doubtful' ? 'rank-bad' : 'muted') + '">' + r.status + '</span></td><td class="l muted">' + esc(r.injury) + '</td><td>' + pct(r.snap) + '</td></tr>').join('') + '</tbody></table></div>' : '<p class="muted">No injured regulars on the last report.</p>') +
+      inj.map((r) => '<tr' + (isMine(r.name) ? ' class="mine"' : '') + '><td class="l"><b>' + r.team + '</b></td><td class="l">' + esc(r.name) + myStar(r.name) + '<span class="ppos pos-' + esc(r.pos) + '">' + esc(r.pos) + '</span></td><td class="l"><span class="' + (r.status === 'Out' ? 'rank-bad' : r.status === 'Doubtful' ? 'rank-bad' : 'muted') + '">' + r.status + '</span></td><td class="l muted">' + esc(r.injury) + '</td><td>' + pct(r.snap) + '</td></tr>').join('') + '</tbody></table></div>' : '<p class="muted">' + (mf ? 'None of your players are injured regulars on the last report.' : 'No injured regulars on the last report.') + '</p>') +
     '<p class="muted small" style="margin-top:8px">Players out or doubtful count against their team in the model, weighted by snap share. Questionable players are assumed to play. Next week’s report usually lands Wednesday through Friday.</p></div>';
   el.querySelector('#news-team').onchange = (e) => { newsTeam = e.target.value; renderNews(); };
   wireJump(el);
@@ -1310,6 +1404,30 @@ function setSheet(open) {
     sheet.style.top = Math.round(r.bottom + 8) + 'px'; sheet.style.left = Math.round(Math.max(12, Math.min(r.left, innerWidth - w - 12))) + 'px'; sheet.style.width = w + 'px';
   } else { sheet.style.top = sheet.style.left = sheet.style.width = ''; }
 }
+let curView = '';
+// a secondary tab shows a loading line until its data file arrives, then renders; a failed fetch offers a retry
+const LZ_LABEL = { college: 'college games', draft: 'the draft board', parlays: 'parlay history', news: 'the latest headlines' };
+const needsData = (view, names, fn) => function () {
+  const miss = names.filter((n) => !lzHave[n] && !lzInline(n));
+  if (!miss.length) return fn.apply(this, arguments);
+  const el = document.getElementById('view-' + view);
+  if (!el.querySelector('.lzload')) el.innerHTML = '<div class="lzload" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span>Loading ' + LZ_LABEL[view] + '…</div>';
+  Promise.all(miss.map(loadData)).then(() => { if (curView === view) VIEWS[view](); }).catch(() => {
+    if (curView !== view) return;
+    el.innerHTML = '<div class="panel lzfail" role="alert"><p><b>Couldn’t load this section.</b> Check your connection, then try again.</p><button class="btn" type="button">Try again</button></div>';
+    el.querySelector('.lzfail button').onclick = () => VIEWS[view]();
+  });
+};
+renderCollege = needsData('college', ['college'], renderCollege); renderDraft = needsData('draft', ['draft'], renderDraft);
+renderParlays = needsData('parlays', ['parlays'], renderParlays); renderNews = needsData('news', ['news_items'], renderNews);
+// the 5,000-season simulation (playoff odds, draft order) only runs once someone opens a tab that uses it
+const SIM_VIEWS = ['rankings', 'playoffs', 'teams', 'draft'];
+let simQueued = false;
+function ensureSim() {
+  if (sim || simQueued) return;
+  simQueued = true;
+  setTimeout(() => { sim = simulate(5000); if (SIM_VIEWS.includes(curView)) VIEWS[curView](); }, 30);
+}
 const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel };
 const BASE_TITLE = document.title, META_DESC = document.querySelector('meta[name="description"]'), BASE_DESC = META_DESC ? META_DESC.content : '';
 const TAB_META = {
@@ -1319,9 +1437,14 @@ const TAB_META = {
   news: ['NFL Injury & QB News for Fantasy', 'Injuries, starting quarterback changes and what they mean for this week’s picks and fantasy projections.'],
 };
 function route() {
-  let v = (location.hash || '#week').slice(1);
+  // shared links carry their state after a '?': #startsit?p=ID,ID&w=14&f=ppr and #trade?give=ID&get=ID,ID&f=half
+  const [v0, qs] = (location.hash || '#week').slice(1).split('?');
+  let v = v0;
+  if (v === 'startsit' || v === 'trade') { applyFantasyLink(v, new URLSearchParams(qs || '')); v = 'fantasy'; history.replaceState(null, '', location.pathname + location.search + '#fantasy'); }
   wantSignup = v === 'signup'; if (wantSignup) v = 'fantasy';
   const name = VIEWS[v] ? v : 'week';
+  curView = name;
+  if (SIM_VIEWS.includes(name)) ensureSim();
   for (const k of Object.keys(VIEWS)) document.getElementById('view-' + k).hidden = k !== name;
   document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const inSheet = document.querySelector('.sheet a[data-view="' + name + '"]');
@@ -1343,9 +1466,4 @@ document.getElementById('sheet-backdrop').onclick = () => setSheet(false);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSheet(false); });
 addEventListener('resize', () => { if (!sheet.hidden) setSheet(true); });
 route();
-setTimeout(() => {
-  sim = simulate(5000);
-  const v = (location.hash || '#week').slice(1);
-  if (v === 'rankings') renderRankings(); else if (v === 'playoffs') renderPlayoffs(); else if (v === 'teams') renderTeams(); else if (v === 'draft') renderDraft();
-}, 60);
 </script>
