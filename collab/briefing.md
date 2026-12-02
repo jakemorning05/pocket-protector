@@ -9,13 +9,13 @@
 |---|---|---|---|---|---|---|---|---|
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 47% | +0.9 | +2.5 | 48.2 | 42.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 26% | -10.5 | +7.0 | 42.4 | 42.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 30% | -7.4 | +5.5 | 53.8 | 54.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 48.4 | 45.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 74% | +10.3 | -6.5 | 39.8 | 40.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 73% | +10.3 | -6.5 | 39.8 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 43.6 | 45.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +4.5 | 44.2 | 44.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 37.9 | 36.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.9 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 36% | -2.7 | +4.5 | 39.7 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 19% | -11.2 | +9.5 | 46.3 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
