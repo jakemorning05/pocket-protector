@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 9:10 PM ET)
+# Model briefing (updated Wed, Dec 2, 9:45 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -20,7 +20,7 @@
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.4 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 37.7 | 38.5 |
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.8 | -6.5 | 49.8 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 71% | +5.8 | -6.5 | 49.8 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -101,9 +101,11 @@
 - KC Concepcion: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 - DeVonta Smith: Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.
 - Saquon Barkley: Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
+- Jordan Addison: Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)
 
 ## Recent headlines
 
+- MIN: The Vikings should get WR Jordan Addison back soon, per Ian Rapoport on NFL Network. That is an insider outlook only, not an official clearance for Sunday against Carolina. (Ian Rapoport, Dec 2)
 - HOU: Texans DE Will Anderson (eye) was a limited participant in Wednesday practice and said he will wear a visor going forward, per PFT’s Charean Williams. In the same Houston report, QB C.J. Stroud (ankle) was a full participant, DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) did not practice, and WR Marvin Harrison Jr. (hamstring) and RB David Montgomery (foot) were limited. Wednesday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 2)
 - DEN: Broncos RB RJ Harvey (knee) was a full participant in Wednesday practice after Denver opened his 21-day return-to-practice window from IR, per PFT’s Charean Williams. He still has to be activated from IR before Sunday against Miami. (Pro Football Talk, Dec 2)
 - LAC: Justin Herbert was a limited participant at Wednesday practice, his first work since entering the concussion protocol, per Pro Football Talk. He's moving closer to clearing it, and PFT says he should be back against the Bucs if he keeps progressing. That's not a clearance for Sunday; DJ Uiagalelei starts if he doesn't. (Pro Football Talk, Dec 2)
@@ -115,7 +117,6 @@
 - CLE: Browns WRs Jerry Jeudy and KC Concepcion were limited at Wednesday practice, per Pro Football Talk. That's a Wednesday practice report, not official Sunday designations. (Pro Football Talk, Dec 2)
 - CIN: Joe Burrow was limited at Wednesday practice and expects to feel great Sunday, per Pro Football Talk. That's his read after today's session, not an official clearance. (Pro Football Talk, Dec 2)
 - NO: Saints coach Kellen Moore described Tyler Shough's AC joint sprain as one that will keep him out a few weeks, per Ian Rapoport. The plan is to avoid IR for now and see how he responds; if it goes well, Rapoport says Shough could be healthy enough to play sooner than later. Spencer Rattler remains QB1. That's a softer timeline than the earlier six-week report that said the injury could end his season. (Ian Rapoport, Dec 2)
-- NYG: Giants who didn't practice Wednesday: OLB Abdul Carter (neck), WR Malik Nabers (heel), and RB Cam Skattebo (calf), per Adam Schefter. QB Jameis Winston (hamstring) was limited, per Mike Garafolo. The official Giants report also lists RB Tyrone Tracy Jr. (IR, designated for return) as limited with a hamstring. (Adam Schefter and Mike Garafolo, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
