@@ -12,7 +12,7 @@
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +5.5 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 60% | +0.3 | -3.0 | 50.1 | 44.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 71% | +10.3 | -6.0 | 40.2 | 41.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 70% | +10.3 | -6.0 | 40.2 | 41.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 27% | -3.9 | +6.5 | 44.2 | 46.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 35% | -6.5 | +3.5 | 43.6 | 43.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 36.7 | 36.5 |
