@@ -208,7 +208,7 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
 {factors}{injuries}{early}{fantasy}
 {nl_cta(site_url)}
 <p class="notice">{note} Predictions are estimates, not betting advice. <a href="../#about">About the model</a> · <a href="../#week">See every game this week</a></p>
-<footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: nflverse · Not affiliated with the NFL</span></footer>
+<footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: nflverse · Not affiliated with the NFL · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
 </main>
 {analytics}
 </body>

@@ -116,6 +116,12 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   week: QB mismatches (last start vs the model's starter, official-report or watch-list status, overrides ending), outs
   past their stated window, and the week's official Out/Doubtful regulars. It never edits qb_starters: read it at each
   refresh and make those calls by hand.
+- **Privacy policy and terms** (legal.py → docs/privacy.html, docs/terms.html; linked from every footer and About): plain-language
+  pages that describe what the site really does. Update them (and `UPDATED` in legal.py) when that changes: a new form, a new
+  outside service the browser talks to (today: Cloudflare analytics, Google Fonts, ESPN live scores, Substack), ads, accounts or
+  anything for sale (then add a refund policy). Contact lines come from site_config.json "contact" (X handle + newsletter; an
+  email only if one is put there on purpose). The privacy page has the "delete my saved settings" (gm:* local storage) and
+  "don't count my visits" buttons.
 - **Social pack** (social/pack.py + social/slots.py, one slot a day, an X post and a TikTok post every day): Mon 10 AM ET
   Impact Top 5 / Bottom 5 (X + TikTok); Tue 7 AM fantasy moves X card + thread, waiver and buy/sell TikTok carousels, the
   Tuesday Substack draft; Wed 5 PM injury impact / Playoff Machine spotlights (X + TikTok each); Thu 4 PM the Thursday-night

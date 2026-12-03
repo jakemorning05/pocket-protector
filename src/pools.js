@@ -50,6 +50,13 @@ function renderPickem(box) {
   const wkGames = games.filter((g) => g.wk === pkWeek), lastG = wkGames.slice().sort((a, b) => (a.day + a.time).localeCompare(b.day + b.time)).pop();
   const noMarket = poolSrc !== 'model' && rows.some((r) => !usesMarket(r.g, poolSrc));
   const season = ['model', 'market', 'blend'].map((s) => [s, pickemSeason(s)]);
+  // this season's model-vs-market sentence comes from the table above, so it can't go stale
+  const seasonLead = () => {
+    const m = (season.find(([s]) => s === 'model') || [])[1], k = (season.find(([s]) => s === 'market') || [])[1];
+    if (!m || !k || !m.max || !k.max) return '';
+    const d = m.pts / m.max - k.pts / k.max;
+    return Math.abs(d) < 0.005 ? 'This season they’ve been about even. ' : 'This season the ' + (d > 0 ? 'model' : 'market') + ' has been ahead. ';
+  };
   const upsets = rows.filter((r) => r.mFav && r.mFav !== r.pick);
   const byes = TEAMS.filter((t) => !wkGames.some((g) => g.a === t || g.h === t));
 
@@ -79,7 +86,7 @@ function renderPickem(box) {
   h += '<div class="panel"><div class="panel-head"><h3>How each set of odds has done</h3><span class="muted small">2026, completed weeks</span></div>' +
     '<div class="tablewrap"><table><thead><tr><th class="l">Odds</th><th>Picks right</th><th>Points</th></tr></thead><tbody>' +
     season.map(([s, x]) => '<tr' + (s === poolSrc ? ' class="hl"' : '') + '><td class="l">' + SRC_LABEL[s] + '</td><td>' + x.w + '–' + x.l + (x.w + x.l ? ' (' + pct(x.w / (x.w + x.l)) + ')' : '') + '</td><td>' + (x.max ? pct(x.pts / x.max) : '–') + '</td></tr>').join('') +
-    '</tbody></table></div><p class="muted small" style="margin-top:8px">Points are the share of the maximum confidence points. Blend averages the model and the market. Over 2017–25 the betting market’s odds did a little better than the model (about 72% of max points vs. 70%), and blending them didn’t beat the market. This season the model has been ahead. Every past pick here was made before kickoff.</p></div>';
+    '</tbody></table></div><p class="muted small" style="margin-top:8px">Points are the share of the maximum confidence points. Blend averages the model and the market. Over 2017–25 the betting market’s odds did a little better than the model (about 72% of max points vs. 70%), and blending them didn’t beat the market. ' + seasonLead() + 'Every past pick here uses only data from before kickoff.</p></div>';
 
   h += '<div class="panel prose"><h3>How to use it</h3><ul>' +
     '<li><strong>Confidence pools:</strong> enter the picks in this order. Your surest game gets the most points.</li>' +

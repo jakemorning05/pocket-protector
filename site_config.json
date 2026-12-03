@@ -8,6 +8,12 @@
   "headline": "Get Tuesday waiver targets + Sunday injury locks free",
   "blurb": "One short email before waivers clear and one before Sunday kickoff. Free, unsubscribe anytime."
  },
+ "contact": {
+  "_help": "How people reach you, shown on the privacy policy and terms pages. Leave email empty unless it's an address you're happy to publish (a dedicated one like pocketprotector.help@... is best).",
+  "email": "",
+  "x": "PocketProtect1",
+  "substack": "https://jacobm05.substack.com"
+ },
  "affiliates": {
   "_help": "Paste your referral link into each partner's url. A partner only shows on the site once its url is filled in; 'tabs' says where (betting, fantasy).",
   "disclosure": "Partner links: Pocket Protector may earn a commission if you sign up through them. It never changes our picks or projections.",

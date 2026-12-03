@@ -82,7 +82,7 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <section class="view" id="view-model" hidden></section>
   <section class="view" id="view-play" hidden></section>
   <section class="view" id="view-about" hidden></section>
-  <footer class="foot"><span id="foot-cta" class="footcta"></span><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a></span></footer>
+  <footer class="foot"><span id="foot-cta" class="footcta"></span><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Not affiliated with the NFL · <a href="#about">About &amp; disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></footer>
 </main>
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 <nav class="sheet" id="more-sheet" aria-label="More sections" hidden>
@@ -429,7 +429,7 @@ function renderRankings() {
     hb('qb', 'QB', 'Starting QB EPA per dropback') + hb('wins', 'Proj W', 'Projected final wins') + '<th>Playoffs</th></tr></thead><tbody>' +
     order.map((t, i) => {
       const s = sim && sim[t], x = T[t];
-      return '<tr class="click" data-team="' + t + '"><td class="muted">' + (i + 1) + '</td><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span></td>' +
+      return '<tr class="click" tabindex="0" data-team="' + t + '"><td class="muted">' + (i + 1) + '</td><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span></td>' +
         '<td>' + fmtRec(recNow[t]) + '</td><td><span class="pv">' + signed(RATING[t]) + '</span>' + netBar(RATING[t], 10) + '</td>' +
         '<td>' + signed(x.r.epa[0], 2) + '</td><td>' + signed(x.r.epa[1], 2) + '</td>' +
         '<td class="l"><span title="' + esc(x.qb) + '">' + esc(lastName(x.qb)) + '</span> <span class="muted">' + signed(x.q, 2) + '</span></td>' +
@@ -513,7 +513,7 @@ function renderPlayoffs() {
       if (!d.startsWith(conf)) continue;
       const order = ts.slice().sort((x, y) => sim[y].playoff - sim[x].playoff || sim[y].wins - sim[x].wins);
       html += '<div class="panel"><div class="panel-head"><h3>' + d + '</h3></div><div class="tablewrap"><table><thead><tr><th class="l">Team</th><th>Now</th><th>Proj</th><th>Win div</th><th>Playoffs</th><th>#1 seed</th></tr></thead><tbody>' +
-        order.map((t) => { const s = sim[t]; return '<tr class="click" data-team="' + t + '"><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span></td><td>' + fmtRec(recNow[t]) + '</td><td>' + s.wins.toFixed(1) + '–' + (17 - s.wins).toFixed(1) + '</td><td>' + heat(s.division) + '</td><td>' + heat(s.playoff) + '</td><td>' + heat(s.seed1) + '</td></tr>'; }).join('') +
+        order.map((t) => { const s = sim[t]; return '<tr class="click" tabindex="0" data-team="' + t + '"><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span></td><td>' + fmtRec(recNow[t]) + '</td><td>' + s.wins.toFixed(1) + '–' + (17 - s.wins).toFixed(1) + '</td><td>' + heat(s.division) + '</td><td>' + heat(s.playoff) + '</td><td>' + heat(s.seed1) + '</td></tr>'; }).join('') +
         '</tbody></table></div></div>';
     }
     html += '<p class="muted small">Ties in the standings are broken by rating instead of the NFL’s full tiebreaker list, so close races can be off by a few points.</p>';
@@ -1031,7 +1031,7 @@ function renderStats() {
     '<label class="field" style="max-width:420px"><span class="label">Stat</span><select id="stat-sel">' + STATS.map((s, i) => '<option value="' + i + '"' + (i === statIdx ? ' selected' : '') + '>' + s.label + '</option>').join('') + '</select></label>' +
     '<p class="muted" style="max-width:62ch">' + (STAT_NOTES[st.k] || '') + ' ' + (st.hi ? 'Higher is better.' : 'Lower is better.') + '</p>' +
     '<div class="panel"><div class="tablewrap"><table><thead><tr><th>#</th><th class="l">Team</th><th>Value</th><th class="l">vs. league average</th></tr></thead><tbody>' +
-    rows.map((r, i) => { const d = r.v - avgv, good = st.hi ? d >= 0 : d <= 0, w = Math.abs(d) / span * 90; return '<tr class="click" data-team="' + r.t + '"><td class="muted">' + (i + 1) + '</td><td class="l"><span class="teamcell"><span class="abbr">' + r.t + '</span><span class="hide-sm">' + esc(nick(r.t)) + '</span></span></td><td>' + fmtStat(r.v, st.f) + '</td><td class="l"><span class="mbar' + (good ? '' : ' bad') + '" style="width:' + w.toFixed(0) + 'px" aria-hidden="true"></span></td></tr>'; }).join('') +
+    rows.map((r, i) => { const d = r.v - avgv, good = st.hi ? d >= 0 : d <= 0, w = Math.abs(d) / span * 90; return '<tr class="click" tabindex="0" data-team="' + r.t + '"><td class="muted">' + (i + 1) + '</td><td class="l"><span class="teamcell"><span class="abbr">' + r.t + '</span><span class="hide-sm">' + esc(nick(r.t)) + '</span></span></td><td>' + fmtStat(r.v, st.f) + '</td><td class="l"><span class="mbar' + (good ? '' : ' bad') + '" style="width:' + w.toFixed(0) + 'px" aria-hidden="true"></span></td></tr>'; }).join('') +
     '</tbody></table></div><p class="legend" style="margin-top:10px"><span><span class="swatch" style="background:var(--pos)"></span>Better than average</span><span><span class="swatch" style="background:var(--neg)"></span>Worse than average</span></p></div>';
   el.querySelector('#stat-sel').onchange = (e) => { statIdx = +e.target.value; prefs.set('stat', statIdx); renderStats(); };
   wireMode();
@@ -1267,9 +1267,9 @@ function renderCollege() {
 function renderAbout() {
   const el = document.getElementById('view-about'), b = DATA.bt;
   el.innerHTML = '<div><h2>About Pocket Protector</h2><p class="intro">NFL predictions, pool tools and fantasy projections from a statistical model, updated through the week. Free to use.</p></div>' +
-    '<div class="panel prose"><h3>How it works</h3><p>Every game gets a predicted margin from team efficiency (EPA per play and its splits), the starting quarterback, special teams, rest, travel and injuries, trained on ' + b.hist.games.toLocaleString() + ' games since 2017. Win chances come from that margin. Every past pick on the site was made before kickoff using only earlier data, and the full record is on the <a href="#model">Model</a> page, losses included.</p></div>' +
-    '<div class="panel prose"><h3>Disclaimer</h3><p>Predictions are estimates, not guarantees, and nothing here is betting or financial advice. Over past seasons the model has not beaten point spreads. If you bet, do it only where it’s legal and you’re of age, and only with money you can afford to lose. Problem gambling help: 1-800-GAMBLER.</p><p>Pocket Protector is not affiliated with or endorsed by the NFL or any team. Team names are used only to identify them.</p></div>' +
-    '<div class="panel prose"><h3>Privacy</h3><p>There are no accounts, ads or tracking cookies. The site counts visits with Cloudflare Web Analytics, which doesn’t use cookies or follow you to other sites. Your settings (scoring format, survivor teams you’ve used, trades you’re testing) are saved only in your own browser. The site host may log visitors’ IP addresses for security.</p></div>' +
+    '<div class="panel prose"><h3>How it works</h3><p>Every game gets a predicted margin from team efficiency (EPA per play and its splits), the starting quarterback, special teams, rest, travel and injuries, trained on ' + b.hist.games.toLocaleString() + ' games since 2017. Win chances come from that margin. Every past pick on the site uses only data from before that game’s kickoff. From Week ' + LOCK_START + ' on, each pick was also saved at kickoff and never changed; earlier picks were reconstructed the same way. The full record is on the <a href="#model">Model</a> page, losses included.</p></div>' +
+    '<div class="panel prose"><h3>Disclaimer</h3><p>Predictions are estimates, not guarantees, and nothing here is betting or financial advice. Over past seasons the model has not beaten point spreads. If you bet, do it only where it’s legal and you’re of age, and only with money you can afford to lose. Problem gambling help: 1-800-GAMBLER.</p><p>Pocket Protector is not affiliated with or endorsed by the NFL or any team. Team names are used only to identify them. Full <a href="terms.html">terms of use</a>.</p></div>' +
+    '<div class="panel prose"><h3>Privacy</h3><p>There are no accounts, ads or tracking cookies. The site counts visits with Cloudflare Web Analytics, which doesn’t use cookies or follow you to other sites. Your settings (scoring format, survivor teams you’ve used, trades you’re testing) are saved only in your own browser. The site host may log visitors’ IP addresses for security.</p><p>The <a href="privacy.html">privacy policy</a> has the details, including how to delete your saved settings or stop your visits being counted.</p></div>' +
     '<div class="panel prose"><h3>Data</h3><p>Play-by-play, schedules, injury reports and snap counts come from <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a>. Betting lines shown are closing or current market numbers from the same source. Game-time weather for outdoor games (temperature, wind, rain and snow) comes from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> forecasts (CC BY 4.0).</p></div>';
 }
 
@@ -1348,7 +1348,7 @@ function renderDraft() {
   const race = TEAMS.slice().sort((a, b) => sim[a].avgSlot - sim[b].avgSlot).slice(0, 10);
   const cum = (t, k) => sim[t].slot.slice(0, k).reduce((a, b) => a + b, 0);
   html += '<div class="panel"><div class="panel-head"><h3>Race for the top pick</h3></div><div class="tablewrap"><table><thead><tr><th class="l">Team</th><th>Now</th><th>No. 1</th><th>Top 3</th><th>Top 10</th><th>Likely</th></tr></thead><tbody>' +
-    race.map((t) => { const o = order.find((x) => x.orig === t); return '<tr class="click" data-team="' + t + '"><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span>' + (o.owner !== t ? ' <span class="via">pick owned by ' + o.owner + '</span>' : '') + '</td><td>' + fmtRec(recNow[t]) + '</td><td>' + heat(cum(t, 1)) + '</td><td>' + heat(cum(t, 3)) + '</td><td>' + heat(cum(t, 10)) + '</td><td class="nw">' + slotRange(sim[t]) + '</td></tr>'; }).join('') +
+    race.map((t) => { const o = order.find((x) => x.orig === t); return '<tr class="click" tabindex="0" data-team="' + t + '"><td class="l"><span class="teamcell"><span class="abbr">' + t + '</span><span class="hide-sm">' + esc(nick(t)) + '</span></span>' + (o.owner !== t ? ' <span class="via">pick owned by ' + o.owner + '</span>' : '') + '</td><td>' + fmtRec(recNow[t]) + '</td><td>' + heat(cum(t, 1)) + '</td><td>' + heat(cum(t, 3)) + '</td><td>' + heat(cum(t, 10)) + '</td><td class="nw">' + slotRange(sim[t]) + '</td></tr>'; }).join('') +
     '</tbody></table></div><p class="muted small" style="margin-top:8px">“Likely” is the middle 80% of where the pick landed across the simulations. Ties use strength of schedule, the NFL’s first tiebreaker for draft order; the rest of its tiebreaker list isn’t modeled.</p></div>';
   // consensus board
   const list = DRAFT.board.filter((x) => dr.pos === 'All' || x.pos === dr.pos);
@@ -1391,7 +1391,7 @@ function nlCard() {
   else act = '<span class="nl-soon">Sign-ups open soon</span>';
   return '<div class="panel nl-card' + (k === 'none' ? ' soon' : '') + '"><button class="nl-x" type="button" aria-label="Hide for now">×</button>' +
     '<div class="nl-copy"><span class="nl-tag">Free weekly email</span><h3>' + esc(NL.headline || '') + '</h3>' + (NL.blurb ? '<p class="muted small">' + esc(NL.blurb) + '</p>' : '') + '</div>' +
-    '<div class="nl-act">' + act + '</div></div>';
+    '<div class="nl-act">' + act + (k === 'none' ? '' : '<p class="nl-fine muted small">By signing up you agree to get these emails' + (k === 'substack' ? ', sent through Substack' : '') + '. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>') + '</div></div>';
 }
 function partnerPanel(tab) {
   const ps = (AFF.partners || []).filter((p) => /^https?:\/\//.test(p.url || '') && (p.tabs || []).includes(tab));
@@ -1565,6 +1565,11 @@ for (const b of [moreBtn, moreTop]) if (b) b.onclick = () => setSheet(b.getAttri
 sheet.addEventListener('click', (e) => { if (e.target.closest('a')) setSheet(false); });
 document.getElementById('sheet-backdrop').onclick = () => setSheet(false);
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setSheet(false); });
+// clickable table rows (tr.click, focusable with tabindex) open with Enter or Space, like buttons
+document.addEventListener('keydown', (e) => {
+  const r = e.target.closest && e.target.closest('tr.click[tabindex]');
+  if (r && e.target === r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); r.click(); }
+});
 addEventListener('resize', () => { if (!sheet.hidden) setSheet(true); });
 myPicksAward(); playDots();
 route();
