@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 9:10 PM ET",
+ "asof": "Wed, Dec 2, 9:45 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -85,9 +85,17 @@
   "Jerry Jeudy": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "KC Concepcion": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "DeVonta Smith": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
-  "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
+  "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
+  "Jordan Addison": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)"
  },
  "items": [
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "The Vikings should get WR Jordan Addison back soon, per Ian Rapoport on NFL Network. That is an insider outlook only, not an official clearance for Sunday against Carolina.",
+   "src": "Ian Rapoport, Dec 2",
+   "url": "https://x.com/RapSheet/status/2128317003513393630"
+  },
   {
    "team": "HOU",
    "tag": "Injury",
@@ -1862,6 +1870,15 @@
    "status": "Limited",
    "note": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
    "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "pos": "WR",
+   "game": "2026_13_CAR_MIN",
+   "status": "Expected back soon",
+   "note": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR.",
+   "src": "Ian Rapoport, Dec 2"
   }
  ]
 }
