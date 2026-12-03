@@ -1,7 +1,6 @@
 {
- "asof": "Wed, Dec 2, 9:45 PM ET",
+ "asof": "Wed, Dec 2, 10:45 PM ET",
  "outs": [
-  "Josh Jacobs",
   "Puka Nacua",
   "Jake Ferguson",
   "Tyler Goodson",
@@ -86,9 +85,17 @@
   "KC Concepcion": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "DeVonta Smith": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
-  "Jordan Addison": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)"
+  "Jordan Addison": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)",
+  "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)"
  },
  "items": [
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs (broken ring finger, surgery two weeks ago) remained a limited participant at Wednesday practice and will test a protective device to see if he can return Sunday against New Orleans, per PFT\u2019s Charean Williams. Matt LaFleur said Thursday\u2019s padded practice will give a better gauge before any decision.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-remains-limited-in-practice-but-could-return-this-week"
+  },
   {
    "team": "MIN",
    "tag": "Injury",
@@ -1879,6 +1886,15 @@
    "status": "Expected back soon",
    "note": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR.",
    "src": "Ian Rapoport, Dec 2"
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "pos": "RB",
+   "game": "2026_13_GB_NO",
+   "status": "Limited",
+   "note": "Broken ring finger (surgery two weeks ago); limited at Wednesday practice and testing a protective device. LaFleur says Thursday padded practice will be a better gauge.",
+   "src": "Pro Football Talk, Dec 2"
   }
  ]
 }
