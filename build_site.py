@@ -22,7 +22,7 @@ SITE_URL = f'https://{DOMAIN}/'   # every canonical, share card and sitemap URL 
 TITLE = 'Pocket Protector'
 # Cloudflare Web Analytics site token (Cloudflare dashboard -> Web Analytics -> Manage site). Cookie-free visit counts on the
 # public site and every game page. Set to '' to turn the beacon off everywhere; nothing else needs to change.
-CF_ANALYTICS_TOKEN = 'e3ee1336a0f94ec090c00d5f60d35287'
+CF_ANALYTICS_TOKEN = '3d7b61714e7d4626b902b387b0e56a11'
 
 
 def analytics_tag(token=CF_ANALYTICS_TOKEN):
