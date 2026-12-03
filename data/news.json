@@ -1470,6 +1470,30 @@
   },
   {
    "team": "KC",
+   "name": "Joshua Ezeudu",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Foot",
+   "snap": 0.95
+  },
+  {
+   "team": "KC",
+   "name": "Jaylon Moore",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.72
+  },
+  {
+   "team": "KC",
+   "name": "Trey Smith",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.65
+  },
+  {
+   "team": "KC",
    "name": "Tyquan Thornton",
    "pos": "WR",
    "status": "Out",
@@ -1483,6 +1507,14 @@
    "status": "Out",
    "injury": "Likely IR (late news)",
    "snap": 0.96
+  },
+  {
+   "team": "LA",
+   "name": "Coleman Shelton",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.74
   },
   {
    "team": "MIA",
