@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 3, 10:15 AM ET)
+# Model briefing (updated Thu, Dec 3, 12:15 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -7,17 +7,17 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 49% | +0.9 | +1.5 | 48.2 | 43.5 |
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 27% | -10.5 | +6.5 | 41.8 | 42.5 |
+| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 48% | +0.9 | +1.5 | 48.2 | 43.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 41.8 | 41.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 32% | -7.4 | +4.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +5.5 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 48.2 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 73% | +10.3 | -6.5 | 40.4 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 44.2 | 46.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 36% | -6.5 | +3.5 | 43.8 | 44.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +17.8 | -16.5 | 37.1 | 36.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 35% | -6.5 | +3.5 | 43.8 | 44.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 37.1 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 34% | -2.7 | +4.5 | 39.7 | 38.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 19% | -11.2 | +9.5 | 46.8 | 42.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.8 | 43.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 37.6 | 38.5 |
 | DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 71% | +5.8 | -6.5 | 49.5 | 51.5 |
@@ -73,7 +73,7 @@
 - Dyami Brown: Back at practice, per PFT.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
 - Isiah Pacheco: Lions opened his practice window, per Schefter.
-- DeShon Elliott: Headed to IR and likely out for the season, per PFT. That's the report, not an official designation yet.
+- DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.
 - Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
 - Harold Fannin: Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.
@@ -106,6 +106,7 @@
 
 ## Recent headlines
 
+- PIT: The Steelers officially placed S DeShon Elliott on injured reserve, per Adam Schefter. (Adam Schefter, Dec 3)
 - DET: Lions coach Dan Campbell said he does not foresee newly signed practice-squad LB Bobby Wagner playing this week, adding Detroit wants to make sure he is physically right first before deciding on his debut, per PFT’s Myles Simmons. Coach lean only, not an official game status yet. (Pro Football Talk, Dec 3)
 - GB: Packers RB Josh Jacobs (broken ring finger, surgery two weeks ago) remained a limited participant at Wednesday practice and will test a protective device to see if he can return Sunday against New Orleans, per PFT’s Charean Williams. Matt LaFleur said Thursday’s padded practice will give a better gauge before any decision. (Pro Football Talk, Dec 2)
 - MIN: The Vikings should get WR Jordan Addison back soon, per Ian Rapoport on NFL Network. That is an insider outlook only, not an official clearance for Sunday against Carolina. (Ian Rapoport, Dec 2)
@@ -117,7 +118,6 @@
 - NYG: The Giants waived QB Jake Haener to make room for Von Miller, per Tom Pelissero. (Tom Pelissero, Dec 2)
 - NYG: The Giants claimed LB Von Miller off waivers, per Adam Schefter. Tom Pelissero says the Cowboys already paid most of his $5.5 million, so New York only owes the remaining $433,333 in prorated minimum salary plus $70,588.24 for each game he's active. Ian Rapoport and Mike Garafolo also have the claim. (Adam Schefter and Tom Pelissero, Dec 2)
 - NO: Tyler Shough is not going on IR, but Pro Football Talk says it's unclear if he'll return in 2026. That matches Kellen Moore's plan to avoid IR and see how the AC joint sprain responds, with more doubt on a 2026 return than the earlier few-weeks lean. (Pro Football Talk, Dec 2)
-- CLE: Browns WRs Jerry Jeudy and KC Concepcion were limited at Wednesday practice, per Pro Football Talk. That's a Wednesday practice report, not official Sunday designations. (Pro Football Talk, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
