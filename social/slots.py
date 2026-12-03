@@ -81,6 +81,12 @@ def fstat(r):
     return f"{(r.get('rec') or 0):.1f} catches, {round(r.get('rec_yds') or 0)} yds"
 
 
+def clip(t, n):
+    """Shorten to n characters on a word boundary, with an ellipsis, so a line never stops mid-thought."""
+    t = ' '.join(t.split())
+    return t if len(t) <= n else t[:n - 1].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+
+
 def wv_pts(why):
     """Waiver blurb -> the model's projection this week ('10.1'), or None."""
     m = re.search(r'projects ([\d.]+) points this week', why or '')
@@ -368,7 +374,13 @@ def thursday(ctx, out):
     assets = []
     for g in games:
         a, h = g['a'], g['h']
-        notes = [f"{w['player']} ({w['status']}): {w['note']}"[:90] for w in news.get('watch', []) if w.get('game') == g['id']][:2]
+        # injury watch for this game, one line per status (ruled out first), e.g. 'Ruled out: Trey Smith (KC), Jaylon Moore (KC)'
+        RANK = {'out': 0, 'ruled out': 0, 'doubtful': 1, 'questionable': 2, 'game-time decision': 2, 'limited': 3, 'good to go': 4, 'active': 4}
+        by = {}
+        for w in news.get('watch', []):
+            if w.get('game') == g['id'] and w.get('player'):
+                by.setdefault(w.get('status') or 'Watch', []).append(f"{w['player']}" + (f" ({w['team']})" if w.get('team') else ''))
+        notes = [clip(f"{st}: {', '.join(ps)}", 74) for st, ps in sorted(by.items(), key=lambda kv: RANK.get(kv[0].lower(), 3))][:2]
         env = dict(os.environ, PP_X_OUT=os.path.join(out, 'x'))
         r = subprocess.run([sys.executable, 'make_tnf.py', g['id'], *notes], cwd=XD, env=env, capture_output=True, text=True, timeout=300)
         if r.returncode != 0: raise RuntimeError('make_tnf.py failed: ' + (r.stderr or r.stdout)[-300:])

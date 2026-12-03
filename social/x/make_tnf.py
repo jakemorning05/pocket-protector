@@ -105,6 +105,15 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1350}, device_scale_factor=1)
     pg.goto('file://' + fn + '.html'); pg.evaluate('() => document.fonts.ready')
+    # fit: drop fantasy rows (keeping at least 3), then notes, until the projections box clears the footer
+    print('fit:', pg.evaluate('''() => { const gap = () => document.querySelector('.foot').getBoundingClientRect().top - document.querySelector('.fan').getBoundingClientRect().bottom;
+        let cut = 0;
+        while (gap() < 10) {
+          const rows = document.querySelectorAll('.fan .row'), notes = document.querySelectorAll('.notes .note');
+          if (rows.length > 3) rows[rows.length - 1].remove(); else if (notes.length) notes[notes.length - 1].remove(); else break;
+          cut++;
+        }
+        return {removed: cut, gap: Math.round(gap())}; }'''))
     print(pg.evaluate('''() => { const f = document.querySelector('.foot').getBoundingClientRect(), x = document.querySelector('.fan').getBoundingClientRect();
         const over = [...document.querySelectorAll('h1,.row .n,.row .s,.lines span,.score')].filter(el => el.scrollWidth > el.clientWidth + 1).map(el => el.textContent.trim().slice(0, 30));
         return {fan_bottom: Math.round(x.bottom), foot_top: Math.round(f.top), clipped: over}; }'''))
