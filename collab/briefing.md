@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 3, 5:20 PM ET)
+# Model briefing (updated Thu, Dec 3, 5:50 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 49% | +0.9 | +1.5 | 48.2 | 43.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 40.4 | 42.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 32% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +5.5 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 60% | +0.3 | -3.0 | 50.1 | 44.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 70% | +10.3 | -6.0 | 40.2 | 41.5 |
@@ -45,7 +45,7 @@
 - Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
 - Joe Burrow: Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)
-- Justin Herbert: Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.
+- Justin Herbert: Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)
 - Brock Purdy: Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.
 - Mac Jones: Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.
 - DJ Uiagalelei: Starts again if Herbert doesn't clear the protocol
@@ -88,9 +88,9 @@
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
 - Jaylon Moore: Officially ruled out Thursday vs the Rams, per Fowler.
-- Abdul Carter: DNP Wednesday (neck), per Schefter. Not an official Sunday designation yet.
-- Malik Nabers: DNP Wednesday (heel), per Schefter. Not an official Sunday designation yet.
-- Cam Skattebo: DNP Wednesday (calf), per Schefter. Not an official Sunday designation yet.
+- Abdul Carter: Neck; missed Thursday practice for a second straight day (PFT, Dec 3)
+- Malik Nabers: Heel; missed Thursday practice for a second straight day (PFT, Dec 3)
+- Cam Skattebo: Calf; missed Thursday practice for a second straight day (PFT, Dec 3)
 - Bhayshul Tuten: DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.
 - Parker Washington: DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.
 - Brenton Strange: DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.
@@ -102,16 +102,23 @@
 - DeVonta Smith: Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.
 - Saquon Barkley: Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 - Jordan Addison: Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)
-- Josh Jacobs: Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)
+- Josh Jacobs: Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)
 - Marvin Harrison Jr.: Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)
 - Will Campbell: Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
 - Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
 - Darren Waller: Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
+- DK Metcalf: Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)
+- James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 
 ## Recent headlines
 
+- LAC: Chargers QB Justin Herbert (concussion) was upgraded to a full participant in Thursday practice, per PFT’s Charean Williams. That moves him a step closer to clearing the concussion protocol, but it is not an official clearance for Sunday against Tampa Bay. (Pro Football Talk, Dec 3)
+- PIT: Steelers WR DK Metcalf was limited in Thursday practice with a groin injury after not appearing on Wednesday’s report, per PFT’s Charean Williams. WR Michael Pittman Jr. was also added as limited with a foot injury ahead of Sunday night against Houston. (Pro Football Talk, Dec 3)
+- BUF: Bills RB James Cook missed Thursday practice with an illness after not appearing on Wednesday’s report, per PFT’s Josh Alper. Friday’s report will bring more on whether it affects his availability Sunday at New England. This is a practice status only, not an official game designation. (Pro Football Talk, Dec 3)
+- GB: Packers RB Josh Jacobs practiced Thursday in a protective glove on his surgically repaired ring finger and said he is “working to try to be able to play” Sunday against New Orleans, per PFT’s Josh Alper. Jacobs and coach Matt LaFleur have called his status a game-time decision, not a clearance. (Pro Football Talk, Dec 3)
+- NYG: Giants WR Malik Nabers (heel), LB Abdul Carter (neck), and RB Cam Skattebo (calf) all missed practice for a second straight day Thursday, per PFT’s Josh Alper. Friday’s designations will bring more ahead of Sunday against San Francisco. These are practice statuses only, not official game designations. (Pro Football Talk, Dec 3)
 - CIN: Bengals QB Joe Burrow (ankle) was upgraded to a full participant in Thursday practice, and WR Tee Higgins (hamstring) officially returned as a limited participant after sitting Wednesday, per PFT’s Myles Simmons. Thursday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 3)
 - HOU: Texans DE Will Anderson Jr. (eye) upgraded to full participation Thursday and is expected to play Sunday against Pittsburgh, while WR Marvin Harrison Jr. (hamstring) downgraded to DNP after being limited Wednesday, per PFT’s Charean Williams. DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) remained DNP; QB C.J. Stroud (ankle) remained full. (Pro Football Talk, Dec 3)
 - NE: Patriots LT Will Campbell (ankle) returned to Thursday practice as a limited participant after missing Wednesday, per PFT’s Josh Alper. CB Carlton Davis (knee) also returned limited, while QB Drake Maye (fibula) and DT Christian Barmore (knee) did not practice ahead of Sunday against Buffalo. (Pro Football Talk, Dec 3)
@@ -119,11 +126,6 @@
 - ARI: The Cardinals officially designated RB Jeremiyah Love to return from IR and opened his 21-day practice window, per Ian Rapoport and Adam Schefter. That is not a clearance he will play Sunday against Philadelphia; earlier, Mike LaFleur said Love would not play this week and was targeting the Jets. (Ian Rapoport and Adam Schefter, Dec 3)
 - CAR: Panthers TE Darren Waller (knee) was a limited participant Thursday after sitting Wednesday, per PFT’s Josh Alper. RT Monroe Freeling (knee) missed practice for a second straight day. Friday’s final report will bring more on both ahead of Sunday against Minnesota. (Pro Football Talk, Dec 3)
 - PIT: The Steelers officially placed S DeShon Elliott on injured reserve, per Adam Schefter. (Adam Schefter, Dec 3)
-- DET: Lions coach Dan Campbell said he does not foresee newly signed practice-squad LB Bobby Wagner playing this week, adding Detroit wants to make sure he is physically right first before deciding on his debut, per PFT’s Myles Simmons. Coach lean only, not an official game status yet. (Pro Football Talk, Dec 3)
-- GB: Packers RB Josh Jacobs (broken ring finger, surgery two weeks ago) remained a limited participant at Wednesday practice and will test a protective device to see if he can return Sunday against New Orleans, per PFT’s Charean Williams. Matt LaFleur said Thursday’s padded practice will give a better gauge before any decision. (Pro Football Talk, Dec 2)
-- MIN: The Vikings should get WR Jordan Addison back soon, per Ian Rapoport on NFL Network. That is an insider outlook only, not an official clearance for Sunday against Carolina. (Ian Rapoport, Dec 2)
-- HOU: Texans DE Will Anderson (eye) was a limited participant in Wednesday practice and said he will wear a visor going forward, per PFT’s Charean Williams. In the same Houston report, QB C.J. Stroud (ankle) was a full participant, DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) did not practice, and WR Marvin Harrison Jr. (hamstring) and RB David Montgomery (foot) were limited. Wednesday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 2)
-- DEN: Broncos RB RJ Harvey (knee) was a full participant in Wednesday practice after Denver opened his 21-day return-to-practice window from IR, per PFT’s Charean Williams. He still has to be activated from IR before Sunday against Miami. (Pro Football Talk, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

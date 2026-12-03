@@ -65,8 +65,8 @@
    "seen": "2026-12-03"
   },
   "Justin Herbert": {
-   "note": "Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.",
-   "seen": "2026-12-02"
+   "note": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Brock Purdy": {
    "note": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
@@ -237,16 +237,16 @@
    "seen": "2026-12-02"
   },
   "Abdul Carter": {
-   "note": "DNP Wednesday (neck), per Schefter. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
+   "note": "Neck; missed Thursday practice for a second straight day (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Malik Nabers": {
-   "note": "DNP Wednesday (heel), per Schefter. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
+   "note": "Heel; missed Thursday practice for a second straight day (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Cam Skattebo": {
-   "note": "DNP Wednesday (calf), per Schefter. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
+   "note": "Calf; missed Thursday practice for a second straight day (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Bhayshul Tuten": {
    "note": "DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.",
@@ -293,8 +293,8 @@
    "seen": "2026-12-02"
   },
   "Josh Jacobs": {
-   "note": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)",
-   "seen": "2026-12-02"
+   "note": "Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Marvin Harrison Jr.": {
    "note": "Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)",
@@ -318,6 +318,14 @@
   },
   "Monroe Freeling": {
    "note": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "DK Metcalf": {
+   "note": "Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "James Cook": {
+   "note": "Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)",
    "seen": "2026-12-03"
   }
  }
