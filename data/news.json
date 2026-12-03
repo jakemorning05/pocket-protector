@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 6:45 PM ET",
+ "asof": "Wed, Dec 2, 8:10 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -65,7 +65,7 @@
   "Kedon Slovis": "Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.",
   "Jeremiyah Love": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
   "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
-  "RJ Harvey": "Designated for return from IR; 21-day practice window open, not yet a clearance he'll play Sunday vs Miami, per Schefter.",
+  "RJ Harvey": "IR-DFR (knee); full participant in Wednesday practice return, still needs activation before Sunday vs. MIA (PFT, Dec 2)",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
   "Tank Bigsby": "Designated for return from IR; limited at Wednesday practice (abdomen), per PFT. Not a clearance he'll play Sunday vs the Cardinals.",
@@ -88,6 +88,13 @@
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
  },
  "items": [
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Broncos RB RJ Harvey (knee) was a full participant in Wednesday practice after Denver opened his 21-day return-to-practice window from IR, per PFT’s Charean Williams. He still has to be activated from IR before Sunday against Miami.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-rb-rj-harvey-a-full-participant-in-his-return-to-practice"
+  },
   {
    "team": "LAC",
    "tag": "QB",
@@ -1828,8 +1835,8 @@
    "pos": "RB",
    "game": "2026_13_MIA_DEN",
    "status": "IR-DFR",
-   "note": "Designated for return from IR; 21-day practice window open, not yet a clearance for Sunday, per Schefter.",
-   "src": "Adam Schefter, Dec 2"
+   "note": "IR-DFR (knee); full participant in Wednesday practice return, still needs activation from IR before Sunday vs. MIA.",
+   "src": "Pro Football Talk, Dec 2"
   },
   {
    "player": "DeVonta Smith",
