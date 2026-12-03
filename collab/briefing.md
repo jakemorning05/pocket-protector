@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 3, 5:50 PM ET)
+# Model briefing (updated Thu, Dec 3, 6:15 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -7,11 +7,11 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 49% | +0.9 | +1.5 | 48.2 | 43.5 |
+| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 50% | +0.9 | +1.5 | 48.2 | 43.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 40.4 | 42.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 32% | -7.4 | +5.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +5.5 | 44.2 | 43.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 60% | +0.3 | -3.0 | 50.1 | 44.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 50.1 | 44.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 70% | +10.3 | -6.0 | 40.2 | 41.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 27% | -3.9 | +6.5 | 44.2 | 46.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 35% | -6.5 | +3.5 | 43.6 | 43.5 |
@@ -46,8 +46,8 @@
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
 - Joe Burrow: Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)
 - Justin Herbert: Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)
-- Brock Purdy: Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.
-- Mac Jones: Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.
+- Brock Purdy: Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday’s report still ahead (PFT, Dec 3)
+- Mac Jones: Ankle; limited again at Thursday practice, still the backup if Purdy can’t go (PFT, Dec 3)
 - DJ Uiagalelei: Starts again if Herbert doesn't clear the protocol
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
@@ -55,7 +55,7 @@
 - Carson Beck: Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.
 - Kenneth Walker III: Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.
 - Trey Smith: Officially ruled out Thursday vs the Rams, per Fowler.
-- Deebo Samuel: Rapoport says he didn't suffer a major injury; good sign, not a clearance
+- Deebo Samuel: Shoulder; did not practice Thursday (PFT, Dec 3)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Kyren Williams: Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
@@ -99,7 +99,7 @@
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Jerry Jeudy: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 - KC Concepcion: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
-- DeVonta Smith: Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.
+- DeVonta Smith: Glute and elbow; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - Saquon Barkley: Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
 - Jordan Addison: Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)
 - Josh Jacobs: Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)
@@ -111,9 +111,12 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - DK Metcalf: Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
+- DeForest Buckner: Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 
 ## Recent headlines
 
+- SF: 49ers QBs Brock Purdy and Mac Jones were both limited again Thursday with ankle injuries, per PFT’s Josh Alper. Reporters at the open portion of practice said Purdy appears to be on track to play Sunday against the Giants, with Friday’s report still ahead. DT DeForest Buckner (stinger) returned as a limited participant after sitting Wednesday, while WR Deebo Samuel (shoulder) and WR Mike Evans (Achilles) did not practice. (Pro Football Talk, Dec 3)
+- PHI: Eagles WR DeVonta Smith (glute/elbow) returned to Thursday practice as a limited participant after sitting Wednesday, per PFT’s Josh Alper. TE Dallas Goedert (shoulder) remained out of practice, while RBs Saquon Barkley (neck) and Tank Bigsby (abdomen) were limited again. Thursday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 3)
 - LAC: Chargers QB Justin Herbert (concussion) was upgraded to a full participant in Thursday practice, per PFT’s Charean Williams. That moves him a step closer to clearing the concussion protocol, but it is not an official clearance for Sunday against Tampa Bay. (Pro Football Talk, Dec 3)
 - PIT: Steelers WR DK Metcalf was limited in Thursday practice with a groin injury after not appearing on Wednesday’s report, per PFT’s Charean Williams. WR Michael Pittman Jr. was also added as limited with a foot injury ahead of Sunday night against Houston. (Pro Football Talk, Dec 3)
 - BUF: Bills RB James Cook missed Thursday practice with an illness after not appearing on Wednesday’s report, per PFT’s Josh Alper. Friday’s report will bring more on whether it affects his availability Sunday at New England. This is a practice status only, not an official game designation. (Pro Football Talk, Dec 3)
@@ -124,8 +127,6 @@
 - NE: Patriots LT Will Campbell (ankle) returned to Thursday practice as a limited participant after missing Wednesday, per PFT’s Josh Alper. CB Carlton Davis (knee) also returned limited, while QB Drake Maye (fibula) and DT Christian Barmore (knee) did not practice ahead of Sunday against Buffalo. (Pro Football Talk, Dec 3)
 - DAL: Cowboys WR/KR KaVontae Turpin (toe), TE Jake Ferguson (knee/ankle), OG T.J. Bass (knee), and WR Jonathan Mingo (ankle) did not practice Thursday, while RG Tyler Booker (ankle) and DT Quinnen Williams (ribs) were limited ahead of Monday night against Seattle, per PFT’s Charean Williams. (Pro Football Talk, Dec 3)
 - ARI: The Cardinals officially designated RB Jeremiyah Love to return from IR and opened his 21-day practice window, per Ian Rapoport and Adam Schefter. That is not a clearance he will play Sunday against Philadelphia; earlier, Mike LaFleur said Love would not play this week and was targeting the Jets. (Ian Rapoport and Adam Schefter, Dec 3)
-- CAR: Panthers TE Darren Waller (knee) was a limited participant Thursday after sitting Wednesday, per PFT’s Josh Alper. RT Monroe Freeling (knee) missed practice for a second straight day. Friday’s final report will bring more on both ahead of Sunday against Minnesota. (Pro Football Talk, Dec 3)
-- PIT: The Steelers officially placed S DeShon Elliott on injured reserve, per Adam Schefter. (Adam Schefter, Dec 3)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

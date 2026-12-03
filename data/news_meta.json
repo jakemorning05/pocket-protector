@@ -69,12 +69,12 @@
    "seen": "2026-12-03"
   },
   "Brock Purdy": {
-   "note": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
-   "seen": "2026-12-02"
+   "note": "Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday’s report still ahead (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Mac Jones": {
-   "note": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
-   "seen": "2026-12-02"
+   "note": "Ankle; limited again at Thursday practice, still the backup if Purdy can’t go (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "DJ Uiagalelei": {
    "note": "Starts again if Herbert doesn't clear the protocol",
@@ -105,8 +105,8 @@
    "seen": "2026-12-02"
   },
   "Deebo Samuel": {
-   "note": "Rapoport says he didn't suffer a major injury; good sign, not a clearance",
-   "seen": "2026-12-01"
+   "note": "Shoulder; did not practice Thursday (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "David Bailey": {
    "note": "Knee MRI encouraging; not expected to miss time",
@@ -281,8 +281,8 @@
    "seen": "2026-12-02"
   },
   "DeVonta Smith": {
-   "note": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
+   "note": "Glute and elbow; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Saquon Barkley": {
    "note": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
@@ -326,6 +326,10 @@
   },
   "James Cook": {
    "note": "Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "DeForest Buckner": {
+   "note": "Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
    "seen": "2026-12-03"
   }
  }
