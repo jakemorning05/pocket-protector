@@ -1,4 +1,5 @@
-"""Day-by-day cards and drafts for the social pack (social/pack.py --slot mon|tue|wed|thu|sat|sun).
+"""Day-by-day cards and drafts for the social pack (social/pack.py --slot mon|tue|wed|thu|fri|sat|sun): every day has at least
+one X post and one TikTok post.
 
 Cards render through social/tiktok/render.py (Playwright) in the site's style: X cards 1080x1350, TikTok cards 1080x1920 with
 text kept out of TikTok's bottom 320 px and right 140 px. Every number comes from the built data (data/*.json); captions and
@@ -67,6 +68,29 @@ def record(games):
 def line_txt(team, pts):
     """'NYJ −3', 'MIA +6', 'NYJ PK' from a team's point spread (negative = favored)."""
     return f"{team} {'PK' if abs(pts) < 0.25 else ('−' if pts < 0 else '+') + f'{abs(pts):g}'}"
+
+
+PPR = lambda r: ((r.get('pass_yds') or 0) / 25 + 4 * (r.get('pass_td') or 0) - 2 * (r.get('int') or 0) + (r.get('rush_yds') or 0) / 10
+                 + 6 * (r.get('rush_td') or 0) + (r.get('rec_yds') or 0) / 10 + 6 * (r.get('rec_td') or 0) + (r.get('rec') or 0))
+
+
+def fstat(r):
+    """A projected fantasy line: '237 pass yds, 13 rush' / '58 rush yds, 2.4 catches' / '5.1 catches, 64 yds'."""
+    if r['pos'] == 'QB': return f"{round(r.get('pass_yds') or 0)} pass yds, {round(r.get('rush_yds') or 0)} rush"
+    if r['pos'] == 'RB': return f"{round(r.get('rush_yds') or 0)} rush yds, {(r.get('rec') or 0):.1f} catches"
+    return f"{(r.get('rec') or 0):.1f} catches, {round(r.get('rec_yds') or 0)} yds"
+
+
+def wv_pts(why):
+    """Waiver blurb -> the model's projection this week ('10.1'), or None."""
+    m = re.search(r'projects ([\d.]+) points this week', why or '')
+    return m.group(1) if m else None
+
+
+def so_far(text):
+    """Buy / sell blurb -> (PPR a game so far, projected the rest of the way), or None."""
+    m = re.search(r'averaging ([\d.]+) PPR points a game, and the model projects ([\d.]+)', text or '')
+    return (m.group(1), m.group(2)) if m else None
 
 
 # ---------- card markup ----------
@@ -197,13 +221,12 @@ def tuesday_text(ctx, waiver, buy, sell, info):
     tag = lambda n: f" ({info[n]['pos']}, {info[n]['team']})" if n in info else ''
 
     def wv(n, label, why):
-        m = re.search(r'projects ([\d.]+) points this week', why)
-        adds = f", {label}" if label.endswith('adds') else ''
-        return f"• {n}{tag(n)}: {m.group(1)} pts this week{adds}" if m else f"• {n}{tag(n)}"
+        pts, adds = wv_pts(why), (f", {label}" if label.endswith('adds') else '')
+        return f"• {n}{tag(n)}: {pts} pts this week{adds}" if pts else f"• {n}{tag(n)}"
 
     def bs(n, text):
-        m = re.search(r'averaging ([\d.]+) PPR points a game, and the model projects ([\d.]+)', text)
-        return f"• {n}: {m.group(1)} → {m.group(2)}" if m else f"• {n}"
+        sf = so_far(text)
+        return f"• {n}: {sf[0]} → {sf[1]}" if sf else f"• {n}"
 
     thread = [f"Week {cw} fantasy moves 🧵\n\nWaiver targets, plus who to buy low and sell high, straight from the Pocket Protector model. 👇",
               '2/ Waiver targets (model projection, PPR)\n\n' + '\n'.join(wv(n, label, why) for n, label, _, _, _, why in waiver[:5]),
@@ -245,6 +268,31 @@ def tuesday_text(ctx, waiver, buy, sell, info):
     md += ['---', '', f"Pocket Protector is a free NFL model: projections, Impact Ratings, injuries and pools at [pocketprotector.live]({site}). "
            'Projections are estimates, not guarantees.']
     return '\n\n'.join(thread), '\n'.join(md) + '\n'
+
+
+def tuesday_card(ctx, out, waiver, buy, sell, info):
+    """X image for post 1 of the Tuesday thread: waiver targets on top, buy low / sell high side by side."""
+    cw = ctx['cw']
+    if not (waiver or buy or sell): raise RuntimeError('no waiver or trade targets to show')
+    pos = lambda n: (info.get(n) or {}).get('pos', '')
+    team = lambda n: (info.get(n) or {}).get('team', '')
+    body = ''
+    if waiver:
+        body += group('WAIVER TARGETS', MINT, 'model projection this week, PPR', [
+            row(pos(n) or '·', POS_COLOR.get(pos(n), MINT), n, f"{team(n)} · {label}" if label.endswith('adds') else team(n),
+                f"{wv_pts(why)} pts" if wv_pts(why) else verdict, verdict if wv_pts(why) else '') for n, label, verdict, _, _, why in waiver[:4]])
+
+    short = lambda n: n if len(n) <= 16 else f"{n.split()[0][0]}. {' '.join(n.split()[1:])}"   # 'J. Smith-Njigba'
+
+    def col(label, color, rows):
+        return group(label, color, '', [row(pos(n) or '·', POS_COLOR.get(pos(n), color), short(n), team(n), f"{so_far(t)[0]} → {so_far(t)[1]}" if so_far(t) else '')
+                                        for n, _, _, t in rows[:4]])
+    if buy or sell:
+        body += (f'<div class="qgh qm" style="margin-top:26px"><span>Trade targets · PPR points a game so far → what the model projects from here</span></div>'
+                 f'<div class="qcols" style="margin-top:4px">{col("BUY LOW", BLUE, buy)}{col("SELL HIGH", PINK, sell)}</div>')
+    x = x_card(f'WEEK {cw} · FANTASY', 'Fantasy moves', f'Week {cw} fantasy moves', 'Who to add, who to buy low and who to sell high, from our model.',
+               body, 'Projections are estimates, not guarantees.', 'pocketprotector.live/#fantasy')
+    return x_asset(out, f'week{cw}_fantasy_moves', x, None, 'x-moves')
 
 
 # ---------- Wednesday: Injury impact and Playoff Machine spotlights ----------
@@ -336,7 +384,34 @@ def thursday(ctx, out):
         cap = (f"{night}: {NICK[a]} at {NICK[h]} 🏈\n\nModel: {NICK[pick]} {pp:.0%}, projects {a} {sa}-{sh} {h}{lean_txt}\n"
                f"Model this season: {sw}-{sl}" + (f" · logged props {prec}" if prec else '') + f"\n\nFull preview: {site}")
         assets.append({'key': 'x-tnf', 'kind': 'x', 'name': os.path.basename(png)[:-4], 'png': [png], 'caption': cap})
+        # TikTok: the same game as a fantasy preview (no pick, no line: fantasy-only wording)
+        fr = sorted([r for r in (load('fantasy.json', {}) or {}).get('games', []) if r['game'] == g['id']], key=lambda r: -PPR(r))[:7]
+        if len(fr) >= 4:
+            k = kick(g)
+            body = group('TOP PROJECTIONS', GOLD, 'projected PPR points tonight', [
+                row(r['pos'], POS_COLOR.get(r['pos'], BLUE), r['name'], f"{r['team']} · {fstat(r)}", f"{PPR(r):.1f}", 'pts') for r in fr])
+            tt = tt_card(f'WEEK {g["wk"]}', f"{k.strftime('%A')} night fantasy", f"{NICK[a]} @ {NICK[h]}",
+                         f"{k.strftime('%A %-I:%M %p').replace(':00 ', ' ')} ET. Who our model projects to score the most tonight.", body,
+                         'Full rankings: link in bio', 'Model projections, not guarantees')
+            tcap = (f"{NICK[a]} @ {NICK[h]} fantasy preview 🏈 Our model’s top projected players for {k.strftime('%A')} night. Who are you starting? "
+                    f"Full rankings: link in bio\n{TAGS} #{'tnf' if k.weekday() == 3 else 'nfl' + k.strftime('%A').lower()} #week{g['wk']}")
+            assets.append(tt_asset(out, 'tnf' if len(games) == 1 else f"tnf-{a.lower()}-{h.lower()}",
+                                   f"week{g['wk']}-{a.lower()}-{h.lower()}-fantasy", tt, tcap))
     return assets
+
+
+# ---------- Friday: the model's picks card for X (the rankings carousel comes from pack.py) ----------
+def friday_picks(ctx, out):
+    S, site, cw = ctx['S'], ctx['site'], ctx['cw']
+    env = dict(os.environ, PP_X_OUT=os.path.join(out, 'x'), PP_EXCLUDE=','.join(sorted(ctx['played'])))
+    r = subprocess.run([sys.executable, 'make_picks.py', str(cw)], cwd=XD, env=env, capture_output=True, text=True, timeout=300)
+    if r.returncode != 0: raise RuntimeError('make_picks.py failed: ' + (r.stderr or r.stdout)[-300:])
+    for f in glob.glob(os.path.join(out, 'x', '*.html')): os.remove(f)
+    sw, sl = record(S['games'])
+    lw, ll = record([g for g in S['games'] if g['wk'] == cw - 1])
+    cap = (f"Week {cw} picks from the Pocket Protector model 🏈 Every game left, the side it likes and how sure it is.\n\n"
+           f"Last week: {lw}-{ll} · Season: {sw}-{sl}\n\nFull breakdown: {site}")
+    return [{'key': 'x-picks', 'kind': 'x', 'name': f'week{cw}_picks', 'png': [os.path.join(out, 'x', f'week{cw}_picks.png')], 'caption': cap}]
 
 
 # ---------- Saturday: model edge picks (the start/sit carousel comes from pack.py) ----------
@@ -409,3 +484,51 @@ def sunday_text(ctx):
     x = (f"Lineups lock at {lock_t} 🔒\n\n" + (f"Ruled out: {names}{' and more' if len(outs) > 3 else ''}\n" if outs else '') +
          f"Survivor: the model’s safest pick is the {NICK[t]} ({p:.0%})\n\nEvery injury swing and projection: {site}#injuries")
     return '\n'.join(md) + '\n', x
+
+
+def sunday(ctx, out):
+    """Substack draft, the X reminder (now with a card) and a fantasy-only TikTok lineup check."""
+    S, INJ, cw, now = ctx['S'], ctx['INJ'], ctx['cw'], ctx['now']
+    md, xcap = sunday_text(ctx)
+    left = [g for g in S['games'] if g['wk'] == cw and g['hs'] is None and kick(g) > now]
+    ids = {g['id'] for g in left}
+    rows = [r for r in (INJ or {}).get('rows', []) if r.get('game') in ids]
+    skill = lambda rs: [r for r in rs if r['pos'] in ('QB', 'RB', 'WR', 'TE')]
+    mix = lambda rs, qb, n: [r for r in rs if r['pos'] == 'QB'][:qb] + [r for r in rs if r['pos'] in ('RB', 'WR', 'TE')][:n - min(qb, sum(r['pos'] == 'QB' for r in rs))]
+    outs, gtd = [r for r in rows if r.get('counted')], [r for r in rows if not r.get('counted')]
+    first = min(kick(g) for g in left if kick(g).weekday() == 6)
+    t1 = first.strftime('%-I:%M %p').replace(':00 ', ' ') + ' ET'
+    fav = lambda g: (g['h'], g['a'], g['p'], 'vs') if g['p'] >= 0.5 else (g['a'], g['h'], 1 - g['p'], '@')
+    surv = sorted(left, key=lambda g: -max(g['p'], 1 - g['p']))[:3]
+    nxt = lambda r: f"Next up: {(r.get('backup') or {}).get('name') or '—'}"
+    # X: ruled out (biggest swings, quarterbacks capped) + survivor
+    xo = sorted(mix(outs, 3, 5) or outs[:5], key=lambda r: -r['pts'])[:5]
+    body = ''
+    if xo:
+        body += group('RULED OUT', PINK, 'points his team loses in the model', [
+            row(sgn(-r['pts']), PINK, r['name'], f"{r['pos']} · {r['team']}" + (f" · {low1(r['injury'])}" if r.get('injury') and len(r['injury']) < 16 else ''),
+                nxt(r), ('Fantasy boost: him' if r['fan'].get('name') == (r.get('backup') or {}).get('name') else f"Fantasy: {fan_short(r)}") if r.get('fan') else '') for r in xo])
+    if gtd:
+        body += group('GAME-TIME DECISIONS', GOLD, 'questionable', [
+            row(r['pos'], POS_COLOR.get(r['pos'], GOLD), r['name'], f"{r['team']} · {r['status']}", nxt(r)) for r in (mix(gtd, 1, 3) or gtd[:3])])
+    body += group('SURVIVOR', MINT, 'the model’s safest teams today', [
+        row(f"{fav(g)[2]:.0%}", MINT, NICK[fav(g)[0]], f"{fav(g)[3]} {NICK[fav(g)[1]]} · {when(g)}") for g in surv])
+    x = x_card(f'WEEK {cw} · SUNDAY', 'Before kickoff', f'Lineups lock at {t1}', 'Who’s out, who’s a game-time call, and the safest survivor teams.', body,
+               'Statuses from the official injury report and late news.', 'pocketprotector.live/#injuries')
+    assets = [{'key': 'substack', 'kind': 'substack', 'name': f'sunday-week-{cw:02d}', 'text': md},
+              x_asset(out, f'week{cw}_sunday', x, xcap, 'x-sunday')]
+    # TikTok: fantasy-only lineup check (skill players out with their fantasy pivot, game-time calls)
+    to = mix(outs, 2, 6)
+    tg = mix(gtd, 1, max(0, 7 - len(to)))
+    if to or tg:
+        piv = lambda r: ('Passing game downgrade' if r['fan'].get('name') == 'Passing game' else 'Fantasy boost: him' if r['fan']['name'] == (r.get('backup') or {}).get('name')
+                         else f"Pivot: {r['fan']['name']}") if r.get('fan') else ''
+        body = ''
+        if to: body += group('OUT TODAY', PINK, 'and who to pivot to', [row(r['pos'], POS_COLOR.get(r['pos'], PINK), r['name'], f"{r['team']} · Out", nxt(r), piv(r)) for r in to])
+        if tg: body += group('GAME-TIME CALLS', GOLD, 'have a backup ready', [row(r['pos'], POS_COLOR.get(r['pos'], GOLD), r['name'], f"{r['team']} · {r['status']}", nxt(r)) for r in tg])
+        tt = tt_card(f'WEEK {cw}', 'Sunday lineup check', 'Before you set your lineup',
+                     f"Who’s out and who’s a game-time call before the {t1} games.", body, 'Every injury: link in bio', 'Statuses from the official injury report and late news')
+        tcap = (f"Sunday lineup check 🚨 Who’s out for Week {cw}, who to pivot to, and who’s a game-time call. Who are you starting? Every injury: link in bio\n"
+                f"{TAGS} #injuryreport #week{cw}")
+        assets.append(tt_asset(out, 'sunday', f'week{cw}-sunday-lineup-check', tt, tcap))
+    return assets

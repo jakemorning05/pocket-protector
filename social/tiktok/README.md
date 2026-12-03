@@ -13,19 +13,22 @@ TikTok rules learned the hard way (a slideshow was removed for "community guidel
 - Keep the account fantasy-only: no betting lines, Kalshi, odds or "picks/locks/parlay" wording in slides or captions.
 - Keep text out of the bottom ~320 px and the right ~140 px (TikTok's buttons and caption).
 
-Automatic daily pack: `python3 social/pack.py --slot mon|tue|wed|thu|sat|sun` (run by the GitHub Action on the schedule
+Automatic daily pack: `python3 social/pack.py --slot mon|tue|wed|thu|fri|sat|sun` (run by the GitHub Action on the schedule
 below) builds that day's TikTok sets, X cards and captions from the site's numbers, checks the rules above, and writes
 social/pack/out (uploaded as the `social-pack-<slot>-<run>` artifact; the captions and drafts are also committed to
 collab/social-pack/<date>-<slot>/ and collab/substack/). The day-by-day builders live in social/slots.py.
 
-| Run (ET) | Slot | What it builds | Post |
-|---|---|---|---|
-| Mon 10 AM | mon | Impact Ratings Top 5 & Bottom 5 from Sunday: X card + 2-slide TikTok | X noon, TikTok 7 PM |
-| Tue 7 AM | tue | Waiver targets + buy low / sell high TikTok carousels, 5-post X thread, Substack draft | Substack AM, X 1 PM, TikTok 7 PM |
-| Wed 5 PM | wed | Injury impact + Playoff Machine spotlights (X + TikTok each; manifest marks the lead) | X 6 PM, TikTok 7 PM |
-| Thu 4 PM | thu | Thursday-night card: model pick + top prop lean, caption (X only: it has betting words) | X before 7 PM |
-| Sat 11 AM | sat | Start / sit TikTok carousel + model edge picks X card | ~11 AM |
-| Sun 11 AM | sun | Injury locks & survivor pick Substack draft + X reminder (text only) | Substack ~11:30, X before 1 PM |
+Every day has at least one X post and one TikTok post:
+
+| Run (ET) | Slot | X | TikTok | Post |
+|---|---|---|---|---|
+| Mon 10 AM | mon | Impact Ratings Top 5 & Bottom 5 card | Same, 2 slides | X noon, TikTok 7 PM |
+| Tue 7 AM | tue | Fantasy moves card + 5-post thread (and the Substack draft) | Waiver + buy low / sell high carousels | Substack AM, X 1 PM, TikTok 7 PM |
+| Wed 5 PM | wed | Injury impact and Playoff Machine cards | Injury fallout and playoff picture cards | X 6 PM, TikTok 7 PM |
+| Thu 4 PM | thu | Thursday-night card: model pick + top prop lean | Thursday-night fantasy preview (top projections) | 5–7 PM |
+| Fri 4 PM | fri | Model picks for every game left | Week fantasy rankings carousel | X 5 PM, TikTok 7 PM |
+| Sat 11 AM | sat | Model edge picks card | Start / sit carousel | ~11 AM |
+| Sun 11 AM | sun | Ruled out + survivor card (and the Substack draft) | Sunday lineup check | before 1 PM |
 
 Run one by hand: Actions → Update site → Run workflow → "Build a social pack for this day", or push with `[ci social-tue]`
 (any slot) in the commit message. The scripts here take the week from `PP_WEEK` (e.g. `PP_WEEK=14 python3 make_startsit.py`)

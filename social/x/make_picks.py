@@ -16,7 +16,8 @@ last = [g for g in done if g['wk'] == WEEK - 1]
 won_last = sum((g['p'] >= 0.5) == (g['hs'] > g['as']) for g in last)
 
 rows = []
-for g in sorted([g for g in S['games'] if g['wk'] == WEEK], key=lambda g: (g['day'], g['time'] or '')):
+SKIP = set(filter(None, os.environ.get('PP_EXCLUDE', '').split(',')))   # games already played when the card goes up
+for g in sorted([g for g in S['games'] if g['wk'] == WEEK and g['id'] not in SKIP], key=lambda g: (g['day'], g['time'] or '')):
     home = g['p'] >= 0.5
     pick, other, p = (g['h'], g['a'], g['p']) if home else (g['a'], g['h'], 1 - g['p'])
     mk = g.get('mk_p')

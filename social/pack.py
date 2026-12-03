@@ -1,14 +1,16 @@
 """Social pack: the week's TikTok slideshows, X cards, captions and newsletter drafts, built from the freshly built site on a
 fixed Mon–Sun schedule (the GitHub Action runs one slot a day and uploads social/pack/out as an artifact):
 
-    python3 social/pack.py --slot mon|tue|wed|thu|sat|sun|auto     (no --slot: sat; auto: today's slot, Eastern time)
+    python3 social/pack.py --slot mon|tue|wed|thu|fri|sat|sun|auto     (no --slot: sat; auto: today's slot, Eastern time)
 
+Every day has at least one X post and one TikTok post:
   mon  Impact Ratings Top 5 & Bottom 5: X card + TikTok card, captions
-  tue  waiver targets + buy low / sell high TikTok carousels, an X thread, the Tuesday Substack draft
+  tue  waiver targets + buy low / sell high TikTok carousels, an X card + thread, the Tuesday Substack draft
   wed  Injury impact + Playoff Machine spotlights: X + TikTok cards, captions (the manifest says which to lead with)
-  thu  Thursday-night card: model pick + top prop lean, caption
+  thu  Thursday-night X card (model pick + top prop lean) + a TikTok fantasy preview of the same game
+  fri  the model's picks for every game left (X) + the week's fantasy rankings carousel (TikTok)
   sat  start / sit TikTok carousel + model edge picks X card, captions
-  sun  Sunday injury locks & survivor pick Substack draft + the last X reminder before 1 PM ET
+  sun  Sunday X card (ruled out, game-time calls, survivor) + TikTok lineup check, the Substack draft (injury locks & survivor)
 
 Every sentence is filled in from real stats, so each piece is a ready-to-review draft. TikTok rules (social/tiktok/README.md)
 are checked automatically: no web address and no betting words on slides or captions, and text kept out of the bottom 320 px /
@@ -222,6 +224,12 @@ def set_waiver(Wv, waiv, W, cw, trending):
     return Wv.render, cap, [p[0] for p in out]
 
 
+def set_rankings(RK, cw):
+    cap = (f"Week {cw} fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? "
+           f"Full rankings: link in bio\n{TAGS} #fantasyrankings #week{cw}")
+    return RK.render, cap, [f"{p}1 {RK.TOP[p][0]['name']}" for p, _, _ in RK.POSITIONS if RK.TOP[p]]
+
+
 def set_startsit(SS, W, cw, played):
     import pandas as pd
     wk = [r for r in SS.WK if r['game'] not in played and not INJ.search(r.get('flag') or '')]
@@ -262,13 +270,14 @@ def set_startsit(SS, W, cw, played):
     return SS.render, cap, [n for n, _ in SS.START + SS.SIT]
 
 
-SLOTS = {'mon': 'Monday', 'tue': 'Tuesday', 'wed': 'Wednesday', 'thu': 'Thursday', 'sat': 'Saturday', 'sun': 'Sunday'}
+SLOTS = {'mon': 'Monday', 'tue': 'Tuesday', 'wed': 'Wednesday', 'thu': 'Thursday', 'fri': 'Friday', 'sat': 'Saturday', 'sun': 'Sunday'}
 WHEN = {'mon': 'X card around noon, TikTok at 7 PM ET.',
-        'tue': 'Substack in the morning, X thread around 1 PM, TikTok carousels at 7 PM ET.',
+        'tue': 'Substack in the morning, X card + thread around 1 PM, TikTok carousels at 7 PM ET (one or both).',
         'wed': 'X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.',
-        'thu': 'X card before 7 PM ET, ahead of Thursday night’s kickoff.',
+        'thu': 'X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.',
+        'fri': 'X picks card around 5 PM, TikTok rankings at 7 PM ET.',
         'sat': 'TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.',
-        'sun': 'Substack as soon as the pack lands (around 11:30 AM), the X reminder before 1 PM ET.'}
+        'sun': 'Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.'}
 COLLAB_PACK, COLLAB_SUB = f'{ROOT}/collab/social-pack', f'{ROOT}/collab/substack'
 
 
@@ -335,20 +344,28 @@ def build_slot(slot, ctx):
             return [{'key': 'x-thread', 'kind': 'text', 'name': 'x_thread', 'text': thread},
                     {'key': 'substack', 'kind': 'substack', 'name': f'tuesday-week-{cw:02d}', 'text': md}]
         attempt('X thread + Tuesday Substack draft', text)
+
+        def card():
+            a = SL.tuesday_card(ctx, OUT, waiver, buy, sell, info)
+            thread = next((x['text'] for x in A if x['key'] == 'x-thread'), '')
+            a['caption'] = (re.split(r'\n\n(?=\d+/ )', thread)[0] if thread else
+                            f"Week {cw} fantasy moves 🧵 Waiver targets, buy low and sell high from the Pocket Protector model: {SITE}#fantasy")
+            a['note'] = 'Post this image with post 1 of the thread (x/x_thread.txt), then reply with posts 2–5.'
+            return a
+        attempt('fantasy moves X card', card)
     elif slot == 'wed':
         attempt('Injury impact + Playoff Machine spotlights', lambda: SL.wednesday(ctx, OUT))
     elif slot == 'thu':
-        attempt('Thursday-night card', lambda: SL.thursday(ctx, OUT))
+        attempt('Thursday-night cards', lambda: SL.thursday(ctx, OUT))
+    elif slot == 'fri':
+        attempt('picks card', lambda: SL.friday_picks(ctx, OUT))
+        attempt('rankings carousel', lambda: tiktok_set('rankings', lambda: set_rankings(__import__('make_rankings'), cw)))
     elif slot == 'sat':
         import make_slides as M
         attempt('start / sit carousel', lambda: tiktok_set('start-sit', lambda: set_startsit(__import__('make_startsit'), M.W, cw, ctx['played'])))
         attempt('model edge picks card', lambda: SL.saturday_edges(ctx, OUT))
     elif slot == 'sun':
-        def text():
-            md, x = SL.sunday_text(ctx)
-            return [{'key': 'substack', 'kind': 'substack', 'name': f'sunday-week-{cw:02d}', 'text': md},
-                    {'key': 'x-reminder', 'kind': 'text', 'name': 'x_reminder', 'text': x}]
-        attempt('Sunday Substack draft + X reminder', text)
+        attempt('Sunday cards + Substack draft', lambda: SL.sunday(ctx, OUT))
     return A, errors
 
 
@@ -391,6 +408,7 @@ def write_slot(slot, cw, A, errors):
     for a in A:
         label = {'x': 'X card', 'tiktok': 'TikTok', 'text': 'X text', 'substack': 'Substack draft'}[a['kind']]
         rep += [f"## {label}: {a['name']}" + (' (lead with this)' if a.get('lead') else '') + (' ⚠️' if a['problems'] else ''), '']
+        if a.get('note'): rep += [a['note'], '']
         if a.get('png'): rep += [f"{len(a['png'])} image{'s' if len(a['png']) > 1 else ''}: " + ', '.join(os.path.relpath(p, OUT) for p in a['png'])
                                  + (f" · {', '.join(a['who'])}" if a.get('who') else ''), '']
         rep += [f'- ⚠️ {p}' for p in a['problems']] + ([''] if a['problems'] else [])
@@ -422,8 +440,7 @@ def main():
     ap.add_argument('--slot', default=os.environ.get('PP_SOCIAL_SLOT') or 'sat', choices=[*SLOTS, 'auto'])
     slot = ap.parse_args().slot
     if slot == 'auto':
-        slot = {0: 'mon', 1: 'tue', 2: 'wed', 3: 'thu', 5: 'sat', 6: 'sun'}.get(NOW.weekday())
-        if not slot: print('No social pack on Fridays.'); return
+        slot = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'][NOW.weekday()]
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     S = json.load(open(f'{ROOT}/data/site_data.json'))

@@ -8,7 +8,7 @@ on:
     - cron: '17 12 * * 4'  # Thursday ~7 AM ET: any Wednesday-night final, before Thursday's early kickoff
     - cron: '0 21 * * 4'   # Thursday ~4 PM ET: Thursday injury reports
     - cron: '17 12 * * 5'  # Friday ~7 AM ET: Thursday night final
-    - cron: '0 21 * * 5'   # Friday ~4 PM ET: college picks and lines logged before Saturday's games
+    - cron: '0 21 * * 5'   # Friday ~4 PM ET: college picks and lines logged before Saturday's games; Friday social pack
     - cron: '17 0 * * 6'   # Friday ~7 PM ET: late Friday NFL designations
     - cron: '0 16 * * 6'   # Saturday ~11 AM ET: final injury reports for Sunday
     - cron: '0 16 * * 0'   # Sunday ~11 AM ET: Saturday's college results graded (the college data updates Sunday morning)
@@ -26,7 +26,7 @@ on:
       social:
         description: 'Build a social pack for this day (auto = today in New York)'
         type: choice
-        options: [none, auto, mon, tue, wed, thu, sat, sun]
+        options: [none, auto, mon, tue, wed, thu, fri, sat, sun]
         default: none
       props_dry:
         description: 'Saturday steps: fetch Kalshi prices but do not log picks'
@@ -85,9 +85,10 @@ jobs:
               '0 15 * * 1') social=mon ;;   # Monday 10 AM ET: Impact Top 5 / Bottom 5 from Sunday
               '0 12 * * 2') social=tue ;;   # Tuesday 7 AM ET: waivers, buy / sell, X thread, Substack draft
               '0 22 * * 3') social=wed ;;   # Wednesday 5 PM ET: injury impact / Playoff Machine spotlight
-              '0 21 * * 4') social=thu ;;   # Thursday 4 PM ET: TNF pick + top prop lean
+              '0 21 * * 4') social=thu ;;   # Thursday 4 PM ET: TNF pick + prop lean (X), TNF fantasy preview (TikTok)
+              '0 21 * * 5') social=fri ;;   # Friday 4 PM ET: picks for every game (X), fantasy rankings (TikTok)
               '0 16 * * 6') social=sat ;;   # Saturday 11 AM ET: start / sit carousel + model edge card
-              '0 16 * * 0') social=sun ;;   # Sunday 11 AM ET: injury locks + survivor Substack draft, X reminder
+              '0 16 * * 0') social=sun ;;   # Sunday 11 AM ET: ruled out + survivor (X), lineup check (TikTok), Substack draft
             esac
           fi
           if [ "$EVENT" = workflow_dispatch ]; then
@@ -96,10 +97,10 @@ jobs:
             [ -n "$IN_SOCIAL" ] && [ "$IN_SOCIAL" != none ] && social="$IN_SOCIAL"
           fi
           case "$MSG" in *"[ci saturday-dry]"*) sat=true; dry=true; social=sat ;; *"[ci saturday]"*) sat=true; social=sat ;; esac
-          s=$(printf '%s' "$MSG" | grep -oE '\[ci social-(auto|mon|tue|wed|thu|sat|sun)\]' | head -1 | sed -E 's/\[ci social-(.*)\]/\1/')
+          s=$(printf '%s' "$MSG" | grep -oE '\[ci social-(auto|mon|tue|wed|thu|fri|sat|sun)\]' | head -1 | sed -E 's/\[ci social-(.*)\]/\1/')
           [ -n "$s" ] && social="$s"
           if [ "$social" = auto ]; then
-            social=$(case "$(TZ=America/New_York date +%u)" in 1) echo mon;; 2) echo tue;; 3) echo wed;; 4) echo thu;; 6) echo sat;; 7) echo sun;; *) echo none;; esac)
+            social=$(case "$(TZ=America/New_York date +%u)" in 1) echo mon;; 2) echo tue;; 3) echo wed;; 4) echo thu;; 5) echo fri;; 6) echo sat;; *) echo sun;; esac)
           fi
           echo "saturday=$sat" >> "$GITHUB_OUTPUT"; echo "props_dry=$dry" >> "$GITHUB_OUTPUT"; echo "social=$social" >> "$GITHUB_OUTPUT"
           echo "Saturday steps: $sat (props dry run: $dry) · social pack: $social"
@@ -126,17 +127,17 @@ jobs:
         run: bash scripts/update.sh 2>&1 | tee /tmp/update.log
 
       # ---- Daily social pack (social/pack.py --slot): TikTok carousels, X cards and captions, Substack drafts.
-      # Images go up as a downloadable artifact; the text drafts are also committed to collab/social-pack and collab/substack.
-      # Sunday's pack is text only, so it skips the browser.
+      # Every day has an X post and a TikTok post. Images go up as a downloadable artifact; the captions and drafts are also
+      # committed to collab/social-pack and collab/substack.
       - name: Cache Playwright's Chromium
-        if: steps.mode.outputs.social != 'none' && steps.mode.outputs.social != 'sun'
+        if: steps.mode.outputs.social != 'none'
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-v1
 
       - name: Set up Playwright and the slide fonts
-        if: steps.mode.outputs.social != 'none' && steps.mode.outputs.social != 'sun'
+        if: steps.mode.outputs.social != 'none'
         run: |
           pip install 'playwright>=1.48'
           python -m playwright install --with-deps chromium

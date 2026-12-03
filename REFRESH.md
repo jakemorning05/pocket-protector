@@ -116,12 +116,14 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   week: QB mismatches (last start vs the model's starter, official-report or watch-list status, overrides ending), outs
   past their stated window, and the week's official Out/Doubtful regulars. It never edits qb_starters: read it at each
   refresh and make those calls by hand.
-- **Social pack** (social/pack.py + social/slots.py, one slot a day): Mon 10 AM ET Impact Top 5 / Bottom 5 (X + TikTok),
-  Tue 7 AM waiver + buy/sell TikTok carousels, X thread and the Tuesday Substack draft, Wed 5 PM injury impact / Playoff
-  Machine spotlights (new Wednesday cron), Thu 4 PM the Thursday-night pick + top prop lean card, Sat 11 AM start/sit
-  carousel + model edge X card, Sun 11 AM the injury locks & survivor Substack draft + X reminder. The slot comes from the
-  cron line that fired (Action "Decide which steps run"); images go up as the `social-pack-<slot>-<run>` artifact, text to
-  collab/social-pack/<date>-<slot>/ (five weeks kept), collab/substack/{tuesday,sunday}-week-N.md and
+- **Social pack** (social/pack.py + social/slots.py, one slot a day, an X post and a TikTok post every day): Mon 10 AM ET
+  Impact Top 5 / Bottom 5 (X + TikTok); Tue 7 AM fantasy moves X card + thread, waiver and buy/sell TikTok carousels, the
+  Tuesday Substack draft; Wed 5 PM injury impact / Playoff Machine spotlights (X + TikTok each); Thu 4 PM the Thursday-night
+  pick + prop lean (X) and a fantasy preview of the same game (TikTok); Fri 4 PM the model's picks for every game left (X,
+  social/x/make_picks.py) and the rankings carousel (TikTok, make_rankings.py); Sat 11 AM model edge card (X) and start/sit
+  carousel (TikTok); Sun 11 AM ruled out + survivor card (X), lineup check (TikTok) and the Sunday Substack draft. The slot
+  comes from the cron line that fired (Action "Decide which steps run"); images go up as the `social-pack-<slot>-<run>`
+  artifact, text to collab/social-pack/<date>-<slot>/ (five weeks kept), collab/substack/{tuesday,sunday}-week-N.md and
   collab/social/latest.md. TikTok rules are checked automatically (failing sets get a CHECK- folder). Manual: dispatch
   with the `social` input or `[ci social-<slot>]` in a commit message. Bottom 5 Impact lists come from
   player_impact.py's `bottom` key (kept out of the site build); seeds come from `node social/seeds.js`, which runs
@@ -140,7 +142,7 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   source before merging (a Lil Goat watch entry can trigger one).
 - **CI from a session**: a push whose message contains `[ci run]` makes the Action rebuild even though it's a Claude
   commit; `[ci saturday]` adds the Saturday steps, `[ci saturday-dry]` adds them without logging props, and
-  `[ci social-tue]` (or mon/wed/thu/sat/sun/auto) builds that day's social pack.
+  `[ci social-tue]` (or mon/wed/thu/fri/sat/sun/auto) builds that day's social pack.
 
 ## Growth settings (site_config.json)
 One file holds everything Jacob pastes in; editing it on GitHub rebuilds the site (the Action watches it).
