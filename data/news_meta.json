@@ -61,8 +61,8 @@
    "seen": "2026-12-01"
   },
   "Joe Burrow": {
-   "note": "Limited at Wednesday practice and expects to feel great Sunday, per PFT. That's his read, not an official clearance.",
-   "seen": "2026-12-02"
+   "note": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Justin Herbert": {
    "note": "Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.",
@@ -89,8 +89,8 @@
    "seen": "2026-12-02"
   },
   "Tee Higgins": {
-   "note": "Hamstring; will not practice Wednesday, per Schefter.",
-   "seen": "2026-12-02"
+   "note": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Carson Beck": {
    "note": "Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.",
@@ -121,8 +121,8 @@
    "seen": "2026-12-01"
   },
   "Will Anderson": {
-   "note": "Eye; limited participant at Wednesday practice and will wear a visor, not yet an official clearance for Sunday vs. PIT (PFT, Dec 2)",
-   "seen": "2026-12-02"
+   "note": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)",
+   "seen": "2026-12-03"
   },
   "Jonathon Brooks": {
    "note": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
@@ -197,8 +197,8 @@
    "seen": "2026-12-02"
   },
   "Jeremiyah Love": {
-   "note": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
-   "seen": "2026-12-02"
+   "note": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
+   "seen": "2026-12-03"
   },
   "J.K. Dobbins": {
    "note": "Officially waived by Denver, per Pelissero and Schefter.",
@@ -295,6 +295,30 @@
   "Josh Jacobs": {
    "note": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)",
    "seen": "2026-12-02"
+  },
+  "Marvin Harrison Jr.": {
+   "note": "Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "Will Campbell": {
+   "note": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "KaVontae Turpin": {
+   "note": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "Tyler Booker": {
+   "note": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "Darren Waller": {
+   "note": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)",
+   "seen": "2026-12-03"
+  },
+  "Monroe Freeling": {
+   "note": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
+   "seen": "2026-12-03"
   }
  }
 }
