@@ -24,14 +24,34 @@ TITLE = 'Pocket Protector'
 # public site and every game page. Set to '' to turn the beacon off everywhere; nothing else needs to change.
 CF_ANALYTICS_TOKEN = '3d7b61714e7d4626b902b387b0e56a11'
 
+# The beacon loads unless this browser has opted out: localStorage pp_ignore_analytics === '1'. Visiting any page with
+# ?ignore_analytics=1 saves the opt-out (?ignore_analytics=0 clears it); the parameter is then dropped from the address bar
+# and a short note confirms the change. Use it once on each phone / laptop so your own visits aren't counted.
+ANALYTICS_JS = (
+    "(function(){var k='pp_ignore_analytics',q=null,ig=false;"
+    "try{q=new URLSearchParams(location.search).get('ignore_analytics');}catch(e){}"
+    "try{if(q==='1')localStorage.setItem(k,'1');else if(q==='0')localStorage.removeItem(k);ig=localStorage.getItem(k)==='1';}catch(e){}"
+    "if(q==='1')ig=true;else if(q==='0')ig=false;"
+    "if(q==='1'||q==='0'){try{var u=new URL(location.href);u.searchParams.delete('ignore_analytics');"
+    "history.replaceState(history.state,'',u.pathname+u.search+u.hash);}catch(e){}"
+    "var n=document.createElement('div');n.setAttribute('role','status');"
+    "n.textContent=ig?'Analytics off on this device \u2713':'Analytics back on for this device';"
+    "n.style.cssText='position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;z-index:2147483647;background:#111;color:#fff;"
+    "font:600 14px/1.3 system-ui,sans-serif;padding:10px 16px;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.35)';"
+    "document.body.appendChild(n);setTimeout(function(){n.remove();},3500);}"
+    "if(ig)return;"
+    "var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';"
+    "s.setAttribute('data-cf-beacon','{\"token\": \"__TOKEN__\"}');document.body.appendChild(s);})();")
+
 
 def analytics_tag(token=CF_ANALYTICS_TOKEN):
     t = (token or '').strip()
     if not t:
         return ''
     assert re.fullmatch(r'[A-Za-z0-9]{8,64}', t), 'CF_ANALYTICS_TOKEN should be the plain token from Cloudflare'
-    return ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-            f"data-cf-beacon='{{\"token\": \"{t}\"}}'></script><!-- End Cloudflare Web Analytics -->")
+    return ("<!-- Cloudflare Web Analytics (skipped where localStorage pp_ignore_analytics is '1'; "
+            "?ignore_analytics=1 / ?ignore_analytics=0 sets / clears it) --><script>"
+            + ANALYTICS_JS.replace('__TOKEN__', t) + "</script><!-- End Cloudflare Web Analytics -->")
 
 
 ANALYTICS = analytics_tag()
