@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 2, 8:10 PM ET)
+# Model briefing (updated Wed, Dec 2, 9:10 PM ET)
 
 - Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
@@ -9,15 +9,15 @@
 |---|---|---|---|---|---|---|---|---|
 | KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 47% | +0.9 | +1.5 | 48.2 | 42.5 |
 | CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 26% | -10.5 | +7.0 | 42.6 | 42.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 31% | -7.4 | +5.5 | 53.8 | 54.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +6.0 | 44.2 | 43.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 28% | 32% | -7.4 | +4.5 | 53.8 | 54.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 27% | 29% | -7.9 | +5.5 | 44.2 | 43.5 |
 | JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 51% | 59% | +0.3 | -3.0 | 48.3 | 45.5 |
 | LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 73% | +10.3 | -6.5 | 39.9 | 40.5 |
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 44.2 | 45.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 34% | -6.5 | +3.5 | 43.7 | 44.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 38.4 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 36% | -2.7 | +4.5 | 39.7 | 38.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.4 | 43.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.4 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 37.7 | 38.5 |
 | DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.8 | -6.5 | 49.8 | 51.5 |
@@ -59,7 +59,7 @@
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Kyren Williams: Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
-- Will Anderson: Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.
+- Will Anderson: Eye; limited participant at Wednesday practice and will wear a visor, not yet an official clearance for Sunday vs. PIT (PFT, Dec 2)
 - Jonathon Brooks: Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.
 - Tyler Shough: AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.
 - Spencer Rattler: Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.
@@ -104,6 +104,7 @@
 
 ## Recent headlines
 
+- HOU: Texans DE Will Anderson (eye) was a limited participant in Wednesday practice and said he will wear a visor going forward, per PFT’s Charean Williams. In the same Houston report, QB C.J. Stroud (ankle) was a full participant, DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) did not practice, and WR Marvin Harrison Jr. (hamstring) and RB David Montgomery (foot) were limited. Wednesday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 2)
 - DEN: Broncos RB RJ Harvey (knee) was a full participant in Wednesday practice after Denver opened his 21-day return-to-practice window from IR, per PFT’s Charean Williams. He still has to be activated from IR before Sunday against Miami. (Pro Football Talk, Dec 2)
 - LAC: Justin Herbert was a limited participant at Wednesday practice, his first work since entering the concussion protocol, per Pro Football Talk. He's moving closer to clearing it, and PFT says he should be back against the Bucs if he keeps progressing. That's not a clearance for Sunday; DJ Uiagalelei starts if he doesn't. (Pro Football Talk, Dec 2)
 - PHI: Eagles WR DeVonta Smith missed Wednesday practice with glute and elbow injuries, per PFT's Josh Alper. In the same Eagles report, Saquon Barkley (neck), Tank Bigsby (abdomen), and Cooper DeJean (concussion) were limited. That's a Wednesday practice report only, not official Sunday designations yet. (Pro Football Talk, Dec 2)
@@ -115,7 +116,6 @@
 - CIN: Joe Burrow was limited at Wednesday practice and expects to feel great Sunday, per Pro Football Talk. That's his read after today's session, not an official clearance. (Pro Football Talk, Dec 2)
 - NO: Saints coach Kellen Moore described Tyler Shough's AC joint sprain as one that will keep him out a few weeks, per Ian Rapoport. The plan is to avoid IR for now and see how he responds; if it goes well, Rapoport says Shough could be healthy enough to play sooner than later. Spencer Rattler remains QB1. That's a softer timeline than the earlier six-week report that said the injury could end his season. (Ian Rapoport, Dec 2)
 - NYG: Giants who didn't practice Wednesday: OLB Abdul Carter (neck), WR Malik Nabers (heel), and RB Cam Skattebo (calf), per Adam Schefter. QB Jameis Winston (hamstring) was limited, per Mike Garafolo. The official Giants report also lists RB Tyrone Tracy Jr. (IR, designated for return) as limited with a hamstring. (Adam Schefter and Mike Garafolo, Dec 2)
-- KC: The Chiefs have officially ruled out OL Trey Smith and Jaylon Moore for Thursday night vs the Rams, per Jeremy Fowler. That confirms Andy Reid's earlier lean that Smith was a good chance to sit. (Jeremy Fowler, Dec 2)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
