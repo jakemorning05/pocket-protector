@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 3, 12:15 PM ET",
+ "asof": "Thu, Dec 3, 5:20 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -29,14 +29,14 @@
   "Colston Loveland": "IR (knee); Ben Johnson says he should be back at some point this year",
   "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
-  "Joe Burrow": "Limited at Wednesday practice and expects to feel great Sunday, per PFT. That's his read, not an official clearance.",
+  "Joe Burrow": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)",
   "Justin Herbert": "Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.",
   "Brock Purdy": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
   "Mac Jones": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
   "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
-  "Tee Higgins": "Hamstring; will not practice Wednesday, per Schefter.",
+  "Tee Higgins": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
   "Carson Beck": "Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.",
   "Kenneth Walker III": "Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.",
   "Trey Smith": "Officially ruled out Thursday vs the Rams, per Fowler.",
@@ -44,7 +44,7 @@
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Kyren Williams": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
-  "Will Anderson": "Eye; limited participant at Wednesday practice and will wear a visor, not yet an official clearance for Sunday vs. PIT (PFT, Dec 2)",
+  "Will Anderson": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)",
   "Jonathon Brooks": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
   "Tyler Shough": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
@@ -63,7 +63,7 @@
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Harold Fannin": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
   "Kedon Slovis": "Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.",
-  "Jeremiyah Love": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT.",
+  "Jeremiyah Love": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
   "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
   "RJ Harvey": "IR-DFR (knee); full participant in Wednesday practice return, still needs activation before Sunday vs. MIA (PFT, Dec 2)",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
@@ -87,9 +87,57 @@
   "DeVonta Smith": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "Jordan Addison": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)",
-  "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)"
+  "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)",
+  "Marvin Harrison Jr.": "Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)",
+  "Will Campbell": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
+  "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
+  "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
+  "Darren Waller": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)",
+  "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)"
  },
  "items": [
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals QB Joe Burrow (ankle) was upgraded to a full participant in Thursday practice, and WR Tee Higgins (hamstring) officially returned as a limited participant after sitting Wednesday, per PFT\u2019s Myles Simmons. Thursday practice statuses only, not official Sunday designations yet.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-upgraded-to-full-participant-tee-higgins-limited-on-thursday"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans DE Will Anderson Jr. (eye) upgraded to full participation Thursday and is expected to play Sunday against Pittsburgh, while WR Marvin Harrison Jr. (hamstring) downgraded to DNP after being limited Wednesday, per PFT\u2019s Charean Williams. DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) remained DNP; QB C.J. Stroud (ankle) remained full.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/de-will-anderson-jr-returns-to-full-participation-wr-marvin-harrison-jr-sits-out-thursday"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots LT Will Campbell (ankle) returned to Thursday practice as a limited participant after missing Wednesday, per PFT\u2019s Josh Alper. CB Carlton Davis (knee) also returned limited, while QB Drake Maye (fibula) and DT Christian Barmore (knee) did not practice ahead of Sunday against Buffalo.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-campbell-returns-to-patriots-practice"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys WR/KR KaVontae Turpin (toe), TE Jake Ferguson (knee/ankle), OG T.J. Bass (knee), and WR Jonathan Mingo (ankle) did not practice Thursday, while RG Tyler Booker (ankle) and DT Quinnen Williams (ribs) were limited ahead of Monday night against Seattle, per PFT\u2019s Charean Williams.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-kavontae-turpin-sat-out-practice-thursday-but-og-tyler-booker-returned-to-limited-work"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "The Cardinals officially designated RB Jeremiyah Love to return from IR and opened his 21-day practice window, per Ian Rapoport and Adam Schefter. That is not a clearance he will play Sunday against Philadelphia; earlier, Mike LaFleur said Love would not play this week and was targeting the Jets.",
+   "src": "Ian Rapoport and Adam Schefter, Dec 3",
+   "url": "https://x.com/RapSheet/status/2128573071980384407"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers TE Darren Waller (knee) was a limited participant Thursday after sitting Wednesday, per PFT\u2019s Josh Alper. RT Monroe Freeling (knee) missed practice for a second straight day. Friday\u2019s final report will bring more on both ahead of Sunday against Minnesota.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/darren-waller-returns-to-panthers-practice-monroe-freeling-still-out"
+  },
   {
    "team": "PIT",
    "tag": "Injury",
@@ -1615,9 +1663,9 @@
    "team": "CIN",
    "pos": "QB",
    "game": "2026_13_CIN_CLE",
-   "status": "Limited",
-   "note": "Limited at Wednesday practice and expects to feel great Sunday, per PFT. That's his read, not an official clearance.",
-   "src": "Pro Football Talk, Dec 2"
+   "status": "Full",
+   "note": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Shedeur Sanders",
@@ -1633,9 +1681,9 @@
    "team": "CIN",
    "pos": "WR",
    "game": "2026_13_CIN_CLE",
-   "status": "DNP Wednesday",
-   "note": "Hamstring; will not practice Wednesday, per Schefter.",
-   "src": "Adam Schefter, Dec 2"
+   "status": "Limited",
+   "note": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Carson Beck",
@@ -1696,9 +1744,9 @@
    "team": "HOU",
    "pos": "DE",
    "game": "2026_13_HOU_PIT",
-   "status": "Limited",
-   "note": "Eye; limited participant at Wednesday practice and will wear a visor; not yet an official clearance for Sunday vs. PIT.",
-   "src": "Pro Football Talk, Dec 2"
+   "status": "Full",
+   "note": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Deebo Samuel",
@@ -1795,9 +1843,9 @@
    "team": "ARI",
    "pos": "RB",
    "game": "2026_13_PHI_ARI",
-   "status": "Out Sunday",
-   "note": "Ankle; will practice Wednesday but LaFleur said he will not play Sunday vs the Eagles, targeting a return against the Jets, per PFT. Missed the last four games.",
-   "src": "Pro Football Talk, Dec 2"
+   "status": "IR-DFR, out Sunday",
+   "note": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets.",
+   "src": "Ian Rapoport and Adam Schefter, Dec 3"
   },
   {
    "player": "Kedon Slovis",
@@ -1942,6 +1990,60 @@
    "status": "Limited",
    "note": "Broken ring finger (surgery two weeks ago); limited at Wednesday practice and testing a protective device. LaFleur says Thursday padded practice will be a better gauge.",
    "src": "Pro Football Talk, Dec 2"
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "pos": "WR",
+   "game": "2026_13_HOU_PIT",
+   "status": "DNP",
+   "note": "Hamstring; downgraded to DNP Thursday after limited Wednesday work.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "Will Campbell",
+   "team": "NE",
+   "pos": "OT",
+   "game": "2026_13_BUF_NE",
+   "status": "Limited",
+   "note": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "pos": "TE",
+   "game": "2026_13_CAR_MIN",
+   "status": "Limited",
+   "note": "Knee; limited at Thursday practice after Wednesday DNP.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "Monroe Freeling",
+   "team": "CAR",
+   "pos": "OT",
+   "game": "2026_13_CAR_MIN",
+   "status": "DNP",
+   "note": "Knee; missed Thursday practice for a second straight day.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "KaVontae Turpin",
+   "team": "DAL",
+   "pos": "WR",
+   "game": "2026_13_DAL_SEA",
+   "status": "DNP",
+   "note": "Toe; did not practice Thursday ahead of Monday vs. SEA.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "Tyler Booker",
+   "team": "DAL",
+   "pos": "OG",
+   "game": "2026_13_DAL_SEA",
+   "status": "Limited",
+   "note": "Ankle; returned to Thursday practice as a limited participant.",
+   "src": "Pro Football Talk, Dec 3"
   }
  ]
 }
