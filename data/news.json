@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 8:10 PM ET",
+ "asof": "Wed, Dec 2, 9:10 PM ET",
  "outs": [
   "Josh Jacobs",
   "Puka Nacua",
@@ -44,7 +44,7 @@
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Kyren Williams": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
-  "Will Anderson": "Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.",
+  "Will Anderson": "Eye; limited participant at Wednesday practice and will wear a visor, not yet an official clearance for Sunday vs. PIT (PFT, Dec 2)",
   "Jonathon Brooks": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
   "Tyler Shough": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
@@ -88,6 +88,13 @@
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet."
  },
  "items": [
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans DE Will Anderson (eye) was a limited participant in Wednesday practice and said he will wear a visor going forward, per PFT\u2019s Charean Williams. In the same Houston report, QB C.J. Stroud (ankle) was a full participant, DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) did not practice, and WR Marvin Harrison Jr. (hamstring) and RB David Montgomery (foot) were limited. Wednesday practice statuses only, not official Sunday designations yet.",
+   "src": "Pro Football Talk, Dec 2",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-de-will-anderson-limited-in-practice-will-wear-visor-to-protect-his-eye"
+  },
   {
    "team": "DEN",
    "tag": "Injury",
@@ -1627,9 +1634,9 @@
    "team": "HOU",
    "pos": "DE",
    "game": "2026_13_HOU_PIT",
-   "status": "Back at practice",
-   "note": "Eye; officially back at practice, per Rapoport. Not a clearance for Sunday.",
-   "src": "Ian Rapoport, Dec 2"
+   "status": "Limited",
+   "note": "Eye; limited participant at Wednesday practice and will wear a visor; not yet an official clearance for Sunday vs. PIT.",
+   "src": "Pro Football Talk, Dec 2"
   },
   {
    "player": "Deebo Samuel",
