@@ -1,57 +1,58 @@
-# Latest social pack: Week 13 (Tue Dec 1, 4:45 PM ET)
+# Latest social pack: Wednesday, Week 13 (Wed Dec 2, 11:00 PM ET)
 
-Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each set before posting.
-TikTok: post the PNGs in order as a photo carousel with caption.txt. X: one card per post, caption in the matching .txt.
+**When to post:** X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.
 
-## tiktok-buy-sell
+Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-12 slides: J.J. McCarthy, Bo Nix, Zach Charbonnet, Jordan Mason, Jordyn Tyson, Dak Prescott, Bryce Young, Jaxon Smith-Njigba, Jahmyr Gibbs, Isaiah Likely
+## X card: week13_injury_impact (lead with this)
 
-Caption:
-
-```
-Fantasy trade targets for Week 13 📈📉 5 players our model expects to score more the rest of the way, and 5 it expects to cool off. Who are you buying? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #buylow #sellhigh #fantasytrade
-```
-
-## tiktok-waiver
-
-8 slides: Michael Penix Jr., Sam Darnold, Blake Corum, Emeka Egbuka, Kyle Monangai, Jakobi Meyers
+1 image: x/week13_injury_impact.png
 
 Caption:
 
 ```
-Week 13 waiver wire 🏈 Players getting added right now, and what our model projects for each one. Who are you grabbing? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #waiverwire #week13
+Week 13 injuries that move the needle 🚑
+
+Drake Maye (out) costs the Patriots about 7.9 points in our model; Tommy DeVito steps in.
+
+Every injured starter, backup and fantasy pickup: https://pocketprotector.live/#injuries
 ```
 
-## tiktok-start-sit
+## TikTok: injuries (lead with this)
 
-6 slides: Baker Mayfield, Jadarian Price, C.J. Stroud, Mack Hollins
+1 image: tiktok-injuries/week13-injury-fallout.png
 
 Caption:
 
 ```
-Week 13 start ’em / sit ’em 🏈 Players our model projects well above or below their usual numbers this week, and the matchups behind it. Who’s in your lineup? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #startsit #week13
+Week 13 injury fallout 🚑 Who’s out, who steps in, and who gets a fantasy boost. Who are you adding? Every injured starter: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week13
 ```
 
-## tiktok-rankings
+## X card: week13_playoff_picture
 
-6 slides: QB1 Joe Burrow, RB1 Jahmyr Gibbs, WR1 Jaxon Smith-Njigba, TE1 Trey McBride
+1 image: x/week13_playoff_picture.png
 
 Caption:
 
 ```
-Week 13 fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #fantasyrankings #week13
+If the season ended today 🏈
+
+AFC: 1 BUF 2 JAX 3 CIN 4 DEN 5 KC 6 PIT 7 NE
+NFC: 1 SF 2 CHI 3 NYG 4 CAR 5 DET 6 MIN 7 LA
+
+Pick every game left and watch the seeds change, with every tiebreaker: https://pocketprotector.live/#machine
 ```
 
-## X cards
+## TikTok: playoffs
 
-- **week13_picks.png**: Week 13 picks from the Pocket Protector model: every game, the side it likes and how sure it is. Season record: 126-52. Full breakdown: https://pocketprotector.live/
-- **week13_kc_la.png**: Thursday night: Chiefs at Rams. The model likes the Rams (53%) and projects 24-25. Full preview: https://pocketprotector.live/
-- **week13_hou_pit.png**: Sunday night: Texans at Steelers. The model likes the Texans (54%) and projects 20-18. Full preview: https://pocketprotector.live/
-- **week13_dal_sea.png**: Monday night: Cowboys at Seahawks. The model likes the Seahawks (67%) and projects 22-28. Full preview: https://pocketprotector.live/
+1 image: tiktok-playoffs/week13-playoff-picture.png
 
-The images are in the GitHub Actions run (Actions tab → the Saturday "Update site" run → Artifacts → social-pack).
+Caption:
+
+```
+If the season ended today, these 14 teams are in 🏈 Is your team safe? Build your own bracket with our Playoff Machine: link in bio
+#nfl #nflplayoffs #football #week13
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-wed).

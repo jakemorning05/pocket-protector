@@ -16,7 +16,7 @@
 | SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 38% | 28% | -3.9 | +6.5 | 44.2 | 46.5 |
 | WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 31% | 35% | -6.5 | +3.5 | 43.7 | 44.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.8 | -16.5 | 38.4 | 36.5 |
-| PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 36% | -2.7 | +4.5 | 39.7 | 38.5 |
+| PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 42% | 35% | -2.7 | +4.5 | 39.7 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 19% | 20% | -11.2 | +9.5 | 46.4 | 42.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 65% | 73% | +4.9 | -7.0 | 45.3 | 44.5 |
 | HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 46% | 45% | -1.1 | +2.5 | 37.7 | 38.5 |
