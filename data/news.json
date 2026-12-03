@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 3, 5:20 PM ET",
+ "asof": "Thu, Dec 3, 5:50 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -30,7 +30,7 @@
   "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Joe Burrow": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)",
-  "Justin Herbert": "Limited at Wednesday practice, still in the concussion protocol, per PFT. Not a clearance for Sunday.",
+  "Justin Herbert": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)",
   "Brock Purdy": "Ankle; will return to practice Wednesday and be limited, per Rapoport. Not a clearance for Sunday.",
   "Mac Jones": "Limited at Wednesday practice after an ankle injury from Sunday, per Rapoport. Still the starter if Purdy can't go.",
   "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
@@ -73,9 +73,9 @@
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Jaylon Moore": "Officially ruled out Thursday vs the Rams, per Fowler.",
-  "Abdul Carter": "DNP Wednesday (neck), per Schefter. Not an official Sunday designation yet.",
-  "Malik Nabers": "DNP Wednesday (heel), per Schefter. Not an official Sunday designation yet.",
-  "Cam Skattebo": "DNP Wednesday (calf), per Schefter. Not an official Sunday designation yet.",
+  "Abdul Carter": "Neck; missed Thursday practice for a second straight day (PFT, Dec 3)",
+  "Malik Nabers": "Heel; missed Thursday practice for a second straight day (PFT, Dec 3)",
+  "Cam Skattebo": "Calf; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "Bhayshul Tuten": "DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.",
   "Parker Washington": "DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.",
   "Brenton Strange": "DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.",
@@ -87,15 +87,52 @@
   "DeVonta Smith": "Glute and elbow; did not practice Wednesday, per PFT. Not an official Sunday designation yet.",
   "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "Jordan Addison": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)",
-  "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)",
+  "Josh Jacobs": "Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)",
   "Marvin Harrison Jr.": "Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)",
   "Will Campbell": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
   "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
   "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
   "Darren Waller": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)",
-  "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)"
+  "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
+  "DK Metcalf": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report (PFT, Dec 3)",
+  "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)"
  },
  "items": [
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers QB Justin Herbert (concussion) was upgraded to a full participant in Thursday practice, per PFT\u2019s Charean Williams. That moves him a step closer to clearing the concussion protocol, but it is not an official clearance for Sunday against Tampa Bay.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-upgraded-to-full-participant-thursday"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers WR DK Metcalf was limited in Thursday practice with a groin injury after not appearing on Wednesday\u2019s report, per PFT\u2019s Charean Williams. WR Michael Pittman Jr. was also added as limited with a foot injury ahead of Sunday night against Houston.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-dk-metcalf-limited-in-thursdays-practice-by-a-groin-injury"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills RB James Cook missed Thursday practice with an illness after not appearing on Wednesday\u2019s report, per PFT\u2019s Josh Alper. Friday\u2019s report will bring more on whether it affects his availability Sunday at New England. This is a practice status only, not an official game designation.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-missed-thursdays-practice-with-an-illness"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs practiced Thursday in a protective glove on his surgically repaired ring finger and said he is \u201cworking to try to be able to play\u201d Sunday against New Orleans, per PFT\u2019s Josh Alper. Jacobs and coach Matt LaFleur have called his status a game-time decision, not a clearance.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-trying-out-protective-glove-working-to-try-to-be-able-to-play-sunday"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants WR Malik Nabers (heel), LB Abdul Carter (neck), and RB Cam Skattebo (calf) all missed practice for a second straight day Thursday, per PFT\u2019s Josh Alper. Friday\u2019s designations will bring more ahead of Sunday against San Francisco. These are practice statuses only, not official game designations.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-practiced-without-malik-nabers-abdul-carter-cam-skattebo-again-on-thursday"
+  },
   {
    "team": "CIN",
    "tag": "Injury",
@@ -1654,9 +1691,9 @@
    "team": "LAC",
    "pos": "QB",
    "game": "2026_13_LAC_TB",
-   "status": "Limited",
-   "note": "Limited at Wednesday practice, still in the concussion protocol, per PFT. DJ Uiagalelei starts if he doesn't clear. Not a clearance for Sunday.",
-   "src": "Pro Football Talk, Dec 2"
+   "status": "Full",
+   "note": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Joe Burrow",
@@ -1898,8 +1935,8 @@
    "pos": "OLB",
    "game": "2026_13_SF_NYG",
    "status": "DNP",
-   "note": "Neck; did not practice Wednesday, per Schefter. Not an official Sunday designation yet.",
-   "src": "Adam Schefter, Dec 2"
+   "note": "Neck; missed Thursday practice for a second straight day.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Malik Nabers",
@@ -1907,8 +1944,8 @@
    "pos": "WR",
    "game": "2026_13_SF_NYG",
    "status": "DNP",
-   "note": "Heel; did not practice Wednesday, per Schefter. Not an official Sunday designation yet.",
-   "src": "Adam Schefter, Dec 2"
+   "note": "Heel; missed Thursday practice for a second straight day.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Cam Skattebo",
@@ -1916,8 +1953,8 @@
    "pos": "RB",
    "game": "2026_13_SF_NYG",
    "status": "DNP",
-   "note": "Calf; did not practice Wednesday, per Schefter. Not an official Sunday designation yet.",
-   "src": "Adam Schefter, Dec 2"
+   "note": "Calf; missed Thursday practice for a second straight day.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Tyrone Tracy Jr.",
@@ -1988,8 +2025,8 @@
    "pos": "RB",
    "game": "2026_13_GB_NO",
    "status": "Limited",
-   "note": "Broken ring finger (surgery two weeks ago); limited at Wednesday practice and testing a protective device. LaFleur says Thursday padded practice will be a better gauge.",
-   "src": "Pro Football Talk, Dec 2"
+   "note": "Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision.",
+   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -2043,6 +2080,24 @@
    "game": "2026_13_DAL_SEA",
    "status": "Limited",
    "note": "Ankle; returned to Thursday practice as a limited participant.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "pos": "WR",
+   "game": "2026_13_HOU_PIT",
+   "status": "Limited",
+   "note": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report.",
+   "src": "Pro Football Talk, Dec 3"
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "pos": "RB",
+   "game": "2026_13_BUF_NE",
+   "status": "DNP",
+   "note": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead.",
    "src": "Pro Football Talk, Dec 3"
   }
  ]
