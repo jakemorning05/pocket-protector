@@ -11,7 +11,7 @@ MEASURE = '''(sel) => [...document.querySelectorAll('section.slide')].map(s => {
     b = Math.max(b, q.bottom - t); r = Math.max(r, q.right - l); }
     const clip = [...s.querySelectorAll('.nm b,.ptitle,.tagrow,.nm small,.fit')].filter(x => x.scrollWidth > x.clientWidth + 1).map(x => x.textContent.trim().slice(0, 30));
     return {bottom: Math.round(b), right: Math.round(r), clipped: clip}; })'''
-TEXT = '.brand .word,.tagrow,.name,.meta,.card,.key,.why,.cols,.swipe,.endbox,.sub,h2,.wlist,.plist,.ptitle,.kicker'
+TEXT = '.brand .word,.tagrow,.name,.meta,.card,.key,.why,.cols,.swipe,.endbox,.sub,h2,.wlist,.plist,.ptitle,.kicker,.qm'   # .qm: text blocks on the day-by-day cards (social/slots.py)
 
 
 def shoot(slides, names, out_dir, css, size=(1080, 1920), page_name='_slides.html'):

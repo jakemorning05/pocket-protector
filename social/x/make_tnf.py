@@ -24,7 +24,19 @@ d = datetime.datetime.strptime(g['day'] + ' ' + g['time'], '%Y-%m-%d %H:%M')
 when = d.strftime('%A') + ' ' + d.strftime('%-I:%M %p').replace(':00', '') + ' ET'
 ppr = lambda r: (r.get('pass_yds', 0) / 25 + 4 * r.get('pass_td', 0) - 2 * r.get('int', 0) + r.get('rush_yds', 0) / 10
                  + 6 * r.get('rush_td', 0) + r.get('rec_yds', 0) / 10 + 6 * r.get('rec_td', 0) + r.get('rec', 0))
-fr = sorted([r for r in F['games'] if r['game'] == GID], key=lambda r: -ppr(r))[:6]
+# the game's strongest early prop lean (pipeline/early_props.py: model projection vs. the player's season median, where books open)
+STAT_NAME = {'pass_yds': 'passing yds', 'rush_yds': 'rushing yds', 'rec_yds': 'receiving yds'}
+try:
+    _ep = json.load(open(f'{M.ROOT}/data/early_props.json'))
+    LEAN = max((l for x in _ep.get('games', []) if x['id'] == GID for l in x.get('leans', [])), key=lambda l: l['conf'], default=None)
+except Exception:
+    LEAN = None
+try:   # graded prop picks this season (data/prop_log.json)
+    _pl = [x for x in json.load(open(f'{M.ROOT}/data/prop_log.json')) if isinstance(x.get('won'), bool)]
+    PROP_REC = f"{sum(x['won'] for x in _pl)}-{sum(not x['won'] for x in _pl)}" if _pl else ''
+except Exception:
+    PROP_REC = ''
+fr = sorted([r for r in F['games'] if r['game'] == GID], key=lambda r: -ppr(r))[:5 if LEAN else 6]
 
 
 def stat(r):
@@ -61,6 +73,9 @@ h1 i{font-style:normal;color:var(--muted);font-weight:700}
 .row{display:grid;grid-template-columns:1fr 330px 90px;align-items:center;height:56px;border-top:1.5px solid var(--line);font-size:24px}
 .row .n b{font-weight:800}.row .n small{font-size:18px;font-weight:800;margin-left:10px;color:var(--pc)}
 .row .s{color:var(--muted);font-weight:600;font-size:21px}.row .p{text-align:right;font-family:'Inter Display';font-weight:900;font-size:30px}
+.lean{margin-top:18px;border-color:var(--accent)}
+.lean b{display:block;font-family:'Inter Display';font-weight:900;font-size:40px;letter-spacing:-.02em;margin-top:4px}
+.lean span{display:block;font-size:22px;font-weight:600;color:var(--ink-2);margin-top:4px}
 .foot{position:absolute;left:60px;right:60px;bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;font-size:20px;color:var(--muted);font-weight:600}
 .foot .url{color:var(--accent);font-weight:700;font-size:26px}
 '''
@@ -78,6 +93,8 @@ doc = f'''<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style><
       <div class="lab" style="margin-top:18px">Quarterbacks</div><div class="lines"><span><b>{e(g['qa'])}</b> {a}</span><span><b>{e(g['qh'])}</b> {h}</span></div></div>
   </div>
   <div class="notes">{''.join(f'<div class="note">{e(n)}</div>' for n in NOTES)}</div>
+  {(f'''<div class="box lean"><div class="lab">Top prop lean</div><b>{e(LEAN['player'])} {LEAN['side']} {LEAN['line']:g} {STAT_NAME.get(LEAN['stat'], LEAN['stat'])}</b>
+    <span>Model projects {LEAN['proj']:.0f} · {LEAN['conf']:.0%} confidence · line = his season median{f' · logged props this season {PROP_REC}' if PROP_REC else ''}</span></div>''') if LEAN else ''}
   <div class="box fan"><div class="lab" style="margin-bottom:8px">Top fantasy projections · PPR</div>{rows}</div>
   <div class="foot"><span>Model projections, not guarantees</span><span class="url">pocketprotector.live</span></div>
 </div></body></html>'''

@@ -1,15 +1,20 @@
-"""Saturday social pack: every slideshow and X card for the week, rendered from the freshly built site, with captions.
+"""Social pack: the week's TikTok slideshows, X cards, captions and newsletter drafts, built from the freshly built site on a
+fixed Mon–Sun schedule (the GitHub Action runs one slot a day and uploads social/pack/out as an artifact):
 
-Run after scripts/update.sh (the GitHub Action does this on Saturday mornings and uploads social/pack/out as an artifact):
-    python3 social/pack.py
-TikTok sets (1080x1920): buy low / sell high, waiver adds, start / sit, rankings. X cards (1080x1350): the week's picks,
-recaps of games already final this week, previews of the prime-time games still ahead.
+    python3 social/pack.py --slot mon|tue|wed|thu|sat|sun|auto     (no --slot: sat; auto: today's slot, Eastern time)
 
-The hand-made scripts in social/tiktok and social/x pick players and write the sentences by hand; here the lists come from
-the site's own numbers (buy/sell list, usage risers, projections, matchups) and the sentences are filled in from real stats,
-so the pack is a ready-to-review draft. TikTok rules (social/tiktok/README.md) are checked automatically: no web address and
-no betting words on slides or captions, and text kept out of the bottom 320 px / right 140 px. A set that fails is kept but
-its folder starts with CHECK- and the reason is in the manifest (README.md in the pack, copied to collab/social/latest.md).
+  mon  Impact Ratings Top 5 & Bottom 5: X card + TikTok card, captions
+  tue  waiver targets + buy low / sell high TikTok carousels, an X thread, the Tuesday Substack draft
+  wed  Injury impact + Playoff Machine spotlights: X + TikTok cards, captions (the manifest says which to lead with)
+  thu  Thursday-night card: model pick + top prop lean, caption
+  sat  start / sit TikTok carousel + model edge picks X card, captions
+  sun  Sunday injury locks & survivor pick Substack draft + the last X reminder before 1 PM ET
+
+Every sentence is filled in from real stats, so each piece is a ready-to-review draft. TikTok rules (social/tiktok/README.md)
+are checked automatically: no web address and no betting words on slides or captions, and text kept out of the bottom 320 px /
+right 140 px. A TikTok set that fails is kept but its folder starts with CHECK- and the reason is in the manifest. X captions over
+280 characters are flagged too. Text drafts are also written to collab/social-pack/<date>-<slot>/ and collab/substack/ (committed),
+and the manifest to collab/social/latest.md.
 """
 import os, sys, re, json, glob, shutil, datetime, subprocess, traceback, urllib.request
 from zoneinfo import ZoneInfo
@@ -257,105 +262,185 @@ def set_startsit(SS, W, cw, played):
     return SS.render, cap, [n for n, _ in SS.START + SS.SIT]
 
 
-def set_rankings(RK, cw):
-    cap = (f"Week {cw} fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? "
-           f"Full rankings: link in bio\n{TAGS} #fantasyrankings #week{cw}")
-    return RK.render, cap, [f"{p}1 {RK.TOP[p][0]['name']}" for p, _, _ in RK.POSITIONS if RK.TOP[p]]
+SLOTS = {'mon': 'Monday', 'tue': 'Tuesday', 'wed': 'Wednesday', 'thu': 'Thursday', 'sat': 'Saturday', 'sun': 'Sunday'}
+WHEN = {'mon': 'X card around noon, TikTok at 7 PM ET.',
+        'tue': 'Substack in the morning, X thread around 1 PM, TikTok carousels at 7 PM ET.',
+        'wed': 'X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.',
+        'thu': 'X card before 7 PM ET, ahead of Thursday night’s kickoff.',
+        'sat': 'TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.',
+        'sun': 'Substack as soon as the pack lands (around 11:30 AM), the X reminder before 1 PM ET.'}
+COLLAB_PACK, COLLAB_SUB = f'{ROOT}/collab/social-pack', f'{ROOT}/collab/substack'
 
 
-def x_cards(cw, S, news, out_dir, played_ids):
-    made = []
-    env = dict(os.environ, PP_X_OUT=out_dir)
-    run = lambda *a: subprocess.run([sys.executable, *a], cwd=XD, env=env, capture_output=True, text=True, timeout=300)
-    done = [g for g in S['games'] if g['hs'] is not None and g['hs'] != g['as']]
-    won = sum((g['p'] >= 0.5) == (g['hs'] > g['as']) for g in done)
-    r = run('make_picks.py', str(cw))
-    if r.returncode == 0:
-        made.append((f'week{cw}_picks.png', f"Week {cw} picks from the Pocket Protector model: every game, the side it likes and how sure it is. "
-                     f"Season record: {won}-{len(done) - won}. Full breakdown: {SITE}"))
-    else:
-        made.append(('picks', 'FAILED: ' + (r.stderr or r.stdout)[-300:]))
-    from teams import NICK
-    for g in S['games']:
-        if g['wk'] != cw: continue
-        a, h = g['a'], g['h']
-        if g['hs'] is not None:
-            r = run('make_recap.py', g['id'])
-            pick, pp = (a, 1 - g['p']) if g['p'] < 0.5 else (h, g['p'])
-            right = (pick == h) == (g['hs'] > g['as'])
-            fn = f"week{g['wk']}_{a.lower()}_{h.lower()}_recap.png"
-            made.append((fn, f"Final: {NICK[a]} {g['as']}, {NICK[h]} {g['hs']}. The model had the {NICK[pick]} at {pp:.0%} {'✅' if right else '❌'}. "
-                             f"Season: {won}-{len(done) - won}. Every pick: {SITE}") if r.returncode == 0 else (fn, 'FAILED: ' + (r.stderr or r.stdout)[-300:]))
-        elif (g['time'] or '') >= '19:00' and g['id'] not in played_ids:
-            notes = [f"{w['player']} ({w['status']}): {w['note']}"[:90] for w in news.get('watch', []) if w.get('game') == g['id']][:2]
-            r = run('make_tnf.py', g['id'], *notes)
-            pick, pp = (a, 1 - g['p']) if g['p'] < 0.5 else (h, g['p'])
-            day = datetime.datetime.strptime(g['day'], '%Y-%m-%d').strftime('%A')
-            fn = f"week{g['wk']}_{a.lower()}_{h.lower()}.png"
-            made.append((fn, f"{day} night: {NICK[a]} at {NICK[h]}. The model likes the {NICK[pick]} ({pp:.0%}) and projects "
-                             f"{round((g['tot'] - g['m']) / 2)}-{round((g['tot'] + g['m']) / 2)}. Full preview: {SITE}")
-                        if r.returncode == 0 else (fn, 'FAILED: ' + (r.stderr or r.stdout)[-300:]))
-    for f in glob.glob(os.path.join(out_dir, '*.html')): os.remove(f)
-    return made
+def x_len(t):
+    """X's count: links are 23 characters, emoji count double."""
+    t = re.sub(r'https?://\S+', 'x' * 23, t)
+    return sum(2 if ord(c) >= 0x1F000 else 1 for c in t)
+
+
+def tiktok_set(key, build):
+    """One of the carousel builders above, rendered into tiktok-<key>/."""
+    d = os.path.join(OUT, 'tiktok-' + key)
+    render, cap, who = build()
+    meas, slides = render(d)
+    return {'key': key, 'kind': 'tiktok', 'name': key, 'png': sorted(glob.glob(os.path.join(d, '*.png'))), 'caption': cap,
+            'slides': slides, 'meas': meas, 'who': who}
+
+
+def seeds_fn():
+    cache = {}
+    def get():
+        if 'v' not in cache:
+            try:
+                r = subprocess.run(['node', f'{ROOT}/social/seeds.js', 'now'], capture_output=True, text=True, timeout=120)
+                cache['v'] = json.loads(r.stdout) if r.returncode == 0 else None
+                if r.returncode: print('seeds.js failed:', (r.stderr or '')[-300:])
+            except Exception as ex:
+                print('seeds.js unavailable:', type(ex).__name__, ex); cache['v'] = None
+        return cache['v']
+    return get
+
+
+def build_slot(slot, ctx):
+    """The slot's assets, plus a list of what couldn't be built (the rest still ships)."""
+    import slots as SL
+    A, errors = [], []
+
+    def attempt(label, fn):
+        try:
+            r = fn()
+            A.extend(r if isinstance(r, list) else [r])
+        except Exception as ex:
+            traceback.print_exc()
+            errors.append(f'{label}: {type(ex).__name__}: {ex}')
+    cw = ctx['cw']
+    if slot == 'mon':
+        attempt('Impact Top 5 & Bottom 5', lambda: SL.monday(ctx, OUT))
+    elif slot == 'tue':
+        import make_slides as M
+        mkt, waiv = export_site()
+        trending = sleeper_trending()
+        W = M.W
+        attempt('buy low / sell high carousel', lambda: tiktok_set('buy-sell', lambda: set_buysell(M, mkt, W, cw)))
+        Wv = __import__('make_waiver')
+        attempt('waiver carousel', lambda: tiktok_set('waiver', lambda: set_waiver(Wv, waiv, W, cw, trending)))
+        info = {r['name']: r for r in mkt}
+        info.update({r['name']: r for r in waiv.get('ros', [])})
+        waiver, buy, sell = getattr(Wv, 'PICKS', []), getattr(M, 'BUY', []), getattr(M, 'SELL', [])
+        if not any(a['key'] == 'buy-sell' for a in A): buy, sell = [], []
+        if not any(a['key'] == 'waiver' for a in A): waiver = []
+
+        def text():
+            thread, md = SL.tuesday_text(ctx, waiver, buy, sell, info)
+            return [{'key': 'x-thread', 'kind': 'text', 'name': 'x_thread', 'text': thread},
+                    {'key': 'substack', 'kind': 'substack', 'name': f'tuesday-week-{cw:02d}', 'text': md}]
+        attempt('X thread + Tuesday Substack draft', text)
+    elif slot == 'wed':
+        attempt('Injury impact + Playoff Machine spotlights', lambda: SL.wednesday(ctx, OUT))
+    elif slot == 'thu':
+        attempt('Thursday-night card', lambda: SL.thursday(ctx, OUT))
+    elif slot == 'sat':
+        import make_slides as M
+        attempt('start / sit carousel', lambda: tiktok_set('start-sit', lambda: set_startsit(__import__('make_startsit'), M.W, cw, ctx['played'])))
+        attempt('model edge picks card', lambda: SL.saturday_edges(ctx, OUT))
+    elif slot == 'sun':
+        def text():
+            md, x = SL.sunday_text(ctx)
+            return [{'key': 'substack', 'kind': 'substack', 'name': f'sunday-week-{cw:02d}', 'text': md},
+                    {'key': 'x-reminder', 'kind': 'text', 'name': 'x_reminder', 'text': x}]
+        attempt('Sunday Substack draft + X reminder', text)
+    return A, errors
+
+
+def write_slot(slot, cw, A, errors):
+    """Captions next to their images, checks, the manifest; text copies under collab/."""
+    from render import text_of
+    stamp = NOW.strftime('%Y-%m-%d')
+    rep = [f'# Social pack: {SLOTS[slot]}, Week {cw} ({NOW.strftime("%a %b %-d, %-I:%M %p ET")})', '',
+           f'**When to post:** {WHEN[slot]}', '',
+           'Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.', '']
+    texts = {}   # file name -> text, copied to collab/social-pack
+    for a in A:
+        probs = []
+        if a['kind'] == 'x':
+            path = a['png'][0][:-4] + '.txt'
+            open(path, 'w').write(a['caption'] + '\n')
+            texts[os.path.basename(path)] = a['caption']
+            if x_len(a['caption']) > 280: probs.append(f"caption is {x_len(a['caption'])} characters on X (limit 280)")
+        elif a['kind'] == 'tiktok':
+            d = os.path.dirname(a['png'][0]) if a['png'] else os.path.join(OUT, 'tiktok-' + a['key'])
+            open(os.path.join(d, 'caption.txt'), 'w').write(a['caption'] + '\n')
+            texts[f"tiktok-{a['key']}-caption.txt"] = a['caption']
+            probs = check_tiktok(a['key'], text_of(a['slides']), a['caption'], a['meas'])
+            if probs:
+                os.rename(d, os.path.join(OUT, 'CHECK-tiktok-' + a['key']))
+        elif a['kind'] == 'text':
+            os.makedirs(os.path.join(OUT, 'x'), exist_ok=True)
+            open(os.path.join(OUT, 'x', a['name'] + '.txt'), 'w').write(a['text'] + '\n')
+            texts[a['name'] + '.txt'] = a['text']
+            posts = [p for p in re.split(r'\n\n(?=\d+/ )', a['text'])] if a['key'] == 'x-thread' else [a['text']]
+            probs = [f'post {i + 1} is {x_len(p)} characters on X (limit 280)' for i, p in enumerate(posts) if x_len(p) > 280]
+        elif a['kind'] == 'substack':
+            os.makedirs(os.path.join(OUT, 'substack'), exist_ok=True)
+            open(os.path.join(OUT, 'substack', a['name'] + '.md'), 'w').write(a['text'])
+            os.makedirs(COLLAB_SUB, exist_ok=True)
+            open(os.path.join(COLLAB_SUB, a['name'] + '.md'), 'w').write(a['text'])
+            texts[a['name'] + '.md'] = a['text']
+        a['problems'] = probs
+        print(a['key'], a['kind'], 'PROBLEMS: ' + '; '.join(probs) if probs else 'ok')
+    for a in A:
+        label = {'x': 'X card', 'tiktok': 'TikTok', 'text': 'X text', 'substack': 'Substack draft'}[a['kind']]
+        rep += [f"## {label}: {a['name']}" + (' (lead with this)' if a.get('lead') else '') + (' ⚠️' if a['problems'] else ''), '']
+        if a.get('png'): rep += [f"{len(a['png'])} image{'s' if len(a['png']) > 1 else ''}: " + ', '.join(os.path.relpath(p, OUT) for p in a['png'])
+                                 + (f" · {', '.join(a['who'])}" if a.get('who') else ''), '']
+        rep += [f'- ⚠️ {p}' for p in a['problems']] + ([''] if a['problems'] else [])
+        if a['kind'] in ('x', 'tiktok'): rep += ['Caption:', '', '```', a['caption'], '```', '']
+        elif a['kind'] == 'text': rep += ['```', a['text'], '```', '']
+        else: rep += [f"In collab/substack/{a['name']}.md, ready to paste into Substack.", '']
+    if errors: rep += ['## Not built', ''] + [f'- ⚠️ {x}' for x in errors] + ['']
+    if not A and not errors: rep += ['Nothing to build for this slot.', '']
+    text = '\n'.join(rep)
+    open(os.path.join(OUT, 'README.md'), 'w').write(text + '\n')
+    # committed copies of the words (images stay in the Actions artifact)
+    d = os.path.join(COLLAB_PACK, f'{stamp}-{slot}')
+    shutil.rmtree(d, ignore_errors=True)
+    os.makedirs(d)
+    open(os.path.join(d, 'README.md'), 'w').write(text + f'\n\nImages: Actions tab → this run → Artifacts → social-pack-{slot}.\n')
+    for fn, t in texts.items(): open(os.path.join(d, fn), 'w').write(t.rstrip('\n') + '\n')
+    cutoff = (NOW - datetime.timedelta(days=35)).strftime('%Y-%m-%d')   # keep five weeks of drafts
+    for old in glob.glob(os.path.join(COLLAB_PACK, '20??-??-??-*')):
+        if os.path.basename(old)[:10] < cutoff: shutil.rmtree(old, ignore_errors=True)
+    os.makedirs(f'{ROOT}/collab/social', exist_ok=True)
+    open(f'{ROOT}/collab/social/latest.md', 'w').write(text.replace('# Social pack:', '# Latest social pack:', 1) +
+        f'\nThe images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-{slot}).\n')
+    return text
 
 
 def main():
-    stamp = NOW.strftime('%Y-%m-%d')
+    import argparse
+    ap = argparse.ArgumentParser(description='Build one day of the social pack.')
+    ap.add_argument('--slot', default=os.environ.get('PP_SOCIAL_SLOT') or 'sat', choices=[*SLOTS, 'auto'])
+    slot = ap.parse_args().slot
+    if slot == 'auto':
+        slot = {0: 'mon', 1: 'tue', 2: 'wed', 3: 'thu', 5: 'sat', 6: 'sun'}.get(NOW.weekday())
+        if not slot: print('No social pack on Fridays.'); return
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     S = json.load(open(f'{ROOT}/data/site_data.json'))
-    news = json.load(open(f'{ROOT}/data/news.json'))
-    mkt, waiv = export_site()
-    cw = int(waiv['cw'])
+    cw = int(S.get('cw') or min(g['wk'] for g in S['games'] if g['hs'] is None))
     os.environ['PP_WEEK'] = str(cw)
     played = {g['id'] for g in S['games'] if g['wk'] == cw and (g['hs'] is not None or
               datetime.datetime.strptime(f"{g['day']} {g['time'] or '13:00'}", '%Y-%m-%d %H:%M').replace(tzinfo=ET) <= NOW)}
     os.environ['PP_EXCLUDE'] = ','.join(sorted(played))
-    import pandas as pd
-    import make_slides as M
-    W = M.W
-    trending = sleeper_trending()
-    report = [f'# Social pack: Week {cw} ({NOW.strftime("%a %b %-d, %-I:%M %p ET")})', '',
-              'Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each set before posting.',
-              'TikTok: post the PNGs in order as a photo carousel with caption.txt. X: one card per post, caption in the matching .txt.', '']
-    sets = []
-    for key, build in (('tiktok-buy-sell', lambda: set_buysell(M, mkt, W, cw)),
-                       ('tiktok-waiver', lambda: set_waiver(__import__('make_waiver'), waiv, W, cw, trending)),
-                       ('tiktok-start-sit', lambda: set_startsit(__import__('make_startsit'), W, cw, played)),
-                       ('tiktok-rankings', lambda: set_rankings(__import__('make_rankings'), cw))):
-        d = os.path.join(OUT, key)
-        try:
-            render, cap, who = build()
-            meas, slides = render(d)
-            probs = check_tiktok(key, __import__('render').text_of(slides), cap, meas)
-            open(os.path.join(d, 'caption.txt'), 'w').write(cap + '\n')
-            if probs:
-                os.rename(d, os.path.join(OUT, 'CHECK-' + key))
-            sets.append((key, len(meas), cap, who, probs))
-            print(key, len(meas), 'slides', 'PROBLEMS: ' + '; '.join(probs) if probs else 'ok')
-        except Exception as ex:
-            traceback.print_exc()
-            sets.append((key, 0, '', [], [f'not built: {type(ex).__name__}: {ex}']))
-            shutil.rmtree(d, ignore_errors=True)
-    for key, n, cap, who, probs in sets:
-        report += [f'## {key}' + (' ⚠️' if probs else ''), '', f'{n} slides' + (f": {', '.join(who)}" if who else ''), '']
-        report += [f'- ⚠️ {p}' for p in probs] + ([''] if probs else [])
-        if cap: report += ['Caption:', '', '```', cap, '```', '']
-    xd = os.path.join(OUT, 'x')
-    os.makedirs(xd, exist_ok=True)
-    report += ['## X cards', '']
-    for fn, cap in x_cards(cw, S, news, xd, played):
-        if cap.startswith('FAILED'):
-            report += [f'- {fn}: ⚠️ {cap}']; continue
-        open(os.path.join(xd, fn.replace('.png', '.txt')), 'w').write(cap + '\n')
-        report += [f'- **{fn}**: {cap}']
-    report += ['']
-    text = '\n'.join(report)
-    open(os.path.join(OUT, 'README.md'), 'w').write(text + '\n')
-    os.makedirs(f'{ROOT}/collab/social', exist_ok=True)
-    open(f'{ROOT}/collab/social/latest.md', 'w').write(text.replace('# Social pack:', '# Latest social pack:', 1) +
-        '\nThe images are in the GitHub Actions run (Actions tab → the Saturday "Update site" run → Artifacts → social-pack).\n')
-    print(f'social pack: {sum(1 for s in sets if s[1])} TikTok sets, X cards in {xd}')
+    load = lambda f, d: json.load(open(f'{ROOT}/data/{f}')) if os.path.exists(f'{ROOT}/data/{f}') else d
+    ctx = {'S': S, 'news': load('news.json', {}), 'INJ': load('injury_impact.json', {}), 'IMP': load('player_impact.json', {}),
+           'site': SITE, 'cw': cw, 'now': NOW, 'played': played, 'seeds': seeds_fn()}
+    print(f'social pack: {SLOTS[slot]}, Week {cw}')
+    A, errors = build_slot(slot, ctx)
+    write_slot(slot, cw, A, errors)
+    print(f"social pack {slot}: {len(A)} pieces, {sum(len(a.get('png') or []) for a in A)} images"
+          + (f", {len(errors)} not built" if errors else '') + f' → {OUT}')
+    if not A: sys.exit(1)
 
 
 if __name__ == '__main__':

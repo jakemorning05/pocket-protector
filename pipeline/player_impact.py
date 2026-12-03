@@ -426,6 +426,14 @@ def main():
         ent = lambda r: [r.pid, r.name, r.grp, r.team, int(r.rating), r.line, r1(r.epa), pctp(r.wpa)]
         games[gid] = {'top': [ent(r) for r in top.itertuples(index=False)], 'dud': ent(next(dud.itertuples(index=False))) if len(dud) else None}
 
+    # each week's 8 roughest days by featured offensive players (QBs, or 18%+ of the team's plays), lowest rating first:
+    # the social pack's weekly Bottom 5 (social/pack.py). Same entry format as a game's dud. Not shipped to the site.
+    bottom = {}
+    for wk, f in allg.groupby('week'):
+        feat = f[(f.side == 'off') & ((f.grp == 'QB') | (f.vol >= 0.18))]
+        bottom[str(int(wk))] = [[r.pid, r.name, r.grp, r.team, int(r.rating), r.line, r1(r.epa), pctp(r.wpa)]
+                                for r in feat.sort_values(['rating', 'mvp']).head(8).itertuples(index=False)]
+
     # season to date
     so, sd = season_rows(off, de)
     srows = []
@@ -459,7 +467,7 @@ def main():
            'ref': f'{REF_SEASONS[0]}–{REF_SEASONS[-1]}', 'tiers': TIERS, 'weights': {'off': W_OFF, 'def': W_DEF, 'impact_plays': IMPACT_W},
            'min_game': MIN_GAME, 'min_season': MIN_SEASON,
            'cols': ['pid', 'team', 'opp|gp', 'rating', 'epa', 'wpa%', 'success%|stop%', 'line', 'ppr', 'flag'],
-           'players': players, 'weeks': weeks, 'season_rows': season, 'games': games}
+           'players': players, 'weeks': weeks, 'season_rows': season, 'games': games, 'bottom': bottom}
     json.dump(out, open(D('player_impact.json'), 'w'), ensure_ascii=False, separators=(',', ':'), allow_nan=False)
     n_elite = int((allg.rating >= 90).sum())
     print(f'player_impact.json: weeks 1-{thru}, {len(allg):,} rated player-games ({n_elite} elite), {len(sea)} season rows, '

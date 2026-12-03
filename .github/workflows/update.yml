@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '0 15 * * 1'   # Monday ~10 AM ET: Sunday results and props graded, fresh injury news for Monday night
     - cron: '0 12 * * 2'   # Tuesday ~7 AM ET: Monday night results are in
+    - cron: '0 22 * * 3'   # Wednesday ~5 PM ET: first injury reports of the week (social pack: injuries / Playoff Machine)
     - cron: '17 12 * * 4'  # Thursday ~7 AM ET: any Wednesday-night final, before Thursday's early kickoff
     - cron: '0 21 * * 4'   # Thursday ~4 PM ET: Thursday injury reports
     - cron: '17 12 * * 5'  # Friday ~7 AM ET: Thursday night final
@@ -19,9 +20,14 @@ on:
   workflow_dispatch:        # "Run workflow" button on the Actions tab
     inputs:
       saturday:
-        description: 'Also run the Saturday steps (log Kalshi props, build the social pack)'
+        description: 'Also run the Saturday steps (log Kalshi props, build the Saturday social pack)'
         type: boolean
         default: false
+      social:
+        description: 'Build a social pack for this day (auto = today in New York)'
+        type: choice
+        options: [none, auto, mon, tue, wed, thu, sat, sun]
+        default: none
       props_dry:
         description: 'Saturday steps: fetch Kalshi prices but do not log picks'
         type: boolean
@@ -52,7 +58,8 @@ concurrency:
 jobs:
   update:
     # pushes from a Claude session already include a fresh build, so only rebuild for edits made on GitHub,
-    # unless the commit message asks for a run with [ci run] (or [ci saturday] / [ci saturday-dry] for the Saturday steps)
+    # unless the commit message asks for a run with [ci run] (or [ci saturday] / [ci saturday-dry] for the Saturday steps,
+    # [ci social-tue] etc. for one day's social pack)
     if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, 'Claude-Session') || contains(github.event.head_commit.message, '[ci ') }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -64,16 +71,38 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           MSG: ${{ github.event.head_commit.message }}
+          SCHEDULE: ${{ github.event.schedule }}
           IN_SAT: ${{ inputs.saturday }}
           IN_DRY: ${{ inputs.props_dry }}
+          IN_SOCIAL: ${{ inputs.social }}
         run: |
-          sat=false; dry=false
-          # the Saturday 11 AM ET run (after Friday's injury designations) logs props and builds the social pack
+          sat=false; dry=false; social=none
+          # the Saturday 11 AM ET run (after Friday's injury designations) logs props
           if [ "$EVENT" = schedule ] && [ "$(TZ=America/New_York date +%u)" = 6 ]; then sat=true; fi
-          if [ "$EVENT" = workflow_dispatch ]; then [ "$IN_SAT" = true ] && sat=true; [ "$IN_DRY" = true ] && dry=true; fi
-          case "$MSG" in *"[ci saturday-dry]"*) sat=true; dry=true ;; *"[ci saturday]"*) sat=true ;; esac
-          echo "saturday=$sat" >> "$GITHUB_OUTPUT"; echo "props_dry=$dry" >> "$GITHUB_OUTPUT"
-          echo "Saturday steps: $sat (props dry run: $dry)"
+          # one social pack a day, each from the scheduled run that lands right before its posting window
+          if [ "$EVENT" = schedule ]; then
+            case "$SCHEDULE" in
+              '0 15 * * 1') social=mon ;;   # Monday 10 AM ET: Impact Top 5 / Bottom 5 from Sunday
+              '0 12 * * 2') social=tue ;;   # Tuesday 7 AM ET: waivers, buy / sell, X thread, Substack draft
+              '0 22 * * 3') social=wed ;;   # Wednesday 5 PM ET: injury impact / Playoff Machine spotlight
+              '0 21 * * 4') social=thu ;;   # Thursday 4 PM ET: TNF pick + top prop lean
+              '0 16 * * 6') social=sat ;;   # Saturday 11 AM ET: start / sit carousel + model edge card
+              '0 16 * * 0') social=sun ;;   # Sunday 11 AM ET: injury locks + survivor Substack draft, X reminder
+            esac
+          fi
+          if [ "$EVENT" = workflow_dispatch ]; then
+            [ "$IN_SAT" = true ] && { sat=true; social=sat; }
+            [ "$IN_DRY" = true ] && dry=true
+            [ -n "$IN_SOCIAL" ] && [ "$IN_SOCIAL" != none ] && social="$IN_SOCIAL"
+          fi
+          case "$MSG" in *"[ci saturday-dry]"*) sat=true; dry=true; social=sat ;; *"[ci saturday]"*) sat=true; social=sat ;; esac
+          s=$(printf '%s' "$MSG" | grep -oE '\[ci social-(auto|mon|tue|wed|thu|sat|sun)\]' | head -1 | sed -E 's/\[ci social-(.*)\]/\1/')
+          [ -n "$s" ] && social="$s"
+          if [ "$social" = auto ]; then
+            social=$(case "$(TZ=America/New_York date +%u)" in 1) echo mon;; 2) echo tue;; 3) echo wed;; 4) echo thu;; 6) echo sat;; 7) echo sun;; *) echo none;; esac)
+          fi
+          echo "saturday=$sat" >> "$GITHUB_OUTPUT"; echo "props_dry=$dry" >> "$GITHUB_OUTPUT"; echo "social=$social" >> "$GITHUB_OUTPUT"
+          echo "Saturday steps: $sat (props dry run: $dry) · social pack: $social"
 
       - uses: actions/setup-python@v5
         with:
@@ -96,31 +125,38 @@ jobs:
           PP_PROPS_DRY: ${{ steps.mode.outputs.props_dry == 'true' && '1' || '0' }}
         run: bash scripts/update.sh 2>&1 | tee /tmp/update.log
 
-      # ---- Saturday social pack: TikTok slideshows + X cards, uploaded as a downloadable artifact ----
+      # ---- Daily social pack (social/pack.py --slot): TikTok carousels, X cards and captions, Substack drafts.
+      # Images go up as a downloadable artifact; the text drafts are also committed to collab/social-pack and collab/substack.
+      # Sunday's pack is text only, so it skips the browser.
       - name: Cache Playwright's Chromium
-        if: steps.mode.outputs.saturday == 'true'
+        if: steps.mode.outputs.social != 'none' && steps.mode.outputs.social != 'sun'
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-v1
 
       - name: Set up Playwright and the slide fonts
-        if: steps.mode.outputs.saturday == 'true'
+        if: steps.mode.outputs.social != 'none' && steps.mode.outputs.social != 'sun'
         run: |
           pip install 'playwright>=1.48'
           python -m playwright install --with-deps chromium
           mkdir -p ~/.fonts && cp assets/fonts/slides/*.otf ~/.fonts/ && fc-cache -f >/dev/null
 
       - name: Build the social pack
-        if: steps.mode.outputs.saturday == 'true'
+        id: pack
+        if: steps.mode.outputs.social != 'none'
         continue-on-error: true
-        run: python social/pack.py 2>&1 | tee /tmp/pack.log
+        env:
+          SLOT: ${{ steps.mode.outputs.social }}
+        run: |
+          set -o pipefail
+          python social/pack.py --slot "$SLOT" 2>&1 | tee /tmp/pack.log
 
       - name: Upload the social pack
-        if: steps.mode.outputs.saturday == 'true'
+        if: steps.mode.outputs.social != 'none'
         uses: actions/upload-artifact@v4
         with:
-          name: social-pack-${{ github.run_number }}
+          name: social-pack-${{ steps.mode.outputs.social }}-${{ github.run_number }}
           path: social/pack/out
           if-no-files-found: warn
           retention-days: 30
@@ -129,7 +165,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs data/*.json collab/briefing.md collab/news collab/social
+          git add docs data/*.json collab/briefing.md collab/news collab/social collab/social-pack collab/substack
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git commit -m "Update site $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
           git pull --rebase --autostash

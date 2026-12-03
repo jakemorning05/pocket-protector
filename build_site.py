@@ -92,6 +92,7 @@ def datasets():
     imp = load('player_impact', {'season': 2026, 'thru': 0, 'asof': '', 'ref': '2023–2025', 'tiers': [], 'weights': {'off': {}, 'def': {}}, 'min_game': {},
                                  'min_season': {}, 'players': {}, 'weeks': {}, 'season_rows': [], 'games': {}})
     lazy['impact_games'] = imp.pop('games', {})
+    imp.pop('bottom', None)   # weekly Bottom 5 candidates: for the social pack only
     lazy['impact'] = imp
     # Play tab (pipeline/play_data.py): player details, the daily-guess pool and its answers
     lazy['play'] = load('play', {'season': 2026, 'start': '', 'roster': False, 'bio': {}, 'pool': [], 'daily': {}})
