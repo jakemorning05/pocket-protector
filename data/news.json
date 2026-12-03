@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 10:45 PM ET",
+ "asof": "Thu, Dec 3, 10:15 AM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -78,7 +78,7 @@
   "Bhayshul Tuten": "DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.",
   "Parker Washington": "DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.",
   "Brenton Strange": "DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.",
-  "Bobby Wagner": "Officially on the Lions practice squad, per Fowler.",
+  "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
   "Tyrone Tracy Jr.": "IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Jerry Jeudy": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
@@ -89,6 +89,13 @@
   "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)"
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Roster",
+   "text": "Lions coach Dan Campbell said he does not foresee newly signed practice-squad LB Bobby Wagner playing this week, adding Detroit wants to make sure he is physically right first before deciding on his debut, per PFT\u2019s Myles Simmons. Coach lean only, not an official game status yet.",
+   "src": "Pro Football Talk, Dec 3",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-on-bobby-wagner-we-want-to-make-sure-hes-physically-right-then-well-see"
+  },
   {
    "team": "GB",
    "tag": "Injury",
