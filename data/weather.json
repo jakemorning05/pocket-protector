@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 2, 9:44 PM ET",
+ "asof": "Wed, Dec 2, 10:46 PM ET",
  "source": "Open-Meteo (open-meteo.com), CC BY 4.0",
  "errors": [],
  "roofs": {
@@ -1622,130 +1622,130 @@
    "wind": 6.8,
    "gust": 15,
    "precip": 0.0,
-   "pp": 0,
+   "pp": 1,
    "snow": false,
    "code": 1,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_CIN_CLE": {
    "temp": 57,
    "wind": 6.2,
    "gust": 13,
    "precip": 0.19,
-   "pp": 76,
+   "pp": 79,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_DAL_SEA": {
    "temp": 43,
    "wind": 2.0,
    "gust": 1,
    "precip": 0.0,
-   "pp": 1,
+   "pp": 4,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_HOU_PIT": {
    "temp": 60,
    "wind": 13.9,
    "gust": 39,
    "precip": 0.29,
-   "pp": 94,
+   "pp": 97,
    "snow": false,
    "code": 61,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_JAX_CHI": {
    "temp": 48,
    "wind": 13.1,
    "gust": 28,
    "precip": 0.77,
-   "pp": 90,
+   "pp": 95,
    "snow": false,
    "code": 63,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_LAC_TB": {
    "temp": 85,
    "wind": 11.6,
    "gust": 14,
    "precip": 0.0,
-   "pp": 1,
+   "pp": 0,
    "snow": false,
    "code": 0,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_MIA_DEN": {
    "temp": 35,
    "wind": 3.0,
    "gust": 3,
    "precip": 0.0,
-   "pp": 41,
+   "pp": 35,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_SF_NYG": {
    "temp": 50,
    "wind": 8.3,
    "gust": 12,
    "precip": 0.0,
-   "pp": 10,
+   "pp": 8,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_13_WAS_TEN": {
    "temp": 68,
    "wind": 15.5,
    "gust": 34,
    "precip": 0.59,
-   "pp": 96,
+   "pp": 98,
    "snow": false,
    "code": 82,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_ATL_CLE": {
    "temp": 49,
    "wind": 11.6,
    "gust": 25,
    "precip": 0.07,
-   "pp": 10,
+   "pp": 12,
    "snow": false,
    "code": 51,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_BUF_GB": {
    "temp": 31,
@@ -1758,72 +1758,72 @@
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_CHI_MIA": {
    "temp": 78,
    "wind": 17.7,
    "gust": 20,
    "precip": 0.01,
-   "pp": 28,
+   "pp": 25,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_DEN_NYJ": {
    "temp": 51,
    "wind": 9.9,
    "gust": 19,
    "precip": 0.0,
-   "pp": 10,
+   "pp": 7,
    "snow": false,
    "code": 0,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_HOU_WAS": {
    "temp": 55,
    "wind": 9.4,
    "gust": 17,
    "precip": 0.0,
-   "pp": 9,
+   "pp": 7,
    "snow": false,
    "code": 1,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_IND_PHI": {
    "temp": 53,
    "wind": 10.4,
    "gust": 18,
    "precip": 0.0,
-   "pp": 9,
+   "pp": 6,
    "snow": false,
    "code": 2,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_KC_CIN": {
    "temp": 57,
    "wind": 10.7,
    "gust": 29,
    "precip": 0.0,
-   "pp": 8,
+   "pp": 12,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_LA_SF": {
    "temp": 56,
@@ -1836,46 +1836,46 @@
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_MIN_NE": {
    "temp": 38,
    "wind": 6.8,
    "gust": 19,
    "precip": 0.02,
-   "pp": 25,
+   "pp": 36,
    "snow": false,
    "code": 51,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_NO_CAR": {
    "temp": 58,
    "wind": 5.6,
    "gust": 15,
    "precip": 0.0,
-   "pp": 8,
+   "pp": 9,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_NYG_SEA": {
    "temp": 41,
    "wind": 6.9,
    "gust": 12,
    "precip": 0.0,
-   "pp": 24,
+   "pp": 22,
    "snow": false,
    "code": 3,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_PIT_JAX": {
    "temp": 68,
@@ -1888,20 +1888,20 @@
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   },
   "2026_14_TB_BAL": {
    "temp": 54,
    "wind": 8.1,
    "gust": 15,
    "precip": 0.0,
-   "pp": 10,
+   "pp": 7,
    "snow": false,
    "code": 1,
    "roof": "outdoors",
    "src": "forecast",
    "final": false,
-   "fetched": "2026-12-02 21:44"
+   "fetched": "2026-12-02 22:46"
   }
  }
 }
