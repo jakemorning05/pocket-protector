@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 3, 10:15 AM ET",
+ "asof": "Thu, Dec 3, 12:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -10,7 +10,8 @@
   "Xavier Legette",
   "Dallas Goedert",
   "Jeremiyah Love",
-  "Kenny Gainwell"
+  "Kenny Gainwell",
+  "DeShon Elliott"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -57,7 +58,7 @@
   "Dyami Brown": "Back at practice, per PFT.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
   "Isiah Pacheco": "Lions opened his practice window, per Schefter.",
-  "DeShon Elliott": "Headed to IR and likely out for the season, per PFT. That's the report, not an official designation yet.",
+  "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.",
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Harold Fannin": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
@@ -89,6 +90,13 @@
   "Josh Jacobs": "Broken ring finger; limited at Wednesday practice and testing a protective device, could return Sunday vs. NO (PFT, Dec 2)"
  },
  "items": [
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "The Steelers officially placed S DeShon Elliott on injured reserve, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 3",
+   "url": "https://x.com/AdamSchefter/status/2128534408181514334"
+  },
   {
    "team": "DET",
    "tag": "Roster",
@@ -1751,9 +1759,9 @@
    "team": "PIT",
    "pos": "S",
    "game": "2026_13_HOU_PIT",
-   "status": "Headed to IR",
-   "note": "Likely out for the season, per PFT. Not an official designation yet.",
-   "src": "Pro Football Talk, Dec 2"
+   "status": "IR",
+   "note": "Officially placed on injured reserve, per Schefter.",
+   "src": "Adam Schefter, Dec 3"
   },
   {
    "player": "Dallas Goedert",
