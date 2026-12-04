@@ -364,7 +364,8 @@ def build(params=None, out_path=None, write_extras=True):
             if grp in ('OL', 'SK', 'RB'): gsum[grp] += wo
             elif grp in ('DL', 'LB', 'DB'): gsum[grp] += wd
         inj_load[(2026, nw, t)] = (off, dfn) + tuple(gsum[g] for g in INJ_GROUPS)
-    back_now = {t: sorted(AV.back(t)) for t in TEAMS if AV.back(t)}
+    back_now = {t: sorted(k for k, why in AV.back(t).items() if why.startswith(('news', 'overrides'))) for t in TEAMS}
+    back_now = {t: v for t, v in back_now.items() if v}
     if write_extras and back_now:
         print('availability: playing again per news / report:', '; '.join(f"{t} {', '.join(v)}" for t, v in sorted(back_now.items())))
 
