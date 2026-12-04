@@ -1,6 +1,6 @@
 {
  "week": 13,
- "asof": "Thu, Dec 3, 6:18 PM ET",
+ "asof": "Thu, Dec 3, 11:01 PM ET",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -22,6 +22,18 @@
      "games": 11
     },
     {
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 109.5,
+     "proj": 96.1,
+     "p_over": 0.289,
+     "conf": 0.606,
+     "side": "Under",
+     "games": 8
+    },
+    {
      "player": "Rashee Rice",
      "team": "KC",
      "pos": "WR",
@@ -36,16 +48,16 @@
    ],
    "td": [
     {
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "pos": "RB",
+     "p": 0.69
+    },
+    {
      "player": "Kyren Williams",
      "team": "LA",
      "pos": "RB",
      "p": 0.51
-    },
-    {
-     "player": "Blake Corum",
-     "team": "LA",
-     "pos": "RB",
-     "p": 0.494
     }
    ]
   },
@@ -387,18 +399,6 @@
      "games": 11
     },
     {
-     "player": "Antonio Williams",
-     "team": "WAS",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 32.5,
-     "proj": 52.6,
-     "p_over": 0.655,
-     "conf": 0.578,
-     "side": "Over",
-     "games": 11
-    },
-    {
      "player": "Jayden Daniels",
      "team": "WAS",
      "pos": "QB",
@@ -409,6 +409,18 @@
      "conf": 0.572,
      "side": "Over",
      "games": 9
+    },
+    {
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 74.5,
+     "proj": 72.4,
+     "p_over": 0.391,
+     "conf": 0.554,
+     "side": "Under",
+     "games": 11
     }
    ],
    "td": [
