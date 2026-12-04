@@ -39,7 +39,6 @@
   "Tee Higgins": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
   "Carson Beck": "Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.",
   "Kenneth Walker III": "Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.",
-  "Trey Smith": "Officially ruled out Thursday vs the Rams, per Fowler.",
   "Deebo Samuel": "Shoulder; did not practice Thursday (PFT, Dec 3)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Kyren Williams": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
@@ -72,7 +71,6 @@
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
-  "Jaylon Moore": "Officially ruled out Thursday vs the Rams, per Fowler.",
   "Abdul Carter": "Neck; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "Malik Nabers": "Heel; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "Cam Skattebo": "Calf; missed Thursday practice for a second straight day (PFT, Dec 3)",
@@ -1747,42 +1745,6 @@
    "src": "Pro Football Talk, Dec 2"
   },
   {
-   "player": "Kyren Williams",
-   "team": "LA",
-   "pos": "RB",
-   "game": "2026_13_KC_LA",
-   "status": "Good to go",
-   "note": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
-   "src": "Adam Schefter, Dec 2"
-  },
-  {
-   "player": "Tyler Higbee",
-   "team": "LA",
-   "pos": "TE",
-   "game": "2026_13_KC_LA",
-   "status": "Good to go",
-   "note": "Chest; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
-   "src": "Adam Schefter, Dec 2"
-  },
-  {
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "pos": "RB",
-   "game": "2026_13_KC_LA",
-   "status": "Good to go",
-   "note": "Off the injury report for Thursday vs the Rams (groin), per Schefter.",
-   "src": "Adam Schefter, Dec 2"
-  },
-  {
-   "player": "Trey Smith",
-   "team": "KC",
-   "pos": "OG",
-   "game": "2026_13_KC_LA",
-   "status": "Ruled out",
-   "note": "Officially ruled out Thursday vs the Rams, per Fowler. Confirms Reid's earlier lean.",
-   "src": "Jeremy Fowler, Dec 2"
-  },
-  {
    "player": "Dominick Puni",
    "team": "SF",
    "pos": "OG",
@@ -1934,15 +1896,6 @@
    "status": "IR",
    "note": "Shoulder; placed on IR, out at least four weeks, per Schefter.",
    "src": "Adam Schefter, Dec 2"
-  },
-  {
-   "player": "Jaylon Moore",
-   "team": "KC",
-   "pos": "OL",
-   "game": "2026_13_KC_LA",
-   "status": "Ruled out",
-   "note": "Officially ruled out Thursday vs the Rams, per Fowler.",
-   "src": "Jeremy Fowler, Dec 2"
   },
   {
    "player": "Abdul Carter",

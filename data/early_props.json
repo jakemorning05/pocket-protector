@@ -1,66 +1,7 @@
 {
  "week": 13,
- "asof": "Thu, Dec 3, 11:01 PM ET",
+ "asof": "Fri, Dec 4, 8:37 AM ET",
  "games": [
-  {
-   "id": "2026_13_KC_LA",
-   "a": "KC",
-   "h": "LA",
-   "day": "2026-12-03",
-   "time": "20:15",
-   "leans": [
-    {
-     "player": "Travis Kelce",
-     "team": "KC",
-     "pos": "TE",
-     "stat": "rec_yds",
-     "line": 67.5,
-     "proj": 47.1,
-     "p_over": 0.245,
-     "conf": 0.627,
-     "side": "Under",
-     "games": 11
-    },
-    {
-     "player": "Kenneth Walker III",
-     "team": "KC",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 109.5,
-     "proj": 96.1,
-     "p_over": 0.289,
-     "conf": 0.606,
-     "side": "Under",
-     "games": 8
-    },
-    {
-     "player": "Rashee Rice",
-     "team": "KC",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 53.5,
-     "proj": 50.5,
-     "p_over": 0.392,
-     "conf": 0.554,
-     "side": "Under",
-     "games": 8
-    }
-   ],
-   "td": [
-    {
-     "player": "Kenneth Walker III",
-     "team": "KC",
-     "pos": "RB",
-     "p": 0.69
-    },
-    {
-     "player": "Kyren Williams",
-     "team": "LA",
-     "pos": "RB",
-     "p": 0.51
-    }
-   ]
-  },
   {
    "id": "2026_13_CIN_CLE",
    "a": "CIN",
@@ -86,7 +27,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 282.5,
-     "proj": 273.2,
+     "proj": 273.3,
      "p_over": 0.374,
      "conf": 0.563,
      "side": "Under",
@@ -133,9 +74,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 279.5,
-     "proj": 260.3,
-     "p_over": 0.36,
-     "conf": 0.57,
+     "proj": 260.4,
+     "p_over": 0.358,
+     "conf": 0.571,
      "side": "Under",
      "games": 11
     },
@@ -163,7 +104,7 @@
      "player": "Bijan Robinson",
      "team": "ATL",
      "pos": "RB",
-     "p": 0.525
+     "p": 0.524
     }
    ]
   },
@@ -251,9 +192,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 274.5,
-     "proj": 253.6,
-     "p_over": 0.37,
-     "conf": 0.565,
+     "proj": 253.7,
+     "p_over": 0.369,
+     "conf": 0.566,
      "side": "Under",
      "games": 8
     }
@@ -316,7 +257,7 @@
      "player": "Omarion Hampton",
      "team": "LAC",
      "pos": "RB",
-     "p": 0.402
+     "p": 0.401
     }
    ]
   },
@@ -345,9 +286,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 243.5,
-     "proj": 204.0,
-     "p_over": 0.326,
-     "conf": 0.587,
+     "proj": 204.1,
+     "p_over": 0.328,
+     "conf": 0.586,
      "side": "Under",
      "games": 7
     },
@@ -392,7 +333,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 183.5,
-     "proj": 208.1,
+     "proj": 208.2,
      "p_over": 0.671,
      "conf": 0.586,
      "side": "Over",
@@ -404,9 +345,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 217.5,
-     "proj": 257.9,
-     "p_over": 0.645,
-     "conf": 0.572,
+     "proj": 258.0,
+     "p_over": 0.648,
+     "conf": 0.574,
      "side": "Over",
      "games": 9
     },
@@ -486,7 +427,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 169.5,
-     "proj": 223.8,
+     "proj": 223.9,
      "p_over": 0.781,
      "conf": 0.641,
      "side": "Over",
@@ -522,13 +463,13 @@
      "player": "DeVonta Smith",
      "team": "PHI",
      "pos": "WR",
-     "p": 0.44
+     "p": 0.439
     },
     {
      "player": "Saquon Barkley",
      "team": "PHI",
      "pos": "RB",
-     "p": 0.358
+     "p": 0.357
     }
    ]
   },
@@ -545,7 +486,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 48.5,
-     "proj": 29.7,
+     "proj": 29.8,
      "p_over": 0.203,
      "conf": 0.649,
      "side": "Under",
@@ -570,7 +511,7 @@
      "stat": "rec_yds",
      "line": 67.5,
      "proj": 60.6,
-     "p_over": 0.37,
+     "p_over": 0.371,
      "conf": 0.565,
      "side": "Under",
      "games": 9
@@ -604,9 +545,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 281.5,
-     "proj": 251.5,
-     "p_over": 0.333,
-     "conf": 0.583,
+     "proj": 251.6,
+     "p_over": 0.332,
+     "conf": 0.584,
      "side": "Under",
      "games": 11
     },
@@ -616,8 +557,8 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 245.5,
-     "proj": 215.9,
-     "p_over": 0.378,
+     "proj": 216.0,
+     "p_over": 0.377,
      "conf": 0.561,
      "side": "Under",
      "games": 12
@@ -664,8 +605,8 @@
      "stat": "rec_yds",
      "line": 74.5,
      "proj": 63.2,
-     "p_over": 0.341,
-     "conf": 0.58,
+     "p_over": 0.342,
+     "conf": 0.579,
      "side": "Under",
      "games": 9
     },
@@ -687,9 +628,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 274.5,
-     "proj": 261.0,
-     "p_over": 0.384,
-     "conf": 0.558,
+     "proj": 261.1,
+     "p_over": 0.386,
+     "conf": 0.557,
      "side": "Under",
      "games": 11
     }
@@ -705,7 +646,7 @@
      "player": "David Montgomery",
      "team": "HOU",
      "pos": "RB",
-     "p": 0.36
+     "p": 0.359
     }
    ]
   },
@@ -722,8 +663,8 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 285.5,
-     "proj": 229.3,
-     "p_over": 0.237,
+     "proj": 229.4,
+     "p_over": 0.239,
      "conf": 0.631,
      "side": "Under",
      "games": 12
@@ -746,8 +687,8 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 203.5,
-     "proj": 235.0,
-     "p_over": 0.657,
+     "proj": 235.2,
+     "p_over": 0.655,
      "conf": 0.578,
      "side": "Over",
      "games": 8

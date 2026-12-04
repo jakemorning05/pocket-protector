@@ -484,5 +484,68 @@
   "name": "Tetairoa McMillan",
   "why": "2026_12_CAR_TB is final",
   "source": "Panthers.com, Nov 28"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "watch",
+  "team": "LA",
+  "name": "Kyren Williams",
+  "why": "2026_13_KC_LA is final",
+  "source": "Adam Schefter, Dec 2"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "watch",
+  "team": "LA",
+  "name": "Tyler Higbee",
+  "why": "2026_13_KC_LA is final",
+  "source": "Adam Schefter, Dec 2"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "watch",
+  "team": "KC",
+  "name": "Kenneth Walker III",
+  "why": "2026_13_KC_LA is final",
+  "source": "Adam Schefter, Dec 2"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "watch",
+  "team": "KC",
+  "name": "Trey Smith",
+  "why": "2026_13_KC_LA is final",
+  "source": "Jeremy Fowler, Dec 2"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "watch",
+  "team": "KC",
+  "name": "Jaylon Moore",
+  "why": "2026_13_KC_LA is final",
+  "source": "Jeremy Fowler, Dec 2"
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "flag",
+  "team": "KC",
+  "name": "Trey Smith",
+  "why": "game-status note; KC has played since (2026_13_KC_LA)",
+  "source": "Officially ruled out Thursday vs the Rams, per Fowler."
+ },
+ {
+  "date": "2026-12-04",
+  "week": 13,
+  "what": "flag",
+  "team": "KC",
+  "name": "Jaylon Moore",
+  "why": "game-status note; KC has played since (2026_13_KC_LA)",
+  "source": "Officially ruled out Thursday vs the Rams, per Fowler."
  }
 ]

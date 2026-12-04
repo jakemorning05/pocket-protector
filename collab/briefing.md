@@ -1,26 +1,25 @@
 # Model briefing (updated Thu, Dec 3, 6:15 PM ET)
 
-- Picking winners this season: 126-52. Betting favorites on the same games: 122-56.
+- Picking winners this season: 126-53. Betting favorites on the same games: 122-57.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
 
 ## Week 13 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| KC @ LA | 2026-12-03 20:15 | Patrick Mahomes / Matthew Stafford | 53% | 52% | +0.9 | -1.5 | 48.2 | 43.5 |
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 20% | 25% | -10.7 | +7.0 | 40.3 | 42.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 32% | 31% | -6.0 | +5.5 | 53.8 | 54.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 20% | 25% | -10.7 | +7.0 | 41.4 | 42.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 32% | 32% | -6.0 | +4.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 28% | 30% | -7.5 | +5.5 | 44.2 | 43.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 50% | 59% | +0.0 | -3.0 | 48.3 | 44.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 72% | +10.3 | -6.0 | 40.2 | 41.5 |
-| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 40% | 27% | -3.3 | +6.5 | 43.7 | 46.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 32% | 36% | -5.9 | +3.5 | 43.9 | 43.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.9 | -16.5 | 37.1 | 36.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 50% | 59% | +0.0 | -3.0 | 49.6 | 44.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 79% | 72% | +10.3 | -6.0 | 40.4 | 41.5 |
+| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 40% | 27% | -3.3 | +6.5 | 43.9 | 46.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 32% | 35% | -5.9 | +3.5 | 44.4 | 43.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 89% | +17.9 | -16.5 | 37.7 | 36.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 41% | 35% | -3.0 | +4.5 | 39.7 | 38.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 21% | 20% | -10.4 | +8.5 | 46.7 | 44.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 21% | 19% | -10.4 | +8.5 | 46.6 | 44.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 67% | 73% | +5.6 | -7.0 | 45.3 | 44.5 |
-| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 42% | 45% | -2.5 | +2.5 | 37.8 | 37.5 |
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 66% | 71% | +5.5 | -6.5 | 49.2 | 51.5 |
+| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 42% | 45% | -2.5 | +2.5 | 38.0 | 37.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 66% | 71% | +5.2 | -6.5 | 49.1 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -54,7 +53,6 @@
 - Tee Higgins: Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - Carson Beck: Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.
 - Kenneth Walker III: Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.
-- Trey Smith: Officially ruled out Thursday vs the Rams, per Fowler.
 - Deebo Samuel: Shoulder; did not practice Thursday (PFT, Dec 3)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Kyren Williams: Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
@@ -87,7 +85,6 @@
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
-- Jaylon Moore: Officially ruled out Thursday vs the Rams, per Fowler.
 - Abdul Carter: Neck; missed Thursday practice for a second straight day (PFT, Dec 3)
 - Malik Nabers: Heel; missed Thursday practice for a second straight day (PFT, Dec 3)
 - Cam Skattebo: Calf; missed Thursday practice for a second straight day (PFT, Dec 3)
