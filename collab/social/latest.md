@@ -1,4 +1,4 @@
-# Latest social pack: Friday, Week 13 (Fri Dec 4, 4:28 PM ET)
+# Latest social pack: Friday, Week 13 (Fri Dec 4, 4:47 PM ET)
 
 **When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
 
