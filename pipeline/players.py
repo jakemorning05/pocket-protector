@@ -163,10 +163,12 @@ def project_new_qb(name, team, opp_team, H, lg, opp, q_new):
     return r
 
 
-def add_returning(pool, H, team, week):
-    """Add players listed in overrides.json 'returning' (back from injury after missing the team's recent games) to a team's
-    candidate pool, with usage from their last 4 games played. Returns the pool and the ids added."""
+def add_returning(pool, H, team, week, extra=()):
+    """Add players back from injury after missing the team's recent games to a team's candidate pool, with usage from their
+    last 4 games played: overrides.json 'returning' plus `extra` (availability.returning_regulars: regulars the news or
+    this week's report says are playing). Returns the pool and the ids added."""
     names = [r.get('name') for r in OVR.get('returning', []) if isinstance(r, dict) and r.get('team') == team and week <= r.get('through_week', 99)]
+    names += [n for n in extra if n not in names]
     x = H[(H.team == team) & H.player_display_name.isin(names)]
     if x.empty: return pool, set()
     agg = dict(grp=('grp', 'first'), car=('carries', 'mean'), tg=('targets', 'mean'))
@@ -224,9 +226,13 @@ if __name__ == '__main__':
     cur = json.load(open(f'{D}/current.json'))
     inj = pd.read_csv(f'{D}/injuries_2026.csv'); inj['team'] = inj.team.replace(FIX)
     last_wk = int(inj.week.max())
-    out_ids = set(inj[(inj.week == last_wk) & inj.report_status.isin(['Out', 'Doubtful'])].gsis_id)
     last_played = int(W.week.max())
     H, lg, opp = build_context(last_played + 1)
+    import availability as A
+    AV = A.Availability(A.next_games_from_site(site))
+    _names = H.groupby('player_id').player_display_name.last()
+    _team = H.sort_values('week').groupby('player_id').team.last()
+    out_ids = {pid for pid, t in _team.items() if A.norm(_names.get(pid, '')) in AV.out(t)}
     # next unplayed game per team
     nxt = {}
     for g in site['games']:
@@ -243,7 +249,7 @@ if __name__ == '__main__':
         names = H.groupby('player_id').player_display_name.last()
         manual_out = set(json.load(open(f'{D}/news.json'))['outs']) | {x.get('name') for x in OVR.get('players_out', []) if isinstance(x, dict) and x.get('team') == t}
         pool = pool[~pool.player_id.map(names).isin(manual_out)]
-        pool, back = add_returning(pool, H, t, gwk)
+        pool, back = add_returning(pool, H, t, gwk, extra=A.returning_regulars(H, t, AV))
         # starting QB from the model's current starters (handles injuries and trades)
         qname = cur['qb'][t]['qb']
         qrow = H[(H.grp == 'QB') & (H.player_display_name == qname)]

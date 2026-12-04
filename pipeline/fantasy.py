@@ -2,6 +2,7 @@
 import json, os, math
 import numpy as np, pandas as pd
 import players as P
+import availability as A
 
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 site = json.load(open(f'{D}/site_data.json'))
@@ -9,13 +10,19 @@ cur = json.load(open(f'{D}/current.json'))
 cal = json.load(open(f'{D}/prop_cal.json'))
 inj = pd.read_csv(f'{D}/injuries_2026.csv'); inj['team'] = inj.team.replace(P.FIX)
 last_inj = int(inj.week.max())
-out_ids = set(inj[(inj.week == last_inj) & inj.report_status.isin(['Out', 'Doubtful'])].gsis_id)
 q_ids = set(inj[(inj.week == last_inj) & (inj.report_status == 'Questionable')].gsis_id)
 NEWS = json.load(open(f'{D}/news.json'))
 
 W = P.W
 last_played = int(W.week.max())
 H, lg, opp = P.build_context(last_played + 1)
+# who's out / back for each team's next game: official report (carried forward only while this week's isn't out, minus
+# players the news says are playing), news.json watch list + late-news injuries, overrides.json (pipeline/availability.py)
+AV = A.Availability(A.next_games_from_site(site))
+_NAMES = H.groupby('player_id').player_display_name.last()
+_TEAM = H.sort_values('week').groupby('player_id').team.last()
+out_ids = {pid for pid, t in _TEAM.items() if A.norm(_NAMES.get(pid, '')) in AV.out(t)}
+q_ids -= {pid for pid, t in _TEAM.items() if A.norm(_NAMES.get(pid, '')) in AV.back(t)}
 unplayed = [g for g in site['games'] if g['hs'] is None]
 cw = min(g['wk'] for g in unplayed)
 # the week the rest-of-season totals start from: the coming week, unless most of it is already played (only Monday night left)
@@ -55,7 +62,7 @@ def pool(team, wk):
     pl = pl[~pl.player_id.isin(out_ids)]
     names = H.groupby('player_id').player_display_name.last()
     pl = pl[~pl.player_id.map(names).isin(set(NEWS['outs']) | OUT_BY_TEAM.get(team, set()))]
-    pl, back = P.add_returning(pl, H, team, wk)   # back from injury after missing recent games (overrides.json 'returning')
+    pl, back = P.add_returning(pl, H, team, wk, extra=A.returning_regulars(H, team, AV))   # back after missing recent games
     ids = []
     qname = cur['qb'][team]['qb']
     qrow = H[(H.grp == 'QB') & (H.player_display_name == qname)]

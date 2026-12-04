@@ -116,6 +116,14 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   week: QB mismatches (last start vs the model's starter, official-report or watch-list status, overrides ending), outs
   past their stated window, and the week's official Out/Doubtful regulars. It never edits qb_starters: read it at each
   refresh and make those calls by hand.
+- **Who's out / who's back** (pipeline/availability.py, used by features.py, players.py and fantasy.py): one answer per team for
+  its next game. Official report Out/Doubtful (last week's carries forward only until this week's is in the data, and never
+  for a player the news says is playing), plus news.json watch statuses for that game (Ruled out / IR / Week to week / Out
+  count as out; Good to go / Activated / Expected to play / Full count as playing; practice notes are neutral) and late-news
+  injuries, plus overrides.json players_out (still counted from the player's last 3 games, so traded players keep counting
+  against the old team) and returning. Regulars who missed the last two games and are back per the news or this week's
+  report are added to fantasy and prop projections automatically, so the 'returning' list is only needed when the news
+  doesn't say it. Test: python3 scripts/test_availability.py (also runs in update.sh).
 - **Privacy policy and terms** (legal.py → docs/privacy.html, docs/terms.html; linked from every footer and About): plain-language
   pages that describe what the site really does. Update them (and `UPDATED` in legal.py) when that changes: a new form, a new
   outside service the browser talks to (today: Cloudflare analytics, Google Fonts, ESPN live scores, Substack), ads, accounts or

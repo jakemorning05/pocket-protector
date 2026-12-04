@@ -3,6 +3,7 @@
 Output: data/features.pkl (one row per game, home perspective) and data/ratings_now.pkl (current team ratings).
 """
 import pandas as pd, numpy as np, os, re, math, json
+import availability
 
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 FIX = {'SD': 'LAC', 'OAK': 'LV', 'STL': 'LA', 'LAR': 'LA'}
@@ -313,39 +314,59 @@ def build(params=None, out_path=None, write_extras=True):
     for i, g in sch[(sch.season == 2026) & ~sch.played].iterrows():
         sch.at[i, 'home_qb_id'], sch.at[i, 'home_qb_name'] = starter(g.home_team, g.week)
         sch.at[i, 'away_qb_id'], sch.at[i, 'away_qb_name'] = starter(g.away_team, g.week)
-    # next week's injury report isn't out yet: carry the latest report forward one week
-    # players reported out in the news (not yet on an official report): add their recent snap share
-    # Each team's outs go on its NEXT game's week. (A midweek game can put that week into the official feed before the
-    # rest of the league plays, so one league-wide "last report + 1" week would push other teams' outs a week late.)
-    MANUAL_OUT = [(p['team'], p['name'], p.get('side', 'off')) for p in OV.get('players_out', [])]
-    nxt = {}
-    for g in sch[(sch.season == 2026) & ~sch.played].itertuples():
-        for t in (g.home_team, g.away_team): nxt[t] = min(nxt.get(t, 99), g.week)
+    # Each team's NEXT game gets its injury load from pipeline/availability.py, which combines the official report (last
+    # week's carried forward when this week's isn't in the data yet, minus players the news says are playing again), the
+    # news.json watch list and late-news injuries, and overrides.json players_out. Quarterbacks go through qb_starters.
+    nxt, nxt_gid = {}, {}
+    for g in sch[(sch.season == 2026) & ~sch.played].sort_values(['week', 'gameday']).itertuples():
+        for t in (g.home_team, g.away_team):
+            if t not in nxt: nxt[t], nxt_gid[t] = g.week, g.game_id
+    AV = availability.Availability({t: (nxt_gid[t], nxt[t]) for t in nxt})
+    sn26 = pd.read_csv(f'{D}/snap_counts_2026.csv'); sn26['team'] = sn26.team.replace(FIX); sn26['key'] = sn26.player.map(norm)
+    sn26 = sn26[sn26.game_type == 'REG'] if 'game_type' in sn26.columns else sn26
+    rep_pos = {}
     try:
         i26 = pd.read_csv(f'{D}/injuries_2026.csv'); i26['team'] = i26.team.replace(FIX)
-        listed = {(w, t, norm(n)) for w, t, n, st in zip(i26.week, i26.team, i26.full_name, i26.report_status) if st in ('Out', 'Doubtful')}
+        rep_pos = {(t, norm(n)): p for t, n, p in zip(i26.team, i26.full_name, i26.position)}
     except FileNotFoundError:
-        listed = set()
-    for t in TEAMS:  # no official statuses yet for the next game: carry the team's previous report forward one week
+        pass
+    # overrides.json players_out keep their original rule: the player's share over his last 3 games for that team, however
+    # long ago (a traded player keeps counting against his old team while he's listed). Everything else uses the 3 weeks
+    # before the game, like the official-report history the model was tuned on.
+    PO = {(o['team'], norm(o['name'])) for o in OV.get('players_out', []) if isinstance(o, dict)}
+    for t in TEAMS:
         nw = nxt.get(t)
-        if nw and (2026, nw, t) not in inj_load and (2026, nw - 1, t) in inj_load:
-            inj_load[(2026, nw, t)] = inj_load[(2026, nw - 1, t)]
-    sn26 = pd.read_csv(f'{D}/snap_counts_2026.csv'); sn26['team'] = sn26.team.replace(FIX)
-    for team, name, side in MANUAL_OUT:
-        nw = nxt.get(team)
         if not nw: continue
-        if (nw, team, norm(name)) in listed or (nw - 1, team, norm(name)) in listed:
-            continue  # already counted from the official report
-        x = sn26[(sn26.team == team) & (sn26.player == name)].sort_values('week').tail(3)
-        if len(x) and (x.position == 'QB').any():
-            continue  # quarterback changes go through qb_starters, not the injury load
-        share = float(x.offense_pct.mean() if side == 'off' else x.defense_pct.mean()) if len(x) else 0.0
-        if not len(x):
-            print(f'WARNING overrides.json: no snap counts found for {name} ({team})')
-        key = (2026, nw, team)
-        base = list(inj_load.get(key, ZERO))
-        base[0] += share if side == 'off' else 0; base[1] += share if side == 'def' else 0
-        inj_load[key] = tuple(base)
+        prev = sn26[(sn26.team == t) & (sn26.week < nw) & (sn26.week >= nw - 3)]
+        sh = prev.groupby('key')[['offense_pct', 'defense_pct']].mean()
+        pos_of = prev.sort_values('week').groupby('key').position.last()
+        off = dfn = 0.0
+        gsum = dict.fromkeys(INJ_GROUPS, 0.0)
+        for key, why in AV.out(t).items():
+            pos = rep_pos.get((t, key)) or pos_of.get(key)
+            if pos == 'QB': continue   # quarterback changes go through qb_starters, not the injury load
+            mine = sn26[(sn26.team == t) & (sn26.key == key) & (sn26.week < nw)].sort_values('week')
+            if (t, key) in PO:
+                if not len(mine):
+                    print(f'WARNING overrides.json: no snap counts found for {key} ({t})')
+                    continue
+                pos = pos or mine.position.iloc[-1]
+                if pos == 'QB': continue
+                wo, wd = float(mine.tail(3).offense_pct.mean()), float(mine.tail(3).defense_pct.mean())
+            elif key in sh.index:
+                wo, wd = float(sh.loc[key, 'offense_pct']), float(sh.loc[key, 'defense_pct'])
+            else:
+                if not len(mine) and 'news' in why:
+                    print(f'note availability: no 2026 snap counts for {key} ({t}, {why})')
+                continue
+            off += wo; dfn += wd
+            grp = POS_GROUP.get(pos)
+            if grp in ('OL', 'SK', 'RB'): gsum[grp] += wo
+            elif grp in ('DL', 'LB', 'DB'): gsum[grp] += wd
+        inj_load[(2026, nw, t)] = (off, dfn) + tuple(gsum[g] for g in INJ_GROUPS)
+    back_now = {t: sorted(AV.back(t)) for t in TEAMS if AV.back(t)}
+    if write_extras and back_now:
+        print('availability: playing again per news / report:', '; '.join(f"{t} {', '.join(v)}" for t, v in sorted(back_now.items())))
 
     # ---------- assemble ----------
     out = []

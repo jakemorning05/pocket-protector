@@ -34,6 +34,7 @@ SAT="${PP_SATURDAY:-auto}"
 if [ "$SAT" = auto ]; then if [ "$(TZ=America/New_York date +%u)" = 6 ]; then SAT=1; else SAT=0; fi; fi
 
 echo "Rebuilding model outputs"
+"${PYTHON:-python3}" scripts/test_availability.py > /tmp/availability_test.log 2>&1 || { echo "WARNING: availability test failed"; cat /tmp/availability_test.log; }
 rm -f data/inj_cache.pkl   # injury reports may have changed
 PY="${PYTHON:-python3}"
 cd pipeline
