@@ -1,34 +1,32 @@
-# Latest social pack: Thursday, Week 13 (Thu Dec 3, 5:41 PM ET)
+# Latest social pack: Friday, Week 13 (Fri Dec 4, 4:28 PM ET)
 
-**When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
+**When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week13_kc_la
+## X card: week13_picks
 
-1 image: x/week13_kc_la.png
-
-Caption:
-
-```
-Thursday night: Chiefs at Rams 🏈
-
-Model: Rams 53%, projects KC 24-25 LA
-Top prop lean: Travis Kelce Under 67.5 receiving yds (model 47)
-Model this season: 126-52 · logged props 74-78
-
-Full preview: https://pocketprotector.live/
-```
-
-## TikTok: tnf
-
-1 image: tiktok-tnf/week13-kc-la-fantasy.png
+1 image: x/week13_picks.png
 
 Caption:
 
 ```
-Chiefs @ Rams fantasy preview 🏈 Our model’s top projected players for Thursday night. Who are you starting? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #tnf #week13
+Week 13 picks from the Pocket Protector model 🏈 Every game left, the side it likes and how sure it is.
+
+Last week: 9-7 · Season: 126-53
+
+Full breakdown: https://pocketprotector.live/
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-thu).
+## TikTok: rankings
+
+6 images: tiktok-rankings/00-cover.png, tiktok-rankings/01-qb.png, tiktok-rankings/02-rb.png, tiktok-rankings/03-wr.png, tiktok-rankings/04-te.png, tiktok-rankings/05-end.png · QB1 Joe Burrow, RB1 Jahmyr Gibbs, WR1 Jaxon Smith-Njigba, TE1 Trey McBride
+
+Caption:
+
+```
+Week 13 fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #fantasyrankings #week13
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-fri).
