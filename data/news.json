@@ -1543,11 +1543,99 @@
  "injuries": [
   {
    "team": "ARI",
+   "name": "Carson Beck",
+   "pos": "QB",
+   "status": "Out",
+   "injury": "Back",
+   "snap": 1.0
+  },
+  {
+   "team": "ARI",
    "name": "Michael Wilson",
    "pos": "WR",
    "status": "Out",
    "injury": "Fractured vertebra (late news)",
    "snap": 0.9
+  },
+  {
+   "team": "ARI",
+   "name": "Jon Gaines II",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.86
+  },
+  {
+   "team": "ATL",
+   "name": "Matthew Bergeron",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 1.0
+  },
+  {
+   "team": "ATL",
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 1.0
+  },
+  {
+   "team": "ATL",
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.76
+  },
+  {
+   "team": "ATL",
+   "name": "Cameron Thomas",
+   "pos": "DE",
+   "status": "Questionable",
+   "injury": "Groin",
+   "snap": 0.71
+  },
+  {
+   "team": "BUF",
+   "name": "Christian Benford",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Groin",
+   "snap": 0.74
+  },
+  {
+   "team": "CAR",
+   "name": "Monroe Freeling",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 1.0
+  },
+  {
+   "team": "CAR",
+   "name": "Rasheed Walker",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Groin",
+   "snap": 0.97
+  },
+  {
+   "team": "CAR",
+   "name": "Bobby Okereke",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Foot",
+   "snap": 0.96
+  },
+  {
+   "team": "CHI",
+   "name": "Darnell Wright",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Calf",
+   "snap": 0.99
   },
   {
    "team": "CHI",
@@ -1558,12 +1646,180 @@
    "snap": 0.74
   },
   {
+   "team": "CHI",
+   "name": "Kyler Gordon",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.65
+  },
+  {
+   "team": "CHI",
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.63
+  },
+  {
+   "team": "CIN",
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.98
+  },
+  {
+   "team": "CIN",
+   "name": "Demetrius Knight Jr.",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.82
+  },
+  {
+   "team": "CIN",
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Hamstring",
+   "snap": 0.81
+  },
+  {
+   "team": "CLE",
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Quadricep",
+   "snap": 0.87
+  },
+  {
+   "team": "CLE",
+   "name": "Harold Fannin Jr.",
+   "pos": "TE",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.85
+  },
+  {
+   "team": "DET",
+   "name": "Brian Branch",
+   "pos": "S",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.99
+  },
+  {
+   "team": "DET",
+   "name": "Tate Ratledge",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.91
+  },
+  {
+   "team": "DET",
+   "name": "Derrick Moore",
+   "pos": "DE",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.79
+  },
+  {
+   "team": "DET",
+   "name": "Malcolm Rodriguez",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.74
+  },
+  {
+   "team": "DET",
+   "name": "DJ Wonnum",
+   "pos": "DE",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.59
+  },
+  {
+   "team": "GB",
+   "name": "Zaire Franklin",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Shin",
+   "snap": 0.98
+  },
+  {
+   "team": "GB",
+   "name": "Keisean Nixon",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Foot",
+   "snap": 0.94
+  },
+  {
+   "team": "GB",
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.8
+  },
+  {
+   "team": "GB",
+   "name": "Christian Watson",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.73
+  },
+  {
    "team": "GB",
    "name": "Josh Jacobs",
    "pos": "RB",
    "status": "Out",
    "injury": "Up to 3 weeks (late news)",
    "snap": 0.71
+  },
+  {
+   "team": "GB",
+   "name": "Lukas Van Ness",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Toe",
+   "snap": 0.56
+  },
+  {
+   "team": "GB",
+   "name": "Javon Bullard",
+   "pos": "S",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.51
+  },
+  {
+   "team": "HOU",
+   "name": "Danielle Hunter",
+   "pos": "DE",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.72
+  },
+  {
+   "team": "HOU",
+   "name": "Jake Hansen",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Back",
+   "snap": 0.63
+  },
+  {
+   "team": "HOU",
+   "name": "Kayshon Boutte",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Hip",
+   "snap": 0.52
   },
   {
    "team": "IND",
@@ -1580,6 +1836,30 @@
    "status": "Out",
    "injury": "Released by the Colts (late news)",
    "snap": 1.0
+  },
+  {
+   "team": "JAX",
+   "name": "Walker Little",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.78
+  },
+  {
+   "team": "JAX",
+   "name": "Parker Washington",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.76
+  },
+  {
+   "team": "JAX",
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.73
   },
   {
    "team": "KC",
@@ -1630,6 +1910,62 @@
    "snap": 0.74
   },
   {
+   "team": "LAC",
+   "name": "Tarheeb Still",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 1.0
+  },
+  {
+   "team": "LAC",
+   "name": "Travis Burke",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.98
+  },
+  {
+   "team": "LAC",
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.93
+  },
+  {
+   "team": "LAC",
+   "name": "Daiyan Henley",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.82
+  },
+  {
+   "team": "LAC",
+   "name": "Logan Taylor",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.78
+  },
+  {
+   "team": "LAC",
+   "name": "Tre Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.77
+  },
+  {
+   "team": "MIA",
+   "name": "Aaron Brewer",
+   "pos": "C",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 1.0
+  },
+  {
    "team": "MIA",
    "name": "Zach Sieler",
    "pos": "DL",
@@ -1638,12 +1974,196 @@
    "snap": 0.83
   },
   {
+   "team": "MIA",
+   "name": "Austin Jackson",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Elbow",
+   "snap": 0.79
+  },
+  {
+   "team": "MIA",
+   "name": "Julius Brents",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.69
+  },
+  {
+   "team": "MIN",
+   "name": "Blake Cashman",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Back",
+   "snap": 0.93
+  },
+  {
    "team": "MIN",
    "name": "Jordan Addison",
    "pos": "WR",
+   "status": "Questionable",
+   "injury": "Thumb",
+   "snap": 0.92
+  },
+  {
+   "team": "MIN",
+   "name": "Christian Darrisaw",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.89
+  },
+  {
+   "team": "MIN",
+   "name": "Isaiah Rodgers",
+   "pos": "CB",
    "status": "Out",
-   "injury": "Thumb surgery (late news)",
+   "injury": "Thigh",
+   "snap": 0.71
+  },
+  {
+   "team": "NE",
+   "name": "Jared Wilson",
+   "pos": "C",
+   "status": "Questionable",
+   "injury": "Elbow",
+   "snap": 0.97
+  },
+  {
+   "team": "NE",
+   "name": "Christian Elliss",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Foot",
+   "snap": 0.89
+  },
+  {
+   "team": "NE",
+   "name": "Will Campbell",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.87
+  },
+  {
+   "team": "NE",
+   "name": "Carlton Davis III",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.83
+  },
+  {
+   "team": "NE",
+   "name": "Alijah Vera-Tucker",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Hamstring",
+   "snap": 0.74
+  },
+  {
+   "team": "NE",
+   "name": "Drake Maye",
+   "pos": "QB",
+   "status": "Out",
+   "injury": "Fibula",
+   "snap": 0.66
+  },
+  {
+   "team": "NE",
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.5
+  },
+  {
+   "team": "NO",
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.97
+  },
+  {
+   "team": "NO",
+   "name": "Martin Emerson",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Shin",
+   "snap": 0.79
+  },
+  {
+   "team": "NO",
+   "name": "Quincy Riley",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.52
+  },
+  {
+   "team": "NYG",
+   "name": "Deonte Banks",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Hamstring",
+   "snap": 0.99
+  },
+  {
+   "team": "NYG",
+   "name": "Francis Mauigoa",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Neck",
    "snap": 0.98
+  },
+  {
+   "team": "NYG",
+   "name": "Abdul Carter",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.82
+  },
+  {
+   "team": "NYG",
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Heel",
+   "snap": 0.78
+  },
+  {
+   "team": "NYG",
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "status": "Out",
+   "injury": "Calf",
+   "snap": 0.76
+  },
+  {
+   "team": "PHI",
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Glute",
+   "snap": 0.73
+  },
+  {
+   "team": "PHI",
+   "name": "Marcus Epps",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Foot",
+   "snap": 0.67
+  },
+  {
+   "team": "PHI",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.62
   },
   {
    "team": "PIT",
@@ -1652,6 +2172,22 @@
    "status": "Out",
    "injury": "Released by the Steelers (late news)",
    "snap": 1.0
+  },
+  {
+   "team": "PIT",
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "status": "Questionable",
+   "injury": "Illness",
+   "snap": 0.62
+  },
+  {
+   "team": "PIT",
+   "name": "Michael Pittman",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Foot",
+   "snap": 0.61
   },
   {
    "team": "SF",
@@ -1663,11 +2199,131 @@
   },
   {
    "team": "SF",
+   "name": "Dominick Puni",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.9
+  },
+  {
+   "team": "SF",
+   "name": "DeForest Buckner",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Stinger",
+   "snap": 0.63
+  },
+  {
+   "team": "SF",
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.62
+  },
+  {
+   "team": "SF",
+   "name": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Achilles",
+   "snap": 0.5
+  },
+  {
+   "team": "SF",
    "name": "Gracen Halton",
    "pos": "DL",
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
+  },
+  {
+   "team": "SF",
+   "name": "Mac Jones",
+   "pos": "QB",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.4
+  },
+  {
+   "team": "TB",
+   "name": "Antoine Winfield Jr.",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.79
+  },
+  {
+   "team": "TEN",
+   "name": "Chimere Dike",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.89
+  },
+  {
+   "team": "TEN",
+   "name": "Dan Moore Jr.",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Biceps",
+   "snap": 0.87
+  },
+  {
+   "team": "TEN",
+   "name": "Chandler Zavala",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.82
+  },
+  {
+   "team": "TEN",
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.8
+  },
+  {
+   "team": "TEN",
+   "name": "Fernando Carmona",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.67
+  },
+  {
+   "team": "TEN",
+   "name": "Alontae Taylor",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.61
+  },
+  {
+   "team": "WAS",
+   "name": "Amik Robertson",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.98
+  },
+  {
+   "team": "WAS",
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.8
+  },
+  {
+   "team": "WAS",
+   "name": "Lucas Patrick",
+   "pos": "C",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.78
   }
  ],
  "injury_week": 13,
