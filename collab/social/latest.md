@@ -1,4 +1,4 @@
-# Latest social pack: Sunday, Week 13 (Sun Dec 6, 8:37 AM ET)
+# Latest social pack: Sunday, Week 13 (Sun Dec 6, 11:34 AM ET)
 
 **When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
 
