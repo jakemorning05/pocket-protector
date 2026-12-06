@@ -30,16 +30,12 @@
   "Shedeur Sanders": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Joe Burrow": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)",
-  "Justin Herbert": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)",
-  "Brock Purdy": "Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday\u2019s report still ahead (PFT, Dec 3)",
   "Mac Jones": "Ankle; limited again at Thursday practice, still the backup if Purdy can\u2019t go (PFT, Dec 3)",
-  "DJ Uiagalelei": "Starts again if Herbert doesn't clear the protocol",
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
   "Tee Higgins": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
   "Carson Beck": "Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.",
   "Kenneth Walker III": "Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.",
-  "Deebo Samuel": "Shoulder; did not practice Thursday (PFT, Dec 3)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Kyren Williams": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
@@ -51,7 +47,6 @@
   "Derrick Harmon": "Placed on IR (foot)",
   "Drew Lock": "IR with elbow tendinitis; out at least four weeks",
   "Jalen Milroe": "One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.",
-  "Jameis Winston": "Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet.",
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.",
   "Dyami Brown": "Back at practice, per PFT.",
@@ -93,8 +88,7 @@
   "Darren Waller": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "DK Metcalf": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report (PFT, Dec 3)",
-  "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
-  "DeForest Buckner": "Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)"
+  "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)"
  },
  "items": [
   {
@@ -2379,24 +2373,6 @@
    "src": "Mike Garafolo, Dec 2"
   },
   {
-   "player": "Brock Purdy",
-   "team": "SF",
-   "pos": "QB",
-   "game": "2026_13_SF_NYG",
-   "status": "Limited",
-   "note": "Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday\u2019s report still ahead.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "pos": "QB",
-   "game": "2026_13_LAC_TB",
-   "status": "Full",
-   "note": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
    "player": "Joe Burrow",
    "team": "CIN",
    "pos": "QB",
@@ -2433,15 +2409,6 @@
    "src": "Pro Football Talk, Dec 2"
   },
   {
-   "player": "Dominick Puni",
-   "team": "SF",
-   "pos": "OG",
-   "game": "2026_13_SF_NYG",
-   "status": "Week to week",
-   "note": "Knee, from Week 12 vs Seattle; no set return date",
-   "src": "Jeremy Fowler, Nov 30"
-  },
-  {
    "player": "Will Anderson",
    "team": "HOU",
    "pos": "DE",
@@ -2451,33 +2418,6 @@
    "src": "Pro Football Talk, Dec 3"
   },
   {
-   "player": "Deebo Samuel",
-   "team": "SF",
-   "pos": "WR",
-   "game": "2026_13_SF_NYG",
-   "status": "DNP",
-   "note": "Shoulder; did not practice Thursday.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Antonio Williams",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_13_WAS_TEN",
-   "status": "Weeks, not months",
-   "note": "Quinn says recovery is weeks and not months, per Rapoport, indicating a meniscus trim rather than a repair. ACL intact.",
-   "src": "Ian Rapoport, Dec 2"
-  },
-  {
-   "player": "Jameis Winston",
-   "team": "NYG",
-   "pos": "QB",
-   "game": "2026_13_SF_NYG",
-   "status": "Limited",
-   "note": "Hamstring; limited at Wednesday practice, per Garafolo. Not an official Sunday designation yet.",
-   "src": "Mike Garafolo, Dec 2"
-  },
-  {
    "player": "T.J. Bass",
    "team": "DAL",
    "pos": "OG",
@@ -2485,15 +2425,6 @@
    "status": "Likely out rest of regular season",
    "note": "Arthroscopic surgery on his left knee Thursday, per Todd Archer. Lean, not an official IR designation.",
    "src": "Todd Archer, Dec 2"
-  },
-  {
-   "player": "Dyami Brown",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_13_WAS_TEN",
-   "status": "Back at practice",
-   "note": "Returned to practice, per PFT.",
-   "src": "Pro Football Talk, Dec 2"
   },
   {
    "player": "Xavier Legette",
@@ -2559,15 +2490,6 @@
    "src": "Pro Football Talk, Dec 2"
   },
   {
-   "player": "Mac Jones",
-   "team": "SF",
-   "pos": "QB",
-   "game": "2026_13_SF_NYG",
-   "status": "Limited",
-   "note": "Ankle; limited again at Thursday practice, still the starter if Purdy can\u2019t go.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
    "player": "Tank Bigsby",
    "team": "PHI",
    "pos": "RB",
@@ -2575,51 +2497,6 @@
    "status": "Limited",
    "note": "Abdomen; designated for return and limited again at Thursday practice. Not a clearance for Sunday.",
    "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Kenny Gainwell",
-   "team": "TB",
-   "pos": "RB",
-   "game": "2026_13_LAC_TB",
-   "status": "IR",
-   "note": "Shoulder; placed on IR, out at least four weeks, per Schefter.",
-   "src": "Adam Schefter, Dec 2"
-  },
-  {
-   "player": "Abdul Carter",
-   "team": "NYG",
-   "pos": "OLB",
-   "game": "2026_13_SF_NYG",
-   "status": "DNP",
-   "note": "Neck; missed Thursday practice for a second straight day.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "pos": "WR",
-   "game": "2026_13_SF_NYG",
-   "status": "DNP",
-   "note": "Heel; missed Thursday practice for a second straight day.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "pos": "RB",
-   "game": "2026_13_SF_NYG",
-   "status": "DNP",
-   "note": "Calf; missed Thursday practice for a second straight day.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "pos": "RB",
-   "game": "2026_13_SF_NYG",
-   "status": "Limited (IR-DFR)",
-   "note": "Hamstring; on IR designated for return and limited at Wednesday practice, per the official Giants report.",
-   "src": "Giants injury report via Mike Garafolo, Dec 2"
   },
   {
    "player": "Jerry Jeudy",
@@ -2754,15 +2631,6 @@
    "game": "2026_13_BUF_NE",
    "status": "DNP",
    "note": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "DeForest Buckner",
-   "team": "SF",
-   "pos": "DT",
-   "game": "2026_13_SF_NYG",
-   "status": "Limited",
-   "note": "Stinger; returned to Thursday practice as a limited participant after Wednesday DNP.",
    "src": "Pro Football Talk, Dec 3"
   }
  ]

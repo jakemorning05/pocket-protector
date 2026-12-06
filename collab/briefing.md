@@ -1,25 +1,22 @@
 # Model briefing (updated Thu, Dec 3, 6:15 PM ET)
 
-- Picking winners this season: 126-53. Betting favorites on the same games: 122-57.
+- Picking winners this season: 128-54. Betting favorites on the same games: 124-58.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
 
 ## Week 13 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 40.5 | 39.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 41.5 | 39.5 |
 | DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 30% | 27% | -6.6 | +6.5 | 53.8 | 54.5 |
 | GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 28% | 28% | -7.5 | +6.5 | 44.2 | 44.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 57% | 61% | +2.1 | -3.0 | 49.5 | 42.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 81% | 71% | +11.2 | -6.0 | 40.6 | 41.5 |
-| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 40% | 25% | -3.4 | +7.0 | 44.7 | 47.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 30% | 35% | -6.9 | +3.5 | 45.9 | 41.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 92% | +18.5 | -16.5 | 38.6 | 36.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 57% | 61% | +2.1 | -3.0 | 49.3 | 42.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 91% | +18.5 | -16.5 | 38.4 | 37.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 43% | 35% | -2.3 | +3.5 | 39.7 | 38.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 20% | 21% | -10.7 | +8.5 | 46.9 | 44.5 |
-| CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 63% | 73% | +4.2 | -7.0 | 45.3 | 44.5 |
-| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 46% | -1.9 | +1.5 | 38.2 | 36.5 |
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 74% | +4.6 | -7.0 | 47.8 | 51.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 20% | 21% | -10.7 | +8.5 | 46.8 | 44.5 |
+| CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 63% | 72% | +4.2 | -6.5 | 45.3 | 44.5 |
+| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 46% | -1.9 | +2.5 | 37.7 | 36.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 74% | +4.6 | -7.0 | 47.6 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -137,19 +134,6 @@
 | JAX @ CHI | Luther Burden III | 60+ rec yds | 52% | 48% | PASS |
 | JAX @ CHI | Kyle Monangai | 5+ rec yds | 47% | 50% | PASS |
 | JAX @ CHI | Jakobi Meyers | 60+ rec yds | 46% | 44% | PASS |
-| LAC @ TB | Bucky Irving | 20+ rec yds | 46% | 29% | NO |
-| LAC @ TB | Bucky Irving | 90+ rush yds | 55% | 40% | NO |
-| LAC @ TB | Cade Otton | 25+ rec yds | 50% | 64% | YES |
-| LAC @ TB | Chris Godwin Jr. | 20+ rec yds | 55% | 68% | YES |
-| LAC @ TB | Keaton Mitchell | 10+ rec yds | 39% | 50% | PASS |
-| LAC @ TB | Keaton Mitchell | 15+ rush yds | 46% | 36% | PASS |
-| LAC @ TB | Ted Hurst III | 25+ rec yds | 48% | 58% | PASS |
-| LAC @ TB | Omarion Hampton | 60+ rush yds | 55% | 46% | PASS |
-| LAC @ TB | Emeka Egbuka | 40+ rec yds | 52% | 59% | PASS |
-| LAC @ TB | Baker Mayfield | 200+ pass yds | 52% | 60% | PASS |
-| LAC @ TB | Baker Mayfield | 10+ rush yds | 56% | 50% | PASS |
-| LAC @ TB | Ladd McConkey | 40+ rec yds | 54% | 50% | PASS |
-| LAC @ TB | Omarion Hampton | 10+ rec yds | 48% | 50% | PASS |
 | MIA @ DEN | Kyle McCord | 150+ pass yds | 46% | 73% | YES |
 | MIA @ DEN | Jonah Coleman | 80+ rush yds | 46% | 18% | NO |
 | MIA @ DEN | Jonah Coleman | 15+ rec yds | 54% | 70% | YES |
@@ -177,34 +161,6 @@
 | PHI @ ARI | Tyler Allgeier | 10+ rec yds | 48% | 50% | PASS |
 | PHI @ ARI | Trey McBride | 55+ rec yds | 48% | 47% | PASS |
 | PHI @ ARI | Makai Lemon | 40+ rec yds | 46% | 47% | PASS |
-| SF @ NYG | Devin Singletary | 50+ rush yds | 44% | 6% | NO |
-| SF @ NYG | Isaiah Likely | 50+ rec yds | 52% | 41% | NO |
-| SF @ NYG | Malachi Fields | 50+ rec yds | 46% | 36% | PASS |
-| SF @ NYG | George Kittle | 50+ rec yds | 52% | 43% | PASS |
-| SF @ NYG | Keenan Allen | 30+ rec yds | 52% | 60% | PASS |
-| SF @ NYG | Darnell Mooney | 20+ rec yds | 48% | 42% | PASS |
-| SF @ NYG | Christian McCaffrey | 30+ rec yds | 54% | 59% | PASS |
-| SF @ NYG | Devin Singletary | 15+ rec yds | 47% | 50% | PASS |
-| SF @ NYG | J.J. McCarthy | 225+ pass yds | 48% | 45% | PASS |
-| SF @ NYG | Christian McCaffrey | 60+ rush yds | 52% | 49% | PASS |
-| SF @ NYG | Kaelon Black | 30+ rush yds | 52% | 50% | PASS |
-| SF @ NYG | J.J. McCarthy | 15+ rush yds | 50% | 50% | PASS |
-| WAS @ TEN | Jayden Daniels | 200+ pass yds | 46% | 72% | YES |
-| WAS @ TEN | Cam Ward | 15+ rush yds | 52% | 33% | NO |
-| WAS @ TEN | Cam Ward | 175+ pass yds | 54% | 71% | YES |
-| WAS @ TEN | Jacory Croskey-Merritt | 50+ rush yds | 55% | 38% | NO |
-| WAS @ TEN | Tony Pollard | 80+ rush yds | 52% | 35% | PASS |
-| WAS @ TEN | Jacory Croskey-Merritt | 10+ rec yds | 42% | 55% | PASS |
-| WAS @ TEN | Treylon Burks | 25+ rec yds | 50% | 63% | PASS |
-| WAS @ TEN | Stefon Diggs | 50+ rec yds | 46% | 55% | PASS |
-| WAS @ TEN | Gunnar Helm | 20+ rec yds | 52% | 61% | PASS |
-| WAS @ TEN | Jayden Daniels | 30+ rush yds | 56% | 48% | PASS |
-| WAS @ TEN | Elic Ayomanor | 25+ rec yds | 50% | 58% | PASS |
-| WAS @ TEN | Tony Pollard | 20+ rec yds | 46% | 42% | PASS |
-| WAS @ TEN | Austin Ekeler | 25+ rush yds | 46% | 44% | PASS |
-| WAS @ TEN | Austin Ekeler | 10+ rec yds | 56% | 53% | PASS |
-| WAS @ TEN | Calvin Ridley | 15+ rec yds | 54% | 55% | PASS |
-| WAS @ TEN | Chig Okonkwo | 40+ rec yds | 45% | 45% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -224,16 +180,12 @@
 - Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
 - Joe Burrow: Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)
-- Justin Herbert: Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)
-- Brock Purdy: Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday’s report still ahead (PFT, Dec 3)
 - Mac Jones: Ankle; limited again at Thursday practice, still the backup if Purdy can’t go (PFT, Dec 3)
-- DJ Uiagalelei: Starts again if Herbert doesn't clear the protocol
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - Carson Beck: Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.
 - Kenneth Walker III: Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.
-- Deebo Samuel: Shoulder; did not practice Thursday (PFT, Dec 3)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Kyren Williams: Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
@@ -245,7 +197,6 @@
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: IR with elbow tendinitis; out at least four weeks
 - Jalen Milroe: One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.
-- Jameis Winston: Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet.
 - Jake Haener: Waived by the Giants to make room for Von Miller, per Pelissero.
 - T.J. Bass: Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.
 - Dyami Brown: Back at practice, per PFT.
@@ -288,7 +239,6 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - DK Metcalf: Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
-- DeForest Buckner: Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 
 ## Recent headlines
 

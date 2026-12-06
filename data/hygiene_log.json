@@ -547,5 +547,185 @@
   "name": "Jaylon Moore",
   "why": "game-status note; KC has played since (2026_13_KC_LA)",
   "source": "Officially ruled out Thursday vs the Rams, per Fowler."
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "SF",
+  "name": "Brock Purdy",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "LAC",
+  "name": "Justin Herbert",
+  "why": "2026_13_LAC_TB is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "SF",
+  "name": "Dominick Puni",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Jeremy Fowler, Nov 30"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "WAS",
+  "name": "Antonio Williams",
+  "why": "2026_13_WAS_TEN is final",
+  "source": "Ian Rapoport, Dec 2"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Jameis Winston",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Mike Garafolo, Dec 2"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "WAS",
+  "name": "Dyami Brown",
+  "why": "2026_13_WAS_TEN is final",
+  "source": "Pro Football Talk, Dec 2"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "SF",
+  "name": "Mac Jones",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "TB",
+  "name": "Kenny Gainwell",
+  "why": "2026_13_LAC_TB is final",
+  "source": "Adam Schefter, Dec 2"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Abdul Carter",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Malik Nabers",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Cam Skattebo",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Tyrone Tracy Jr.",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Giants injury report via Mike Garafolo, Dec 2"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "SF",
+  "name": "DeForest Buckner",
+  "why": "2026_13_SF_NYG is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "LAC",
+  "name": "Justin Herbert",
+  "why": "game-status note; LAC has played since (2026_13_LAC_TB)",
+  "source": "Concussion; upgraded to full participant at Thursday practice, still needs to clear protocol before Sunday vs. TB (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "SF",
+  "name": "Brock Purdy",
+  "why": "game-status note; SF has played since (2026_13_SF_NYG)",
+  "source": "Ankle; limited again at Thursday practice. Reporters said he appears on track to play Sunday vs. NYG, with Friday’s report still ahead (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "LAC",
+  "name": "DJ Uiagalelei",
+  "why": "game-status note; LAC has played since (2026_13_LAC_TB)",
+  "source": "Starts again if Herbert doesn't clear the protocol"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "game-status note; SF has played since (2026_13_SF_NYG)",
+  "source": "Shoulder; did not practice Thursday (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "NYG",
+  "name": "Jameis Winston",
+  "why": "game-status note; NYG has played since (2026_13_SF_NYG)",
+  "source": "Limited at Wednesday practice (hamstring), per Garafolo. Not an official Sunday designation yet."
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "SF",
+  "name": "DeForest Buckner",
+  "why": "game-status note; SF has played since (2026_13_SF_NYG)",
+  "source": "Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)"
  }
 ]
