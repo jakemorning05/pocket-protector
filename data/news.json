@@ -1673,7 +1673,7 @@
    "team": "CIN",
    "name": "Demetrius Knight Jr.",
    "pos": "LB",
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Knee",
    "snap": 0.82
   },
@@ -1694,12 +1694,20 @@
    "snap": 0.87
   },
   {
-   "team": "CLE",
-   "name": "Harold Fannin Jr.",
-   "pos": "TE",
+   "team": "DAL",
+   "name": "TJ Bass",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.87
+  },
+  {
+   "team": "DAL",
+   "name": "Tyler Booker",
+   "pos": "G",
    "status": "Questionable",
-   "injury": "Concussion",
-   "snap": 0.85
+   "injury": "Ankle",
+   "snap": 0.8
   },
   {
    "team": "DET",
@@ -2188,6 +2196,30 @@
    "status": "Questionable",
    "injury": "Foot",
    "snap": 0.61
+  },
+  {
+   "team": "SEA",
+   "name": "Anthony Bradford",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.9
+  },
+  {
+   "team": "SEA",
+   "name": "Abraham Lucas",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.74
+  },
+  {
+   "team": "SEA",
+   "name": "Jarran Reed",
+   "pos": "DT",
+   "status": "Out",
+   "injury": "Toe",
+   "snap": 0.5
   },
   {
    "team": "SF",

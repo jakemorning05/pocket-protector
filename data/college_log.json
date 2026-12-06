@@ -2263,7 +2263,11 @@
   "p": 0.786,
   "pick": "Liberty",
   "line": -13.5,
-  "logged": "Tue Dec 1, 9:04 AM ET"
+  "logged": "Tue Dec 1, 9:04 AM ET",
+  "as": 20,
+  "hs": 17,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401869546,
@@ -2275,7 +2279,11 @@
   "p": 0.609,
   "pick": "Georgia Southern",
   "line": -2.5,
-  "logged": "Tue Dec 1, 9:04 AM ET"
+  "logged": "Tue Dec 1, 9:04 AM ET",
+  "as": 17,
+  "hs": 41,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401869542,
@@ -2287,7 +2295,11 @@
   "p": 0.858,
   "pick": "Boise State",
   "line": -16.5,
-  "logged": "Tue Dec 1, 9:04 AM ET"
+  "logged": "Tue Dec 1, 9:04 AM ET",
+  "as": 17,
+  "hs": 28,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401869533,
@@ -2299,7 +2311,11 @@
   "p": 0.63,
   "pick": "Utah",
   "line": -2.5,
-  "logged": "Tue Dec 1, 9:04 AM ET"
+  "logged": "Tue Dec 1, 9:04 AM ET",
+  "as": 33,
+  "hs": 34,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874049,
@@ -2311,7 +2327,11 @@
   "p": 0.783,
   "pick": "New Mexico",
   "line": -7.0,
-  "logged": "Tue Dec 1, 9:04 AM ET"
+  "logged": "Tue Dec 1, 9:04 AM ET",
+  "as": 27,
+  "hs": 30,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401858318,
@@ -2323,7 +2343,11 @@
   "p": 0.543,
   "pick": "Miami",
   "line": -3.5,
-  "logged": "Wed Dec 2, 9:20 AM ET"
+  "logged": "Wed Dec 2, 9:20 AM ET",
+  "as": 34,
+  "hs": 31,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401869536,
@@ -2335,7 +2359,11 @@
   "p": 0.266,
   "pick": "Toledo",
   "line": 7.5,
-  "logged": "Wed Dec 2, 9:20 AM ET"
+  "logged": "Wed Dec 2, 9:20 AM ET",
+  "as": 17,
+  "hs": 16,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401869545,
@@ -2347,7 +2375,11 @@
   "p": 0.717,
   "pick": "Georgia",
   "line": -9.5,
-  "logged": "Wed Dec 2, 9:20 AM ET"
+  "logged": "Wed Dec 2, 9:20 AM ET",
+  "as": 17,
+  "hs": 34,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401869534,

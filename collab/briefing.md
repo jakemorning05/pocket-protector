@@ -7,19 +7,19 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 19% | 25% | -11.1 | +7.0 | 41.9 | 40.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 30% | 27% | -6.6 | +6.5 | 53.8 | 53.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 28% | 30% | -7.5 | +5.5 | 44.2 | 43.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 57% | 60% | +2.1 | -3.0 | 49.2 | 43.5 |
-| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 81% | 72% | +11.2 | -6.0 | 41.5 | 41.5 |
-| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 40% | 28% | -3.4 | +6.5 | 44.3 | 46.5 |
-| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 30% | 36% | -6.9 | +3.5 | 44.2 | 43.5 |
-| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 90% | +18.5 | -16.5 | 37.4 | 36.5 |
-| PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 43% | 38% | -2.3 | +3.5 | 39.7 | 37.5 |
-| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 20% | 20% | -10.7 | +8.5 | 46.6 | 44.5 |
+| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 41.5 | 39.5 |
+| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 30% | 28% | -6.6 | +6.5 | 53.8 | 53.5 |
+| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 28% | 28% | -7.5 | +6.0 | 44.2 | 43.5 |
+| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 57% | 61% | +2.1 | -3.0 | 48.1 | 42.5 |
+| LAC @ TB | 2026-12-06 13:00 | DJ Uiagalelei / Baker Mayfield | 81% | 71% | +11.2 | -6.0 | 40.5 | 41.5 |
+| SF @ NYG | 2026-12-06 13:00 | Mac Jones / J.J. McCarthy | 40% | 25% | -3.4 | +7.0 | 44.1 | 47.5 |
+| WAS @ TEN | 2026-12-06 13:00 | Jayden Daniels / Cam Ward | 30% | 35% | -6.9 | +3.5 | 44.7 | 42.5 |
+| MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 92% | +18.5 | -17.5 | 38.5 | 36.5 |
+| PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 43% | 35% | -2.3 | +3.5 | 39.7 | 38.5 |
+| BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 20% | 21% | -10.7 | +8.5 | 46.6 | 44.5 |
 | CAR @ MIN | 2026-12-06 16:25 | Bryce Young / Kirk Cousins | 63% | 74% | +4.2 | -7.0 | 45.3 | 44.5 |
-| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 45% | -1.9 | +1.5 | 39.6 | 36.5 |
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 67% | 72% | +5.7 | -6.5 | 48.4 | 51.5 |
+| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 44% | -1.9 | +2.5 | 38.0 | 36.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 74% | +4.6 | -7.0 | 48.2 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
