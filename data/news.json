@@ -52,7 +52,6 @@
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
-  "Harold Fannin": "Questionable for the Bengals game, along with Denzel Boston.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
   "Jeremiyah Love": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
   "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
@@ -2855,24 +2854,6 @@
    "status": "IR",
    "note": "Officially placed on injured reserve, per Schefter.",
    "src": "Adam Schefter, Dec 3"
-  },
-  {
-   "player": "Harold Fannin",
-   "team": "CLE",
-   "pos": "TE",
-   "game": "2026_13_CIN_CLE",
-   "status": "Questionable",
-   "note": "Questionable Sunday vs CIN, along with Denzel Boston.",
-   "src": "Pro Football Talk, Dec 4"
-  },
-  {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "pos": "WR",
-   "game": "2026_13_CIN_CLE",
-   "status": "Questionable",
-   "note": "Questionable Sunday vs CIN, along with Harold Fannin.",
-   "src": "Pro Football Talk, Dec 4"
   },
   {
    "player": "RJ Harvey",

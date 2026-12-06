@@ -1541,9 +1541,9 @@
   "p": 0.533,
   "ev": 0.018,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -7.0,
+  "clv": -1.0,
+  "result": "win",
   "conf": 0.496
  },
  {
@@ -1558,9 +1558,9 @@
   "p": 0.544,
   "ev": 0.039,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 39.5,
+  "clv": -7.0,
+  "result": "loss",
   "conf": 0.492
  },
  {
@@ -1575,9 +1575,9 @@
   "p": 0.566,
   "ev": 0.08,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -6.5,
+  "clv": 3.0,
+  "result": "win",
   "conf": 0.504
  },
  {
@@ -1592,9 +1592,9 @@
   "p": 0.562,
   "ev": 0.073,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 54.5,
+  "clv": 5.0,
+  "result": "loss",
   "conf": 0.495
  },
  {
@@ -1609,9 +1609,9 @@
   "p": 0.559,
   "ev": 0.068,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -6.5,
+  "clv": -1.0,
+  "result": "loss",
   "conf": 0.502
  },
  {
@@ -1626,9 +1626,9 @@
   "p": 0.518,
   "ev": -0.012,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 44.5,
+  "clv": -2.0,
+  "result": "win",
   "conf": 0.488
  },
  {
@@ -1643,9 +1643,9 @@
   "p": 0.599,
   "ev": 0.143,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 3.0,
+  "clv": 0.0,
+  "result": "loss",
   "conf": 0.511
  },
  {
@@ -1660,9 +1660,9 @@
   "p": 0.518,
   "ev": -0.012,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 42.5,
+  "clv": -7.0,
+  "result": "loss",
   "conf": 0.488
  },
  {

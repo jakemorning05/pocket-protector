@@ -727,5 +727,32 @@
   "name": "DeForest Buckner",
   "why": "game-status note; SF has played since (2026_13_SF_NYG)",
   "source": "Stinger; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "CLE",
+  "name": "Harold Fannin",
+  "why": "2026_13_CIN_CLE is final",
+  "source": "Pro Football Talk, Dec 4"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "watch",
+  "team": "CLE",
+  "name": "Denzel Boston",
+  "why": "2026_13_CIN_CLE is final",
+  "source": "Pro Football Talk, Dec 4"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Harold Fannin",
+  "why": "game-status note; CLE has played since (2026_13_CIN_CLE)",
+  "source": "Questionable for the Bengals game, along with Denzel Boston."
  }
 ]

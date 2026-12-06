@@ -1,16 +1,12 @@
-# Model briefing (updated Thu, Dec 3, 6:15 PM ET)
+# Model briefing (updated Sun, Dec 6, 4:30 PM ET)
 
-- Picking winners this season: 128-54. Betting favorites on the same games: 124-58.
+- Picking winners this season: 131-55. Betting favorites on the same games: 127-59.
 - Prop test vs. Kalshi (since Week 9): 74-78, -4.56 units at one contract each.
 
 ## Week 13 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CIN @ CLE | 2026-12-06 13:00 | Joe Burrow / Shedeur Sanders | 21% | 25% | -10.5 | +7.0 | 41.5 | 39.5 |
-| DET @ ATL | 2026-12-06 13:00 | Jared Goff / Michael Penix Jr. | 30% | 27% | -6.6 | +6.5 | 53.8 | 54.5 |
-| GB @ NO | 2026-12-06 13:00 | Jordan Love / Spencer Rattler | 28% | 28% | -7.5 | +6.5 | 44.2 | 44.5 |
-| JAX @ CHI | 2026-12-06 13:00 | Trevor Lawrence / Caleb Williams | 57% | 61% | +2.1 | -3.0 | 49.3 | 42.5 |
 | MIA @ DEN | 2026-12-06 16:05 | Kyle McCord / Bo Nix | 92% | 91% | +18.5 | -16.5 | 38.4 | 37.5 |
 | PHI @ ARI | 2026-12-06 16:05 | Joe Milton III / Carson Beck | 43% | 35% | -2.3 | +3.5 | 39.7 | 38.5 |
 | BUF @ NE | 2026-12-06 16:25 | Josh Allen / Tommy DeVito | 20% | 21% | -10.7 | +8.5 | 46.8 | 44.5 |
@@ -49,21 +45,6 @@
 | CAR @ MIN | Jalen Coker | 50+ rec yds | 46% | 51% | PASS |
 | CAR @ MIN | Jordan Mason | 50+ rush yds | 56% | 53% | PASS |
 | CAR @ MIN | Tai Felton | 20+ rec yds | 50% | 51% | PASS |
-| CIN @ CLE | Mike Gesicki | 20+ rec yds | 49% | 66% | YES |
-| CIN @ CLE | Shedeur Sanders | 175+ pass yds | 52% | 36% | NO |
-| CIN @ CLE | Samaje Perine | 40+ rush yds | 47% | 31% | NO |
-| CIN @ CLE | Quinshon Judkins | 10+ rec yds | 41% | 55% | YES |
-| CIN @ CLE | Jack Endries | 10+ rec yds | 54% | 65% | PASS |
-| CIN @ CLE | Chase Brown | 20+ rec yds | 44% | 56% | PASS |
-| CIN @ CLE | Jerry Jeudy | 20+ rec yds | 52% | 63% | PASS |
-| CIN @ CLE | Quinshon Judkins | 50+ rush yds | 44% | 52% | PASS |
-| CIN @ CLE | Shedeur Sanders | 25+ rush yds | 44% | 50% | PASS |
-| CIN @ CLE | Samaje Perine | 10+ rec yds | 42% | 38% | PASS |
-| CIN @ CLE | Ja'Marr Chase | 70+ rec yds | 52% | 49% | PASS |
-| CIN @ CLE | Dylan Sampson | 15+ rush yds | 50% | 47% | PASS |
-| CIN @ CLE | KC Concepcion | 40+ rec yds | 49% | 47% | PASS |
-| CIN @ CLE | Chase Brown | 40+ rush yds | 46% | 48% | PASS |
-| CIN @ CLE | Dylan Sampson | 20+ rec yds | 52% | 53% | PASS |
 | DAL @ SEA | CeeDee Lamb | 80+ rec yds | 52% | 41% | NO |
 | DAL @ SEA | Dak Prescott | 250+ pass yds | 54% | 42% | PASS |
 | DAL @ SEA | George Pickens | 70+ rec yds | 44% | 38% | PASS |
@@ -78,29 +59,6 @@
 | DAL @ SEA | Zach Charbonnet | 10+ rec yds | 53% | 50% | PASS |
 | DAL @ SEA | Zach Charbonnet | 70+ rush yds | 48% | 46% | PASS |
 | DAL @ SEA | Javonte Williams | 10+ rec yds | 54% | 55% | PASS |
-| DET @ ATL | Bijan Robinson | 30+ rec yds | 56% | 41% | NO |
-| DET @ ATL | Isaac TeSlaa | 15+ rec yds | 47% | 62% | YES |
-| DET @ ATL | Drake London | 80+ rec yds | 48% | 35% | NO |
-| DET @ ATL | Kyle Pitts | 30+ rec yds | 56% | 48% | PASS |
-| DET @ ATL | Amon-Ra St. Brown | 80+ rec yds | 46% | 39% | PASS |
-| DET @ ATL | Bijan Robinson | 90+ rush yds | 48% | 43% | PASS |
-| DET @ ATL | Jared Goff | 250+ pass yds | 55% | 51% | PASS |
-| DET @ ATL | Sam LaPorta | 40+ rec yds | 52% | 49% | PASS |
-| DET @ ATL | Jahmyr Gibbs | 110+ rush yds | 46% | 45% | PASS |
-| DET @ ATL | Jameson Williams | 60+ rec yds | 44% | 43% | PASS |
-| DET @ ATL | Jahmyr Gibbs | 30+ rec yds | 55% | 54% | PASS |
-| GB @ NO | Audric Estime | 20+ rush yds | 48% | 66% | YES |
-| GB @ NO | Noah Fant | 10+ rec yds | 38% | 55% | YES |
-| GB @ NO | Devaughn Vele | 25+ rec yds | 52% | 62% | PASS |
-| GB @ NO | Spencer Rattler | 200+ pass yds | 54% | 61% | PASS |
-| GB @ NO | Travis Etienne | 10+ rec yds | 52% | 60% | PASS |
-| GB @ NO | Spencer Rattler | 15+ rush yds | 56% | 50% | PASS |
-| GB @ NO | Travis Etienne | 50+ rush yds | 44% | 40% | PASS |
-| GB @ NO | Jordyn Tyson | 40+ rec yds | 46% | 43% | PASS |
-| GB @ NO | Chris Olave | 60+ rec yds | 54% | 56% | PASS |
-| GB @ NO | Savion Williams | 20+ rec yds | 50% | 51% | PASS |
-| GB @ NO | Tucker Kraft | 40+ rec yds | 44% | 45% | PASS |
-| GB @ NO | Jordan Love | 275+ pass yds | 44% | 43% | PASS |
 | HOU @ PIT | C.J. Stroud | 225+ pass yds | 44% | 63% | YES |
 | HOU @ PIT | Germie Bernard | 25+ rec yds | 46% | 64% | YES |
 | HOU @ PIT | Dalton Schultz | 25+ rec yds | 48% | 63% | YES |
@@ -117,23 +75,6 @@
 | HOU @ PIT | Nico Collins | 60+ rec yds | 50% | 46% | PASS |
 | HOU @ PIT | Jaylen Warren | 60+ rush yds | 54% | 53% | PASS |
 | HOU @ PIT | Jaylen Warren | 15+ rec yds | 52% | 52% | PASS |
-| JAX @ CHI | Ameer Abdullah | 25+ rush yds | 54% | 21% | NO |
-| JAX @ CHI | Kyle Monangai | 30+ rush yds | 52% | 77% | YES |
-| JAX @ CHI | Chris Rodriguez Jr. | 50+ rush yds | 46% | 25% | NO |
-| JAX @ CHI | Trevor Lawrence | 225+ pass yds | 46% | 66% | YES |
-| JAX @ CHI | Caleb Williams | 225+ pass yds | 44% | 60% | PASS |
-| JAX @ CHI | Josh Cameron | 40+ rec yds | 52% | 37% | PASS |
-| JAX @ CHI | Caleb Williams | 20+ rush yds | 48% | 37% | PASS |
-| JAX @ CHI | Kalif Raymond | 25+ rec yds | 48% | 58% | PASS |
-| JAX @ CHI | D'Andre Swift | 45+ rush yds | 52% | 62% | PASS |
-| JAX @ CHI | Ameer Abdullah | 10+ rec yds | 42% | 50% | PASS |
-| JAX @ CHI | D'Andre Swift | 15+ rec yds | 54% | 60% | PASS |
-| JAX @ CHI | Trevor Lawrence | 10+ rush yds | 56% | 50% | PASS |
-| JAX @ CHI | Rome Odunze | 50+ rec yds | 50% | 56% | PASS |
-| JAX @ CHI | Brian Thomas Jr. | 20+ rec yds | 50% | 46% | PASS |
-| JAX @ CHI | Luther Burden III | 60+ rec yds | 52% | 48% | PASS |
-| JAX @ CHI | Kyle Monangai | 5+ rec yds | 47% | 50% | PASS |
-| JAX @ CHI | Jakobi Meyers | 60+ rec yds | 46% | 44% | PASS |
 | MIA @ DEN | Kyle McCord | 150+ pass yds | 46% | 73% | YES |
 | MIA @ DEN | Jonah Coleman | 80+ rush yds | 46% | 18% | NO |
 | MIA @ DEN | Jonah Coleman | 15+ rec yds | 54% | 70% | YES |
@@ -169,69 +110,57 @@
 - Fernando Mendoza: Rookie takes over in Las Vegas after the Cousins trade
 - Joe Milton III: Starting the rest of the way with Jalen Hurts out for the season.
 - Josh Downs: Traded from Indianapolis to Kansas City on Nov 10.
-- Devin Singletary: Fewer carries with Cam Skattebo back
+- Devin Singletary: Leading the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
 - Kyle McCord: Starts at QB through Week 13 while Malik Willis is on IR
 - Mason Rudolph: Starts for Pittsburgh after the Steelers released Aaron Rodgers
-- Christian Watson: Concussion in Week 12; 11 days until Week 13 at New Orleans
-- Tyler Higbee: Chest; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
 - Colston Loveland: IR (knee); Ben Johnson says he should be back at some point this year
 - Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
-- Joe Burrow: Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)
-- Mac Jones: Ankle; limited again at Thursday practice, still the backup if Purdy can’t go (PFT, Dec 3)
+- Mac Jones: Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
-- Tee Higgins: Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
-- Carson Beck: Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.
-- Kenneth Walker III: Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.
+- Tee Higgins: Hamstring; missed the Browns game. Next week vs Kansas City is open.
+- Carson Beck: Back; missed the Eagles game. Kedon Slovis started.
 - David Bailey: Knee MRI encouraging; not expected to miss time
-- Kyren Williams: Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
 - Will Anderson: Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)
-- Jonathon Brooks: Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.
+- Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Tyler Shough: AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.
 - Spencer Rattler: Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.
 - Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
 - Derrick Harmon: Placed on IR (foot)
-- Drew Lock: IR with elbow tendinitis; out at least four weeks
-- Jalen Milroe: One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.
+- Drew Lock: Elbow surgery; likely out for the season.
+- Jalen Milroe: Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.
 - Jake Haener: Waived by the Giants to make room for Von Miller, per Pelissero.
 - T.J. Bass: Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.
 - Dyami Brown: Back at practice, per PFT.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
 - Isiah Pacheco: Lions opened his practice window, per Schefter.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
-- Dallas Goedert: Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.
+- Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
-- Harold Fannin: Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.
-- Kedon Slovis: Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.
+- Kedon Slovis: Started vs the Eagles with Carson Beck (back) sidelined.
 - Jeremiyah Love: IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)
 - J.K. Dobbins: Officially waived by Denver, per Pelissero and Schefter.
-- RJ Harvey: IR-DFR (knee); full participant in Wednesday practice return, still needs activation before Sunday vs. MIA (PFT, Dec 2)
+- RJ Harvey: Questionable for the Dolphins game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
-- Tank Bigsby: Designated for return from IR; limited at Wednesday practice (abdomen), per PFT. Not a clearance he'll play Sunday vs the Cardinals.
+- Tank Bigsby: Doubtful for the Cardinals game.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
-- Abdul Carter: Neck; missed Thursday practice for a second straight day (PFT, Dec 3)
-- Malik Nabers: Heel; missed Thursday practice for a second straight day (PFT, Dec 3)
-- Cam Skattebo: Calf; missed Thursday practice for a second straight day (PFT, Dec 3)
-- Bhayshul Tuten: DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.
-- Parker Washington: DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.
-- Brenton Strange: DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.
+- Abdul Carter: Neck; missed the 49ers game.
+- Cam Skattebo: Calf; missed the 49ers game. Devin Singletary led the backfield.
+- Bhayshul Tuten: Ankle and foot; missed the Bears game.
+- Parker Washington: Shoulder; missed the Bears game.
+- Brenton Strange: Concussion; missed the Bears game.
 - Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
-- Tyrone Tracy Jr.: IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.
+- Tyrone Tracy Jr.: Stays on IR (hamstring). Devin Singletary led the backfield.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
-- Jerry Jeudy: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
-- KC Concepcion: Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
-- DeVonta Smith: Glute and elbow; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - Saquon Barkley: Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.
-- Jordan Addison: Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)
-- Josh Jacobs: Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)
-- Marvin Harrison Jr.: Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)
+- Marvin Harrison Jr.: Hamstring; questionable Sunday night vs Pittsburgh.
 - Will Campbell: Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)
 - KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
 - Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
@@ -239,21 +168,34 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - DK Metcalf: Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
+- Chimere Dike: Season-ending shoulder surgery.
+- Myles Garrett: Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.
+- Brandon Aiyuk: Debut with Washington still to be determined after Dan Quinn’s Saturday call.
+- Brock Purdy: Personal; did not travel to the Giants. Availability for next week vs the Rams is open.
+- Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
+- Deebo Samuel: Shoulder; missed the Giants game.
+- Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
+- Andy Dalton: Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.
+- Jayden Daniels: Ankle injury vs Tennessee; Marcus Mariota finished. Next week vs Houston is open.
+- Michael Penix Jr.: Left shoulder injury vs Detroit; Andy Dalton finished. Next week vs Cleveland is open.
+- Penei Sewell: Knee; carted off vs Atlanta.
+- Jahmyr Gibbs: Ankle; carted off vs Atlanta and held out the rest of the game.
+- Carson Schwesinger: Ankle; left the Bengals game and was taken to the hospital.
 
 ## Recent headlines
 
-- SF: 49ers QBs Brock Purdy and Mac Jones were both limited again Thursday with ankle injuries, per PFT’s Josh Alper. Reporters at the open portion of practice said Purdy appears to be on track to play Sunday against the Giants, with Friday’s report still ahead. DT DeForest Buckner (stinger) returned as a limited participant after sitting Wednesday, while WR Deebo Samuel (shoulder) and WR Mike Evans (Achilles) did not practice. (Pro Football Talk, Dec 3)
-- PHI: Eagles WR DeVonta Smith (glute/elbow) returned to Thursday practice as a limited participant after sitting Wednesday, per PFT’s Josh Alper. TE Dallas Goedert (shoulder) remained out of practice, while RBs Saquon Barkley (neck) and Tank Bigsby (abdomen) were limited again. Thursday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 3)
-- LAC: Chargers QB Justin Herbert (concussion) was upgraded to a full participant in Thursday practice, per PFT’s Charean Williams. That moves him a step closer to clearing the concussion protocol, but it is not an official clearance for Sunday against Tampa Bay. (Pro Football Talk, Dec 3)
-- PIT: Steelers WR DK Metcalf was limited in Thursday practice with a groin injury after not appearing on Wednesday’s report, per PFT’s Charean Williams. WR Michael Pittman Jr. was also added as limited with a foot injury ahead of Sunday night against Houston. (Pro Football Talk, Dec 3)
-- BUF: Bills RB James Cook missed Thursday practice with an illness after not appearing on Wednesday’s report, per PFT’s Josh Alper. Friday’s report will bring more on whether it affects his availability Sunday at New England. This is a practice status only, not an official game designation. (Pro Football Talk, Dec 3)
-- GB: Packers RB Josh Jacobs practiced Thursday in a protective glove on his surgically repaired ring finger and said he is “working to try to be able to play” Sunday against New Orleans, per PFT’s Josh Alper. Jacobs and coach Matt LaFleur have called his status a game-time decision, not a clearance. (Pro Football Talk, Dec 3)
-- NYG: Giants WR Malik Nabers (heel), LB Abdul Carter (neck), and RB Cam Skattebo (calf) all missed practice for a second straight day Thursday, per PFT’s Josh Alper. Friday’s designations will bring more ahead of Sunday against San Francisco. These are practice statuses only, not official game designations. (Pro Football Talk, Dec 3)
-- CIN: Bengals QB Joe Burrow (ankle) was upgraded to a full participant in Thursday practice, and WR Tee Higgins (hamstring) officially returned as a limited participant after sitting Wednesday, per PFT’s Myles Simmons. Thursday practice statuses only, not official Sunday designations yet. (Pro Football Talk, Dec 3)
-- HOU: Texans DE Will Anderson Jr. (eye) upgraded to full participation Thursday and is expected to play Sunday against Pittsburgh, while WR Marvin Harrison Jr. (hamstring) downgraded to DNP after being limited Wednesday, per PFT’s Charean Williams. DE Danielle Hunter (hamstring) and WR Kayshon Boutte (hip) remained DNP; QB C.J. Stroud (ankle) remained full. (Pro Football Talk, Dec 3)
-- NE: Patriots LT Will Campbell (ankle) returned to Thursday practice as a limited participant after missing Wednesday, per PFT’s Josh Alper. CB Carlton Davis (knee) also returned limited, while QB Drake Maye (fibula) and DT Christian Barmore (knee) did not practice ahead of Sunday against Buffalo. (Pro Football Talk, Dec 3)
-- DAL: Cowboys WR/KR KaVontae Turpin (toe), TE Jake Ferguson (knee/ankle), OG T.J. Bass (knee), and WR Jonathan Mingo (ankle) did not practice Thursday, while RG Tyler Booker (ankle) and DT Quinnen Williams (ribs) were limited ahead of Monday night against Seattle, per PFT’s Charean Williams. (Pro Football Talk, Dec 3)
-- ARI: The Cardinals officially designated RB Jeremiyah Love to return from IR and opened his 21-day practice window, per Ian Rapoport and Adam Schefter. That is not a clearance he will play Sunday against Philadelphia; earlier, Mike LaFleur said Love would not play this week and was targeting the Jets. (Ian Rapoport and Adam Schefter, Dec 3)
+- CLE: Browns LB Carson Schwesinger has been ruled out with an ankle injury and was taken to the hospital, per Adam Schefter. (Adam Schefter, Dec 6)
+- DET: Lions RB Jahmyr Gibbs was carted off with an ankle injury and is being held out, per Adam Schefter. (Adam Schefter, Dec 6)
+- GB: Packers WR Matthew Golden is questionable to return with an ankle injury, per the team. (Packers, Dec 6)
+- NYG: Giants CB Colton Hood is out with a concussion, per Art Stapleton. (Art Stapleton, Dec 6)
+- BUF: Bills WR Keon Coleman is a healthy inactive, per Ian Rapoport. (Ian Rapoport, Dec 6)
+- WAS: Commanders QB Jayden Daniels has been ruled out with an ankle injury, and Marcus Mariota is in, per Adam Schefter. (Adam Schefter, Dec 6)
+- DET: Lions OT Penei Sewell has been ruled out with a knee injury and was carted off, per Adam Schefter. (Adam Schefter, Dec 6)
+- ATL: Falcons QB Michael Penix Jr. has been ruled out with a shoulder injury, per Adam Schefter. Andy Dalton is in. (Adam Schefter, Dec 6)
+- ATL: Falcons QB Michael Penix Jr. is active against Detroit, per Ian Rapoport. Also active: Giants WR Malik Nabers, 49ers WR Mike Evans, and Packers RB Josh Jacobs, WR Christian Watson and WR Matthew Golden. (Ian Rapoport, Dec 6)
+- CIN: Bengals WR Tee Higgins is out against Cleveland with a hamstring injury, per Adam Schefter. (Adam Schefter, Dec 6)
+- LAC: Chargers QB Justin Herbert is active against Tampa Bay, per Adam Schefter. (Adam Schefter, Dec 6)
+- NYG: Giants LB Abdul Carter is out against San Francisco with a neck injury, per Ian Rapoport. (Ian Rapoport, Dec 6)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

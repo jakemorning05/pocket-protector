@@ -21,8 +21,8 @@
    "seen": "2026-12-01"
   },
   "Devin Singletary": {
-   "note": "Fewer carries with Cam Skattebo back",
-   "seen": "2026-12-01"
+   "note": "Leading the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR.",
+   "seen": "2026-12-06"
   },
   "Alvin Kamara": {
    "note": "Fewer carries with Travis Etienne back",
@@ -40,14 +40,6 @@
    "note": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
    "seen": "2026-12-01"
   },
-  "Christian Watson": {
-   "note": "Concussion in Week 12; 11 days until Week 13 at New Orleans",
-   "seen": "2026-12-01"
-  },
-  "Tyler Higbee": {
-   "note": "Chest; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
-   "seen": "2026-12-02"
-  },
   "Colston Loveland": {
    "note": "IR (knee); Ben Johnson says he should be back at some point this year",
    "seen": "2026-12-01"
@@ -60,13 +52,9 @@
    "note": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
    "seen": "2026-12-01"
   },
-  "Joe Burrow": {
-   "note": "Ankle; upgraded to full participant at Thursday practice ahead of Sunday vs. CLE (PFT, Dec 3)",
-   "seen": "2026-12-03"
-  },
   "Mac Jones": {
-   "note": "Ankle; limited again at Thursday practice, still the backup if Purdy can’t go (PFT, Dec 3)",
-   "seen": "2026-12-03"
+   "note": "Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.",
+   "seen": "2026-12-06"
   },
   "Malik Washington": {
    "note": "Torn ACL; out for the season",
@@ -77,24 +65,16 @@
    "seen": "2026-12-02"
   },
   "Tee Higgins": {
-   "note": "Hamstring; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
-   "seen": "2026-12-03"
+   "note": "Hamstring; missed the Browns game. Next week vs Kansas City is open.",
+   "seen": "2026-12-06"
   },
   "Carson Beck": {
-   "note": "Will not practice Wednesday (back); Arizona is preparing as if Kedon Slovis starts vs the Eagles, per PFT. Not official inactives.",
-   "seen": "2026-12-02"
-  },
-  "Kenneth Walker III": {
-   "note": "Off the injury report and good to go Thursday vs the Rams (groin), per Schefter.",
-   "seen": "2026-12-02"
+   "note": "Back; missed the Eagles game. Kedon Slovis started.",
+   "seen": "2026-12-06"
   },
   "David Bailey": {
    "note": "Knee MRI encouraging; not expected to miss time",
    "seen": "2026-12-01"
-  },
-  "Kyren Williams": {
-   "note": "Toe; no injury designation for Thursday vs the Chiefs and is good to go, per Schefter.",
-   "seen": "2026-12-02"
   },
   "Dominick Puni": {
    "note": "Week-to-week with a knee injury from Week 12 vs Seattle",
@@ -105,8 +85,8 @@
    "seen": "2026-12-03"
   },
   "Jonathon Brooks": {
-   "note": "Officially activated to the 53, per Garafolo. Activation isn't a clearance he'll play Sunday.",
-   "seen": "2026-12-02"
+   "note": "Back vs Minnesota after nine games on IR.",
+   "seen": "2026-12-06"
   },
   "Tyler Shough": {
    "note": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
@@ -125,12 +105,12 @@
    "seen": "2026-12-01"
   },
   "Drew Lock": {
-   "note": "IR with elbow tendinitis; out at least four weeks",
-   "seen": "2026-12-01"
+   "note": "Elbow surgery; likely out for the season.",
+   "seen": "2026-12-06"
   },
   "Jalen Milroe": {
-   "note": "One of two QBs behind Sam Darnold after Drew Lock went on IR; Seattle is also signing Nick Mullens, per Pelissero.",
-   "seen": "2026-12-02"
+   "note": "Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.",
+   "seen": "2026-12-06"
   },
   "Jake Haener": {
    "note": "Waived by the Giants to make room for Von Miller, per Pelissero.",
@@ -157,20 +137,16 @@
    "seen": "2026-12-03"
   },
   "Dallas Goedert": {
-   "note": "Shoulder from Thanksgiving; in a sling, will miss this week's game, week-to-week, per Rapoport.",
-   "seen": "2026-12-02"
+   "note": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
+   "seen": "2026-12-06"
   },
   "Quinnen Williams": {
    "note": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
    "seen": "2026-12-02"
   },
-  "Harold Fannin": {
-   "note": "Concussion protocol; will not practice Wednesday, per PFT. Not an official Week 13 designation yet.",
-   "seen": "2026-12-02"
-  },
   "Kedon Slovis": {
-   "note": "Cardinals preparing as if he starts Sunday vs the Eagles with Carson Beck (back) not practicing Wednesday, per PFT. Coach lean, not official.",
-   "seen": "2026-12-02"
+   "note": "Started vs the Eagles with Carson Beck (back) sidelined.",
+   "seen": "2026-12-06"
   },
   "Jeremiyah Love": {
    "note": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
@@ -181,8 +157,8 @@
    "seen": "2026-12-02"
   },
   "RJ Harvey": {
-   "note": "IR-DFR (knee); full participant in Wednesday practice return, still needs activation before Sunday vs. MIA (PFT, Dec 2)",
-   "seen": "2026-12-02"
+   "note": "Questionable for the Dolphins game.",
+   "seen": "2026-12-06"
   },
   "Nick Mullens": {
    "note": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
@@ -193,8 +169,8 @@
    "seen": "2026-12-02"
   },
   "Tank Bigsby": {
-   "note": "Designated for return from IR; limited at Wednesday practice (abdomen), per PFT. Not a clearance he'll play Sunday vs the Cardinals.",
-   "seen": "2026-12-02"
+   "note": "Doubtful for the Cardinals game.",
+   "seen": "2026-12-06"
   },
   "AJ Dillon": {
    "note": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
@@ -209,68 +185,44 @@
    "seen": "2026-12-02"
   },
   "Abdul Carter": {
-   "note": "Neck; missed Thursday practice for a second straight day (PFT, Dec 3)",
-   "seen": "2026-12-03"
-  },
-  "Malik Nabers": {
-   "note": "Heel; missed Thursday practice for a second straight day (PFT, Dec 3)",
-   "seen": "2026-12-03"
+   "note": "Neck; missed the 49ers game.",
+   "seen": "2026-12-06"
   },
   "Cam Skattebo": {
-   "note": "Calf; missed Thursday practice for a second straight day (PFT, Dec 3)",
-   "seen": "2026-12-03"
+   "note": "Calf; missed the 49ers game. Devin Singletary led the backfield.",
+   "seen": "2026-12-06"
   },
   "Bhayshul Tuten": {
-   "note": "DNP Wednesday (ankle, foot), per Schefter. Not an official Week 13 designation yet.",
-   "seen": "2026-12-02"
+   "note": "Ankle and foot; missed the Bears game.",
+   "seen": "2026-12-06"
   },
   "Parker Washington": {
-   "note": "DNP Wednesday (shoulder), per Schefter. Not an official Week 13 designation yet.",
-   "seen": "2026-12-02"
+   "note": "Shoulder; missed the Bears game.",
+   "seen": "2026-12-06"
   },
   "Brenton Strange": {
-   "note": "DNP Wednesday (concussion), per Schefter. Not an official Week 13 designation yet.",
-   "seen": "2026-12-02"
+   "note": "Concussion; missed the Bears game.",
+   "seen": "2026-12-06"
   },
   "Bobby Wagner": {
    "note": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
    "seen": "2026-12-03"
   },
   "Tyrone Tracy Jr.": {
-   "note": "IR designated for return; limited at Wednesday practice (hamstring) on the official Giants report.",
-   "seen": "2026-12-02"
+   "note": "Stays on IR (hamstring). Devin Singletary led the backfield.",
+   "seen": "2026-12-06"
   },
   "Von Miller": {
    "note": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
    "seen": "2026-12-02"
   },
-  "Jerry Jeudy": {
-   "note": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
-  },
-  "KC Concepcion": {
-   "note": "Limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
-   "seen": "2026-12-02"
-  },
-  "DeVonta Smith": {
-   "note": "Glute and elbow; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
-   "seen": "2026-12-03"
-  },
   "Saquon Barkley": {
    "note": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
    "seen": "2026-12-02"
   },
-  "Jordan Addison": {
-   "note": "Expected back soon per Rapoport; insider outlook only, not yet cleared for Sunday vs. CAR (Dec 2)",
-   "seen": "2026-12-02"
-  },
-  "Josh Jacobs": {
-   "note": "Broken ring finger; limited Thursday in a protective glove and working to try to play Sunday vs. NO, still a game-time decision (PFT, Dec 3)",
-   "seen": "2026-12-03"
-  },
   "Marvin Harrison Jr.": {
-   "note": "Hamstring; downgraded to DNP Thursday after limited Wednesday work (PFT, Dec 3)",
-   "seen": "2026-12-03"
+   "note": "Hamstring; questionable Sunday night vs Pittsburgh.",
+   "seen": "2026-12-06"
   },
   "Will Campbell": {
    "note": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
@@ -299,6 +251,58 @@
   "James Cook": {
    "note": "Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)",
    "seen": "2026-12-03"
+  },
+  "Chimere Dike": {
+   "note": "Season-ending shoulder surgery.",
+   "seen": "2026-12-06"
+  },
+  "Myles Garrett": {
+   "note": "Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.",
+   "seen": "2026-12-06"
+  },
+  "Brandon Aiyuk": {
+   "note": "Debut with Washington still to be determined after Dan Quinn’s Saturday call.",
+   "seen": "2026-12-06"
+  },
+  "Brock Purdy": {
+   "note": "Personal; did not travel to the Giants. Availability for next week vs the Rams is open.",
+   "seen": "2026-12-06"
+  },
+  "Matthew Golden": {
+   "note": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
+   "seen": "2026-12-06"
+  },
+  "Deebo Samuel": {
+   "note": "Shoulder; missed the Giants game.",
+   "seen": "2026-12-06"
+  },
+  "Marcus Mariota": {
+   "note": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
+   "seen": "2026-12-06"
+  },
+  "Andy Dalton": {
+   "note": "Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.",
+   "seen": "2026-12-06"
+  },
+  "Jayden Daniels": {
+   "note": "Ankle injury vs Tennessee; Marcus Mariota finished. Next week vs Houston is open.",
+   "seen": "2026-12-06"
+  },
+  "Michael Penix Jr.": {
+   "note": "Left shoulder injury vs Detroit; Andy Dalton finished. Next week vs Cleveland is open.",
+   "seen": "2026-12-06"
+  },
+  "Penei Sewell": {
+   "note": "Knee; carted off vs Atlanta.",
+   "seen": "2026-12-06"
+  },
+  "Jahmyr Gibbs": {
+   "note": "Ankle; carted off vs Atlanta and held out the rest of the game.",
+   "seen": "2026-12-06"
+  },
+  "Carson Schwesinger": {
+   "note": "Ankle; left the Bengals game and was taken to the hospital.",
+   "seen": "2026-12-06"
   }
  }
 }
