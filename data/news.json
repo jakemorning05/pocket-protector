@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 4:15 PM ET",
+ "asof": "Mon, Dec 7, 5:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -27,7 +27,7 @@
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
   "Josh Downs": "Traded from Indianapolis to Kansas City on Nov 10.",
-  "Devin Singletary": "Leading the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR.",
+  "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
   "Travis Etienne": "Activated from IR; first game since Week 3",
   "Kyle McCord": "Starts at QB through Week 13 while Malik Willis is on IR",
@@ -65,13 +65,13 @@
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
-  "Abdul Carter": "Neck; missed the 49ers game.",
-  "Cam Skattebo": "Calf; missed the 49ers game. Devin Singletary led the backfield.",
+  "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
+  "Cam Skattebo": "Calf; missed the 49ers game. Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
   "Bhayshul Tuten": "Ankle and foot; missed the Bears game.",
   "Parker Washington": "Shoulder; missed the Bears game.",
   "Brenton Strange": "Concussion; missed the Bears game.",
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
-  "Tyrone Tracy Jr.": "Stays on IR (hamstring). Devin Singletary led the backfield.",
+  "Tyrone Tracy Jr.": "On IR (hamstring). Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
   "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
@@ -101,9 +101,24 @@
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "Malik Willis": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.",
-  "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR."
+  "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
+  "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain."
  },
  "items": [
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport.",
+   "src": "Tom Pelissero and Ian Rapoport, Dec 7",
+   "url": "https://x.com/TomPelissero/status/2130055366839005524"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants coach John Harbaugh is \"pretty optimistic\" that RB Cam Skattebo (calf) and RB Tyrone Tracy Jr. (hamstring) will be back soon, maybe this week at Seattle. Harbaugh also said LB Abdul Carter's neck stinger is not a long-term concern, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 7",
+   "url": "https://x.com/JordanRaanan/status/2130040081574719990"
+  },
   {
    "team": "DAL",
    "tag": "Roster",
@@ -3032,13 +3047,22 @@
    "src": "Adam Schefter, Dec 2"
   },
   {
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "pos": "RB",
+   "game": "2026_14_NYG_SEA",
+   "status": "Could return soon",
+   "note": "Calf. Harbaugh is \"pretty optimistic\" Skattebo is back soon, maybe this week at SEA. Not an official clearance.",
+   "src": "Jordan Raanan, Dec 7"
+  },
+  {
    "player": "Tyrone Tracy Jr.",
    "team": "NYG",
    "pos": "RB",
    "game": "2026_14_NYG_SEA",
-   "status": "IR",
-   "note": "Hamstring; staying on IR. Devin Singletary led the backfield Sunday.",
-   "src": "Mike Garafolo, Dec 4"
+   "status": "IR, could return soon",
+   "note": "Hamstring. Harbaugh is \"pretty optimistic\" Tracy is back soon, maybe this week at SEA. Not an official activation.",
+   "src": "Jordan Raanan, Dec 7"
   },
   {
    "player": "Jeremiyah Love",
