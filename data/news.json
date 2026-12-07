@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 6, 8:10 PM ET",
+ "asof": "Mon, Dec 7, 1:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -15,7 +15,8 @@
   "Chimere Dike",
   "Drew Lock",
   "Carson Schwesinger",
-  "Malik Mustapha"
+  "Malik Mustapha",
+  "Michael Penix Jr."
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -55,7 +56,7 @@
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
   "Jeremiyah Love": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
-  "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
+  "J.K. Dobbins": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
@@ -75,22 +76,106 @@
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
-  "Myles Garrett": "Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.",
+  "Myles Garrett": "Hamstring strain from Thursday night vs Kansas City; McVay expects him to play this week vs the 49ers, per Rapoport. Coach lean, not official.",
   "Brandon Aiyuk": "Debut with Washington still to be determined after Dan Quinn\u2019s Saturday call.",
   "Brock Purdy": "Personal; did not travel to the Giants. Availability for next week vs the Rams is open.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Deebo Samuel": "Shoulder; missed the Giants game.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
-  "Andy Dalton": "Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.",
-  "Jayden Daniels": "Ankle vs Tennessee; left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs Houston is open.",
-  "Michael Penix Jr.": "Throwing shoulder vs Detroit; MRI Monday. Andy Dalton finished. Next week vs Cleveland is open.",
+  "Andy Dalton": "Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).",
+  "Jayden Daniels": "Believed to be a sprained ankle; tests Monday will decide if he plays Sunday vs Houston. That's a small upgrade from the walking boot. Initial X-rays were clean (no fracture).",
+  "Michael Penix Jr.": "Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.",
   "Penei Sewell": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.",
-  "Jahmyr Gibbs": "Ankle; cleared to return, with more tests Monday, per PFT.",
+  "Jahmyr Gibbs": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
-  "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL."
+  "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
+  "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
+  "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
+  "Rico Dowdle": "Ruled out of Sunday night vs Houston with a concussion after a hit from Jalen Pitre; in concussion protocol this week, per Rapoport.",
+  "Tank Dell": "Shoulder injury on Sunday night vs Pittsburgh; was listed as questionable but played through it, per Schefter.",
+  "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
+  "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
+  "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Tests on Lions RB Jahmyr Gibbs showed a low ankle sprain. He is day to day and might sit against the Titans, but it is not a major injury, per Adam Schefter and Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 7",
+   "url": "https://x.com/AdamSchefter/status/2129998629016359066"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams coach Sean McVay expects DE Myles Garrett (hamstring) to play this week, per Ian Rapoport. That's a coach lean, not an official designation.",
+   "src": "Ian Rapoport, Dec 7",
+   "url": "https://x.com/RapSheet/status/2129994107552682379"
+  },
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "Falcons QB Michael Penix Jr. is out for Week 14 at Cleveland with his left throwing shoulder, per Mike Garafolo and Adam Schefter. Andy Dalton starts.",
+   "src": "Mike Garafolo and Adam Schefter, Dec 7",
+   "url": "https://x.com/MikeGarafolo/status/2129992213736419333"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams coach Sean McVay said the team will not open WR Davante Adams' practice window this week, so he remains out, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 7",
+   "url": "https://x.com/AdamSchefter/status/2129991507461698012"
+  },
+  {
+   "team": "LAC",
+   "tag": "Roster",
+   "text": "Shane Day, previously pass-game coordinator and quarterbacks coach under Mike McDaniel, is taking over as interim Chargers offensive coordinator, per Jeremy Fowler.",
+   "src": "Jeremy Fowler, Dec 7",
+   "url": "https://x.com/JFowlerESPN/status/2129990497984749873"
+  },
+  {
+   "team": "LAC",
+   "tag": "Roster",
+   "text": "The Chargers have fired offensive coordinator Mike McDaniel after 12 games, per Tom Pelissero. Adam Schefter and Ian Rapoport confirm the move, and the team has made it official. Los Angeles is 1-11, and the offense around Justin Herbert never got going.",
+   "src": "Tom Pelissero, Adam Schefter and Ian Rapoport, Dec 7",
+   "url": "https://x.com/TomPelissero/status/2129984637938377033"
+  },
+  {
+   "team": "JAX",
+   "tag": "Roster",
+   "text": "RB J.K. Dobbins is signing a one-year deal with the Jaguars and could play as soon as next week at home, per Ian Rapoport. That's a fantasy shakeup in Jacksonville's backfield, where Ameer Abdullah led the way Sunday.",
+   "src": "Ian Rapoport, Dec 7",
+   "url": "https://x.com/RapSheet/status/2129967092552352126"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders QB Jayden Daniels is believed to have a sprained ankle, and tests today will decide if he plays Sunday, per Ian Rapoport. That's a small upgrade from last night's walking-boot report. Initial X-rays were already clean with no fracture.",
+   "src": "Ian Rapoport, Dec 7",
+   "url": "https://x.com/RapSheet/status/2129932859481657627"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans LT Aireontae Ersery has been ruled out of Sunday night against Pittsburgh with a groin injury, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 6",
+   "url": "https://x.com/AaronWilson_NFL/status/2129785942718460117"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers RB Rico Dowdle has been ruled out of Sunday night against Houston with a concussion after a big hit from Jalen Pitre and is in the concussion protocol this week, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 6",
+   "url": "https://x.com/RapSheet/status/2129763654224760854"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans WR Tank Dell hurt his shoulder on Sunday night against Pittsburgh and was listed as questionable, but he played through it, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 6",
+   "url": "https://x.com/AdamSchefter/status/2129750044664361285"
+  },
   {
    "team": "BUF",
    "tag": "Roster",
@@ -2718,22 +2803,67 @@
  "injury_week": 13,
  "watch": [
   {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "pos": "RB",
+   "game": "2026_14_TEN_DET",
+   "status": "Low ankle sprain",
+   "note": "Tests showed a low ankle sprain. Day to day and might sit vs TEN, but not a major injury. Next week vs TEN is open.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 7"
+  },
+  {
+   "player": "Myles Garrett",
+   "team": "LA",
+   "pos": "DE",
+   "game": "2026_14_LA_SF",
+   "status": "Expected to play",
+   "note": "Hamstring strain from Thursday night vs KC. McVay expects him to play this week vs SF. Coach lean, not an official designation.",
+   "src": "Ian Rapoport, Dec 7"
+  },
+  {
+   "player": "Davante Adams",
+   "team": "LA",
+   "pos": "WR",
+   "game": "2026_14_LA_SF",
+   "status": "Out, window not opened",
+   "note": "McVay said they will not open his practice window this week, so he remains out.",
+   "src": "Adam Schefter, Dec 7"
+  },
+  {
    "player": "Jayden Daniels",
    "team": "WAS",
    "pos": "QB",
    "game": "2026_14_HOU_WAS",
-   "status": "Ankle",
-   "note": "Left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs HOU is open.",
-   "src": "Around the NFL, Dec 6"
+   "status": "Sprained ankle",
+   "note": "Believed to be a sprained ankle; tests Monday will decide if he plays Sunday vs HOU. That's a small upgrade from the walking boot. Initial X-rays were clean (no fracture).",
+   "src": "Ian Rapoport, Dec 7"
   },
   {
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "pos": "QB",
-   "game": "2026_14_ATL_CLE",
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "pos": "RB",
+   "game": "2026_14_PIT_JAX",
+   "status": "Concussion protocol",
+   "note": "Ruled out of Sunday night vs HOU with a concussion after a hit from Jalen Pitre. In concussion protocol this week. Next week vs JAX is open.",
+   "src": "Ian Rapoport, Dec 6"
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "pos": "WR",
+   "game": "2026_14_HOU_WAS",
    "status": "Shoulder",
-   "note": "Ruled out Sunday vs DET after being active. MRI on his throwing shoulder is Monday. Andy Dalton finished. Next week vs CLE is open.",
-   "src": "Pro Football Talk, Dec 6"
+   "note": "Shoulder injury on Sunday night vs PIT; was listed as questionable but played through it. Next week vs WAS is open.",
+   "src": "Adam Schefter, Dec 6"
+  },
+  {
+   "player": "Aireontae Ersery",
+   "team": "HOU",
+   "pos": "OT",
+   "game": "2026_14_HOU_WAS",
+   "status": "Groin",
+   "note": "Ruled out of Sunday night vs PIT with a groin injury. Next week vs WAS is open.",
+   "src": "Aaron Wilson, Dec 6"
   },
   {
    "player": "Penei Sewell",
@@ -2743,15 +2873,6 @@
    "status": "Sprained MCL",
    "note": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, not the MRI result yet.",
    "src": "Ian Rapoport, Dec 6"
-  },
-  {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "pos": "RB",
-   "game": "2026_14_TEN_DET",
-   "status": "Ankle",
-   "note": "Cleared to return from the ankle; more tests Monday. Next week vs TEN is open.",
-   "src": "Pro Football Talk, Dec 6"
   },
   {
    "player": "Jeremiah Trotter Jr.",
@@ -2779,15 +2900,6 @@
    "status": "Calf",
    "note": "Out the rest of Sunday vs DEN with a calf. Next week vs CHI is open.",
    "src": "Marcel Louis-Jacques, Dec 6"
-  },
-  {
-   "player": "Myles Garrett",
-   "team": "LA",
-   "pos": "DE",
-   "game": "2026_14_LA_SF",
-   "status": "Week to week",
-   "note": "Hamstring strain from Thursday night vs KC. Week to week for the 49ers.",
-   "src": "Around the NFL, Dec 4"
   },
   {
    "player": "Matthew Golden",
