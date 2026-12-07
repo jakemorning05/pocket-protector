@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 3:10 PM ET",
+ "asof": "Mon, Dec 7, 4:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -17,7 +17,9 @@
   "Carson Schwesinger",
   "Malik Mustapha",
   "Michael Penix Jr.",
-  "Penei Sewell"
+  "Penei Sewell",
+  "T.J. Bass",
+  "L.T. Overton"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -48,7 +50,7 @@
   "Drew Lock": "Elbow surgery; likely out for the season.",
   "Jalen Milroe": "Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.",
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
-  "T.J. Bass": "Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.",
+  "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Dyami Brown": "Back at practice, per PFT.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
   "Isiah Pacheco": "Lions opened his practice window, per Schefter.",
@@ -98,9 +100,17 @@
   "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
-  "Malik Willis": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance."
+  "Malik Willis": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.",
+  "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR."
  },
  "items": [
+  {
+   "team": "DAL",
+   "tag": "Roster",
+   "text": "Cowboys roster moves before Monday night at Seattle: G T.J. Bass (knee) and DT L.T. Overton (shoulder) go on injured reserve, rookie OLB Malachi Lawrence is activated off IR and will play tonight, and RB Kendre Miller and WR Marquez Valdes-Scantling were elevated from the practice squad, per Adam Schefter and Tom Pelissero.",
+   "src": "Adam Schefter and Tom Pelissero, Dec 7",
+   "url": "https://x.com/AdamSchefter/status/2130037358015963296"
+  },
   {
    "team": "WAS",
    "tag": "Injury",
@@ -3053,9 +3063,18 @@
    "team": "DAL",
    "pos": "OG",
    "game": "2026_13_DAL_SEA",
-   "status": "Likely out rest of regular season",
-   "note": "Arthroscopic surgery on his left knee Thursday, per Todd Archer. Lean, not an official IR designation.",
-   "src": "Todd Archer, Dec 2"
+   "status": "IR",
+   "note": "Knee; placed on injured reserve before Monday night at SEA, per Schefter and Pelissero. Official IR designation.",
+   "src": "Adam Schefter and Tom Pelissero, Dec 7"
+  },
+  {
+   "player": "L.T. Overton",
+   "team": "DAL",
+   "pos": "DT",
+   "game": "2026_13_DAL_SEA",
+   "status": "IR",
+   "note": "Shoulder; placed on injured reserve before Monday night at SEA, per Schefter and Pelissero. Official IR.",
+   "src": "Adam Schefter and Tom Pelissero, Dec 7"
   },
   {
    "player": "Quinnen Williams",
