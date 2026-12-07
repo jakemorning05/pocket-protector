@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 1:15 PM ET",
+ "asof": "Mon, Dec 7, 2:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -16,7 +16,8 @@
   "Drew Lock",
   "Carson Schwesinger",
   "Malik Mustapha",
-  "Michael Penix Jr."
+  "Michael Penix Jr.",
+  "Penei Sewell"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -85,7 +86,7 @@
   "Andy Dalton": "Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).",
   "Jayden Daniels": "Believed to be a sprained ankle; tests Monday will decide if he plays Sunday vs Houston. That's a small upgrade from the walking boot. Initial X-rays were clean (no fracture).",
   "Michael Penix Jr.": "Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.",
-  "Penei Sewell": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.",
+  "Penei Sewell": "Campbell says he has a shot to come back in about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport, Garafolo and Schefter.",
   "Jahmyr Gibbs": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
@@ -99,6 +100,13 @@
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions coach Dan Campbell said OT Penei Sewell has a shot to come back in about six weeks, per Ian Rapoport, Mike Garafolo and Adam Schefter. That would make him basically done for the regular season, with IR likely, and a possible return for the playoffs. That's Campbell's timeline, not an official IR designation yet.",
+   "src": "Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7",
+   "url": "https://x.com/RapSheet/status/2130016112666464390"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -2803,6 +2811,15 @@
  "injury_week": 13,
  "watch": [
   {
+   "player": "Penei Sewell",
+   "team": "DET",
+   "pos": "OT",
+   "game": "2026_14_TEN_DET",
+   "status": "Likely IR, ~6 weeks",
+   "note": "Campbell says he has a shot to come back in about six weeks. Basically done for the regular season, IR likely, might return for the playoffs. That's a coach timeline, not an official IR designation.",
+   "src": "Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7"
+  },
+  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "pos": "RB",
@@ -2864,15 +2881,6 @@
    "status": "Groin",
    "note": "Ruled out of Sunday night vs PIT with a groin injury. Next week vs WAS is open.",
    "src": "Aaron Wilson, Dec 6"
-  },
-  {
-   "player": "Penei Sewell",
-   "team": "DET",
-   "pos": "OT",
-   "game": "2026_14_TEN_DET",
-   "status": "Sprained MCL",
-   "note": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, not the MRI result yet.",
-   "src": "Ian Rapoport, Dec 6"
   },
   {
    "player": "Jeremiah Trotter Jr.",
