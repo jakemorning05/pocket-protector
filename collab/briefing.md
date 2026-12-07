@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 3:10 PM ET)
+# Model briefing (updated Mon, Dec 7, 4:15 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -58,7 +58,7 @@
 - Drew Lock: Elbow surgery; likely out for the season.
 - Jalen Milroe: Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.
 - Jake Haener: Waived by the Giants to make room for Von Miller, per Pelissero.
-- T.J. Bass: Arthroscopic surgery on his left knee Thursday; likely to miss the rest of the regular season, per Todd Archer. That's a lean, not an official IR designation.
+- T.J. Bass: Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Dyami Brown: Back at practice, per PFT.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
 - Isiah Pacheco: Lions opened his practice window, per Schefter.
@@ -109,9 +109,11 @@
 - Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - Malik Willis: Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.
+- L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 
 ## Recent headlines
 
+- DAL: Cowboys roster moves before Monday night at Seattle: G T.J. Bass (knee) and DT L.T. Overton (shoulder) go on injured reserve, rookie OLB Malachi Lawrence is activated off IR and will play tonight, and RB Kendre Miller and WR Marquez Valdes-Scantling were elevated from the practice squad, per Adam Schefter and Tom Pelissero. (Adam Schefter and Tom Pelissero, Dec 7)
 - WAS: Commanders coach Dan Quinn said the ankle MRI on QB Jayden Daniels came back clean. It's just a sprain, and he will practice this week ahead of Houston, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
 - MIA: Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play. (Cameron Wolfe, Dec 7)
 - DET: Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks. (Ian Rapoport and Jeremy Fowler, Dec 7)
@@ -123,7 +125,6 @@
 - LAC: Shane Day, previously pass-game coordinator and quarterbacks coach under Mike McDaniel, is taking over as interim Chargers offensive coordinator, per Jeremy Fowler. (Jeremy Fowler, Dec 7)
 - LAC: The Chargers have fired offensive coordinator Mike McDaniel after 12 games, per Tom Pelissero. Adam Schefter and Ian Rapoport confirm the move, and the team has made it official. Los Angeles is 1-11, and the offense around Justin Herbert never got going. (Tom Pelissero, Adam Schefter and Ian Rapoport, Dec 7)
 - JAX: RB J.K. Dobbins is signing a one-year deal with the Jaguars and could play as soon as next week at home, per Ian Rapoport. That's a fantasy shakeup in Jacksonville's backfield, where Ameer Abdullah led the way Sunday. (Ian Rapoport, Dec 7)
-- WAS: Commanders QB Jayden Daniels is believed to have a sprained ankle, and tests today will decide if he plays Sunday, per Ian Rapoport. That's a small upgrade from last night's walking-boot report. Initial X-rays were already clean with no fracture. (Ian Rapoport, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
