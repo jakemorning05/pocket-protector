@@ -28,6 +28,31 @@ UA = 'pocket-protector/1.0 (+https://pocketprotector.live; GitHub Actions)'
 PROP_SERIES = {'KXNFLRECYDS': 'rec_yds', 'KXNFLRSHYDS': 'rush_yds', 'KXNFLPASSYDS': 'pass_yds', 'KXNFLPASSTDS': 'pass_tds', 'KXNFLREC': 'receptions'}
 ESPN_STAT = [(r'receiving yards', 'rec_yds'), (r'rushing yards', 'rush_yds'), (r'passing yards', 'pass_yds'),
              (r'passing touchdowns|pass(ing)? tds', 'pass_tds'), (r'^(total )?receptions', 'receptions')]
+# ESPN's propBets mixes the plain over/under line with alternate and milestone rows ("25+"), combos ("Passing + Rushing
+# Yards"), longest-play and quarter/half props. Only the plain full-game line is used.
+NOT_PLAIN = re.compile(r'\+|\band\b|&|longest|milestone|\balt|first|1st|2nd|quarter|half|\bq[1-4]\b|\bh[12]\b|most|anytime|to record|over/under \d', re.I)
+
+
+def prop_label(it):
+    return ' '.join(str(v) for v in (dig(it, 'type', 'name'), dig(it, 'type', 'displayName'), dig(it, 'type', 'abbreviation'),
+                                     it.get('name'), it.get('displayName'), it.get('shortName')) if v)
+
+
+def espn_stat(label):
+    if not label or NOT_PLAIN.search(label): return None
+    return next((s for rx, s in ESPN_STAT if re.search(rx, label.lower())), None)
+
+
+def pick_line(cands):
+    """The plain line among ESPN rows for one player and stat: a sportsbook O/U line ends in .5 (yards and TDs), so prefer
+    those, then the most common value (each line comes twice, over and under). None when no row ends in .5."""
+    half = [c for c in cands if c[0] is not None and abs(c[0] % 1 - 0.5) < 1e-9]
+    if not half: return None
+    vals = [c[0] for c in half]
+    top = max(set(vals), key=lambda v: (vals.count(v), -v))
+    return next(c for c in half if c[0] == top)
+
+
 FIX = os.environ.get('PP_EDGE_FIXTURES')
 FAIL_ALL = os.environ.get('PP_EDGE_FAIL_ALL') == '1'
 _routes = None
@@ -240,7 +265,7 @@ def fetch_polymarket(games):
 
 # ---------- ESPN (DraftKings game odds and prop lines) ----------
 def fetch_espn(games):
-    out = {'games': {}, 'lines': {}, 'sample_prop': None, 'errors': []}
+    out = {'games': {}, 'lines': {}, 'sample_prop': None, 'errors': [], 'prop_types': {}}
     days = sorted({g['day'] for g in games})
     for day in days:
         try:
@@ -272,16 +297,24 @@ def fetch_espn(games):
                 out['errors'].append(f'propBets {gid} p{page}: {scrub(e)}'); break
             pages = int(r.get('pageCount') or 1)
             for it in r.get('items') or []:
-                if out['sample_prop'] is None: out['sample_prop'] = {k: it.get(k) for k in list(it)[:12]}
+                if out['sample_prop'] is None:
+                    out['sample_prop'] = {k: (v if k not in ('competition', 'athlete', 'provider') else '…') for k, v in it.items()}
                 aid = re.search(r'/athletes/(\d+)', json.dumps(it.get('athlete') or ''))
-                label = ' '.join(str(v) for v in (dig(it, 'type', 'name'), dig(it, 'type', 'displayName'), it.get('name'), it.get('displayName')) if v)
-                stat = next((s for rx, s in ESPN_STAT if re.search(rx, label.lower())), None)
+                label = prop_label(it)
                 line = fnum(dig(it, 'current', 'target', 'value')) or fnum(dig(it, 'current', 'target', 'displayValue'))
+                t = out['prop_types'].setdefault(label, {'n': 0, 'ex': None})   # what ESPN calls each kind of row (for the dry run)
+                t['n'] += 1
+                if t['ex'] is None and aid: t['ex'] = [aid.group(1), line, fnum(dig(it, 'open', 'target', 'value'))]
+                stat = espn_stat(label)
                 if not aid or not stat or line is None: continue
-                rows[(aid.group(1), stat)] = [aid.group(1), stat, line, fnum(dig(it, 'open', 'target', 'value'))]
+                rows.setdefault((aid.group(1), stat), []).append((line, fnum(dig(it, 'open', 'target', 'value')), label))
             page += 1
             if not FIX: time.sleep(0.15)
-        if rows: out['lines'][gid] = list(rows.values())
+        picked = []
+        for (aid_, stat), c in rows.items():
+            best = pick_line(c)
+            if best: picked.append([aid_, stat, best[0], best[1]])
+        if picked: out['lines'][gid] = picked
     if not out['games'] and out['errors']: raise RuntimeError('; '.join(out['errors'][:3]))
     return out
 
@@ -370,7 +403,11 @@ def summary(raw):
     k = raw['sources'].get('kalshi', {}).get('data') or {}
     out.append('kalshi prop series: ' + ', '.join(f"{s} {v.get('events', 0)} ev/{v.get('markets', 0)} mk" for s, v in (k.get('series') or {}).items()))
     e = raw['sources'].get('espn_dk', {}).get('data') or {}
-    out.append(f"espn prop lines: {sum(len(v) for v in (e.get('lines') or {}).values())} across {len(e.get('lines') or {})} games; sample {json.dumps(e.get('sample_prop'))[:400]}")
+    out.append(f"espn prop lines: {sum(len(v) for v in (e.get('lines') or {}).values())} across {len(e.get('lines') or {})} games; sample {json.dumps(e.get('sample_prop'))[:900]}")
+    for lab, t in sorted((e.get('prop_types') or {}).items(), key=lambda kv: -kv[1]['n'])[:40]:
+        out.append(f"  espn prop type {lab!r}: {t['n']} rows, e.g. {t['ex']} -> {espn_stat(lab) or 'skip'}")
+    for g_, rows in (e.get('lines') or {}).items():
+        out.append(f"  espn lines {g_}: " + ', '.join(f'{a}:{s}={l}' for a, s, l, o in rows[:12]))
     if e.get('errors'): out.append(f"espn errors ({len(e['errors'])}): {e['errors'][:3]}")
     k_ = (raw['sources'].get('kalshi', {}).get('data') or {}).get('games') or {}
     out.append(f"espn games with odds: {len(e.get('games') or {})}; kalshi games: {len(k_)}")
