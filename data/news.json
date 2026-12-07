@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 6, 4:30 PM ET",
+ "asof": "Sun, Dec 6, 8:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -13,7 +13,9 @@
   "Kenny Gainwell",
   "DeShon Elliott",
   "Chimere Dike",
-  "Drew Lock"
+  "Drew Lock",
+  "Carson Schwesinger",
+  "Malik Mustapha"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -68,7 +70,7 @@
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
   "Tyrone Tracy Jr.": "Stays on IR (hamstring). Devin Singletary led the backfield.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
-  "Marvin Harrison Jr.": "Hamstring; questionable Sunday night vs Pittsburgh.",
+  "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
   "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
   "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
@@ -82,13 +84,118 @@
   "Deebo Samuel": "Shoulder; missed the Giants game.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.",
-  "Jayden Daniels": "Ankle injury vs Tennessee; Marcus Mariota finished. Next week vs Houston is open.",
-  "Michael Penix Jr.": "Left shoulder injury vs Detroit; Andy Dalton finished. Next week vs Cleveland is open.",
-  "Penei Sewell": "Knee; carted off vs Atlanta.",
-  "Jahmyr Gibbs": "Ankle; carted off vs Atlanta and held out the rest of the game.",
-  "Carson Schwesinger": "Ankle; left the Bengals game and was taken to the hospital."
+  "Jayden Daniels": "Ankle vs Tennessee; left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs Houston is open.",
+  "Michael Penix Jr.": "Throwing shoulder vs Detroit; MRI Monday. Andy Dalton finished. Next week vs Cleveland is open.",
+  "Penei Sewell": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.",
+  "Jahmyr Gibbs": "Ankle; cleared to return, with more tests Monday, per PFT.",
+  "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
+  "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
+  "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
+  "Jeremiah Trotter Jr.": "Concussion; ruled out Sunday vs Arizona. Jihaad Campbell takes the green dot.",
+  "Jihaad Campbell": "Takes the green dot after Jeremiah Trotter Jr. (concussion) was ruled out.",
+  "Andrew Van Ginkel": "Shoulder; questionable to return Sunday vs Carolina.",
+  "Tank Dell": "Active Sunday night vs Pittsburgh after being listed as questionable.",
+  "Michael Pittman Jr.": "Active Sunday night vs Houston after being listed as questionable."
  },
  "items": [
+  {
+   "team": "BUF",
+   "tag": "Roster",
+   "text": "Bills WR Keon Coleman sat in Week 13 for disciplinary reasons, per Joe Brady via Underdog NFL.",
+   "src": "Underdog NFL, Dec 6",
+   "url": "https://x.com/UnderdogNFL/status/2129740158258057636"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers WR Michael Pittman Jr. is active for Sunday night against Houston, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 6",
+   "url": "https://x.com/ProFootballTalk/status/2129729023450427606"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans WRs Marvin Harrison Jr. and Tank Dell are active for Sunday night against Pittsburgh, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 6",
+   "url": "https://x.com/UnderdogNFL/status/2129725236635681174"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "Vikings OLB Andrew Van Ginkel is questionable to return with a shoulder injury, per Kevin Seifert.",
+   "src": "Kevin Seifert, Dec 6",
+   "url": "https://x.com/SeifertESPN/status/2129718096222945315"
+  },
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "Falcons QB Michael Penix Jr. will have an MRI on his throwing shoulder on Monday, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 6",
+   "url": "https://x.com/ProFootballTalk/status/2129710561965584756"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins TE Seydou Traore is out for the rest of the game with a calf injury, per Marcel Louis-Jacques.",
+   "src": "Marcel Louis-Jacques, Dec 6",
+   "url": "https://x.com/Marcel_LJ/status/2129709450474795221"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Initial X-rays on Commanders QB Jayden Daniels' ankle came back clean with no fracture, and he will have more tests on Monday, per Around the NFL.",
+   "src": "Around the NFL, Dec 6",
+   "url": "https://x.com/AroundTheNFL/status/2129704454593425639"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears QB Caleb Williams has a ligament injury in his right middle finger with a 4-6 week timeline, but there are no limits and he will play with tape or a splint, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 6",
+   "url": "https://x.com/UnderdogNFL/status/2129702507442270695"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Jahmyr Gibbs has been cleared to return, and he will have more ankle tests on Monday, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 6",
+   "url": "https://x.com/ProFootballTalk/status/2129699783770264020"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles LB Jeremiah Trotter Jr. has been ruled out with a concussion, and Jihaad Campbell will take the green dot, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 6",
+   "url": "https://x.com/AdamSchefter/status/2129694680975610289"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "The initial read on Lions OT Penei Sewell's knee is a sprained MCL, and he will have an MRI on Monday, per Ian Rapoport. The early indication is weeks, not months. That's an initial read, not the MRI result.",
+   "src": "Ian Rapoport, Dec 6",
+   "url": "https://x.com/RapSheet/status/2129694658611597495"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns LB Carson Schwesinger has a broken tibia and fibula, is out for the season, and will have surgery tonight, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 6",
+   "url": "https://x.com/AdamSchefter/status/2129694186710421746"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers S Malik Mustapha has a broken forearm and will have surgery, with a timeline of about a month, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 6",
+   "url": "https://x.com/AdamSchefter/status/2129691820057641037"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders QB Jayden Daniels left in a walking boot, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 6",
+   "url": "https://x.com/ProFootballTalk/status/2129691412731936841"
+  },
   {
    "team": "CLE",
    "tag": "Injury",
@@ -2631,8 +2738,8 @@
    "pos": "QB",
    "game": "2026_14_HOU_WAS",
    "status": "Ankle",
-   "note": "Ruled out Sunday vs TEN; Mariota finished. Next week vs HOU is open.",
-   "src": "Adam Schefter, Dec 6"
+   "note": "Left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs HOU is open.",
+   "src": "Around the NFL, Dec 6"
   },
   {
    "player": "Michael Penix Jr.",
@@ -2640,17 +2747,17 @@
    "pos": "QB",
    "game": "2026_14_ATL_CLE",
    "status": "Shoulder",
-   "note": "Ruled out Sunday vs DET after being active. Andy Dalton finished. Next week vs CLE is open.",
-   "src": "Adam Schefter, Dec 6"
+   "note": "Ruled out Sunday vs DET after being active. MRI on his throwing shoulder is Monday. Andy Dalton finished. Next week vs CLE is open.",
+   "src": "Pro Football Talk, Dec 6"
   },
   {
    "player": "Penei Sewell",
    "team": "DET",
    "pos": "OT",
    "game": "2026_14_TEN_DET",
-   "status": "Knee",
-   "note": "Ruled out and carted off Sunday vs ATL.",
-   "src": "Adam Schefter, Dec 6"
+   "status": "Sprained MCL",
+   "note": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, not the MRI result yet.",
+   "src": "Ian Rapoport, Dec 6"
   },
   {
    "player": "Jahmyr Gibbs",
@@ -2658,17 +2765,35 @@
    "pos": "RB",
    "game": "2026_14_TEN_DET",
    "status": "Ankle",
-   "note": "Carted off Sunday vs ATL and held out the rest of the game.",
+   "note": "Cleared to return from the ankle; more tests Monday. Next week vs TEN is open.",
+   "src": "Pro Football Talk, Dec 6"
+  },
+  {
+   "player": "Jeremiah Trotter Jr.",
+   "team": "PHI",
+   "pos": "LB",
+   "game": "2026_14_IND_PHI",
+   "status": "Concussion",
+   "note": "Ruled out Sunday vs ARI (concussion). Jihaad Campbell takes the green dot. Next week vs IND is open.",
    "src": "Adam Schefter, Dec 6"
   },
   {
-   "player": "Carson Schwesinger",
-   "team": "CLE",
+   "player": "Andrew Van Ginkel",
+   "team": "MIN",
    "pos": "LB",
-   "game": "2026_14_ATL_CLE",
-   "status": "Ankle",
-   "note": "Ruled out Sunday vs CIN and taken to the hospital.",
-   "src": "Adam Schefter, Dec 6"
+   "game": "2026_14_MIN_NE",
+   "status": "Shoulder",
+   "note": "Shoulder; questionable to return Sunday vs CAR. Next week vs NE is open.",
+   "src": "Kevin Seifert, Dec 6"
+  },
+  {
+   "player": "Seydou Traore",
+   "team": "MIA",
+   "pos": "TE",
+   "game": "2026_14_CHI_MIA",
+   "status": "Calf",
+   "note": "Out the rest of Sunday vs DEN with a calf. Next week vs CHI is open.",
+   "src": "Marcel Louis-Jacques, Dec 6"
   },
   {
    "player": "Myles Garrett",
@@ -2801,27 +2926,27 @@
    "team": "HOU",
    "pos": "WR",
    "game": "2026_13_HOU_PIT",
-   "status": "Questionable",
-   "note": "Hamstring; questionable Sunday night vs PIT.",
-   "src": "Around the NFL, Dec 4"
+   "status": "Active",
+   "note": "Active Sunday night vs PIT after being listed as questionable (hamstring).",
+   "src": "Underdog NFL, Dec 6"
   },
   {
    "player": "Tank Dell",
    "team": "HOU",
    "pos": "WR",
    "game": "2026_13_HOU_PIT",
-   "status": "Questionable",
-   "note": "Questionable Sunday night vs PIT.",
-   "src": "Around the NFL, Dec 4"
+   "status": "Active",
+   "note": "Active Sunday night vs PIT after being listed as questionable.",
+   "src": "Underdog NFL, Dec 6"
   },
   {
    "player": "Michael Pittman Jr.",
    "team": "PIT",
    "pos": "WR",
    "game": "2026_13_HOU_PIT",
-   "status": "Questionable",
-   "note": "Questionable Sunday night vs HOU.",
-   "src": "Steelers Depot, Dec 4"
+   "status": "Active",
+   "note": "Active Sunday night vs HOU after being listed as questionable.",
+   "src": "Pro Football Talk, Dec 6"
   },
   {
    "player": "Pat Freiermuth",
