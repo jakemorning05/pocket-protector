@@ -55,10 +55,8 @@
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
   "Jeremiyah Love": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
   "J.K. Dobbins": "Officially waived by Denver, per Pelissero and Schefter.",
-  "RJ Harvey": "Questionable for the Dolphins game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
-  "Tank Bigsby": "Doubtful for the Cardinals game.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
@@ -70,12 +68,9 @@
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
   "Tyrone Tracy Jr.": "Stays on IR (hamstring). Devin Singletary led the backfield.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
-  "Saquon Barkley": "Neck; limited at Wednesday practice, per PFT. Not an official Sunday designation yet.",
   "Marvin Harrison Jr.": "Hamstring; questionable Sunday night vs Pittsburgh.",
-  "Will Campbell": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP (PFT, Dec 3)",
   "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
   "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
-  "Darren Waller": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "DK Metcalf": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
@@ -2854,69 +2849,6 @@
    "status": "IR",
    "note": "Officially placed on injured reserve, per Schefter.",
    "src": "Adam Schefter, Dec 3"
-  },
-  {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "pos": "RB",
-   "game": "2026_13_MIA_DEN",
-   "status": "Questionable",
-   "note": "Questionable Sunday vs MIA.",
-   "src": "Around the NFL, Dec 4"
-  },
-  {
-   "player": "Tank Bigsby",
-   "team": "PHI",
-   "pos": "RB",
-   "game": "2026_13_PHI_ARI",
-   "status": "Doubtful",
-   "note": "Doubtful Sunday vs ARI.",
-   "src": "Jeff McLane, Dec 4"
-  },
-  {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "pos": "RB",
-   "game": "2026_13_PHI_ARI",
-   "status": "Limited",
-   "note": "Neck; limited again at Thursday practice.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Will Campbell",
-   "team": "NE",
-   "pos": "OT",
-   "game": "2026_13_BUF_NE",
-   "status": "Limited",
-   "note": "Ankle; returned to Thursday practice as a limited participant after Wednesday DNP.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "James Cook",
-   "team": "BUF",
-   "pos": "RB",
-   "game": "2026_13_BUF_NE",
-   "status": "DNP",
-   "note": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Darren Waller",
-   "team": "CAR",
-   "pos": "TE",
-   "game": "2026_13_CAR_MIN",
-   "status": "Limited",
-   "note": "Knee; limited at Thursday practice after Wednesday DNP.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Monroe Freeling",
-   "team": "CAR",
-   "pos": "OT",
-   "game": "2026_13_CAR_MIN",
-   "status": "DNP",
-   "note": "Knee; missed Thursday practice for a second straight day.",
-   "src": "Pro Football Talk, Dec 3"
   },
   {
    "player": "T.J. Bass",

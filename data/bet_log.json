@@ -1779,9 +1779,9 @@
   "p": 0.595,
   "ev": 0.135,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 16.5,
+  "clv": 2.0,
+  "result": "win",
   "conf": 0.51
  },
  {
@@ -1796,9 +1796,9 @@
   "p": 0.591,
   "ev": 0.128,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 37.5,
+  "clv": -2.0,
+  "result": "win",
   "conf": 0.499
  },
  {
@@ -1813,9 +1813,9 @@
   "p": 0.55,
   "ev": 0.05,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -3.5,
+  "clv": -0.5,
+  "result": "win",
   "conf": 0.5
  },
  {
@@ -1830,9 +1830,9 @@
   "p": 0.647,
   "ev": 0.236,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 38.5,
+  "clv": 2.0,
+  "result": "win",
   "conf": 0.507
  },
  {
@@ -1847,9 +1847,9 @@
   "p": 0.731,
   "ev": 0.396,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -8.5,
+  "clv": 4.0,
+  "result": "win",
   "conf": 0.544
  },
  {
@@ -1864,9 +1864,9 @@
   "p": 0.733,
   "ev": 0.4,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 44.5,
+  "clv": 0.0,
+  "result": "win",
   "conf": 0.52
  },
  {
@@ -1881,9 +1881,9 @@
   "p": 0.516,
   "ev": -0.015,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 6.5,
+  "clv": -1.0,
+  "result": "loss",
   "conf": 0.493
  },
  {
@@ -1898,9 +1898,9 @@
   "p": 0.524,
   "ev": -0.0,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 44.5,
+  "clv": 1.0,
+  "result": "win",
   "conf": 0.489
  },
  {
@@ -2412,5 +2412,39 @@
   "clv": null,
   "result": null,
   "conf": 0.49
+ },
+ {
+  "game": "2026_14_LAC_LV",
+  "wk": 14,
+  "a": "LAC",
+  "h": "LV",
+  "kind": "total",
+  "side": "Over",
+  "line": 42.5,
+  "model": 45.7,
+  "p": 0.594,
+  "ev": 0.133,
+  "logged": "Dec 6, 8:54 PM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.499
+ },
+ {
+  "game": "2026_14_LA_SF",
+  "wk": 14,
+  "a": "LA",
+  "h": "SF",
+  "kind": "total",
+  "side": "Over",
+  "line": 47.5,
+  "model": 49.5,
+  "p": 0.559,
+  "ev": 0.067,
+  "logged": "Dec 6, 8:54 PM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.494
  }
 ]
