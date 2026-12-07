@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 4:15 PM ET)
+# Model briefing (updated Mon, Dec 7, 5:13 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 71% | +4.6 | -6.0 | 47.1 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.3 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -35,7 +35,7 @@
 - Fernando Mendoza: Rookie takes over in Las Vegas after the Cousins trade
 - Joe Milton III: Starting the rest of the way with Jalen Hurts out for the season.
 - Josh Downs: Traded from Indianapolis to Kansas City on Nov 10.
-- Devin Singletary: Leading the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR.
+- Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
 - Kyle McCord: Starts at QB through Week 13 while Malik Willis is on IR
@@ -73,13 +73,13 @@
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
-- Abdul Carter: Neck; missed the 49ers game.
-- Cam Skattebo: Calf; missed the 49ers game. Devin Singletary led the backfield.
+- Abdul Carter: Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.
+- Cam Skattebo: Calf; missed the 49ers game. Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
 - Bhayshul Tuten: Ankle and foot; missed the Bears game.
 - Parker Washington: Shoulder; missed the Bears game.
 - Brenton Strange: Concussion; missed the Bears game.
 - Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
-- Tyrone Tracy Jr.: Stays on IR (hamstring). Devin Singletary led the backfield.
+- Tyrone Tracy Jr.: On IR (hamstring). Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Marvin Harrison Jr.: Hamstring; active Sunday night vs Pittsburgh.
 - KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
@@ -110,9 +110,12 @@
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - Malik Willis: Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
+- Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 
 ## Recent headlines
 
+- PHI: Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport. (Tom Pelissero and Ian Rapoport, Dec 7)
+- NYG: Giants coach John Harbaugh is "pretty optimistic" that RB Cam Skattebo (calf) and RB Tyrone Tracy Jr. (hamstring) will be back soon, maybe this week at Seattle. Harbaugh also said LB Abdul Carter's neck stinger is not a long-term concern, per Jordan Raanan. (Jordan Raanan, Dec 7)
 - DAL: Cowboys roster moves before Monday night at Seattle: G T.J. Bass (knee) and DT L.T. Overton (shoulder) go on injured reserve, rookie OLB Malachi Lawrence is activated off IR and will play tonight, and RB Kendre Miller and WR Marquez Valdes-Scantling were elevated from the practice squad, per Adam Schefter and Tom Pelissero. (Adam Schefter and Tom Pelissero, Dec 7)
 - WAS: Commanders coach Dan Quinn said the ankle MRI on QB Jayden Daniels came back clean. It's just a sprain, and he will practice this week ahead of Houston, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
 - MIA: Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play. (Cameron Wolfe, Dec 7)
@@ -123,8 +126,6 @@
 - ATL: Falcons QB Michael Penix Jr. is out for Week 14 at Cleveland with his left throwing shoulder, per Mike Garafolo and Adam Schefter. Andy Dalton starts. (Mike Garafolo and Adam Schefter, Dec 7)
 - LA: Rams coach Sean McVay said the team will not open WR Davante Adams' practice window this week, so he remains out, per Adam Schefter. (Adam Schefter, Dec 7)
 - LAC: Shane Day, previously pass-game coordinator and quarterbacks coach under Mike McDaniel, is taking over as interim Chargers offensive coordinator, per Jeremy Fowler. (Jeremy Fowler, Dec 7)
-- LAC: The Chargers have fired offensive coordinator Mike McDaniel after 12 games, per Tom Pelissero. Adam Schefter and Ian Rapoport confirm the move, and the team has made it official. Los Angeles is 1-11, and the offense around Justin Herbert never got going. (Tom Pelissero, Adam Schefter and Ian Rapoport, Dec 7)
-- JAX: RB J.K. Dobbins is signing a one-year deal with the Jaguars and could play as soon as next week at home, per Ian Rapoport. That's a fantasy shakeup in Jacksonville's backfield, where Ameer Abdullah led the way Sunday. (Ian Rapoport, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
