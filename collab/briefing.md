@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 6, 4:30 PM ET)
+# Model briefing (updated Sun, Dec 6, 8:10 PM ET)
 
 - Picking winners this season: 133-57. Betting favorites on the same games: 129-61.
 - Prop test vs. Kalshi (since Week 9): 92-97, -4.83 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 46% | -1.9 | +2.5 | 37.3 | 36.5 |
+| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 46% | -1.9 | +2.5 | 38.4 | 36.5 |
 | DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 74% | +4.6 | -7.0 | 47.6 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -99,7 +99,7 @@
 - Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
 - Tyrone Tracy Jr.: Stays on IR (hamstring). Devin Singletary led the backfield.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
-- Marvin Harrison Jr.: Hamstring; questionable Sunday night vs Pittsburgh.
+- Marvin Harrison Jr.: Hamstring; active Sunday night vs Pittsburgh.
 - KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
 - Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
@@ -113,26 +113,30 @@
 - Deebo Samuel: Shoulder; missed the Giants game.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
 - Andy Dalton: Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.
-- Jayden Daniels: Ankle injury vs Tennessee; Marcus Mariota finished. Next week vs Houston is open.
-- Michael Penix Jr.: Left shoulder injury vs Detroit; Andy Dalton finished. Next week vs Cleveland is open.
-- Penei Sewell: Knee; carted off vs Atlanta.
-- Jahmyr Gibbs: Ankle; carted off vs Atlanta and held out the rest of the game.
-- Carson Schwesinger: Ankle; left the Bengals game and was taken to the hospital.
+- Jayden Daniels: Ankle vs Tennessee; left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs Houston is open.
+- Michael Penix Jr.: Throwing shoulder vs Detroit; MRI Monday. Andy Dalton finished. Next week vs Cleveland is open.
+- Penei Sewell: Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.
+- Jahmyr Gibbs: Ankle; cleared to return, with more tests Monday, per PFT.
+- Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
+- Malik Mustapha: Broken forearm; surgery, about a month, per Schefter.
+- Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
+- Tank Dell: Active Sunday night vs Pittsburgh after being listed as questionable.
+- Michael Pittman Jr.: Active Sunday night vs Houston after being listed as questionable.
 
 ## Recent headlines
 
-- CLE: Browns LB Carson Schwesinger has been ruled out with an ankle injury and was taken to the hospital, per Adam Schefter. (Adam Schefter, Dec 6)
-- DET: Lions RB Jahmyr Gibbs was carted off with an ankle injury and is being held out, per Adam Schefter. (Adam Schefter, Dec 6)
-- GB: Packers WR Matthew Golden is questionable to return with an ankle injury, per the team. (Packers, Dec 6)
-- NYG: Giants CB Colton Hood is out with a concussion, per Art Stapleton. (Art Stapleton, Dec 6)
-- BUF: Bills WR Keon Coleman is a healthy inactive, per Ian Rapoport. (Ian Rapoport, Dec 6)
-- WAS: Commanders QB Jayden Daniels has been ruled out with an ankle injury, and Marcus Mariota is in, per Adam Schefter. (Adam Schefter, Dec 6)
-- DET: Lions OT Penei Sewell has been ruled out with a knee injury and was carted off, per Adam Schefter. (Adam Schefter, Dec 6)
-- ATL: Falcons QB Michael Penix Jr. has been ruled out with a shoulder injury, per Adam Schefter. Andy Dalton is in. (Adam Schefter, Dec 6)
-- ATL: Falcons QB Michael Penix Jr. is active against Detroit, per Ian Rapoport. Also active: Giants WR Malik Nabers, 49ers WR Mike Evans, and Packers RB Josh Jacobs, WR Christian Watson and WR Matthew Golden. (Ian Rapoport, Dec 6)
-- CIN: Bengals WR Tee Higgins is out against Cleveland with a hamstring injury, per Adam Schefter. (Adam Schefter, Dec 6)
-- LAC: Chargers QB Justin Herbert is active against Tampa Bay, per Adam Schefter. (Adam Schefter, Dec 6)
-- NYG: Giants LB Abdul Carter is out against San Francisco with a neck injury, per Ian Rapoport. (Ian Rapoport, Dec 6)
+- BUF: Bills WR Keon Coleman sat in Week 13 for disciplinary reasons, per Joe Brady via Underdog NFL. (Underdog NFL, Dec 6)
+- PIT: Steelers WR Michael Pittman Jr. is active for Sunday night against Houston, per Pro Football Talk. (Pro Football Talk, Dec 6)
+- HOU: Texans WRs Marvin Harrison Jr. and Tank Dell are active for Sunday night against Pittsburgh, per Underdog NFL. (Underdog NFL, Dec 6)
+- MIN: Vikings OLB Andrew Van Ginkel is questionable to return with a shoulder injury, per Kevin Seifert. (Kevin Seifert, Dec 6)
+- ATL: Falcons QB Michael Penix Jr. will have an MRI on his throwing shoulder on Monday, per Pro Football Talk. (Pro Football Talk, Dec 6)
+- MIA: Dolphins TE Seydou Traore is out for the rest of the game with a calf injury, per Marcel Louis-Jacques. (Marcel Louis-Jacques, Dec 6)
+- WAS: Initial X-rays on Commanders QB Jayden Daniels' ankle came back clean with no fracture, and he will have more tests on Monday, per Around the NFL. (Around the NFL, Dec 6)
+- CHI: Bears QB Caleb Williams has a ligament injury in his right middle finger with a 4-6 week timeline, but there are no limits and he will play with tape or a splint, per Underdog NFL. (Underdog NFL, Dec 6)
+- DET: Lions RB Jahmyr Gibbs has been cleared to return, and he will have more ankle tests on Monday, per Pro Football Talk. (Pro Football Talk, Dec 6)
+- PHI: Eagles LB Jeremiah Trotter Jr. has been ruled out with a concussion, and Jihaad Campbell will take the green dot, per Adam Schefter. (Adam Schefter, Dec 6)
+- DET: The initial read on Lions OT Penei Sewell's knee is a sprained MCL, and he will have an MRI on Monday, per Ian Rapoport. The early indication is weeks, not months. That's an initial read, not the MRI result. (Ian Rapoport, Dec 6)
+- CLE: Browns LB Carson Schwesinger has a broken tibia and fibula, is out for the season, and will have surgery tonight, per Adam Schefter. (Adam Schefter, Dec 6)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

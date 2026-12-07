@@ -862,5 +862,32 @@
   "name": "Darren Waller",
   "why": "game-status note; CAR has played since (2026_13_CAR_MIN)",
   "source": "Knee; limited at Thursday practice after Wednesday DNP (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Jeremiah Trotter Jr.",
+  "why": "game-status note; PHI has played since (2026_13_PHI_ARI)",
+  "source": "Concussion; ruled out Sunday vs Arizona. Jihaad Campbell takes the green dot."
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Jihaad Campbell",
+  "why": "game-status note; PHI has played since (2026_13_PHI_ARI)",
+  "source": "Takes the green dot after Jeremiah Trotter Jr. (concussion) was ruled out."
+ },
+ {
+  "date": "2026-12-06",
+  "week": 13,
+  "what": "flag",
+  "team": "MIN",
+  "name": "Andrew Van Ginkel",
+  "why": "game-status note; MIN has played since (2026_13_CAR_MIN)",
+  "source": "Shoulder; questionable to return Sunday vs Carolina."
  }
 ]
