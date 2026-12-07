@@ -889,5 +889,122 @@
   "name": "Andrew Van Ginkel",
   "why": "game-status note; MIN has played since (2026_13_CAR_MIN)",
   "source": "Shoulder; questionable to return Sunday vs Carolina."
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "players_out",
+  "team": "GB",
+  "name": "Josh Jacobs",
+  "why": "played in Week 13 after this note",
+  "source": "Yahoo Sports, Nov 9: up to 3 weeks"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "players_out",
+  "team": "MIN",
+  "name": "Jordan Addison",
+  "why": "played in Week 13 after this note",
+  "source": "NBC Sports, Nov 18: thumb surgery, out multiple weeks"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "HOU",
+  "name": "Will Anderson",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "HOU",
+  "name": "Marvin Harrison Jr.",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Underdog NFL, Dec 6"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "HOU",
+  "name": "Tank Dell",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Underdog NFL, Dec 6"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "PIT",
+  "name": "Michael Pittman Jr.",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Pro Football Talk, Dec 6"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "PIT",
+  "name": "Pat Freiermuth",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Steelers Depot, Dec 4"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "PIT",
+  "name": "DK Metcalf",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "watch",
+  "team": "PIT",
+  "name": "DeShon Elliott",
+  "why": "2026_13_HOU_PIT is final",
+  "source": "Adam Schefter, Dec 3"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "flag",
+  "team": "HOU",
+  "name": "Will Anderson",
+  "why": "game-status note; HOU has played since (2026_13_HOU_PIT)",
+  "source": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "flag",
+  "team": "PIT",
+  "name": "DK Metcalf",
+  "why": "game-status note; PIT has played since (2026_13_HOU_PIT)",
+  "source": "Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "flag",
+  "team": "HOU",
+  "name": "Tank Dell",
+  "why": "game-status note; HOU has played since (2026_13_HOU_PIT)",
+  "source": "Active Sunday night vs Pittsburgh after being listed as questionable."
+ },
+ {
+  "date": "2026-12-07",
+  "week": 13,
+  "what": "flag",
+  "team": "PIT",
+  "name": "Michael Pittman Jr.",
+  "why": "game-status note; PIT has played since (2026_13_HOU_PIT)",
+  "source": "Active Sunday night vs Houston after being listed as questionable."
  }
 ]

@@ -1,37 +1,33 @@
-# Latest social pack: Sunday, Week 13 (Sun Dec 6, 11:34 AM ET)
+# Latest social pack: Monday, Week 13 (Mon Dec 7, 11:02 AM ET)
 
-**When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
+**When to post:** X card around noon, TikTok at 7 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## Substack draft: sunday-week-13
+## X card: week13_impact_top_bottom
 
-In collab/substack/sunday-week-13.md, ready to paste into Substack.
-
-## X card: week13_sunday
-
-1 image: x/week13_sunday.png
+1 image: x/week13_impact_top_bottom.png
 
 Caption:
 
 ```
-Lineups lock at 1 PM ET 🔒
+Week 13 Impact Ratings 📊
 
-Ruled out: Drake Maye, Deshaun Watson, Malik Willis and more
-Survivor: the model’s safest pick is the Broncos (92%)
+Top 5: Brock Purdy, Bo Nix, Baker Mayfield, Kirk Cousins, Cam Ward
+Bottom 5: Bijan Robinson, D'Andre Swift, Trevor Lawrence, Joe Milton III, Spencer Rattler
 
-Every injury swing and projection: https://pocketprotector.live/#injuries
+Every player, rated 0–100: https://pocketprotector.live/#impact
 ```
 
-## TikTok: sunday
+## TikTok: impact
 
-1 image: tiktok-sunday/week13-sunday-lineup-check.png
+2 images: tiktok-impact/01-week13-impact-top-5.png, tiktok-impact/02-week13-impact-bottom-5.png
 
 Caption:
 
 ```
-Sunday lineup check 🚨 Who’s out for Week 13, who to pivot to, and who’s a game-time call. Who are you starting? Every injury: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week13
+Week 13’s best and worst days by our Impact Rating 📊 Brock Purdy led the way at 94, while Bijan Robinson had the roughest day (8). Who surprised you? Every player’s rating: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #week13
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sun).
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-mon).

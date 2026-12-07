@@ -116,12 +116,6 @@
   ],
   "players_out": [
     {
-      "team": "GB",
-      "name": "Josh Jacobs",
-      "side": "off",
-      "source": "Yahoo Sports, Nov 9: up to 3 weeks"
-    },
-    {
       "team": "LA",
       "name": "Puka Nacua",
       "side": "off",
@@ -186,11 +180,6 @@
       "name": "Gracen Halton",
       "side": "def",
       "source": "DK Network, Nov 10: out for the season"
-    },
-    {
-      "name": "Jordan Addison",
-      "team": "MIN",
-      "source": "NBC Sports, Nov 18: thumb surgery, out multiple weeks"
     },
     {
       "name": "Tyquan Thornton",

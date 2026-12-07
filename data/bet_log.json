@@ -1915,9 +1915,9 @@
   "p": 0.66,
   "ev": 0.261,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": -2.5,
+  "clv": 2.0,
+  "result": "win",
   "conf": 0.526
  },
  {
@@ -1932,9 +1932,9 @@
   "p": 0.547,
   "ev": 0.045,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 36.5,
+  "clv": -5.0,
+  "result": "loss",
   "conf": 0.492
  },
  {
@@ -2446,5 +2446,22 @@
   "clv": null,
   "result": null,
   "conf": 0.494
+ },
+ {
+  "game": "2026_14_PIT_JAX",
+  "wk": 14,
+  "a": "PIT",
+  "h": "JAX",
+  "kind": "total",
+  "side": "Over",
+  "line": 40.5,
+  "model": 41.7,
+  "p": 0.535,
+  "ev": 0.022,
+  "logged": "Dec 7, 10:59 AM ET",
+  "close": null,
+  "clv": null,
+  "result": null,
+  "conf": 0.491
  }
 ]

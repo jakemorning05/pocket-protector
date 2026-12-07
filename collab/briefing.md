@@ -1,14 +1,13 @@
 # Model briefing (updated Sun, Dec 6, 8:10 PM ET)
 
-- Picking winners this season: 133-57. Betting favorites on the same games: 129-61.
-- Prop test vs. Kalshi (since Week 9): 92-97, -4.83 units at one contract each.
+- Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
+- Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
 
 ## Week 13 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PIT | 2026-12-06 20:20 | C.J. Stroud / Mason Rudolph | 44% | 46% | -1.9 | +2.5 | 38.4 | 36.5 |
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 74% | +4.6 | -7.0 | 47.6 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.1 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -28,22 +27,6 @@
 | DAL @ SEA | Zach Charbonnet | 10+ rec yds | 53% | 50% | PASS |
 | DAL @ SEA | Zach Charbonnet | 70+ rush yds | 48% | 46% | PASS |
 | DAL @ SEA | Javonte Williams | 10+ rec yds | 54% | 55% | PASS |
-| HOU @ PIT | C.J. Stroud | 225+ pass yds | 44% | 63% | YES |
-| HOU @ PIT | Germie Bernard | 25+ rec yds | 46% | 64% | YES |
-| HOU @ PIT | Dalton Schultz | 25+ rec yds | 48% | 63% | YES |
-| HOU @ PIT | Woody Marks | 25+ rush yds | 51% | 64% | YES |
-| HOU @ PIT | Mason Rudolph | 150+ pass yds | 56% | 45% | PASS |
-| HOU @ PIT | Rico Dowdle | 40+ rush yds | 48% | 37% | PASS |
-| HOU @ PIT | Woody Marks | 10+ rec yds | 55% | 64% | PASS |
-| HOU @ PIT | DK Metcalf | 30+ rec yds | 52% | 61% | PASS |
-| HOU @ PIT | David Montgomery | 40+ rush yds | 54% | 46% | PASS |
-| HOU @ PIT | David Montgomery | 10+ rec yds | 48% | 56% | PASS |
-| HOU @ PIT | Rico Dowdle | 10+ rec yds | 46% | 40% | PASS |
-| HOU @ PIT | C.J. Stroud | 15+ rush yds | 44% | 50% | PASS |
-| HOU @ PIT | Mason Rudolph | 5+ rush yds | 54% | 50% | PASS |
-| HOU @ PIT | Nico Collins | 60+ rec yds | 50% | 46% | PASS |
-| HOU @ PIT | Jaylen Warren | 60+ rush yds | 54% | 53% | PASS |
-| HOU @ PIT | Jaylen Warren | 15+ rec yds | 52% | 52% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -67,7 +50,6 @@
 - Carson Beck: Back; missed the Eagles game. Kedon Slovis started.
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
-- Will Anderson: Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Tyler Shough: AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.
 - Spencer Rattler: Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.
@@ -103,7 +85,6 @@
 - KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
 - Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
-- DK Metcalf: Groin; limited at Thursday practice after not appearing on Wednesday’s report (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
 - Myles Garrett: Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.
@@ -120,8 +101,6 @@
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, about a month, per Schefter.
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
-- Tank Dell: Active Sunday night vs Pittsburgh after being listed as questionable.
-- Michael Pittman Jr.: Active Sunday night vs Houston after being listed as questionable.
 
 ## Recent headlines
 

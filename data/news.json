@@ -38,7 +38,6 @@
   "Carson Beck": "Back; missed the Eagles game. Kedon Slovis started.",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
-  "Will Anderson": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT (PFT, Dec 3)",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
   "Tyler Shough": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
@@ -74,7 +73,6 @@
   "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
   "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
-  "DK Metcalf": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
   "Myles Garrett": "Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.",
@@ -90,9 +88,7 @@
   "Jahmyr Gibbs": "Ankle; cleared to return, with more tests Monday, per PFT.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
-  "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
-  "Tank Dell": "Active Sunday night vs Pittsburgh after being listed as questionable.",
-  "Michael Pittman Jr.": "Active Sunday night vs Houston after being listed as questionable."
+  "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL."
  },
  "items": [
   {
@@ -2152,14 +2148,6 @@
   },
   {
    "team": "GB",
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Up to 3 weeks (late news)",
-   "snap": 0.71
-  },
-  {
-   "team": "GB",
    "name": "Lukas Van Ness",
    "pos": "LB",
    "status": "Questionable",
@@ -2908,69 +2896,6 @@
    "status": "IR",
    "note": "Knee; expected out the rest of the regular season, per Garafolo.",
    "src": "Mike Garafolo, Dec 2"
-  },
-  {
-   "player": "Will Anderson",
-   "team": "HOU",
-   "pos": "DE",
-   "game": "2026_13_HOU_PIT",
-   "status": "Full",
-   "note": "Eye; upgraded to full participation Thursday, expected to play Sunday vs. PIT.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "pos": "WR",
-   "game": "2026_13_HOU_PIT",
-   "status": "Active",
-   "note": "Active Sunday night vs PIT after being listed as questionable (hamstring).",
-   "src": "Underdog NFL, Dec 6"
-  },
-  {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "pos": "WR",
-   "game": "2026_13_HOU_PIT",
-   "status": "Active",
-   "note": "Active Sunday night vs PIT after being listed as questionable.",
-   "src": "Underdog NFL, Dec 6"
-  },
-  {
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "pos": "WR",
-   "game": "2026_13_HOU_PIT",
-   "status": "Active",
-   "note": "Active Sunday night vs HOU after being listed as questionable.",
-   "src": "Pro Football Talk, Dec 6"
-  },
-  {
-   "player": "Pat Freiermuth",
-   "team": "PIT",
-   "pos": "TE",
-   "game": "2026_13_HOU_PIT",
-   "status": "Questionable",
-   "note": "Questionable Sunday night vs HOU.",
-   "src": "Steelers Depot, Dec 4"
-  },
-  {
-   "player": "DK Metcalf",
-   "team": "PIT",
-   "pos": "WR",
-   "game": "2026_13_HOU_PIT",
-   "status": "Limited",
-   "note": "Groin; limited at Thursday practice after not appearing on Wednesday\u2019s report.",
-   "src": "Pro Football Talk, Dec 3"
-  },
-  {
-   "player": "DeShon Elliott",
-   "team": "PIT",
-   "pos": "S",
-   "game": "2026_13_HOU_PIT",
-   "status": "IR",
-   "note": "Officially placed on injured reserve, per Schefter.",
-   "src": "Adam Schefter, Dec 3"
   },
   {
    "player": "T.J. Bass",
