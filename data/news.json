@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 5:13 PM ET",
+ "asof": "Mon, Dec 7, 6:11 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -39,7 +39,7 @@
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
   "Tee Higgins": "Hamstring; missed the Browns game. Next week vs Kansas City is open.",
-  "Carson Beck": "Back; missed the Eagles game. Kedon Slovis started.",
+  "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
@@ -58,7 +58,7 @@
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
-  "Jeremiyah Love": "IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)",
+  "Jeremiyah Love": "IR-DFR (ankle); LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)",
   "J.K. Dobbins": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
@@ -105,6 +105,13 @@
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain."
  },
  "items": [
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals coach Mike LaFleur said it's \"all looking good\" for RB Jeremiyah Love (ankle) and QB Carson Beck (back) to return in Week 15 against the Jets, after Arizona's Week 14 bye. LaFleur did not commit to which quarterback will start, per Dani Sureck.",
+   "src": "Dani Sureck, Dec 7",
+   "url": "https://x.com/DaniSureck/status/2130055865889915017"
+  },
   {
    "team": "PHI",
    "tag": "Injury",
@@ -3069,9 +3076,9 @@
    "team": "ARI",
    "pos": "RB",
    "game": "2026_15_NYJ_ARI",
-   "status": "Targeting the Jets",
-   "note": "IR-DFR (ankle). Out Sunday vs PHI, targeting the Jets.",
-   "src": "Ian Rapoport and Adam Schefter, Dec 3"
+   "status": "Week 15 return looking good",
+   "note": "IR-DFR (ankle). LaFleur says it's \"all looking good\" for him to return in Week 15 vs the Jets, after the Week 14 bye.",
+   "src": "Dani Sureck, Dec 7"
   },
   {
    "player": "Xavier Legette",
