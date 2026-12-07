@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Crawlable URLs are the home page, /games/*.html previews, and the tool
+# landing pages listed in the sitemap. Hash routes such as /#fantasy are
+# not separate pages; use the corresponding .html landing page instead.
+
 Sitemap: https://pocketprotector.live/sitemap.xml

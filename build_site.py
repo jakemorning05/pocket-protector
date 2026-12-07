@@ -56,9 +56,9 @@ def analytics_tag(token=CF_ANALYTICS_TOKEN):
 
 
 ANALYTICS = analytics_tag()
-DESC = ('Free NFL model: weekly fantasy rankings, start/sit and waiver targets, pick’em and survivor pool picks, '
-        'and a prediction for every game with win chances and projected scores.')
-HEAD_TITLE = f'{TITLE}: NFL Fantasy Rankings, Pick’em & Survivor Picks, Game Predictions'
+DESC = ('Free NFL model: weekly game predictions, PPR fantasy rankings, a trade analyzer and start/sit tool, '
+        'plus pick’em and survivor pool picks. Not betting advice.')
+HEAD_TITLE = 'NFL Predictions, Fantasy Rankings & Pick’em Picks | Pocket Protector'
 # web fonts load without blocking the first paint (or the page script): text shows in the system font, then swaps
 FONT_CSS = 'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap'
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -69,6 +69,76 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
            "%3Cpath d='M17 15.5V9.5M13.4 9.5h7.2M13.4 9.5V3M20.6 9.5V3' stroke='%233DDC97' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E"
            "%3Crect x='22.4' y='5.5' width='3.4' height='10' rx='1.7' fill='%234DA3FF'/%3E"
            "%3Cpath d='M5.5 13.5h21v11.5a4 4 0 0 1-4 4h-13a4 4 0 0 1-4-4z' fill='%23FFD23F'/%3E%3C/svg%3E")
+ROBOTS = (
+    'User-agent: *\n'
+    'Allow: /\n'
+    '\n'
+    '# Crawlable URLs are the home page, /games/*.html previews, and the tool\n'
+    '# landing pages listed in the sitemap. Hash routes such as /#fantasy are\n'
+    '# not separate pages; use the corresponding .html landing page instead.\n'
+    '\n'
+    f'Sitemap: {SITE_URL}sitemap.xml\n'
+)
+
+
+def homepage_meta_block():
+    """Title, description, canonical, Open Graph, Twitter and JSON-LD for the public homepage.
+
+    Viewport, favicon and font tags stay outside this block. The JSON-LD names the tools as real
+    URLs (not hash routes) so a crawler can find them from the home page alone.
+    """
+    e = lambda t: _html.escape(t, quote=True)
+    import seo_landings
+    wk = seo_landings.current_week(seo_landings.load_games())
+    x = (((CFG.get('contact') or {}).get('x') or 'PocketProtect1').strip().lstrip('@'))
+    sub = ((CFG.get('contact') or {}).get('substack') or 'https://jacobm05.substack.com').strip()
+    same = [f'https://x.com/{x}'] + ([sub] if sub else [])
+    tools = [
+        (f'Week {wk} predictions', f'{SITE_URL}nfl-week-{wk}-predictions.html'),
+        ('Fantasy rankings', f'{SITE_URL}fantasy-rankings.html'),
+        ('Trade analyzer', f'{SITE_URL}fantasy-trade-analyzer.html'),
+        ('Start/sit tool', f'{SITE_URL}fantasy-start-sit.html'),
+        ('Pick’em picks', f'{SITE_URL}nfl-pickem-picks.html'),
+        ('Survivor picks', f'{SITE_URL}nfl-survivor-picks.html'),
+        ('Playoff machine', f'{SITE_URL}nfl-playoff-machine.html'),
+    ]
+    ld = json.dumps({
+        '@context': 'https://schema.org',
+        '@graph': [
+            {'@type': 'Organization', '@id': f'{SITE_URL}#org', 'name': TITLE, 'url': SITE_URL,
+             'description': 'Free NFL model for game predictions, pick’em and survivor pool picks, and fantasy football tools.',
+             'sameAs': same, 'logo': f'{SITE_URL}apple-touch-icon.png'},
+            {'@type': 'WebSite', '@id': f'{SITE_URL}#website', 'name': TITLE, 'url': SITE_URL,
+             'description': DESC, 'publisher': {'@id': f'{SITE_URL}#org'}, 'inLanguage': 'en-US'},
+            {'@type': 'ItemList', 'name': 'Pocket Protector tools',
+             'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': name, 'url': url}
+                                 for i, (name, url) in enumerate(tools, 1)]},
+        ],
+    }, ensure_ascii=False)
+    return (
+        f'<title>{e(HEAD_TITLE)}</title>\n'
+        f'<meta name="description" content="{e(DESC)}">\n'
+        f'<link rel="canonical" href="{SITE_URL}">\n'
+        '<meta name="theme-color" content="#11162A">\n'
+        '<meta name="robots" content="index,follow">\n'
+        '<meta property="og:locale" content="en_US">\n'
+        f'<meta property="og:site_name" content="{e(TITLE)}">\n'
+        f'<meta property="og:title" content="{e(HEAD_TITLE)}">\n'
+        f'<meta property="og:description" content="{e(DESC)}">\n'
+        '<meta property="og:type" content="website">\n'
+        f'<meta property="og:url" content="{SITE_URL}">\n'
+        f'<meta property="og:image" content="{SITE_URL}share.png">\n'
+        '<meta property="og:image:width" content="1200">\n'
+        '<meta property="og:image:height" content="630">\n'
+        f'<meta property="og:image:alt" content="{e(TITLE)}: NFL picks, pools and fantasy">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:site" content="@{e(x)}">\n'
+        f'<meta name="twitter:title" content="{e(HEAD_TITLE)}">\n'
+        f'<meta name="twitter:description" content="{e(DESC)}">\n'
+        f'<meta name="twitter:image" content="{SITE_URL}share.png">\n'
+        f'<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="icon" href="{FAVICON}">\n'
+        f'<script type="application/ld+json">{ld}</script>\n'
+    )
 
 
 def page_cfg():
@@ -139,6 +209,9 @@ def body(inline, lazy_map, lazy_inline=None, mods=None):
         out = out.replace(key, text)
     assert out.count("'__MODS__'") == 1 and out.count('<!--__PLAYSRC__-->') == 1
     out = out.replace("'__MODS__'", json.dumps(mods or {})).replace('<!--__PLAYSRC__-->', '' if mods else ''.join('<script>\n' + t + '</script>\n' for t in modules().values()))
+    assert out.count('<!--__CRAWLABLE__-->') == 1, 'crawlable placeholder'
+    import seo_landings
+    out = out.replace('<!--__CRAWLABLE__-->', seo_landings.crawlable_section())
     assert '/*__' not in out and '<!--__' not in out, 'unfilled placeholder'
     return out
 
@@ -211,21 +284,9 @@ def main():
             + FONTS + style + '\n' + preview.replace("'__BASE__'", repr(SITE_URL)).replace("'__SITE__'", repr(SITE_URL)))
     open(P('pocket-protector.html'), 'w', encoding='utf-8').write(frag)
     # standalone document
-    e = lambda t: _html.escape(t, quote=True)
-    ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': TITLE, 'url': SITE_URL, 'description': DESC}, ensure_ascii=False)
     head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            f'<title>{e(HEAD_TITLE)}</title>\n<meta name="description" content="{e(DESC)}">\n'
-            f'<link rel="canonical" href="{SITE_URL}">\n<meta name="theme-color" content="#11162A">\n'
-            f'<meta property="og:site_name" content="{TITLE}">\n<meta property="og:title" content="{e(HEAD_TITLE)}">\n'
-            f'<meta property="og:description" content="{e(DESC)}">\n<meta property="og:type" content="website">\n'
-            f'<meta property="og:url" content="{SITE_URL}">\n<meta property="og:image" content="{SITE_URL}share.png">\n'
-            '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
-            f'<meta property="og:image:alt" content="{TITLE}: NFL picks, pools and fantasy">\n'
-            f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{e(HEAD_TITLE)}">\n'
-            f'<meta name="twitter:description" content="{e(DESC)}">\n<meta name="twitter:image" content="{SITE_URL}share.png">\n'
-            f'<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="icon" href="{FAVICON}">\n'
-            f'<script type="application/ld+json">{ld}</script>\n' + FONTS +
+            + homepage_meta_block() + FONTS +
             '<style>[hidden]{display:none!important} img{max-width:100%} :root{padding-top:env(safe-area-inset-top,0px)}</style>\n')
     doc = (head + style + '\n</head>\n<body>\n' + page.replace("'__BASE__'", "''").replace("'__SITE__'", repr(SITE_URL)) + '\n' + ANALYTICS + '\n</body>\n</html>\n')
     os.makedirs(P('docs'), exist_ok=True)
@@ -234,7 +295,7 @@ def main():
     # custom domain: GitHub Pages reads docs/CNAME, and the site falls back to github.io if it ever goes missing.
     # It is rewritten on every build (just the domain, as GitHub writes it) and never deleted.
     open(P('docs', 'CNAME'), 'w').write(DOMAIN)
-    open(P('docs', 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n')
+    open(P('docs', 'robots.txt'), 'w').write(ROBOTS)
     # all inline scripts, for a syntax check with `node --check`
     open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', preview, re.S)))
     n = gamepages.build(SITE_URL, ANALYTICS, CFG.get('newsletter', {}))
