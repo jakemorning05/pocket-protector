@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 5:13 PM ET)
+# Model briefing (updated Mon, Dec 7, 6:11 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.3 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.4 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -47,7 +47,7 @@
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; missed the Browns game. Next week vs Kansas City is open.
-- Carson Beck: Back; missed the Eagles game. Kedon Slovis started.
+- Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
@@ -66,7 +66,7 @@
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
 - Kedon Slovis: Started vs the Eagles with Carson Beck (back) sidelined.
-- Jeremiyah Love: IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)
+- Jeremiyah Love: IR-DFR (ankle); LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)
 - J.K. Dobbins: Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -114,6 +114,7 @@
 
 ## Recent headlines
 
+- ARI: Cardinals coach Mike LaFleur said it's "all looking good" for RB Jeremiyah Love (ankle) and QB Carson Beck (back) to return in Week 15 against the Jets, after Arizona's Week 14 bye. LaFleur did not commit to which quarterback will start, per Dani Sureck. (Dani Sureck, Dec 7)
 - PHI: Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport. (Tom Pelissero and Ian Rapoport, Dec 7)
 - NYG: Giants coach John Harbaugh is "pretty optimistic" that RB Cam Skattebo (calf) and RB Tyrone Tracy Jr. (hamstring) will be back soon, maybe this week at Seattle. Harbaugh also said LB Abdul Carter's neck stinger is not a long-term concern, per Jordan Raanan. (Jordan Raanan, Dec 7)
 - DAL: Cowboys roster moves before Monday night at Seattle: G T.J. Bass (knee) and DT L.T. Overton (shoulder) go on injured reserve, rookie OLB Malachi Lawrence is activated off IR and will play tonight, and RB Kendre Miller and WR Marquez Valdes-Scantling were elevated from the practice squad, per Adam Schefter and Tom Pelissero. (Adam Schefter and Tom Pelissero, Dec 7)
@@ -125,7 +126,6 @@
 - LA: Rams coach Sean McVay expects DE Myles Garrett (hamstring) to play this week, per Ian Rapoport. That's a coach lean, not an official designation. (Ian Rapoport, Dec 7)
 - ATL: Falcons QB Michael Penix Jr. is out for Week 14 at Cleveland with his left throwing shoulder, per Mike Garafolo and Adam Schefter. Andy Dalton starts. (Mike Garafolo and Adam Schefter, Dec 7)
 - LA: Rams coach Sean McVay said the team will not open WR Davante Adams' practice window this week, so he remains out, per Adam Schefter. (Adam Schefter, Dec 7)
-- LAC: Shane Day, previously pass-game coordinator and quarterbacks coach under Mike McDaniel, is taking over as interim Chargers offensive coordinator, per Jeremy Fowler. (Jeremy Fowler, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
