@@ -149,8 +149,8 @@
    "seen": "2026-12-03"
   },
   "J.K. Dobbins": {
-   "note": "Officially waived by Denver, per Pelissero and Schefter.",
-   "seen": "2026-12-02"
+   "note": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
+   "seen": "2026-12-07"
   },
   "Nick Mullens": {
    "note": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
@@ -229,8 +229,8 @@
    "seen": "2026-12-06"
   },
   "Myles Garrett": {
-   "note": "Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.",
-   "seen": "2026-12-06"
+   "note": "Hamstring strain from Thursday night vs Kansas City; McVay expects him to play this week vs the 49ers, per Rapoport. Coach lean, not official.",
+   "seen": "2026-12-07"
   },
   "Brandon Aiyuk": {
    "note": "Debut with Washington still to be determined after Dan Quinn’s Saturday call.",
@@ -253,24 +253,24 @@
    "seen": "2026-12-06"
   },
   "Andy Dalton": {
-   "note": "Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.",
-   "seen": "2026-12-06"
+   "note": "Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).",
+   "seen": "2026-12-07"
   },
   "Jayden Daniels": {
-   "note": "Ankle vs Tennessee; left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs Houston is open.",
-   "seen": "2026-12-06"
+   "note": "Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of Houston, per Schefter and Rapoport. Not an official clearance to play.",
+   "seen": "2026-12-07"
   },
   "Michael Penix Jr.": {
-   "note": "Throwing shoulder vs Detroit; MRI Monday. Andy Dalton finished. Next week vs Cleveland is open.",
-   "seen": "2026-12-06"
+   "note": "Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.",
+   "seen": "2026-12-07"
   },
   "Penei Sewell": {
-   "note": "Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.",
-   "seen": "2026-12-06"
+   "note": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
+   "seen": "2026-12-07"
   },
   "Jahmyr Gibbs": {
-   "note": "Ankle; cleared to return, with more tests Monday, per PFT.",
-   "seen": "2026-12-06"
+   "note": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
+   "seen": "2026-12-07"
   },
   "Carson Schwesinger": {
    "note": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
@@ -283,6 +283,38 @@
   "Caleb Williams": {
    "note": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
    "seen": "2026-12-06"
+  },
+  "Justin Herbert": {
+   "note": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
+   "seen": "2026-12-07"
+  },
+  "Ameer Abdullah": {
+   "note": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
+   "seen": "2026-12-07"
+  },
+  "Rico Dowdle": {
+   "note": "Ruled out of Sunday night vs Houston with a concussion after a hit from Jalen Pitre; in concussion protocol this week, per Rapoport.",
+   "seen": "2026-12-07"
+  },
+  "Tank Dell": {
+   "note": "Shoulder injury on Sunday night vs Pittsburgh; was listed as questionable but played through it, per Schefter.",
+   "seen": "2026-12-07"
+  },
+  "Aireontae Ersery": {
+   "note": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
+   "seen": "2026-12-07"
+  },
+  "Davante Adams": {
+   "note": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
+   "seen": "2026-12-07"
+  },
+  "Shane Day": {
+   "note": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
+   "seen": "2026-12-07"
+  },
+  "Malik Willis": {
+   "note": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.",
+   "seen": "2026-12-07"
   }
  }
 }

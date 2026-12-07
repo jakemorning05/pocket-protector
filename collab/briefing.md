@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 6, 8:10 PM ET)
+# Model briefing (updated Mon, Dec 7, 3:10 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.1 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 71% | +4.6 | -6.0 | 47.1 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -67,7 +67,7 @@
 - Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
 - Kedon Slovis: Started vs the Eagles with Carson Beck (back) sidelined.
 - Jeremiyah Love: IR-DFR (ankle); practice window opened Thursday, still expected out Sunday vs. PHI and targeting the Jets (Rapoport/Schefter, Dec 3)
-- J.K. Dobbins: Officially waived by Denver, per Pelissero and Schefter.
+- J.K. Dobbins: Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
@@ -87,35 +87,43 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
-- Myles Garrett: Hamstring strain from Thursday night vs Kansas City; week to week ahead of the 49ers.
+- Myles Garrett: Hamstring strain from Thursday night vs Kansas City; McVay expects him to play this week vs the 49ers, per Rapoport. Coach lean, not official.
 - Brandon Aiyuk: Debut with Washington still to be determined after Dan Quinn’s Saturday call.
 - Brock Purdy: Personal; did not travel to the Giants. Availability for next week vs the Rams is open.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
 - Deebo Samuel: Shoulder; missed the Giants game.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
-- Andy Dalton: Finished vs Detroit after Michael Penix Jr. left with a left shoulder injury.
-- Jayden Daniels: Ankle vs Tennessee; left in a walking boot. Initial X-rays clean (no fracture); more tests Monday. Next week vs Houston is open.
-- Michael Penix Jr.: Throwing shoulder vs Detroit; MRI Monday. Andy Dalton finished. Next week vs Cleveland is open.
-- Penei Sewell: Initial read is a sprained MCL; MRI Monday. Early indication is weeks, not months, per Rapoport.
-- Jahmyr Gibbs: Ankle; cleared to return, with more tests Monday, per PFT.
+- Andy Dalton: Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).
+- Jayden Daniels: Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of Houston, per Schefter and Rapoport. Not an official clearance to play.
+- Michael Penix Jr.: Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.
+- Penei Sewell: MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.
+- Jahmyr Gibbs: Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, about a month, per Schefter.
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
+- Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
+- Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
+- Rico Dowdle: Ruled out of Sunday night vs Houston with a concussion after a hit from Jalen Pitre; in concussion protocol this week, per Rapoport.
+- Tank Dell: Shoulder injury on Sunday night vs Pittsburgh; was listed as questionable but played through it, per Schefter.
+- Aireontae Ersery: Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.
+- Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
+- Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
+- Malik Willis: Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.
 
 ## Recent headlines
 
-- BUF: Bills WR Keon Coleman sat in Week 13 for disciplinary reasons, per Joe Brady via Underdog NFL. (Underdog NFL, Dec 6)
-- PIT: Steelers WR Michael Pittman Jr. is active for Sunday night against Houston, per Pro Football Talk. (Pro Football Talk, Dec 6)
-- HOU: Texans WRs Marvin Harrison Jr. and Tank Dell are active for Sunday night against Pittsburgh, per Underdog NFL. (Underdog NFL, Dec 6)
-- MIN: Vikings OLB Andrew Van Ginkel is questionable to return with a shoulder injury, per Kevin Seifert. (Kevin Seifert, Dec 6)
-- ATL: Falcons QB Michael Penix Jr. will have an MRI on his throwing shoulder on Monday, per Pro Football Talk. (Pro Football Talk, Dec 6)
-- MIA: Dolphins TE Seydou Traore is out for the rest of the game with a calf injury, per Marcel Louis-Jacques. (Marcel Louis-Jacques, Dec 6)
-- WAS: Initial X-rays on Commanders QB Jayden Daniels' ankle came back clean with no fracture, and he will have more tests on Monday, per Around the NFL. (Around the NFL, Dec 6)
-- CHI: Bears QB Caleb Williams has a ligament injury in his right middle finger with a 4-6 week timeline, but there are no limits and he will play with tape or a splint, per Underdog NFL. (Underdog NFL, Dec 6)
-- DET: Lions RB Jahmyr Gibbs has been cleared to return, and he will have more ankle tests on Monday, per Pro Football Talk. (Pro Football Talk, Dec 6)
-- PHI: Eagles LB Jeremiah Trotter Jr. has been ruled out with a concussion, and Jihaad Campbell will take the green dot, per Adam Schefter. (Adam Schefter, Dec 6)
-- DET: The initial read on Lions OT Penei Sewell's knee is a sprained MCL, and he will have an MRI on Monday, per Ian Rapoport. The early indication is weeks, not months. That's an initial read, not the MRI result. (Ian Rapoport, Dec 6)
-- CLE: Browns LB Carson Schwesinger has a broken tibia and fibula, is out for the season, and will have surgery tonight, per Adam Schefter. (Adam Schefter, Dec 6)
+- WAS: Commanders coach Dan Quinn said the ankle MRI on QB Jayden Daniels came back clean. It's just a sprain, and he will practice this week ahead of Houston, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
+- MIA: Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play. (Cameron Wolfe, Dec 7)
+- DET: Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks. (Ian Rapoport and Jeremy Fowler, Dec 7)
+- DET: Lions coach Dan Campbell said OT Penei Sewell has a shot to come back in about six weeks, per Ian Rapoport, Mike Garafolo and Adam Schefter. That would make him basically done for the regular season, with IR likely, and a possible return for the playoffs. That's Campbell's timeline, not an official IR designation yet. (Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7)
+- DET: Tests on Lions RB Jahmyr Gibbs showed a low ankle sprain. He is day to day and might sit against the Titans, but it is not a major injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
+- LA: Rams coach Sean McVay expects DE Myles Garrett (hamstring) to play this week, per Ian Rapoport. That's a coach lean, not an official designation. (Ian Rapoport, Dec 7)
+- ATL: Falcons QB Michael Penix Jr. is out for Week 14 at Cleveland with his left throwing shoulder, per Mike Garafolo and Adam Schefter. Andy Dalton starts. (Mike Garafolo and Adam Schefter, Dec 7)
+- LA: Rams coach Sean McVay said the team will not open WR Davante Adams' practice window this week, so he remains out, per Adam Schefter. (Adam Schefter, Dec 7)
+- LAC: Shane Day, previously pass-game coordinator and quarterbacks coach under Mike McDaniel, is taking over as interim Chargers offensive coordinator, per Jeremy Fowler. (Jeremy Fowler, Dec 7)
+- LAC: The Chargers have fired offensive coordinator Mike McDaniel after 12 games, per Tom Pelissero. Adam Schefter and Ian Rapoport confirm the move, and the team has made it official. Los Angeles is 1-11, and the offense around Justin Herbert never got going. (Tom Pelissero, Adam Schefter and Ian Rapoport, Dec 7)
+- JAX: RB J.K. Dobbins is signing a one-year deal with the Jaguars and could play as soon as next week at home, per Ian Rapoport. That's a fantasy shakeup in Jacksonville's backfield, where Ameer Abdullah led the way Sunday. (Ian Rapoport, Dec 7)
+- WAS: Commanders QB Jayden Daniels is believed to have a sprained ankle, and tests today will decide if he plays Sunday, per Ian Rapoport. That's a small upgrade from last night's walking-boot report. Initial X-rays were already clean with no fracture. (Ian Rapoport, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
