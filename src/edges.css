@@ -84,3 +84,5 @@
   .edctx { grid-template-columns: 1fr; }
   .edctx dt { margin-top: 4px; }
 }
+
+.edqbw{margin:.5rem 0;padding:.5rem .65rem;border-left:3px solid var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent);color:var(--ink);font-size:.85rem;line-height:1.35}

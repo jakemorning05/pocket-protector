@@ -182,5 +182,16 @@ if os.path.isdir(fx):
         check('graded fixture edge', out.get('_graded', 0) >= 1, out.get('_graded'))
         check('all sources failing keeps the last data, marked stale', out.get('_all_fail_stale') is True, out.get('_all_fail_stale'))
 
+# ---------- the model's QB vs the news ----------
+os.environ.setdefault('PP_EDGE_FIXTURES', os.path.join(ROOT, 'tests', 'fixtures', 'edges'))
+import edges as EG
+NEWS = {'outs': ['Michael Penix Jr.'], 'items': [{'team': 'ATL', 'tag': 'QB', 'text': 'Falcons QB Michael Penix Jr. is out for Week 14. Andy Dalton starts.', 'src': 'Garafolo, Dec 7'}],
+        'watch': [{'team': 'NE', 'player': 'Drake Maye', 'status': 'questionable', 'note': 'ankle', 'src': 'beat writer'}]}
+q = EG.qb_news('ATL', 'Michael Penix Jr.', NEWS)
+check('qb_news: a QB the news has out is caught, with its source', q is not None and q['status'] == 'out' and q['src'] == 'Garafolo, Dec 7', q)
+check('qb_news: questionable QB -> questionable', (EG.qb_news('NE', 'Drake Maye', NEWS) or {}).get('status') == 'questionable', EG.qb_news('NE', 'Drake Maye', NEWS))
+check('qb_news: a healthy QB -> None', EG.qb_news('CLE', 'Shedeur Sanders', NEWS) is None)
+check('qb_news: same last name on another team is ignored', EG.qb_news('KC', 'Patrick Penix', NEWS) is None)
+
 print('ALL PASS' if not fails else f'{len(fails)} FAILED: ' + '; '.join(fails))
 sys.exit(1 if fails else 0)

@@ -107,9 +107,11 @@
       (g.polymarket ? '<p class="small">Polymarket (reference only): ' + esc(g.away) + ' ' + cents(g.polymarket.away_bid) + '/' + cents(g.polymarket.away_ask) + ' · ' + etTime(EDGES.sources.polymarket.fetched_et) + '</p>' : '') +
       (g.nflverse ? '<p class="small muted">Cross-check, nflverse schedule line: ' + fmtOdds(g.nflverse.ml_away) + ' / ' + fmtOdds(g.nflverse.ml_home) + ' (' + esc(g.away) + ' ' + pc(g.nflverse.p_away_novig) + ' no vig)</p>' : '') +
       '</details>';
-    const post = v.flag && v.lean ? '<button class="btn edpost" type="button" data-post="g:' + esc(g.game_id) + '">Post this</button>' : '';
+    const qbw = (g.warnings || []).filter((w) => w.k === 'model_qb').map((w) => '<p class="edqbw"><b>' + (w.status === 'out' ? 'Model is out of date: ' : 'Check QB news: ') + '</b>the model has ' +
+      esc(w.qb) + ' starting for ' + esc(w.team) + ', but the news says ' + esc(w.text) + (w.src ? ' (' + esc(w.src) + ')' : '') + (w.status === 'out' ? ' Ignore the model numbers on this game until the next update.' : '') + '</p>').join('');
+    const post = v.flag && v.lean && !g.model_stale ? '<button class="btn edpost" type="button" data-post="g:' + esc(g.game_id) + '">Post this</button>' : '';
     return '<article class="panel edgame' + (v.flag ? ' flagged' : '') + '"><div class="edghead"><h3>' + esc(g.away) + ' at ' + esc(g.home) + '</h3><span class="muted small">' + kickTxt(g) + '</span>' +
-      (v.flag ? '<span class="edflag">Flagged</span>' : '') + '</div>' + bar(g) + '<div class="ednums">' + num + '</div><div class="edchips">' + chips + '</div>' + lean + post + det + '</article>';
+      (v.flag ? '<span class="edflag">Flagged</span>' : '') + '</div>' + bar(g) + '<div class="ednums">' + num + '</div><div class="edchips">' + chips + '</div>' + qbw + (g.model_stale ? '' : lean) + post + det + '</article>';
   }
   const fmtOdds = (a) => (a == null ? '–' : (a > 0 ? '+' : '') + Math.round(a));
 

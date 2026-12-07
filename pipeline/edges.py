@@ -68,7 +68,29 @@ def ctx_key(pos, stat):
 
 
 # ---------- games ----------
-def game_edges(raw, games, site, cfg):
+OUTISH = __import__('re').compile(r"\bout\b|doubtful|\bIR\b|injured reserve|indefinite|season[- ]ending|will not play|won.t play|ruled out|questionable", __import__('re').I)
+
+
+def qb_news(team, qb, news):
+    """What news.json says about the quarterback the model expects to start, or None.
+
+    The game model takes its starters from overrides.json qb_starters (changes go through the qb_watch pull requests), so a
+    QB the news already has out can still be in the model for a day. Returns {'status', 'text', 'src'}."""
+    if not qb: return None
+    k = E.norm(qb)
+    last = k.split()[-1] if k else ''
+    item = next((i for i in news.get('items', []) if i.get('team') == team and last and last in E.norm(i.get('text', ''))), None)
+    w = next((w for w in news.get('watch', []) if w.get('team') == team and E.norm(w.get('player')) == k), None)
+    if any(E.norm(n) == k for n in news.get('outs', [])):
+        src = item or w or {}
+        return {'status': 'out', 'text': (item or {}).get('text') or (w or {}).get('note') or 'Listed out in the news feed', 'src': src.get('src', '')}
+    if w and OUTISH.search(f"{w.get('status', '')} {w.get('note', '')}"):
+        st = 'questionable' if 'questionable' in f"{w.get('status', '')}".lower() else 'out'
+        return {'status': st, 'text': w.get('note') or w.get('status'), 'src': w.get('src', '')}
+    return None
+
+
+def game_edges(raw, games, site, cfg, news=None):
     S = raw['sources']
     K = (S.get('kalshi') or {}).get('data', {}).get('games', {})
     PM = (S.get('polymarket') or {}).get('data', {}).get('games', {}) if cfg.get('polymarket', True) else {}
@@ -83,8 +105,14 @@ def game_edges(raw, games, site, cfg):
         m = model.get(gid)
         row = {'game_id': gid, 'away': a, 'home': h, 'kickoff_et': g['kickoff_et'], 'p_away': {}}
         if m and m.get('p') is not None:
-            row['model'] = {'p_away': r(1 - m['p']), 'p_home': r(m['p']), 'margin_home': m.get('m'), 'total': m.get('tot')}
+            row['model'] = {'p_away': r(1 - m['p']), 'p_home': r(m['p']), 'margin_home': m.get('m'), 'total': m.get('tot'),
+                            'qb_away': m.get('qa'), 'qb_home': m.get('qh')}
             row['p_away']['model'] = 1 - m['p']
+            for team, qb in ((a, m.get('qa')), (h, m.get('qh'))):
+                hit = qb_news(team, qb, news or {})
+                if hit:   # the model may be pricing a quarterback who won't play
+                    row.setdefault('warnings', []).append({'k': 'model_qb', 'team': team, 'qb': qb, **hit})
+                    if hit['status'] == 'out': row['model_stale'] = True
         k = K.get(gid) or {}
         if a in k and h in k:
             ka, kh = k[a], k[h]
@@ -334,7 +362,7 @@ def update_log(games_out, props_out, now, cfg):
     have = {e['id'] for e in log}
     new = 0
     for g in games_out:
-        if g.get('lean_side') and g.get('lean_edge_pts') is not None:
+        if g.get('lean_side') and g.get('lean_edge_pts') is not None and not g.get('model_stale'):   # a lean built on the wrong QB isn't logged
             gid = f"{g['game_id']}:game:{g['lean_side']}"
             if gid not in have:
                 log.append({'id': gid, 'type': 'game', 'game_id': g['game_id'], 'flagged_et': stamp(now), 'side': g['lean_side'], 'vs': g['lean_vs'],
@@ -419,7 +447,7 @@ def run(dry=False):
     games = [g for g in raw.get('games', []) if datetime.datetime.fromisoformat(g['kickoff_et']) > now]
     W = read_csv('stats_player_week_2026.csv')
     skipped = []
-    games_out = game_edges(raw, games, site, cfg)
+    games_out = game_edges(raw, games, site, cfg, load('news.json', {}))
     props_out = prop_edges(raw, games, cfg, W, skipped)
     props_out.sort(key=lambda p: -(p['edge_adj_pts'] or -99))
     # validation: never publish nonsense, and never publish after losing most Kalshi matches
@@ -465,7 +493,10 @@ def report(out):
     print('  sources: ' + '; '.join(f"{k} {'ok' if v.get('ok') else 'off'}" + (f" ({v.get('reason')})" if v.get('reason') else '') for k, v in s.items()))
     print(f"  odds api credits left: {s.get('odds_api', {}).get('credits_remaining')}")
     for g in [g for g in out['games'] if g['flag']][:5]:
-        print(f"  game {g['game_id']}: " + ', '.join(f"{z['a']}-{z['b']} {z['pts']:+.1f}" for z in g['gaps'] if z['flag']) + (f" · lean {g.get('lean_side')} {g.get('lean_edge_pts'):+.1f}" if g.get('lean_side') else ''))
+        print(f"  game {g['game_id']}: " + ', '.join(f"{z['a']}-{z['b']} {z['pts']:+.1f}" for z in g['gaps'] if z['flag']) + (f" · lean {g.get('lean_side')} {g.get('lean_edge_pts'):+.1f}" if g.get('lean_side') else '') + (' · MODEL STALE' if g.get('model_stale') else ''))
+    for g in out['games']:
+        for w in g.get('warnings', []):
+            print(f"  warning {g['game_id']}: model QB {w['qb']} ({w['team']}) is {w['status']} per news: {w['src']}")
     for p in out['props'][:5]:
         print(f"  prop {p['player']} {p['stat']} {p['side']} {p['threshold']}+: {p['window']['hits_side']}/{p['window']['n']} on the {p['side'].lower()}, mid {p['market']['mid']:.3f}, edge {p['edge_adj_pts']:+.1f}, tier {p['tier']}")
     if out['skipped']: print(f"  skipped {len(out['skipped'])} markets, e.g. {out['skipped'][:3]}")
