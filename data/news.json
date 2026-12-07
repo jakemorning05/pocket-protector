@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 2:15 PM ET",
+ "asof": "Mon, Dec 7, 3:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -84,9 +84,9 @@
   "Deebo Samuel": "Shoulder; missed the Giants game.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).",
-  "Jayden Daniels": "Believed to be a sprained ankle; tests Monday will decide if he plays Sunday vs Houston. That's a small upgrade from the walking boot. Initial X-rays were clean (no fracture).",
+  "Jayden Daniels": "Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of Houston, per Schefter and Rapoport. Not an official clearance to play.",
   "Michael Penix Jr.": "Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.",
-  "Penei Sewell": "Campbell says he has a shot to come back in about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport, Garafolo and Schefter.",
+  "Penei Sewell": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
   "Jahmyr Gibbs": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
@@ -97,9 +97,31 @@
   "Tank Dell": "Shoulder injury on Sunday night vs Pittsburgh; was listed as questionable but played through it, per Schefter.",
   "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
-  "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler."
+  "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
+  "Malik Willis": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance."
  },
  "items": [
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders coach Dan Quinn said the ankle MRI on QB Jayden Daniels came back clean. It's just a sprain, and he will practice this week ahead of Houston, per Adam Schefter and Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 7",
+   "url": "https://x.com/AdamSchefter/status/2130031349947887764"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play.",
+   "src": "Cameron Wolfe, Dec 7",
+   "url": "https://x.com/CameronWolfe/status/2130020131409473739"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks.",
+   "src": "Ian Rapoport and Jeremy Fowler, Dec 7",
+   "url": "https://x.com/RapSheet/status/2130019079255634350"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -2811,13 +2833,31 @@
  "injury_week": 13,
  "watch": [
   {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "pos": "QB",
+   "game": "2026_14_HOU_WAS",
+   "status": "Sprain, MRI clean",
+   "note": "Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of HOU. Not an official clearance to play.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 7"
+  },
+  {
+   "player": "Malik Willis",
+   "team": "MIA",
+   "pos": "QB",
+   "game": "2026_14_CHI_MIA",
+   "status": "21-day window",
+   "note": "Opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs CHI. Opening the window is not a clearance that he'll play.",
+   "src": "Cameron Wolfe, Dec 7"
+  },
+  {
    "player": "Penei Sewell",
    "team": "DET",
    "pos": "OT",
    "game": "2026_14_TEN_DET",
-   "status": "Likely IR, ~6 weeks",
-   "note": "Campbell says he has a shot to come back in about six weeks. Basically done for the regular season, IR likely, might return for the playoffs. That's a coach timeline, not an official IR designation.",
-   "src": "Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7"
+   "status": "MCL sprain, ~6 weeks",
+   "note": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, might return for the playoffs. That's a coach timeline, not an official IR designation.",
+   "src": "Ian Rapoport and Jeremy Fowler, Dec 7"
   },
   {
    "player": "Jahmyr Gibbs",
@@ -2845,15 +2885,6 @@
    "status": "Out, window not opened",
    "note": "McVay said they will not open his practice window this week, so he remains out.",
    "src": "Adam Schefter, Dec 7"
-  },
-  {
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "pos": "QB",
-   "game": "2026_14_HOU_WAS",
-   "status": "Sprained ankle",
-   "note": "Believed to be a sprained ankle; tests Monday will decide if he plays Sunday vs HOU. That's a small upgrade from the walking boot. Initial X-rays were clean (no fracture).",
-   "src": "Ian Rapoport, Dec 7"
   },
   {
    "player": "Rico Dowdle",
