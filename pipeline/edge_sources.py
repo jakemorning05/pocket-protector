@@ -240,10 +240,13 @@ def fetch_polymarket(games):
 
 # ---------- ESPN (DraftKings game odds and prop lines) ----------
 def fetch_espn(games):
-    out = {'games': {}, 'lines': {}, 'sample_prop': None}
+    out = {'games': {}, 'lines': {}, 'sample_prop': None, 'errors': []}
     days = sorted({g['day'] for g in games})
     for day in days:
-        sb = http_json(q(ESPN_SB, '', {'dates': day.replace('-', '')}), timeout=12)
+        try:
+            sb = http_json(q(ESPN_SB, '', {'dates': day.replace('-', '')}), timeout=12)
+        except Exception as e:   # one bad day doesn't sink the rest
+            out['errors'].append(f'scoreboard {day}: {scrub(e)}'); continue
         for ev in sb.get('events') or []:
             comp = (ev.get('competitions') or [{}])[0]
             side = {c.get('homeAway'): E.team_code(dig(c, 'team', 'abbreviation')) for c in comp.get('competitors') or []}
@@ -260,10 +263,13 @@ def fetch_espn(games):
             out['games'][g['game_id']] = {'espn_id': str(ev.get('id')), 'provider': dig(o, 'provider', 'name') or 'DraftKings',
                                           'ml_away': ml_a, 'ml_home': ml_h, 'spread_away': sp_a, 'spread_away_odds': sp_ao,
                                           'spread_home_odds': sp_ho, 'total': tot, 'over_odds': to, 'under_odds': tu}
-    for gid, x in out['games'].items():   # DraftKings prop lines (no prices) per game
+    for gid, x in out['games'].items():   # DraftKings prop lines (no prices) per game; a game without props answers 404
         eid, rows, page, pages = x['espn_id'], {}, 1, 1
         while page <= pages and page <= 15:
-            r = http_json(q(ESPN_CORE, f'/events/{eid}/competitions/{eid}/odds/100/propBets', {'limit': 100, 'page': page}), timeout=12)
+            try:
+                r = http_json(q(ESPN_CORE, f'/events/{eid}/competitions/{eid}/odds/100/propBets', {'limit': 100, 'page': page}), timeout=12, tries=2)
+            except Exception as e:
+                out['errors'].append(f'propBets {gid} p{page}: {scrub(e)}'); break
             pages = int(r.get('pageCount') or 1)
             for it in r.get('items') or []:
                 if out['sample_prop'] is None: out['sample_prop'] = {k: it.get(k) for k in list(it)[:12]}
@@ -275,7 +281,8 @@ def fetch_espn(games):
                 rows[(aid.group(1), stat)] = [aid.group(1), stat, line, fnum(dig(it, 'open', 'target', 'value'))]
             page += 1
             if not FIX: time.sleep(0.15)
-        out['lines'][gid] = list(rows.values())
+        if rows: out['lines'][gid] = list(rows.values())
+    if not out['games'] and out['errors']: raise RuntimeError('; '.join(out['errors'][:3]))
     return out
 
 
@@ -363,7 +370,10 @@ def summary(raw):
     k = raw['sources'].get('kalshi', {}).get('data') or {}
     out.append('kalshi prop series: ' + ', '.join(f"{s} {v.get('events', 0)} ev/{v.get('markets', 0)} mk" for s, v in (k.get('series') or {}).items()))
     e = raw['sources'].get('espn_dk', {}).get('data') or {}
-    out.append(f"espn prop lines: {sum(len(v) for v in (e.get('lines') or {}).values())} across {len(e.get('lines') or {})} games; sample keys {list((e.get('sample_prop') or {}).keys())}")
+    out.append(f"espn prop lines: {sum(len(v) for v in (e.get('lines') or {}).values())} across {len(e.get('lines') or {})} games; sample {json.dumps(e.get('sample_prop'))[:400]}")
+    if e.get('errors'): out.append(f"espn errors ({len(e['errors'])}): {e['errors'][:3]}")
+    k_ = (raw['sources'].get('kalshi', {}).get('data') or {}).get('games') or {}
+    out.append(f"espn games with odds: {len(e.get('games') or {})}; kalshi games: {len(k_)}")
     return '\n'.join(out)
 
 
