@@ -84,6 +84,31 @@ def win_tag(p):
 
 
 NL = {}   # site_config.json newsletter settings (set by build)
+TW = '@PocketProtect1'   # twitter:site; build() refreshes it from site_config.json
+
+
+def _twitter_handle():
+    try:
+        cfg = json.load(open(P('site_config.json'), encoding='utf-8'))
+        x = ((cfg.get('contact') or {}).get('x') or '').strip().lstrip('@')
+    except Exception:
+        x = ''
+    return '@' + (x or 'PocketProtect1')
+
+
+def _week_nav(wk):
+    """Link the game-page header at a real weekly board when that file exists."""
+    fn = f'nfl-week-{wk}-predictions.html'
+    if os.path.exists(P('docs', fn)):
+        return f'../{fn}', f'Week {wk}'
+    return '../#week', 'All games'
+
+
+def _others_panel(others):
+    if not others:
+        return ''
+    items = ''.join(f'<li><a href="{slug(o)}.html">{esc(full(o["a"]))} at {esc(full(o["h"]))}</a></li>' for o in others)
+    return f'<div class="panel"><h2>This week’s other games</h2><ul>{items}</ul></div>'
 
 
 def tier_name(r):
@@ -103,7 +128,7 @@ def performers(x):
             'Top performers added the most value (EPA plus win probability). <a href="../#impact">Full Impact leaderboard</a></p></div>')
 
 
-def page(g, lock, fan, news, site_url, analytics='', imp=None):
+def page(g, lock, fan, news, site_url, analytics='', imp=None, others=None):
     done = g['hs'] is not None
     if lock and (done or datetime.datetime.fromisoformat(lock['kick']) <= datetime.datetime.now(ET)):
         g = {**g, 'p': lock['p'], 'm': lock['m'], 'tot': lock['tot'], 'c': lock.get('c') or g['c']}
@@ -160,11 +185,29 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
                  ''.join(f'<tr><td class="l"><b>{esc(c["player"])}</b> <span class="muted small">{c["pos"]} · {c["team"]}</span></td><td class="l"><b>{c["side"]} {c["line"]:g}</b> <span class="muted small">{SN[c["stat"]]}</span></td><td>{pct(max(c["p_over"], 1 - c["p_over"]))}</td><td>{c["proj"]:.0f}</td></tr>' for c in eg['leans']) +
                  '</tbody></table></div>' + (f'<p class="small" style="margin-top:8px">Most likely to score a touchdown: ' + ', '.join(f'{esc(t["player"])} ({pct(t["p"])})' for t in eg['td']) + '.</p>' if eg['td'] else '') +
                  f'<p class="muted small">Prop lines aren’t posted yet, so each line here is the player’s season median for that stat. Updated {esc(EARLY.get("asof", ""))}; the leans move with injury and starter news until kickoff.</p></div>')
-    ld = json.dumps({'@context': 'https://schema.org', '@type': 'SportsEvent', 'name': f'{full(a)} at {full(h)}', 'startDate': kick.isoformat(),
-                     'awayTeam': {'@type': 'SportsTeam', 'name': full(a)}, 'homeTeam': {'@type': 'SportsTeam', 'name': full(h)}, 'sport': 'American football'})
     url = f'{site_url}games/{slug(g)}.html'
-    started = done or kick <= datetime.datetime.now(ET)
+    img = f'{site_url}games/img/{slug(g)}.png'
+    now = datetime.datetime.now(ET)
+    started = done or kick <= now
     note = ('This pick was locked at kickoff.' if lock else 'This pick was reconstructed from data available before kickoff.') if started else 'This pick updates with injury news until kickoff, then locks for good.'
+    ld = json.dumps({
+        '@context': 'https://schema.org', '@type': 'SportsEvent', 'name': f'{full(a)} at {full(h)}', 'description': desc,
+        'url': url, 'image': img, 'startDate': kick.isoformat(),
+        'eventStatus': 'https://schema.org/EventCompleted' if done else 'https://schema.org/EventScheduled',
+        'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'sport': 'American football',
+        'awayTeam': {'@type': 'SportsTeam', 'name': full(a)}, 'homeTeam': {'@type': 'SportsTeam', 'name': full(h)},
+        'organizer': {'@type': 'Organization', 'name': 'National Football League', 'url': 'https://www.nfl.com/'},
+    }, ensure_ascii=False)
+    article = json.dumps({
+        '@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': desc, 'url': url, 'image': img,
+        'dateModified': kick.isoformat(),
+        'author': {'@type': 'Organization', 'name': 'Pocket Protector', 'url': site_url},
+        'publisher': {'@type': 'Organization', 'name': 'Pocket Protector', 'url': site_url,
+                      'logo': {'@type': 'ImageObject', 'url': site_url + 'apple-touch-icon.png'}},
+        'mainEntityOfPage': url,
+    }, ensure_ascii=False)
+    week_href, week_label = _week_nav(g['wk'])
+    others_html = _others_panel(others or [])
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -173,6 +216,7 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
 <title>{esc(title)} | Pocket Protector</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Pocket Protector">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -183,6 +227,7 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="{esc(TW)}">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{site_url}games/img/{slug(g)}.png">
@@ -194,10 +239,11 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">{ld}</script>
+<script type="application/ld+json">{article}</script>
 </head>
 <body>
 <header class="top"><div class="wrap"><div class="brand"><a class="logo" href="../" aria-label="Pocket Protector home">{LOGO}<span class="brandname">Pocket <span>Protector</span></span></a>
-<nav class="pagenav"><a href="../#fantasy">Fantasy</a><a href="../#pools">Pools</a><a href="../#week">All games</a></nav></div></div></header>
+<nav class="pagenav"><a href="../fantasy-rankings.html">Fantasy</a><a href="../nfl-pickem-picks.html">Pick’em</a><a href="{week_href}">{esc(week_label)}</a></nav></div></div></header>
 <main class="wrap gamepage">
 <div><p class="label">Week {g['wk']} · {when}</p><h1>{esc(full(a))} at {esc(full(h))}: prediction and pick</h1></div>
 {tiles}
@@ -207,7 +253,8 @@ def page(g, lock, fan, news, site_url, analytics='', imp=None):
 <div class="panel prose"><h2>{'How the model saw it' if done else 'The preview'}</h2>{paras}</div>
 {factors}{injuries}{early}{fantasy}
 {nl_cta(site_url)}
-<p class="notice">{note} Predictions are estimates, not betting advice. <a href="../#about">About the model</a> · <a href="../#week">See every game this week</a></p>
+{others_html}
+<p class="notice">{note} Predictions are estimates, not betting advice. <a href="../about.html">About the model</a> · <a href="{week_href}">See every game this week</a></p>
 <footer class="foot"><span>Pocket Protector · NFL picks, pools and fantasy by the numbers</span><span>Data: nflverse · Not affiliated with the NFL · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span></footer>
 </main>
 {analytics}
@@ -245,8 +292,8 @@ body { padding-bottom: 40px; }
 '''
 
 
-def build(site_url, analytics='', newsletter=None):
-    global EARLY, PROPS, NL
+def build(site_url, analytics='', newsletter=None, cards=True):
+    global EARLY, PROPS, NL, TW
     NL = newsletter or {}
     try:
         PROPS = json.load(open(P('data', 'prop_log.json')))
@@ -269,15 +316,37 @@ def build(site_url, analytics='', newsletter=None):
     out = P('docs', 'games'); os.makedirs(out, exist_ok=True)
     css = open(P('src', 'style.css.html'), encoding='utf-8').read().replace('<style>', '').replace('</style>', '')
     open(os.path.join(out, 'site.css'), 'w', encoding='utf-8').write(css + EXTRA_CSS)
-    urls = [site_url]
     imgdir = os.path.join(out, 'img'); os.makedirs(imgdir, exist_ok=True)
-    from social.game_card import make_card, write_if_changed
+    by_week = {}
+    for g in site['games']:
+        by_week.setdefault(g['wk'], []).append(g)
+    for rows in by_week.values():
+        rows.sort(key=lambda g: (g['day'], g.get('time') or '13:00', g['id']))
+    TW = _twitter_handle()
+    import seo_landings
+    seo_landings.write_landing_pages(site_url, site['games'], locks)
+    now = datetime.datetime.now(ET)
+    today = datetime.date.today().isoformat()
+    entries = [(site_url, today)]
+    for fn in seo_landings.landing_files():
+        entries.append((site_url + fn, today))
+    make_card = write_if_changed = None
+    if cards:
+        from social.game_card import make_card, write_if_changed
     changed = 0
     for g in site['games']:
-        open(os.path.join(out, slug(g) + '.html'), 'w', encoding='utf-8').write(page(g, locks.get(g['id']), fan, news, site_url, analytics, impact.get(g['id'])))
-        changed += write_if_changed(os.path.join(imgdir, slug(g) + '.png'), make_card(g, nick, (locks.get(g['id']) or {}).get('p')))
-        urls.append(f'{site_url}games/{slug(g)}.html')
-    today = datetime.date.today().isoformat()
-    open(P('docs', 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-                                               ''.join(f'<url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
-    return len(urls) - 1
+        sibs = [o for o in by_week[g['wk']] if o['id'] != g['id']]
+        open(os.path.join(out, slug(g) + '.html'), 'w', encoding='utf-8').write(
+            page(g, locks.get(g['id']), fan, news, site_url, analytics, impact.get(g['id']), sibs))
+        if cards:
+            changed += write_if_changed(os.path.join(imgdir, slug(g) + '.png'), make_card(g, nick, (locks.get(g['id']) or {}).get('p')))
+        kick = datetime.datetime.strptime(g['day'] + ' ' + (g.get('time') or '13:00'), '%Y-%m-%d %H:%M').replace(tzinfo=ET)
+        # Locked games (kickoff has passed, or a final is in) use the kick date. Still-open games use the build date.
+        last = g['day'] if (g.get('hs') is not None or kick <= now) else today
+        entries.append((f'{site_url}games/{slug(g)}.html', last))
+    for name in ('privacy', 'terms'):
+        entries.append((f'{site_url}{name}.html', today))
+    body = ''.join(f'<url><loc>{u}</loc><lastmod>{day}</lastmod></url>\n' for u, day in entries)
+    open(P('docs', 'sitemap.xml'), 'w', encoding='utf-8').write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n')
+    return len(site['games'])
