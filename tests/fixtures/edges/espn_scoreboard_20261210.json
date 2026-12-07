@@ -1,0 +1,76 @@
+{
+ "events": [
+  {
+   "id": "401873109",
+   "name": "Minnesota Vikings at New England Patriots",
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "abbreviation": "NE"
+       }
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "abbreviation": "MIN"
+       }
+      }
+     ],
+     "odds": [
+      {
+       "provider": {
+        "id": "100",
+        "name": "DraftKings"
+       },
+       "details": "MIN -5.5",
+       "overUnder": 39.5,
+       "moneyline": {
+        "away": {
+         "close": {
+          "odds": "-240"
+         }
+        },
+        "home": {
+         "close": {
+          "odds": "+198"
+         }
+        }
+       },
+       "pointSpread": {
+        "away": {
+         "close": {
+          "line": "-5.5",
+          "odds": "-105"
+         }
+        },
+        "home": {
+         "close": {
+          "line": "+5.5",
+          "odds": "-114"
+         }
+        }
+       },
+       "total": {
+        "over": {
+         "close": {
+          "line": "o39.5",
+          "odds": "-111"
+         }
+        },
+        "under": {
+         "close": {
+          "line": "u39.5",
+          "odds": "-108"
+         }
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

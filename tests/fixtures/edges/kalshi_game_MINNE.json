@@ -1,0 +1,37 @@
+{
+ "cursor": "",
+ "markets": [
+  {
+   "ticker": "KXNFLGAME-26DEC10MINNE-NE",
+   "event_ticker": "KXNFLGAME-26DEC10MINNE",
+   "yes_sub_title": "New England",
+   "yes_bid_dollars": "0.3100",
+   "yes_ask_dollars": "0.3200",
+   "last_price_dollars": "0.3200",
+   "volume_fp": "111856.66",
+   "status": "active",
+   "close_time": "2026-12-13T01:15:00Z"
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC10MINNE-MIN",
+   "event_ticker": "KXNFLGAME-26DEC10MINNE",
+   "yes_sub_title": "Minnesota",
+   "yes_bid_dollars": "0.6800",
+   "yes_ask_dollars": "0.6900",
+   "last_price_dollars": "0.6900",
+   "volume_fp": "156036.30",
+   "status": "active",
+   "close_time": "2026-12-13T01:15:00Z"
+  },
+  {
+   "ticker": "KXNFLGAME-26DEC13DALSEA-DAL",
+   "event_ticker": "KXNFLGAME-26DEC13DALSEA",
+   "yes_sub_title": "Dallas",
+   "yes_bid_dollars": "0.4000",
+   "yes_ask_dollars": "0.4100",
+   "last_price_dollars": "0.4100",
+   "volume_fp": "5000",
+   "status": "active"
+  }
+ ]
+}

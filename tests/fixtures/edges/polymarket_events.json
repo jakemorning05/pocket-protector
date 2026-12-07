@@ -1,0 +1,29 @@
+[
+ {
+  "id": "1462125",
+  "slug": "nfl-min-ne-2026-12-11",
+  "title": "Vikings vs. Patriots",
+  "startTime": "2026-12-11T01:15:00Z",
+  "restricted": true,
+  "markets": [
+   {
+    "id": "7364484",
+    "sportsMarketType": "moneyline",
+    "outcomes": "[\"Vikings\",\"Patriots\"]",
+    "outcomePrices": "[\"0.695\",\"0.305\"]",
+    "bestBid": 0.69,
+    "bestAsk": 0.7,
+    "updatedAt": "2026-12-07T18:16:31Z"
+   },
+   {
+    "id": "7364490",
+    "sportsMarketType": "spreads",
+    "line": -5.5,
+    "outcomes": "[\"Vikings\",\"Patriots\"]",
+    "outcomePrices": "[\"0.485\",\"0.515\"]",
+    "bestBid": 0.48,
+    "bestAsk": 0.49
+   }
+  ]
+ }
+]

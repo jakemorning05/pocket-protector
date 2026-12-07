@@ -1,0 +1,21 @@
+{
+ "cursor": "",
+ "markets": [
+  {
+   "ticker": "KXNFLPASSTDS-26DEC10MINNE-MINKCOUSINS8-2",
+   "event_ticker": "KXNFLPASSTDS-26DEC10MINNE",
+   "status": "active",
+   "yes_sub_title": "Kirk Cousins: 2+",
+   "no_sub_title": "Kirk Cousins: 2+",
+   "title": "Kirk Cousins: 2+ passing touchdowns",
+   "floor_strike": 1.5,
+   "strike_type": "greater",
+   "yes_bid_dollars": "0.4000",
+   "yes_ask_dollars": "0.4300",
+   "last_price_dollars": "0.4300",
+   "volume_fp": "11.18",
+   "close_time": "2026-12-13T01:15:00Z",
+   "rules_primary": "If Kirk Cousins records 2+ passing touchdowns in the Minnesota vs New England Pro Football game originally scheduled for Dec 10, 2026, then the market resolves to Yes."
+  }
+ ]
+}

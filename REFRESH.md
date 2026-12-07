@@ -116,6 +116,14 @@ The PNGs are byte-stable, so only games whose numbers changed show up in git. Ea
   week: QB mismatches (last start vs the model's starter, official-report or watch-list status, overrides ending), outs
   past their stated window, and the week's official Out/Doubtful regulars. It never edits qb_starters: read it at each
   refresh and make those calls by hand.
+- **Edge Finder** (#edges; spec: EDGE_FINDER_SPEC, Phase 1). pipeline/edge_sources.py fetches Kalshi (game winners +
+  prop ladders: rec/rush/pass yds, pass TDs, receptions), Polymarket Gamma (moneylines, reference only), ESPN (DraftKings
+  game odds + prop LINES, no prices) and The Odds API (only with the ODDS_API_KEY repo secret) into data/edge_raw.json; a
+  source that fails keeps its last block, marked stale. pipeline/edges.py (math in edge_lib.py) writes data/edges.json and
+  logs every A/B prop and model-lean game once to data/edge_log.json, refreshes its closing price until kickoff and grades
+  it after. Settings: site_config.json edge_config. Page: src/edges.js + edges.css (lazy). Tests (offline, recorded
+  payloads in tests/fixtures/edges): python3 scripts/test_edges.py. Sandboxes can't reach the sources: live check with a
+  workflow_dispatch run with edges_dry (or [ci edges-dry]), which prints a summary and commits nothing.
 - **Who's out / who's back** (pipeline/availability.py, used by features.py, players.py and fantasy.py): one answer per team for
   its next game. Official report Out/Doubtful (last week's carries forward only until this week's is in the data, and never
   for a player the news says is playing), plus news.json watch statuses for that game (Ruled out / IR / Week to week / Out

@@ -73,6 +73,7 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <section class="view" id="view-teams" hidden></section>
   <section class="view" id="view-pools" hidden></section>
   <section class="view" id="view-betting" hidden></section>
+  <section class="view" id="view-edges" hidden></section>
   <section class="view" id="view-parlays" hidden></section>
   <section class="view" id="view-college" hidden></section>
   <section class="view" id="view-draft" hidden></section>
@@ -89,7 +90,7 @@ tr.hl td { background: color-mix(in oklab, var(--accent) 10%, var(--surface)); }
   <div class="sgroup"><p class="label">Play <span class="newtag">New</span></p>
     <a href="#daily" data-view="play" data-sub="daily" data-dot="daily">Daily guess</a><a href="#packs" data-view="play" data-sub="packs" data-dot="packs">Card packs</a></div>
   <div class="sgroup"><p class="label">Picks &amp; betting</p>
-    <a href="#betting" data-view="betting">Betting</a><a href="#parlays" data-view="parlays">Parlays</a><a href="#matchup" data-view="matchup">Matchup</a></div>
+    <a href="#betting" data-view="betting">Betting</a><a href="#edges" data-view="edges">Edge Finder <span class="newtag">New</span></a><a href="#parlays" data-view="parlays">Parlays</a><a href="#matchup" data-view="matchup">Matchup</a></div>
   <div class="sgroup"><p class="label">Season</p>
     <a href="#rankings" data-view="rankings">Rankings</a><a href="#playoffs" data-view="playoffs" data-sub="odds">Playoffs</a><a href="#machine" data-view="playoffs" data-sub="machine">Playoff Machine</a><a href="#teams" data-view="teams">Teams</a><a href="#draft" data-view="draft">Draft</a><a href="#college" data-view="college">College</a></div>
   <div class="sgroup"><p class="label">News &amp; data</p>
@@ -113,8 +114,9 @@ const DATA = JD('j-data'), PL = JD('j-pl'), PROPS = JD('j-props'), EARLY = JD('j
 let COLLEGE = null, DRAFT = null, PARLAYS = null;
 const LAZY = /*__LAZY__*/;
 const LZ_SET = { college: (d) => { COLLEGE = d; }, draft: (d) => { DRAFT = d; }, parlays: (d) => { PARLAYS = d; }, news_items: (d) => { NEWS.items = d; },
-  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; }, injuries: (d) => { INJ = d; } };
+  impact: (d) => { IMPACT = d; }, impact_games: (d) => { IMPACT_G = d; }, play: (d) => { PLAYD = d; }, injuries: (d) => { INJ = d; }, edges: (d) => { EDGES = d; } };
 let INJ = null;   // News > Injury impact (pipeline/injury_impact.py)
+let EDGES = null;   // Edge Finder (pipeline/edges.py)
 let PLAYD = null;   // Play tab: player details, the daily-guess pool and its answers (pipeline/play_data.py)
 const lzHave = {}, lzWait = {};
 function lzInline(n) { const b = document.getElementById('lz-' + n); if (!b) return false; LZ_SET[n](JSON.parse(b.textContent)); b.remove(); return (lzHave[n] = true); }
@@ -783,6 +785,7 @@ function renderBetting() {
     '<div class="folds">' + propFolds + '</div>' + propMore +
     how('bt-how-props', 'Each row is a Kalshi “X or more” market, one contract per pick, graded at the price actually paid. The first ' + g1.length + ' went ' + w1 + '–' + (g1.length - w1) + ' under the old rules, which bet every market. Under the new rules (from Nov 25' + (g2.length ? ', ' + w2 + '–' + (g2.length - w2) + ' so far' : '') + '), the model’s chance comes from how often similar projections actually cleared the line in 2024–25, blended 50/50 with Kalshi’s price, and a pick has to beat the price by 5¢ (at most 4 per game). Everything else is a pass. Confidence is that blended chance for the side taken.<br><br>Prices: ' + esc([...new Set(PROPS.map((p) => p.source))].join('; ')) + '. Kalshi fees not included. “Closed” is Kalshi’s last price before kickoff; closing-line value is how far it moved toward the side picked, a quicker read on the model than wins and losses.') + '</div>' : '';
   el.innerHTML = '<div><h2>Betting</h2><p class="intro">A test bench, not a tip sheet. Over nine past seasons the model’s sides and totals won about 49% against closing lines, short of the 52.4% needed at −110. <a href="#injuries" class="injlink">How injuries move this week’s lines →</a></p></div>' +
+    '<a class="panel edteaser" href="#edges"><b>New: Edge Finder →</b> <span class="small">Our model next to Kalshi, Polymarket and sportsbook prices, and player-prop hit rates against this week’s line. Information, not advice.</span></a>' +
     '<div class="recbar num"><span><b>' + (done.length ? wl(done) : '–') + '</b> record</span><span><b>' + (avgClv == null ? '–' : signed(avgClv)) + '</b> closing line <span class="muted">value</span></span>' +
     '<span><b>' + (graded.length ? wins + '–' + (graded.length - wins) : '–') + '</b> prop test</span><span><b>' + BETS.length + '</b> picks logged</span></div>' +
     jumpNav([['bt-picks', 'Model picks'], ...(earlyGames.length ? [['bt-early', 'Player leans']] : []), ...(PROPS.length ? [['bt-props', 'Prop test']] : []), ['shop-fold', 'Price checker']]) +
@@ -962,6 +965,15 @@ function renderFantasy() {
 let newsTeam = 'ALL', newsMode = prefs.get('newsMode', 'news');
 const newsSeg = () => segBtns('nmode', newsMode, [['news', 'Headlines & QBs'], ['injuries', 'Injury impact']]);
 function wireNewsSeg(el) { el.querySelectorAll('[data-nmode]').forEach((b) => b.onclick = () => { newsMode = b.dataset.nmode; prefs.set('newsMode', newsMode); try { history.replaceState(null, '', location.pathname + location.search + (newsMode === 'injuries' ? '#injuries' : '#news')); } catch (e) { /* preview */ } markNav('news'); renderNews(); }); }
+// ---------- Edge Finder: code (edges.js) and data (data/edges.json) load on first visit ----------
+function renderEdges() {
+  const el = document.getElementById('view-edges');
+  const head = '<div><h2>Edge Finder</h2></div>';
+  if (window.PP_EDGES && EDGES) return PP_EDGES.render(el);
+  el.innerHTML = head + modLoading('Edge Finder');
+  Promise.all([loadMod('edges'), loadData('edges')]).then(() => { if (curView === 'edges') renderEdges(); })
+    .catch(() => { if (curView === 'edges') modFail(el, head, 'Edge Finder', renderEdges); });
+}
 function renderInjuries() {
   const el = document.getElementById('view-news');
   const head = '<div><h2>Injury impact</h2><p class="intro">Every injured or questionable regular for each team’s next game: who steps in, how many points it moves the model’s line, and who gains in fantasy.</p></div>' +
@@ -1509,13 +1521,14 @@ function ensureSim() {
   simQueued = true;
   setTimeout(() => { sim = simulate(5000); if (SIM_VIEWS.includes(curView)) VIEWS[curView](); }, 30);
 }
-const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel, play: renderPlay };
+const VIEWS = { week: renderWeek, about: renderAbout, pools: renderPools, betting: renderBetting, edges: renderEdges, parlays: renderParlays, college: renderCollege, draft: renderDraft, fantasy: renderFantasy, news: renderNews, rankings: renderRankings, playoffs: renderPlayoffs, matchup: renderMatchup, teams: renderTeams, stats: renderStats, model: renderModel, play: renderPlay };
 const BASE_TITLE = document.title, META_DESC = document.querySelector('meta[name="description"]'), BASE_DESC = META_DESC ? META_DESC.content : '';
 const TAB_META = {
   playoffs: ['NFL Playoff Picture, Odds & Playoff Machine', 'Playoff odds for every team from 5,000 simulated seasons, plus a Playoff Machine: pick the remaining games and see the seeds with NFL tiebreakers.'],
   play: ['Daily NFL Player Guess & Impact Card Packs', 'Guess the daily NFL player in six tries and open a free pack of collectible Impact Rating cards every day.'],
   fantasy: ['Fantasy Football Rankings, Start/Sit & Waiver Targets', 'Weekly PPR fantasy rankings, start/sit calls, waiver targets, rest-of-season values and a trade calculator from the Pocket Protector model.'],
   pools: ['NFL Pick’em & Survivor Pool Picks', 'Pick’em confidence rankings and a survivor pool planner with the model’s win chance for every NFL game.'],
+  edges: ['NFL Edge Finder: Model vs. Kalshi, Polymarket & Sportsbooks', 'Where the Pocket Protector model and the betting markets disagree, and player-prop hit rates against this week’s line, with every source and fetch time shown. Information, not advice.'],
   betting: ['NFL Model vs. the Line', 'How the Pocket Protector model’s sides, totals and player props have done against real betting lines, logged before kickoff.'],
   news: ['NFL Injury & QB News for Fantasy', 'Injuries, starting quarterback changes and what they mean for this week’s picks and fantasy projections.'],
 };
@@ -1525,7 +1538,7 @@ function markNav(name) {
   document.querySelectorAll('.tabs a, .bottombar a, .sheet a').forEach((a) => { if (a.dataset.view === name && (!a.dataset.sub || a.dataset.sub === sub)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const inSheet = document.querySelector('.sheet a[aria-current="page"]');
   for (const b of [moreBtn, moreTop]) if (b) { if (inSheet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
-  if (moreTop) moreTop.querySelector('.morelbl').textContent = name === 'play' ? 'Play' : inSheet ? inSheet.textContent : 'More';
+  if (moreTop) moreTop.querySelector('.morelbl').textContent = name === 'play' ? 'Play' : inSheet ? inSheet.textContent.replace(/\s*\bNew$/, '') : 'More';
 }
 function route() {
   // shared links carry their state after a '?': #startsit?p=ID,ID&w=14&f=ppr and #trade?give=ID&get=ID,ID&f=half

@@ -8,6 +8,12 @@
   "headline": "Get Tuesday waiver targets + Sunday injury locks free",
   "blurb": "One short email before waivers clear and one before Sunday kickoff. Free, unsubscribe anytime."
  },
+ "edge_config": {
+  "_help": "Edge Finder settings (pipeline/edges.py, src/edges.js). game_gap_pts: flag a game when two win chances differ by this many points (the page has a slider too). last_n: games in a prop's window. shrink_k: pseudo-games pulling a hit rate toward the market. Tiers: A at prop_edge_A points, B at prop_edge_B; thin markets (spread over thin_spread or volume under thin_volume), small samples (under min_n_warn games or another team), conflicting context and a disagreeing model each drop one tier. polymarket: false turns Polymarket off. odds_api_schedule: how often The Odds API is called (only when the ODDS_API_KEY secret exists) and the credit floor where it stops.",
+  "game_gap_pts": 3.0, "last_n": 8, "shrink_k": 10, "min_n_warn": 8, "min_n_hide": 4, "prop_edge_B": 5.0, "prop_edge_A": 10.0,
+  "thin_spread": 0.05, "thin_volume": 10, "model_disagree_pts": 2.0, "polymarket": true,
+  "odds_api_schedule": {"min_hours_between": 6, "stop_below": 50}
+ },
  "contact": {
   "_help": "How people reach you, shown on the privacy policy and terms pages. Leave email empty unless it's an address you're happy to publish (a dedicated one like pocketprotector.help@... is best).",
   "email": "",

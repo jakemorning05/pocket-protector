@@ -32,6 +32,10 @@ on:
         description: 'Saturday steps: fetch Kalshi prices but do not log picks'
         type: boolean
         default: false
+      edges_dry:
+        description: 'Edge Finder live check: fetch every source and print a summary; nothing is committed'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -75,6 +79,7 @@ jobs:
           IN_SAT: ${{ inputs.saturday }}
           IN_DRY: ${{ inputs.props_dry }}
           IN_SOCIAL: ${{ inputs.social }}
+          IN_EDGES_DRY: ${{ inputs.edges_dry }}
         run: |
           sat=false; dry=false; social=none
           # the Saturday 11 AM ET run (after Friday's injury designations) logs props
@@ -103,6 +108,9 @@ jobs:
             social=$(case "$(TZ=America/New_York date +%u)" in 1) echo mon;; 2) echo tue;; 3) echo wed;; 4) echo thu;; 5) echo fri;; 6) echo sat;; *) echo sun;; esac)
           fi
           echo "saturday=$sat" >> "$GITHUB_OUTPUT"; echo "props_dry=$dry" >> "$GITHUB_OUTPUT"; echo "social=$social" >> "$GITHUB_OUTPUT"
+          edges_dry=false; { [ "$EVENT" = workflow_dispatch ] && [ "$IN_EDGES_DRY" = true ]; } && edges_dry=true
+          case "$MSG" in *"[ci edges-dry]"*) edges_dry=true ;; esac
+          echo "edges_dry=$edges_dry" >> "$GITHUB_OUTPUT"; echo "Edge Finder dry run: $edges_dry"
           echo "Saturday steps: $sat (props dry run: $dry) · social pack: $social"
 
       - uses: actions/setup-python@v5
@@ -124,6 +132,9 @@ jobs:
         env:
           PP_SATURDAY: ${{ steps.mode.outputs.saturday == 'true' && '1' || '0' }}
           PP_PROPS_DRY: ${{ steps.mode.outputs.props_dry == 'true' && '1' || '0' }}
+          PP_EDGES_DRY: ${{ steps.mode.outputs.edges_dry == 'true' && '1' || '0' }}
+          # sportsbook odds for the Edge Finder; optional: without the secret the page says "not connected"
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: bash scripts/update.sh 2>&1 | tee /tmp/update.log
 
       # ---- Daily social pack (social/pack.py --slot): TikTok carousels, X cards and captions, Substack drafts.
@@ -163,6 +174,7 @@ jobs:
           retention-days: 30
 
       - name: Publish changes
+        if: steps.mode.outputs.edges_dry != 'true'   # an Edge Finder dry run commits nothing
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

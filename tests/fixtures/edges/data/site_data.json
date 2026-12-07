@@ -1,0 +1,49 @@
+{
+ "games": [
+  {
+   "id": "2026_14_MIN_NE",
+   "wk": 14,
+   "day": "2026-12-10",
+   "time": "20:15",
+   "a": "MIN",
+   "h": "NE",
+   "as": null,
+   "hs": null,
+   "m": -4.97,
+   "p": 0.3602,
+   "tot": 38.9,
+   "mk_spread": -5.5,
+   "mk_total": 39.5,
+   "mk_p": 0.3225,
+   "qa": "Kirk Cousins",
+   "qh": "Tommy DeVito",
+   "qd": -0.172,
+   "c": {
+    "Home field": 2.63,
+    "Quarterbacks": -5.33,
+    "Offense & defense efficiency": 0.02,
+    "Points scored & allowed": -0.2,
+    "Turnovers": -0.58,
+    "Special teams": -0.94,
+    "Rest & travel": -0.63,
+    "Division game": 0.0,
+    "Injuries": 0.47,
+    "Past betting lines": -0.4
+   },
+   "neutral": 0,
+   "div": 0,
+   "wind": 7.2,
+   "temp": 40.0,
+   "dome": 0,
+   "wx": {
+    "temp": 40,
+    "wind": 7.2,
+    "gust": 17,
+    "pp": 30,
+    "precip": 0.08,
+    "snow": false,
+    "src": "forecast"
+   }
+  }
+ ]
+}

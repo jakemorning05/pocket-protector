@@ -119,6 +119,10 @@ def datasets():
     lazy['play'] = load('play', {'season': 2026, 'start': '', 'roster': False, 'bio': {}, 'pool': [], 'daily': {}})
     # News > Injury impact (pipeline/injury_impact.py)
     lazy['injuries'] = load('injury_impact', {'asof': '', 'report_week': 0, 'k': {'off': 0, 'def': 0, 'qb': 0}, 'games': [], 'rows': []})
+    lazy['edges'] = load('edges', {'schema': 1, 'week': None, 'generated_et': None, 'prices_et': None, 'stale': False, 'games': [], 'props': [], 'skipped': [],
+                                   'config': {'game_gap_pts': 3.0, 'last_n': 8, 'shrink_k': 10, 'min_n_warn': 8, 'min_n_hide': 4, 'prop_edge_B': 5.0,
+                                              'prop_edge_A': 10.0, 'thin_spread': 0.05, 'thin_volume': 10, 'model_disagree_pts': 2.0, 'polymarket': True, 'wilson_z': 1.2816},
+                                   'sources': {}, 'track': {'all': {'n': 0}, 'too_few': True, 'open': 0, 'void': 0, 'entries': []}})
     return inline, lazy
 
 
@@ -164,7 +168,8 @@ def play_js():
 
 def modules():
     """Code loaded on first use: the Play tab, the Playoff Machine and News > Injury impact."""
-    out = {'play': play_js(), 'machine': with_css('machine.js', 'machine.css'), 'injuries': with_css('injuries.js', 'injuries.css')}
+    out = {'play': play_js(), 'machine': with_css('machine.js', 'machine.css'), 'injuries': with_css('injuries.js', 'injuries.css'),
+           'edges': with_css('edges.js', 'edges.css')}
     for k, t in out.items():
         assert '</script' not in t, k
     return out

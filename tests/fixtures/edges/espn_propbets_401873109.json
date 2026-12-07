@@ -1,0 +1,260 @@
+{
+ "count": 12,
+ "pageIndex": 1,
+ "pageSize": 100,
+ "pageCount": 1,
+ "items": [
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4262921?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 79.5,
+     "displayValue": "79.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 77.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4262921?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 79.5,
+     "displayValue": "79.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 77.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3046439?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 28.5,
+     "displayValue": "28.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 29.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3046439?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 28.5,
+     "displayValue": "28.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 29.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/14880?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Passing Yards"
+   },
+   "current": {
+    "target": {
+     "value": 236.5,
+     "displayValue": "236.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 235.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/14880?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Passing Yards"
+   },
+   "current": {
+    "target": {
+     "value": 236.5,
+     "displayValue": "236.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 235.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4569173?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Rushing Yards"
+   },
+   "current": {
+    "target": {
+     "value": 55.5,
+     "displayValue": "55.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 56.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4569173?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Rushing Yards"
+   },
+   "current": {
+    "target": {
+     "value": 55.5,
+     "displayValue": "55.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 56.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4036133?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 45.5,
+     "displayValue": "45.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 46.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4036133?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Total Receiving Yards"
+   },
+   "current": {
+    "target": {
+     "value": 45.5,
+     "displayValue": "45.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 46.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4262921?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Anytime Touchdown Scorer"
+   },
+   "current": {
+    "target": {
+     "value": 0.5,
+     "displayValue": "0.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 0.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  },
+  {
+   "athlete": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4262921?lang=en&region=us"
+   },
+   "type": {
+    "id": "x",
+    "name": "Anytime Touchdown Scorer"
+   },
+   "current": {
+    "target": {
+     "value": 0.5,
+     "displayValue": "0.5"
+    }
+   },
+   "open": {
+    "target": {
+     "value": 0.5
+    }
+   },
+   "lastUpdated": "2026-12-07T20:53Z"
+  }
+ ]
+}

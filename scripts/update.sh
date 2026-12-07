@@ -35,6 +35,7 @@ if [ "$SAT" = auto ]; then if [ "$(TZ=America/New_York date +%u)" = 6 ]; then SA
 
 echo "Rebuilding model outputs"
 "${PYTHON:-python3}" scripts/test_availability.py > /tmp/availability_test.log 2>&1 || { echo "WARNING: availability test failed"; cat /tmp/availability_test.log; }
+"${PYTHON:-python3}" scripts/test_edges.py > /tmp/edges_test.log 2>&1 || { echo "WARNING: Edge Finder tests failed"; tail -25 /tmp/edges_test.log; }
 rm -f data/inj_cache.pkl   # injury reports may have changed
 PY="${PYTHON:-python3}"
 cd pipeline
@@ -63,6 +64,10 @@ fi
 "$PY" props.py grade
 "$PY" slips.py            # grade the 2x slips in parlays.json from final scores and player stats
 "$PY" betting.py log "$(TZ=America/New_York date '+%b %-d, %-I:%M %p ET')"
+# Edge Finder: prices from Kalshi, Polymarket and ESPN (plus The Odds API when the ODDS_API_KEY secret is set) -> data/edge_raw.json,
+# then data/edges.json + data/edge_log.json. A failure keeps the previous files; PP_EDGES_DRY=1 computes without writing edges.json.
+"$PY" edge_sources.py || echo "edge sources failed; keeping previous data/edge_raw.json"
+"$PY" edges.py || echo "edges failed; keeping previous data/edges.json"
 cd ..
 "$PY" build_site.py
 "$PY" collab/make_briefing.py   # parlay-room snapshot for Grok (collab/briefing.md)

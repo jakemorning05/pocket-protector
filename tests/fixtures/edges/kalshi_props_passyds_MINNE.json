@@ -1,0 +1,37 @@
+{
+ "cursor": "",
+ "markets": [
+  {
+   "ticker": "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-225",
+   "event_ticker": "KXNFLPASSYDS-26DEC10MINNE",
+   "status": "active",
+   "yes_sub_title": "Kirk Cousins: 225+",
+   "no_sub_title": "Kirk Cousins: 225+",
+   "title": "Kirk Cousins: 225+ passing yards",
+   "floor_strike": 224.5,
+   "strike_type": "greater",
+   "yes_bid_dollars": "0.5300",
+   "yes_ask_dollars": "0.5700",
+   "last_price_dollars": "0.5700",
+   "volume_fp": "20.50",
+   "close_time": "2026-12-13T01:15:00Z",
+   "rules_primary": "If Kirk Cousins records 225+ passing yards in the Minnesota vs New England Pro Football game originally scheduled for Dec 10, 2026, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-250",
+   "event_ticker": "KXNFLPASSYDS-26DEC10MINNE",
+   "status": "active",
+   "yes_sub_title": "Kirk Cousins: 250+",
+   "no_sub_title": "Kirk Cousins: 250+",
+   "title": "Kirk Cousins: 250+ passing yards",
+   "floor_strike": 249.5,
+   "strike_type": "greater",
+   "yes_bid_dollars": "0.4100",
+   "yes_ask_dollars": "0.4300",
+   "last_price_dollars": "0.4300",
+   "volume_fp": "71.39",
+   "close_time": "2026-12-13T01:15:00Z",
+   "rules_primary": "If Kirk Cousins records 250+ passing yards in the Minnesota vs New England Pro Football game originally scheduled for Dec 10, 2026, then the market resolves to Yes."
+  }
+ ]
+}
