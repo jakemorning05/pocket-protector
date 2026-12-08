@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 6:11 PM ET)
+# Model briefing (updated Mon, Dec 7, 7:20 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -82,7 +82,7 @@
 - Tyrone Tracy Jr.: On IR (hamstring). Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Marvin Harrison Jr.: Hamstring; active Sunday night vs Pittsburgh.
-- KaVontae Turpin: Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)
+- KaVontae Turpin: Toe; inactive for Monday night at Seattle (Calvin Watkins, Dec 7)
 - Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
@@ -99,7 +99,7 @@
 - Penei Sewell: MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.
 - Jahmyr Gibbs: Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
-- Malik Mustapha: Broken forearm; surgery, about a month, per Schefter.
+- Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
 - Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
@@ -114,6 +114,9 @@
 
 ## Recent headlines
 
+- DAL: Cowboys TE Jake Ferguson (knee/ankle) is inactive for Monday night at Seattle. WR/KR KaVontae Turpin and WR Jonathan Mingo are inactive too, per Calvin Watkins. (Calvin Watkins, Dec 7)
+- SEA: Seahawks RB Jadarian Price (knee) is inactive for Monday night against Dallas, and Corbin Smith expects him to land on injured reserve after the game. WR Cooper Kupp is active. (Corbin Smith, Dec 7)
+- SF: 49ers DT C.J. West has an MCL sprain, no surgery, and is out 3-4 weeks, Kyle Shanahan said. S Malik Mustapha has a broken forearm and needs surgery, out 4-6 weeks. Both look on track to be back by the playoffs, per David Lombardi and Sleeper 49ers. (David Lombardi and Sleeper 49ers, Dec 7)
 - ARI: Cardinals coach Mike LaFleur said it's "all looking good" for RB Jeremiyah Love (ankle) and QB Carson Beck (back) to return in Week 15 against the Jets, after Arizona's Week 14 bye. LaFleur did not commit to which quarterback will start, per Dani Sureck. (Dani Sureck, Dec 7)
 - PHI: Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport. (Tom Pelissero and Ian Rapoport, Dec 7)
 - NYG: Giants coach John Harbaugh is "pretty optimistic" that RB Cam Skattebo (calf) and RB Tyrone Tracy Jr. (hamstring) will be back soon, maybe this week at Seattle. Harbaugh also said LB Abdul Carter's neck stinger is not a long-term concern, per Jordan Raanan. (Jordan Raanan, Dec 7)
@@ -123,9 +126,6 @@
 - DET: Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks. (Ian Rapoport and Jeremy Fowler, Dec 7)
 - DET: Lions coach Dan Campbell said OT Penei Sewell has a shot to come back in about six weeks, per Ian Rapoport, Mike Garafolo and Adam Schefter. That would make him basically done for the regular season, with IR likely, and a possible return for the playoffs. That's Campbell's timeline, not an official IR designation yet. (Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7)
 - DET: Tests on Lions RB Jahmyr Gibbs showed a low ankle sprain. He is day to day and might sit against the Titans, but it is not a major injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
-- LA: Rams coach Sean McVay expects DE Myles Garrett (hamstring) to play this week, per Ian Rapoport. That's a coach lean, not an official designation. (Ian Rapoport, Dec 7)
-- ATL: Falcons QB Michael Penix Jr. is out for Week 14 at Cleveland with his left throwing shoulder, per Mike Garafolo and Adam Schefter. Andy Dalton starts. (Mike Garafolo and Adam Schefter, Dec 7)
-- LA: Rams coach Sean McVay said the team will not open WR Davante Adams' practice window this week, so he remains out, per Adam Schefter. (Adam Schefter, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
