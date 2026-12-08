@@ -1,5 +1,21 @@
 {
- "asof": "Mon, Dec 7, 8:55 PM ET",
- "week": 13,
- "proposals": []
+ "asof": "Tue, Dec 8, 8:17 AM ET",
+ "week": 14,
+ "proposals": [
+  {
+   "team": "MIA",
+   "week": 14,
+   "game": "2026_14_CHI_MIA",
+   "out": "Kyle McCord",
+   "qb": "M.Willis",
+   "name": "Malik Willis",
+   "through_week": 18,
+   "why": [
+    "news flag: Starts at QB through Week 13 while Malik Willis is on IR"
+   ],
+   "how": "the other QB with the most pass attempts this season (208)",
+   "source": "Auto-proposal Dec 8: Kyle McCord — news flag: Starts at QB through Week 13 while Malik Willis is on IR; Malik Willis is the other QB with the most pass attempts this season (208) (long-term)",
+   "branch": "qb/mia-wk14-malik-willis"
+  }
+ ]
 }

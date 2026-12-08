@@ -1,32 +1,32 @@
 # Model briefing (updated Mon, Dec 7, 8:16 PM ET)
 
-- Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
-- Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
+- Picking winners this season: 134-58. Betting favorites on the same games: 130-62.
+- Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
 
-## Week 13 games still to play
+## Week 14 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 69% | +4.6 | -5.5 | 47.1 | 50.5 |
+| MIN @ NE | 2026-12-10 20:15 | Kirk Cousins / Tommy DeVito | 35% | 32% | -4.9 | +5.5 | 39.3 | 39.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Michael Penix Jr. / Shedeur Sanders | 46% | 66% | -1.4 | -4.5 | 37.7 | 36.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 9% | -16.1 | +16.5 | 41.5 | 43.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 39% | -5.5 | +3.0 | 42.5 | 42.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 48% | 43% | -0.7 | +2.5 | 43.3 | 44.5 |
+| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 57% | 59% | +2.3 | -3.0 | 40.1 | 41.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 45% | 44% | -1.7 | +3.0 | 48.4 | 47.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 69% | +9.0 | -5.5 | 44.5 | 45.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 48% | 55% | -0.8 | -2.5 | 44.4 | 43.5 |
+| TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 90% | 80% | +16.8 | -8.5 | 52.0 | 54.5 |
+| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 54% | 62% | +1.4 | -3.5 | 45.7 | 43.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 55% | 69% | +1.8 | -5.5 | 49.9 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 74% | +9.5 | -7.0 | 41.9 | 40.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 48.6 | 49.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 71% | 71% | +7.2 | -6.5 | 40.1 | 40.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| DAL @ SEA | CeeDee Lamb | 80+ rec yds | 52% | 41% | NO |
-| DAL @ SEA | Dak Prescott | 250+ pass yds | 54% | 42% | PASS |
-| DAL @ SEA | George Pickens | 70+ rec yds | 44% | 38% | PASS |
-| DAL @ SEA | Jaxon Smith-Njigba | 110+ rec yds | 56% | 49% | PASS |
-| DAL @ SEA | Javonte Williams | 60+ rush yds | 46% | 53% | PASS |
-| DAL @ SEA | AJ Barner | 25+ rec yds | 52% | 46% | PASS |
-| DAL @ SEA | Rashid Shaheed | 25+ rec yds | 47% | 41% | PASS |
-| DAL @ SEA | Cooper Kupp | 25+ rec yds | 52% | 58% | PASS |
-| DAL @ SEA | Sam Darnold | 5+ rush yds | 56% | 50% | PASS |
-| DAL @ SEA | Sam Darnold | 250+ pass yds | 48% | 44% | PASS |
-| DAL @ SEA | Dak Prescott | 10+ rush yds | 46% | 50% | PASS |
-| DAL @ SEA | Zach Charbonnet | 10+ rec yds | 53% | 50% | PASS |
-| DAL @ SEA | Zach Charbonnet | 70+ rush yds | 48% | 46% | PASS |
-| DAL @ SEA | Javonte Williams | 10+ rec yds | 54% | 55% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -49,7 +49,6 @@
 - Tee Higgins: Hamstring; missed the Browns game. Next week vs Kansas City is open.
 - Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
-- Dominick Puni: Week-to-week with a knee injury from Week 12 vs Seattle
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Tyler Shough: AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.
 - Spencer Rattler: Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.
@@ -64,7 +63,6 @@
 - Isiah Pacheco: Lions opened his practice window, per Schefter.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
-- Quinnen Williams: Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.
 - Kedon Slovis: Started vs the Eagles with Carson Beck (back) sidelined.
 - Jeremiyah Love: IR-DFR (ankle); LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)
 - J.K. Dobbins: Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.
@@ -82,8 +80,6 @@
 - Tyrone Tracy Jr.: On IR (hamstring). Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Marvin Harrison Jr.: Hamstring; active Sunday night vs Pittsburgh.
-- KaVontae Turpin: Toe; inactive for Monday night at Seattle (Calvin Watkins, Dec 7)
-- Tyler Booker: Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.

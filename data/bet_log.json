@@ -1949,9 +1949,9 @@
   "p": 0.509,
   "ev": -0.029,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 5.5,
+  "clv": 0.5,
+  "result": "loss",
   "conf": 0.491
  },
  {
@@ -1966,9 +1966,9 @@
   "p": 0.515,
   "ev": -0.017,
   "logged": "Nov 25, 7:28 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 50.5,
+  "clv": 0.0,
+  "result": "win",
   "conf": 0.488
  },
  {

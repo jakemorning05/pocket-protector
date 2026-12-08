@@ -42,7 +42,6 @@
   "Tee Higgins": "Hamstring; missed the Browns game. Next week vs Kansas City is open.",
   "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
-  "Dominick Puni": "Week-to-week with a knee injury from Week 12 vs Seattle",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
   "Tyler Shough": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
   "Spencer Rattler": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
@@ -57,7 +56,6 @@
   "Isiah Pacheco": "Lions opened his practice window, per Schefter.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
-  "Quinnen Williams": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
   "Jeremiyah Love": "IR-DFR (ankle); LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)",
   "J.K. Dobbins": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
@@ -75,8 +73,6 @@
   "Tyrone Tracy Jr.": "On IR (hamstring). Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
-  "KaVontae Turpin": "Toe; inactive for Monday night at Seattle (Calvin Watkins, Dec 7)",
-  "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
@@ -3119,51 +3115,6 @@
    "status": "IR",
    "note": "Knee; expected out the rest of the regular season, per Garafolo.",
    "src": "Mike Garafolo, Dec 2"
-  },
-  {
-   "player": "T.J. Bass",
-   "team": "DAL",
-   "pos": "OG",
-   "game": "2026_13_DAL_SEA",
-   "status": "IR",
-   "note": "Knee; placed on injured reserve before Monday night at SEA, per Schefter and Pelissero. Official IR designation.",
-   "src": "Adam Schefter and Tom Pelissero, Dec 7"
-  },
-  {
-   "player": "L.T. Overton",
-   "team": "DAL",
-   "pos": "DT",
-   "game": "2026_13_DAL_SEA",
-   "status": "IR",
-   "note": "Shoulder; placed on injured reserve before Monday night at SEA, per Schefter and Pelissero. Official IR.",
-   "src": "Adam Schefter and Tom Pelissero, Dec 7"
-  },
-  {
-   "player": "Quinnen Williams",
-   "team": "DAL",
-   "pos": "DT",
-   "game": "2026_13_DAL_SEA",
-   "status": "Expected to play",
-   "note": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives.",
-   "src": "Todd Archer, Dec 2"
-  },
-  {
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "pos": "WR",
-   "game": "2026_13_DAL_SEA",
-   "status": "Inactive",
-   "note": "Toe; inactive for Monday night at Seattle, along with TE Jake Ferguson and WR Jonathan Mingo.",
-   "src": "Calvin Watkins, Dec 7"
-  },
-  {
-   "player": "Tyler Booker",
-   "team": "DAL",
-   "pos": "OG",
-   "game": "2026_13_DAL_SEA",
-   "status": "Limited",
-   "note": "Ankle; returned to Thursday practice as a limited participant.",
-   "src": "Pro Football Talk, Dec 3"
   }
  ]
 }

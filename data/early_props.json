@@ -1,5 +1,795 @@
 {
- "week": 13,
- "asof": "Mon, Dec 7, 8:54 PM ET",
- "games": []
+ "week": 14,
+ "asof": "Tue, Dec 8, 8:16 AM ET",
+ "games": [
+  {
+   "id": "2026_14_MIN_NE",
+   "a": "MIN",
+   "h": "NE",
+   "day": "2026-12-10",
+   "time": "20:15",
+   "leans": [
+    {
+     "player": "Mack Hollins",
+     "team": "NE",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 45.5,
+     "proj": 41.9,
+     "p_over": 0.39,
+     "conf": 0.555,
+     "side": "Under",
+     "games": 8
+    }
+   ],
+   "td": [
+    {
+     "player": "Justin Jefferson",
+     "team": "MIN",
+     "pos": "WR",
+     "p": 0.407
+    },
+    {
+     "player": "Aaron Jones",
+     "team": "MIN",
+     "pos": "RB",
+     "p": 0.369
+    }
+   ]
+  },
+  {
+   "id": "2026_14_ATL_CLE",
+   "a": "ATL",
+   "h": "CLE",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Drake London",
+     "team": "ATL",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 78.5,
+     "proj": 75.7,
+     "p_over": 0.37,
+     "conf": 0.565,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Bijan Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "p": 0.5
+    },
+    {
+     "player": "Quinshon Judkins",
+     "team": "CLE",
+     "pos": "RB",
+     "p": 0.336
+    }
+   ]
+  },
+  {
+   "id": "2026_14_CHI_MIA",
+   "a": "CHI",
+   "h": "MIA",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Caleb Douglas",
+     "team": "MIA",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 70.5,
+     "proj": 62.9,
+     "p_over": 0.365,
+     "conf": 0.567,
+     "side": "Under",
+     "games": 9
+    },
+    {
+     "player": "Rome Odunze",
+     "team": "CHI",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 56.5,
+     "proj": 75.8,
+     "p_over": 0.621,
+     "conf": 0.56,
+     "side": "Over",
+     "games": 12
+    },
+    {
+     "player": "Kyle McCord",
+     "team": "MIA",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 185.5,
+     "proj": 191.2,
+     "p_over": 0.609,
+     "conf": 0.554,
+     "side": "Over",
+     "games": 4
+    }
+   ],
+   "td": [
+    {
+     "player": "D'Andre Swift",
+     "team": "CHI",
+     "pos": "RB",
+     "p": 0.599
+    },
+    {
+     "player": "Kyle Monangai",
+     "team": "CHI",
+     "pos": "RB",
+     "p": 0.482
+    }
+   ]
+  },
+  {
+   "id": "2026_14_DEN_NYJ",
+   "a": "DEN",
+   "h": "NYJ",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Garrett Wilson",
+     "team": "NYJ",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 79.5,
+     "proj": 63.2,
+     "p_over": 0.302,
+     "conf": 0.599,
+     "side": "Under",
+     "games": 11
+    },
+    {
+     "player": "Adonai Mitchell",
+     "team": "NYJ",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 59.5,
+     "proj": 46.6,
+     "p_over": 0.305,
+     "conf": 0.598,
+     "side": "Under",
+     "games": 8
+    },
+    {
+     "player": "Breece Hall",
+     "team": "NYJ",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 41.5,
+     "proj": 58.1,
+     "p_over": 0.662,
+     "conf": 0.581,
+     "side": "Over",
+     "games": 7
+    }
+   ],
+   "td": [
+    {
+     "player": "Jonah Coleman",
+     "team": "DEN",
+     "pos": "RB",
+     "p": 0.589
+    },
+    {
+     "player": "Pat Bryant",
+     "team": "DEN",
+     "pos": "WR",
+     "p": 0.342
+    }
+   ]
+  },
+  {
+   "id": "2026_14_HOU_WAS",
+   "a": "HOU",
+   "h": "WAS",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 44.5,
+     "proj": 42.1,
+     "p_over": 0.383,
+     "conf": 0.559,
+     "side": "Under",
+     "games": 8
+    },
+    {
+     "player": "Nico Collins",
+     "team": "HOU",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 66.5,
+     "proj": 63.1,
+     "p_over": 0.398,
+     "conf": 0.551,
+     "side": "Under",
+     "games": 10
+    }
+   ],
+   "td": [
+    {
+     "player": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "pos": "RB",
+     "p": 0.504
+    },
+    {
+     "player": "Nico Collins",
+     "team": "HOU",
+     "pos": "WR",
+     "p": 0.43
+    }
+   ]
+  },
+  {
+   "id": "2026_14_IND_PHI",
+   "a": "IND",
+   "h": "PHI",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Joe Milton III",
+     "team": "PHI",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 162.5,
+     "proj": 223.2,
+     "p_over": 0.806,
+     "conf": 0.653,
+     "side": "Over",
+     "games": 4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "team": "IND",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 87.5,
+     "proj": 69.9,
+     "p_over": 0.286,
+     "conf": 0.607,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "DeVonta Smith",
+     "team": "PHI",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 65.5,
+     "proj": 95.0,
+     "p_over": 0.632,
+     "conf": 0.566,
+     "side": "Over",
+     "games": 7
+    }
+   ],
+   "td": [
+    {
+     "player": "Jonathan Taylor",
+     "team": "IND",
+     "pos": "RB",
+     "p": 0.552
+    },
+    {
+     "player": "DeVonta Smith",
+     "team": "PHI",
+     "pos": "WR",
+     "p": 0.461
+    }
+   ]
+  },
+  {
+   "id": "2026_14_KC_CIN",
+   "a": "KC",
+   "h": "CIN",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Joe Burrow",
+     "team": "CIN",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 287.5,
+     "proj": 259.7,
+     "p_over": 0.322,
+     "conf": 0.589,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Chase Brown",
+     "team": "CIN",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 41.5,
+     "proj": 36.5,
+     "p_over": 0.342,
+     "conf": 0.579,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Travis Kelce",
+     "team": "KC",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 63.5,
+     "proj": 59.1,
+     "p_over": 0.384,
+     "conf": 0.558,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "pos": "RB",
+     "p": 0.684
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "team": "CIN",
+     "pos": "WR",
+     "p": 0.474
+    }
+   ]
+  },
+  {
+   "id": "2026_14_NO_CAR",
+   "a": "NO",
+   "h": "CAR",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Chris Olave",
+     "team": "NO",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 92.5,
+     "proj": 71.5,
+     "p_over": 0.238,
+     "conf": 0.631,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Travis Etienne",
+     "team": "NO",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 47.5,
+     "proj": 63.3,
+     "p_over": 0.659,
+     "conf": 0.58,
+     "side": "Over",
+     "games": 7
+    },
+    {
+     "player": "Jalen Coker",
+     "team": "CAR",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 36.5,
+     "proj": 57.3,
+     "p_over": 0.655,
+     "conf": 0.577,
+     "side": "Over",
+     "games": 11
+    }
+   ],
+   "td": [
+    {
+     "player": "Chuba Hubbard",
+     "team": "CAR",
+     "pos": "RB",
+     "p": 0.682
+    },
+    {
+     "player": "Audric Estime",
+     "team": "NO",
+     "pos": "RB",
+     "p": 0.341
+    }
+   ]
+  },
+  {
+   "id": "2026_14_TB_BAL",
+   "a": "TB",
+   "h": "BAL",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Jacoby Brissett",
+     "team": "BAL",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 272.5,
+     "proj": 216.3,
+     "p_over": 0.243,
+     "conf": 0.628,
+     "side": "Under",
+     "games": 11
+    },
+    {
+     "player": "Zay Flowers",
+     "team": "BAL",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 84.5,
+     "proj": 77.4,
+     "p_over": 0.316,
+     "conf": 0.592,
+     "side": "Under",
+     "games": 11
+    },
+    {
+     "player": "Derrick Henry",
+     "team": "BAL",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 70.5,
+     "proj": 65.2,
+     "p_over": 0.383,
+     "conf": 0.559,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Bucky Irving",
+     "team": "TB",
+     "pos": "RB",
+     "p": 0.631
+    },
+    {
+     "player": "Derrick Henry",
+     "team": "BAL",
+     "pos": "RB",
+     "p": 0.596
+    }
+   ]
+  },
+  {
+   "id": "2026_14_TEN_DET",
+   "a": "TEN",
+   "h": "DET",
+   "day": "2026-12-13",
+   "time": "13:00",
+   "leans": [
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 107.5,
+     "proj": 107.5,
+     "p_over": 0.359,
+     "conf": 0.57,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Sam LaPorta",
+     "team": "DET",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 44.5,
+     "proj": 40.3,
+     "p_over": 0.389,
+     "conf": 0.556,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "pos": "RB",
+     "p": 0.771
+    },
+    {
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "pos": "RB",
+     "p": 0.491
+    }
+   ]
+  },
+  {
+   "id": "2026_14_LAC_LV",
+   "a": "LAC",
+   "h": "LV",
+   "day": "2026-12-13",
+   "time": "16:05",
+   "leans": [
+    {
+     "player": "Fernando Mendoza",
+     "team": "LV",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 158.5,
+     "proj": 203.5,
+     "p_over": 0.756,
+     "conf": 0.628,
+     "side": "Over",
+     "games": 4
+    },
+    {
+     "player": "Ladd McConkey",
+     "team": "LAC",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 38.5,
+     "proj": 59.8,
+     "p_over": 0.655,
+     "conf": 0.577,
+     "side": "Over",
+     "games": 9
+    },
+    {
+     "player": "Justin Herbert",
+     "team": "LAC",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 192.5,
+     "proj": 205.4,
+     "p_over": 0.636,
+     "conf": 0.568,
+     "side": "Over",
+     "games": 11
+    }
+   ],
+   "td": [
+    {
+     "player": "Omarion Hampton",
+     "team": "LAC",
+     "pos": "RB",
+     "p": 0.379
+    },
+    {
+     "player": "Ashton Jeanty",
+     "team": "LV",
+     "pos": "RB",
+     "p": 0.334
+    }
+   ]
+  },
+  {
+   "id": "2026_14_LA_SF",
+   "a": "LA",
+   "h": "SF",
+   "day": "2026-12-13",
+   "time": "16:25",
+   "leans": [
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 63.5,
+     "proj": 48.2,
+     "p_over": 0.275,
+     "conf": 0.613,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Brock Purdy",
+     "team": "SF",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 264.5,
+     "proj": 242.5,
+     "p_over": 0.384,
+     "conf": 0.558,
+     "side": "Under",
+     "games": 11
+    },
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 63.5,
+     "proj": 55.9,
+     "p_over": 0.388,
+     "conf": 0.556,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "pos": "RB",
+     "p": 0.704
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "pos": "TE",
+     "p": 0.515
+    }
+   ]
+  },
+  {
+   "id": "2026_14_NYG_SEA",
+   "a": "NYG",
+   "h": "SEA",
+   "day": "2026-12-13",
+   "time": "16:25",
+   "leans": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 125.5,
+     "proj": 96.4,
+     "p_over": 0.165,
+     "conf": 0.668,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "J.J. McCarthy",
+     "team": "NYG",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 240.5,
+     "proj": 191.0,
+     "p_over": 0.309,
+     "conf": 0.596,
+     "side": "Under",
+     "games": 8
+    },
+    {
+     "player": "Malik Nabers",
+     "team": "NYG",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 62.5,
+     "proj": 55.9,
+     "p_over": 0.374,
+     "conf": 0.563,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "pos": "WR",
+     "p": 0.574
+    },
+    {
+     "player": "Isaiah Likely",
+     "team": "NYG",
+     "pos": "TE",
+     "p": 0.449
+    }
+   ]
+  },
+  {
+   "id": "2026_14_BUF_GB",
+   "a": "BUF",
+   "h": "GB",
+   "day": "2026-12-13",
+   "time": "20:20",
+   "leans": [
+    {
+     "player": "Matthew Golden",
+     "team": "GB",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 87.5,
+     "proj": 72.4,
+     "p_over": 0.279,
+     "conf": 0.61,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Christian Watson",
+     "team": "GB",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 80.5,
+     "proj": 70.1,
+     "p_over": 0.321,
+     "conf": 0.589,
+     "side": "Under",
+     "games": 12
+    },
+    {
+     "player": "Jordan Love",
+     "team": "GB",
+     "pos": "QB",
+     "stat": "pass_yds",
+     "line": 282.5,
+     "proj": 254.3,
+     "p_over": 0.333,
+     "conf": 0.584,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "James Cook",
+     "team": "BUF",
+     "pos": "RB",
+     "p": 0.639
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "pos": "QB",
+     "p": 0.478
+    }
+   ]
+  },
+  {
+   "id": "2026_14_PIT_JAX",
+   "a": "PIT",
+   "h": "JAX",
+   "day": "2026-12-14",
+   "time": "20:15",
+   "leans": [
+    {
+     "player": "Pat Freiermuth",
+     "team": "PIT",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 31.5,
+     "proj": 20.8,
+     "p_over": 0.261,
+     "conf": 0.619,
+     "side": "Under",
+     "games": 12
+    }
+   ],
+   "td": [
+    {
+     "player": "Chris Rodriguez Jr.",
+     "team": "JAX",
+     "pos": "RB",
+     "p": 0.396
+    },
+    {
+     "player": "Pat Freiermuth",
+     "team": "PIT",
+     "pos": "TE",
+     "p": 0.309
+    }
+   ]
+  }
+ ]
 }

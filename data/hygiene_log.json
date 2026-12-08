@@ -1006,5 +1006,86 @@
   "name": "Michael Pittman Jr.",
   "why": "game-status note; PIT has played since (2026_13_HOU_PIT)",
   "source": "Active Sunday night vs Houston after being listed as questionable."
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "watch",
+  "team": "DAL",
+  "name": "T.J. Bass",
+  "why": "2026_13_DAL_SEA is final",
+  "source": "Adam Schefter and Tom Pelissero, Dec 7"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "watch",
+  "team": "DAL",
+  "name": "L.T. Overton",
+  "why": "2026_13_DAL_SEA is final",
+  "source": "Adam Schefter and Tom Pelissero, Dec 7"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "watch",
+  "team": "DAL",
+  "name": "Quinnen Williams",
+  "why": "2026_13_DAL_SEA is final",
+  "source": "Todd Archer, Dec 2"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "watch",
+  "team": "DAL",
+  "name": "KaVontae Turpin",
+  "why": "2026_13_DAL_SEA is final",
+  "source": "Calvin Watkins, Dec 7"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "watch",
+  "team": "DAL",
+  "name": "Tyler Booker",
+  "why": "2026_13_DAL_SEA is final",
+  "source": "Pro Football Talk, Dec 3"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "flag",
+  "team": "SF",
+  "name": "Dominick Puni",
+  "why": "about Week 12",
+  "source": "Week-to-week with a knee injury from Week 12 vs Seattle"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Quinnen Williams",
+  "why": "game-status note; DAL has played since (2026_13_DAL_SEA)",
+  "source": "Oblique strain; Schottenheimer expects him to do something at practice and play Monday vs the Seahawks. Coach lean, not official inactives."
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "flag",
+  "team": "DAL",
+  "name": "KaVontae Turpin",
+  "why": "game-status note; DAL has played since (2026_13_DAL_SEA)",
+  "source": "Toe; inactive for Monday night at Seattle (Calvin Watkins, Dec 7)"
+ },
+ {
+  "date": "2026-12-08",
+  "week": 14,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Tyler Booker",
+  "why": "game-status note; DAL has played since (2026_13_DAL_SEA)",
+  "source": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)"
  }
 ]
