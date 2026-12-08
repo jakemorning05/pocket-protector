@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 7:20 PM ET",
+ "asof": "Mon, Dec 7, 8:16 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -19,7 +19,8 @@
   "Michael Penix Jr.",
   "Penei Sewell",
   "T.J. Bass",
-  "L.T. Overton"
+  "L.T. Overton",
+  "Jadarian Price"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -102,9 +103,18 @@
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "Malik Willis": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
-  "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain."
+  "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
+  "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
+  "Zach Charbonnet": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)"
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks rookie RB Jadarian Price tore his ACL and is out for the season, GM John Schneider confirmed. Zach Charbonnet is the clear lead back, and Emanuel Wilson moves up to RB2, per Brady Henderson.",
+   "src": "Brady Henderson, Dec 7",
+   "url": "https://x.com/BradyHenderson/status/2130107000822583513"
+  },
   {
    "team": "DAL",
    "tag": "Injury",
@@ -115,7 +125,7 @@
   {
    "team": "SEA",
    "tag": "Injury",
-   "text": "Seahawks RB Jadarian Price (knee) is inactive for Monday night against Dallas, and Corbin Smith expects him to land on injured reserve after the game. WR Cooper Kupp is active.",
+   "text": "Seahawks rookie RB Jadarian Price (knee) was inactive for Monday night against Dallas. WR Cooper Kupp is active, per Corbin Smith.",
    "src": "Corbin Smith, Dec 7",
    "url": "https://x.com/CorbinSmithNFL/status/2130087395781652983"
   },
