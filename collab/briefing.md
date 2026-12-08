@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 7:20 PM ET)
+# Model briefing (updated Mon, Dec 7, 8:16 PM ET)
 
 - Picking winners this season: 133-58. Betting favorites on the same games: 129-62.
 - Prop test vs. Kalshi (since Week 9): 94-99, -4.76 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.2 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 69% | +4.6 | -5.5 | 47.1 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -111,11 +111,14 @@
 - Malik Willis: Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
+- Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
+- Zach Charbonnet: Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)
 
 ## Recent headlines
 
+- SEA: Seahawks rookie RB Jadarian Price tore his ACL and is out for the season, GM John Schneider confirmed. Zach Charbonnet is the clear lead back, and Emanuel Wilson moves up to RB2, per Brady Henderson. (Brady Henderson, Dec 7)
 - DAL: Cowboys TE Jake Ferguson (knee/ankle) is inactive for Monday night at Seattle. WR/KR KaVontae Turpin and WR Jonathan Mingo are inactive too, per Calvin Watkins. (Calvin Watkins, Dec 7)
-- SEA: Seahawks RB Jadarian Price (knee) is inactive for Monday night against Dallas, and Corbin Smith expects him to land on injured reserve after the game. WR Cooper Kupp is active. (Corbin Smith, Dec 7)
+- SEA: Seahawks rookie RB Jadarian Price (knee) was inactive for Monday night against Dallas. WR Cooper Kupp is active, per Corbin Smith. (Corbin Smith, Dec 7)
 - SF: 49ers DT C.J. West has an MCL sprain, no surgery, and is out 3-4 weeks, Kyle Shanahan said. S Malik Mustapha has a broken forearm and needs surgery, out 4-6 weeks. Both look on track to be back by the playoffs, per David Lombardi and Sleeper 49ers. (David Lombardi and Sleeper 49ers, Dec 7)
 - ARI: Cardinals coach Mike LaFleur said it's "all looking good" for RB Jeremiyah Love (ankle) and QB Carson Beck (back) to return in Week 15 against the Jets, after Arizona's Week 14 bye. LaFleur did not commit to which quarterback will start, per Dani Sureck. (Dani Sureck, Dec 7)
 - PHI: Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport. (Tom Pelissero and Ian Rapoport, Dec 7)
@@ -125,7 +128,6 @@
 - MIA: Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play. (Cameron Wolfe, Dec 7)
 - DET: Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks. (Ian Rapoport and Jeremy Fowler, Dec 7)
 - DET: Lions coach Dan Campbell said OT Penei Sewell has a shot to come back in about six weeks, per Ian Rapoport, Mike Garafolo and Adam Schefter. That would make him basically done for the regular season, with IR likely, and a possible return for the playoffs. That's Campbell's timeline, not an official IR designation yet. (Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7)
-- DET: Tests on Lions RB Jahmyr Gibbs showed a low ankle sprain. He is day to day and might sit against the Titans, but it is not a major injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
