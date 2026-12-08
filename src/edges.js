@@ -93,7 +93,7 @@
     const num = [['model', 'Model'], ['kalshi', 'Kalshi'], ['polymarket', 'Polymarket'], ['books', 'Books (no vig)']].filter(([k]) => g.p_away[k] != null)
       .map(([k, l]) => '<span class="ednum ed-' + k + '"><b>' + l + '</b> ' + esc(g.away) + ' ' + pc(g.p_away[k]) + '</span>').join('');
     const chips = v.gaps.map((z) => '<span class="edchip' + (z.flag ? ' on' : '') + (z.kind === 'venue' ? ' venue' : '') + '">' + name[z.a] + ' vs ' + name[z.b] + ' ' + pts(z.pts) +
-      (z.flag ? (z.kind === 'venue' ? ' · venue gap' : ' · model lean') : '') + '</span>').join('');
+      (z.flag ? (z.kind === 'venue' ? ' · venue gap' : g.model_stale ? ' · model out of date' : ' · model lean') : '') + '</span>').join('');
     const lean = v.lean ? '<p class="edlean"><b>Model lean: ' + esc(v.lean.team) + '</b> at ' + (v.lean.vs === 'Kalshi ask' ? cents(v.lean.price) + ' Kalshi ask' : pc(v.lean.price) + ' (' + v.lean.vs + ')') +
       ' = ' + pts(v.lean.edge) + ' pts vs our model, before fees. A lean to test, not a bet.</p>' : '';
     const book = (b) => '<tr><td class="l">' + esc(b.title) + '</td><td>' + fmtOdds(b.ml_away) + ' / ' + fmtOdds(b.ml_home) + '</td><td>' + pc(b.raw[0]) + ' / ' + pc(b.raw[1]) + '</td><td>' + pc(b.overround) + '</td><td>' + pc(b.p_away_novig) + '</td><td class="l small">' + etTime(b.fetched_et) + '</td></tr>';
