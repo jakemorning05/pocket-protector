@@ -19,7 +19,7 @@
   "close": 0.3,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_MIN_NE:game:NE",
@@ -41,7 +41,7 @@
   "close": 0.32,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_CHI_MIA:game:MIA",
@@ -63,7 +63,7 @@
   "close": 0.08,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_DEN_NYJ:game:DEN",
@@ -85,7 +85,7 @@
   "close": 0.61,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_HOU_WAS:game:WAS",
@@ -107,7 +107,7 @@
   "close": 0.43,
   "clv": 3.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_IND_PHI:game:IND",
@@ -129,7 +129,7 @@
   "close": 0.4,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_NO_CAR:game:CAR",
@@ -151,7 +151,7 @@
   "close": 0.71,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_TB_BAL:game:TB",
@@ -173,7 +173,7 @@
   "close": 0.46,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_TEN_DET:game:DET",
@@ -195,7 +195,7 @@
   "close": 0.81,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_LAC_LV:game:LAC",
@@ -214,10 +214,10 @@
    "kalshi-books": -1.9,
    "polymarket-books": -1.9
   },
-  "close": 0.37,
-  "clv": 0.0,
+  "close": 0.38,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_LA_SF:game:LA",
@@ -239,7 +239,7 @@
   "close": 0.31,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_14_NYG_SEA:game:SEA",
@@ -261,7 +261,7 @@
   "close": 0.72,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_13_DAL_SEA:00-0039410:rec_yds:Over:30",
@@ -304,10 +304,10 @@
   "n": 8,
   "line": 20.0,
   "line_src": "draftkings",
-  "close": 0.49,
-  "clv": 0.0,
+  "close": 0.48,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-07T18:16:49-05:00"
+  "close_et": "2026-12-07T19:04:58-05:00"
  },
  {
   "id": "2026_13_DAL_SEA:00-0039793:rec_yds:Under:40",
@@ -354,5 +354,166 @@
   "clv": 0.0,
   "result": null,
   "close_et": "2026-12-07T18:16:49-05:00"
+ },
+ {
+  "id": "2026_14_MIN_NE:00-0033090:rec_yds:Over:30",
+  "type": "prop",
+  "game_id": "2026_14_MIN_NE",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Hunter Henry",
+  "gsis": "00-0033090",
+  "stat": "rec_yds",
+  "side": "Over",
+  "threshold": 30,
+  "price": 0.47,
+  "mid": 0.425,
+  "tier": "B",
+  "edge_pts": 20.0,
+  "hits_side": 7,
+  "n": 8,
+  "line": 29.5,
+  "line_src": "draftkings",
+  "close": 0.47,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_13_DAL_SEA:00-0039793:rec_yds:Under:25",
+  "type": "prop",
+  "game_id": "2026_13_DAL_SEA",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "AJ Barner",
+  "gsis": "00-0039793",
+  "stat": "rec_yds",
+  "side": "Under",
+  "threshold": 25,
+  "price": 0.49,
+  "mid": 0.515,
+  "tier": "A",
+  "edge_pts": 17.3,
+  "hits_side": 7,
+  "n": 8,
+  "line": 24.5,
+  "line_src": "draftkings",
+  "close": 0.49,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_13_DAL_SEA:00-0039410:rec_yds:Over:25",
+  "type": "prop",
+  "game_id": "2026_13_DAL_SEA",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Ryan Flournoy",
+  "gsis": "00-0039410",
+  "stat": "rec_yds",
+  "side": "Over",
+  "threshold": 25,
+  "price": 0.53,
+  "mid": 0.525,
+  "tier": "B",
+  "edge_pts": 15.6,
+  "hits_side": 7,
+  "n": 8,
+  "line": 25.5,
+  "line_src": "draftkings",
+  "close": 0.53,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_13_DAL_SEA:00-0039165:rec_yds:Under:15",
+  "type": "prop",
+  "game_id": "2026_13_DAL_SEA",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Zach Charbonnet",
+  "gsis": "00-0039165",
+  "stat": "rec_yds",
+  "side": "Under",
+  "threshold": 15,
+  "price": 0.54,
+  "mid": 0.465,
+  "tier": "B",
+  "edge_pts": 13.3,
+  "hits_side": 4,
+  "n": 4,
+  "line": 14.5,
+  "line_src": "draftkings",
+  "close": 0.54,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_14_MIN_NE:00-0036322:rec_yds:Under:80",
+  "type": "prop",
+  "game_id": "2026_14_MIN_NE",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Justin Jefferson",
+  "gsis": "00-0036322",
+  "stat": "rec_yds",
+  "side": "Under",
+  "threshold": 80,
+  "price": 0.47,
+  "mid": 0.535,
+  "tier": "B",
+  "edge_pts": 12.7,
+  "hits_side": 6,
+  "n": 8,
+  "line": 83.5,
+  "line_src": "draftkings",
+  "close": 0.47,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_13_DAL_SEA:00-0039410:receptions:Over:3",
+  "type": "prop",
+  "game_id": "2026_13_DAL_SEA",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Ryan Flournoy",
+  "gsis": "00-0039410",
+  "stat": "receptions",
+  "side": "Over",
+  "threshold": 3,
+  "price": 0.5,
+  "mid": 0.495,
+  "tier": "B",
+  "edge_pts": 11.3,
+  "hits_side": 6,
+  "n": 8,
+  "line": 2.5,
+  "line_src": "draftkings",
+  "close": 0.5,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
+ },
+ {
+  "id": "2026_13_DAL_SEA:00-0033077:rush_yds:Under:10",
+  "type": "prop",
+  "game_id": "2026_13_DAL_SEA",
+  "flagged_et": "2026-12-07T19:04:58-05:00",
+  "player": "Dak Prescott",
+  "gsis": "00-0033077",
+  "stat": "rush_yds",
+  "side": "Under",
+  "threshold": 10,
+  "price": 0.52,
+  "mid": 0.49,
+  "tier": "A",
+  "edge_pts": 10.7,
+  "hits_side": 6,
+  "n": 8,
+  "line": 9.5,
+  "line_src": "draftkings",
+  "close": 0.52,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-07T19:04:58-05:00"
  }
 ]

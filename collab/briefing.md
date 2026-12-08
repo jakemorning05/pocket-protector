@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.4 | 51.5 |
+| DAL @ SEA | 2026-12-07 20:15 | Dak Prescott / Sam Darnold | 64% | 70% | +4.6 | -6.0 | 47.2 | 51.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
