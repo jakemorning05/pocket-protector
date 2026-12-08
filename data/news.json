@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 7, 6:11 PM ET",
+ "asof": "Mon, Dec 7, 7:20 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -74,7 +74,7 @@
   "Tyrone Tracy Jr.": "On IR (hamstring). Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
-  "KaVontae Turpin": "Toe; did not practice Thursday ahead of Monday vs. SEA (PFT, Dec 3)",
+  "KaVontae Turpin": "Toe; inactive for Monday night at Seattle (Calvin Watkins, Dec 7)",
   "Tyler Booker": "Ankle; returned to Thursday practice as a limited participant (PFT, Dec 3)",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
@@ -91,7 +91,7 @@
   "Penei Sewell": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
   "Jahmyr Gibbs": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
-  "Malik Mustapha": "Broken forearm; surgery, about a month, per Schefter.",
+  "Malik Mustapha": "Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)",
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
@@ -105,6 +105,27 @@
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain."
  },
  "items": [
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys TE Jake Ferguson (knee/ankle) is inactive for Monday night at Seattle. WR/KR KaVontae Turpin and WR Jonathan Mingo are inactive too, per Calvin Watkins.",
+   "src": "Calvin Watkins, Dec 7",
+   "url": "https://x.com/calvinwatkins/status/2130087947697635484"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks RB Jadarian Price (knee) is inactive for Monday night against Dallas, and Corbin Smith expects him to land on injured reserve after the game. WR Cooper Kupp is active.",
+   "src": "Corbin Smith, Dec 7",
+   "url": "https://x.com/CorbinSmithNFL/status/2130087395781652983"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers DT C.J. West has an MCL sprain, no surgery, and is out 3-4 weeks, Kyle Shanahan said. S Malik Mustapha has a broken forearm and needs surgery, out 4-6 weeks. Both look on track to be back by the playoffs, per David Lombardi and Sleeper 49ers.",
+   "src": "David Lombardi and Sleeper 49ers, Dec 7",
+   "url": "https://x.com/LombardiHimself/status/2130083651102880087"
+  },
   {
    "team": "ARI",
    "tag": "Injury",
@@ -3121,9 +3142,9 @@
    "team": "DAL",
    "pos": "WR",
    "game": "2026_13_DAL_SEA",
-   "status": "DNP",
-   "note": "Toe; did not practice Thursday ahead of Monday vs. SEA.",
-   "src": "Pro Football Talk, Dec 3"
+   "status": "Inactive",
+   "note": "Toe; inactive for Monday night at Seattle, along with TE Jake Ferguson and WR Jonathan Mingo.",
+   "src": "Calvin Watkins, Dec 7"
   },
   {
    "player": "Tyler Booker",
