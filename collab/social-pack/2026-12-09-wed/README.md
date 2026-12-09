@@ -1,4 +1,4 @@
-# Social pack: Wednesday, Week 14 (Wed Dec 9, 4:28 PM ET)
+# Social pack: Wednesday, Week 14 (Wed Dec 9, 6:03 PM ET)
 
 **When to post:** X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.
 

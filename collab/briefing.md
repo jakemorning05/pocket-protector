@@ -7,8 +7,8 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| MIN @ NE | 2026-12-10 20:15 | Kirk Cousins / Tommy DeVito | 36% | 33% | -4.7 | +4.5 | 39.4 | 39.5 |
-| ATL @ CLE | 2026-12-13 13:00 | Michael Penix Jr. / Shedeur Sanders | 46% | 61% | -1.4 | -3.5 | 37.7 | 35.5 |
+| MIN @ NE | 2026-12-10 20:15 | Kirk Cousins / Tommy DeVito | 34% | 33% | -5.4 | +4.5 | 39.4 | 39.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Michael Penix Jr. / Shedeur Sanders | 46% | 62% | -1.4 | -3.5 | 37.7 | 35.5 |
 | CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 10% | -16.1 | +15.5 | 40.9 | 40.5 |
 | DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 42% | -5.5 | +3.0 | 42.2 | 42.5 |
 | HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 48% | 41% | -0.7 | +3.0 | 42.9 | 44.5 |
