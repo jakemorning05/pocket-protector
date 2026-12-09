@@ -1,33 +1,58 @@
-# Latest social pack: Monday, Week 13 (Mon Dec 7, 12:18 PM ET)
+# Latest social pack: Wednesday, Week 14 (Wed Dec 9, 4:28 PM ET)
 
-**When to post:** X card around noon, TikTok at 7 PM ET.
+**When to post:** X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week13_impact_top_bottom
+## X card: week14_injury_impact (lead with this)
 
-1 image: x/week13_impact_top_bottom.png
-
-Caption:
-
-```
-Week 13 Impact Ratings 📊
-
-Top 5: Brock Purdy, Bo Nix, Baker Mayfield, Kirk Cousins, Cam Ward
-Bottom 5: Bijan Robinson, D'Andre Swift, Trevor Lawrence, Joe Milton III, Spencer Rattler
-
-Every player, rated 0–100: https://pocketprotector.live/#impact
-```
-
-## TikTok: impact
-
-2 images: tiktok-impact/01-week13-impact-top-5.png, tiktok-impact/02-week13-impact-bottom-5.png
+1 image: x/week14_injury_impact.png
 
 Caption:
 
 ```
-Week 13’s best and worst days by our Impact Rating 📊 Brock Purdy led the way at 94, while Bijan Robinson had the roughest day (8). Who surprised you? Every player’s rating: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #week13
+Week 14 injuries that move the needle 🚑
+
+Drake Maye (out) costs the Patriots about 7.3 points in our model; Tommy DeVito steps in.
+
+Every injured starter, backup and fantasy pickup: https://pocketprotector.live/#injuries
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-mon).
+## TikTok: injuries (lead with this)
+
+1 image: tiktok-injuries/week14-injury-fallout.png
+
+Caption:
+
+```
+Week 14 injury fallout 🚑 Who’s out, who steps in, and who gets a fantasy boost. Who are you adding? Every injured starter: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week14
+```
+
+## X card: week14_playoff_picture
+
+1 image: x/week14_playoff_picture.png
+
+Caption:
+
+```
+If the season ended today 🏈
+
+AFC: 1 BUF 2 DEN 3 JAX 4 PIT 5 KC 6 CIN 7 NE
+NFC: 1 SF 2 CHI 3 NYG 4 CAR 5 DET 6 MIN 7 GB
+
+Pick every game left and watch the seeds change, with every tiebreaker: https://pocketprotector.live/#machine
+```
+
+## TikTok: playoffs
+
+1 image: tiktok-playoffs/week14-playoff-picture.png
+
+Caption:
+
+```
+If the season ended today, these 14 teams are in 🏈 Is your team safe? Build your own bracket with our Playoff Machine: link in bio
+#nfl #nflplayoffs #football #week14
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-wed).

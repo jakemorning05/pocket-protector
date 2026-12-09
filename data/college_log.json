@@ -2412,5 +2412,17 @@
   "hs": 39,
   "result": "loss",
   "ats": "win"
+ },
+ {
+  "id": 401862844,
+  "wk": 15,
+  "day": "2026-12-12",
+  "a": "Navy",
+  "h": "Army",
+  "m": 1.9,
+  "p": 0.549,
+  "pick": "Army",
+  "line": 2.5,
+  "logged": "Wed Dec 9, 4:27 PM ET"
  }
 ]
