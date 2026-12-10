@@ -1,4 +1,4 @@
-# Social pack: Thursday, Week 14 (Thu Dec 10, 4:29 PM ET)
+# Social pack: Thursday, Week 14 (Thu Dec 10, 5:19 PM ET)
 
 **When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
 
