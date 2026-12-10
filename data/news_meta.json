@@ -33,8 +33,8 @@
    "seen": "2026-12-01"
   },
   "Kyle McCord": {
-   "note": "Starts at QB through Week 13 while Malik Willis is on IR",
-   "seen": "2026-12-01"
+   "note": "Starts at QB while Malik Willis works back from injured reserve; Willis's return date is open.",
+   "seen": "2026-12-10"
   },
   "Mason Rudolph": {
    "note": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
@@ -65,8 +65,8 @@
    "seen": "2026-12-02"
   },
   "Tee Higgins": {
-   "note": "Hamstring; missed the Browns game. Next week vs Kansas City is open.",
-   "seen": "2026-12-06"
+   "note": "Hamstring; limited Wednesday after missing two games. Week 14 vs Kansas City is open.",
+   "seen": "2026-12-10"
   },
   "Carson Beck": {
    "note": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
@@ -213,15 +213,11 @@
    "seen": "2026-12-06"
   },
   "Myles Garrett": {
-   "note": "Hamstring strain from Thursday night vs Kansas City; McVay expects him to play this week vs the 49ers, per Rapoport. Coach lean, not official.",
-   "seen": "2026-12-07"
+   "note": "Hamstring/knee; missed Wednesday's practice, but McVay expects him to play at San Francisco.",
+   "seen": "2026-12-10"
   },
   "Brandon Aiyuk": {
    "note": "Debut with Washington still to be determined after Dan Quinn’s Saturday call.",
-   "seen": "2026-12-06"
-  },
-  "Brock Purdy": {
-   "note": "Personal; did not travel to the Giants. Availability for next week vs the Rams is open.",
    "seen": "2026-12-06"
   },
   "Matthew Golden": {
@@ -237,24 +233,24 @@
    "seen": "2026-12-06"
   },
   "Andy Dalton": {
-   "note": "Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).",
-   "seen": "2026-12-07"
+   "note": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
+   "seen": "2026-12-10"
   },
   "Jayden Daniels": {
-   "note": "Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of Houston, per Schefter and Rapoport. Not an official clearance to play.",
-   "seen": "2026-12-07"
+   "note": "Ankle sprain, MRI clean; limited Wednesday, aiming for full practices Thursday and Friday before Houston.",
+   "seen": "2026-12-10"
   },
   "Michael Penix Jr.": {
-   "note": "Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.",
-   "seen": "2026-12-07"
+   "note": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.",
+   "seen": "2026-12-10"
   },
   "Penei Sewell": {
    "note": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
    "seen": "2026-12-07"
   },
   "Jahmyr Gibbs": {
-   "note": "Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.",
-   "seen": "2026-12-07"
+   "note": "Low ankle sprain; sat out Wednesday, day to day for Tennessee. Pacheco would come off IR if he can't play.",
+   "seen": "2026-12-10"
   },
   "Carson Schwesinger": {
    "note": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
@@ -297,8 +293,8 @@
    "seen": "2026-12-07"
   },
   "Malik Willis": {
-   "note": "Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.",
-   "seen": "2026-12-07"
+   "note": "On IR, practicing in his 21-day window (groin). Hafley says a start depends on how he progresses; McCord starts until he's activated.",
+   "seen": "2026-12-10"
   },
   "L.T. Overton": {
    "note": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
@@ -315,6 +311,10 @@
   "Zach Charbonnet": {
    "note": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)",
    "seen": "2026-12-07"
+  },
+  "Puka Nacua": {
+   "note": "Out for the season after knee surgery.",
+   "seen": "2026-12-10"
   }
  }
 }

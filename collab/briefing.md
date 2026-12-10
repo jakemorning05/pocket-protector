@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 7, 8:16 PM ET)
+# Model briefing (updated Thu, Dec 10, 1:57 AM ET)
 
 - Picking winners this season: 134-58. Betting favorites on the same games: 130-62.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
@@ -8,20 +8,20 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | MIN @ NE | 2026-12-10 20:15 | Kirk Cousins / Tommy DeVito | 34% | 33% | -5.4 | +4.5 | 39.4 | 39.5 |
-| ATL @ CLE | 2026-12-13 13:00 | Michael Penix Jr. / Shedeur Sanders | 46% | 62% | -1.4 | -3.5 | 37.7 | 35.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 10% | -16.1 | +15.5 | 40.9 | 40.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 42% | -5.5 | +3.0 | 42.2 | 42.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 48% | 41% | -0.7 | +3.0 | 42.9 | 44.5 |
-| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 57% | 56% | +2.3 | -2.5 | 39.7 | 41.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 45% | 43% | -1.7 | +2.5 | 47.6 | 46.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 68% | +9.0 | -5.5 | 44.1 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 48% | 56% | -0.8 | -2.5 | 44.0 | 43.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 50% | 61% | -0.1 | -3.0 | 37.4 | 35.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 11% | -16.1 | +15.5 | 41.0 | 40.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 42% | -5.5 | +3.0 | 42.3 | 42.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 48% | 41% | -0.7 | +3.0 | 43.0 | 44.5 |
+| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 57% | 56% | +2.3 | -2.5 | 39.8 | 42.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 43% | -1.0 | +2.5 | 48.6 | 46.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 68% | +9.0 | -5.5 | 44.4 | 45.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 48% | 56% | -0.8 | -2.5 | 44.1 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 90% | 81% | +16.8 | -9.5 | 52.0 | 54.5 |
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 54% | 59% | +1.4 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 55% | 70% | +1.8 | -5.5 | 49.8 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 74% | +9.5 | -7.0 | 40.5 | 40.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 46.8 | 49.5 |
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 71% | 72% | +7.2 | -6.5 | 40.9 | 38.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 55% | 69% | +1.8 | -5.5 | 50.2 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 75% | +9.5 | -7.5 | 40.3 | 40.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.5 | 49.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 71% | 72% | +7.2 | -6.5 | 41.3 | 38.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -38,7 +38,7 @@
 - Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
-- Kyle McCord: Starts at QB through Week 13 while Malik Willis is on IR
+- Kyle McCord: Starts at QB while Malik Willis works back from injured reserve; Willis's return date is open.
 - Mason Rudolph: Starts for Pittsburgh after the Steelers released Aaron Rodgers
 - Colston Loveland: IR (knee); Ben Johnson says he should be back at some point this year
 - Shedeur Sanders: Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)
@@ -46,7 +46,7 @@
 - Mac Jones: Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
-- Tee Higgins: Hamstring; missed the Browns game. Next week vs Kansas City is open.
+- Tee Higgins: Hamstring; limited Wednesday after missing two games. Week 14 vs Kansas City is open.
 - Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
@@ -83,17 +83,16 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
-- Myles Garrett: Hamstring strain from Thursday night vs Kansas City; McVay expects him to play this week vs the 49ers, per Rapoport. Coach lean, not official.
+- Myles Garrett: Hamstring/knee; missed Wednesday's practice, but McVay expects him to play at San Francisco.
 - Brandon Aiyuk: Debut with Washington still to be determined after Dan Quinn’s Saturday call.
-- Brock Purdy: Personal; did not travel to the Giants. Availability for next week vs the Rams is open.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
 - Deebo Samuel: Shoulder; missed the Giants game.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
-- Andy Dalton: Starts Week 14 at Cleveland with Michael Penix Jr. out (left throwing shoulder).
-- Jayden Daniels: Quinn says the ankle MRI came back clean. It's just a sprain, and he'll practice this week ahead of Houston, per Schefter and Rapoport. Not an official clearance to play.
-- Michael Penix Jr.: Out for Week 14 at Cleveland with his left throwing shoulder, per Garafolo and Schefter. Andy Dalton starts.
+- Andy Dalton: Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).
+- Jayden Daniels: Ankle sprain, MRI clean; limited Wednesday, aiming for full practices Thursday and Friday before Houston.
+- Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.
 - Penei Sewell: MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.
-- Jahmyr Gibbs: Low ankle sprain; day to day and might sit vs the Titans, but not a major injury, per Schefter and Rapoport.
+- Jahmyr Gibbs: Low ankle sprain; sat out Wednesday, day to day for Tennessee. Pacheco would come off IR if he can't play.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -104,26 +103,27 @@
 - Aireontae Ersery: Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.
 - Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
-- Malik Willis: Miami is opening his 21-day practice window off IR (groin, no surgery). Hafley isn't sure yet if he starts Sunday vs the Bears, per Cameron Wolfe. The window is not a clearance.
+- Malik Willis: On IR, practicing in his 21-day window (groin). Hafley says a start depends on how he progresses; McCord starts until he's activated.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
 - Zach Charbonnet: Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)
+- Puka Nacua: Out for the season after knee surgery.
 
 ## Recent headlines
 
+- ATL: The Falcons placed QB Michael Penix Jr. on injured reserve Wednesday with his left throwing shoulder injury, ruling him out at least four weeks and likely for the season. Andy Dalton starts Sunday at Cleveland. (Yahoo Sports, Dec 9)
+- DET: Lions RB Jahmyr Gibbs (low ankle sprain) sat out Wednesday's walkthrough. Dan Campbell says he's feeling better but is day to day; if Gibbs can't play Sunday vs Tennessee, Detroit plans to activate Isiah Pacheco off IR to pair with Sione Vaki. (Pride of Detroit, Dec 9)
+- WAS: Commanders QB Jayden Daniels (ankle) was limited Wednesday after a clean MRI. Dan Quinn's goal is full practices Thursday and Friday before Sunday's game against Houston. (The Washington Post, Dec 9)
+- LA: Rams DE Myles Garrett (hamstring) and RB Kyren Williams (toe) didn't practice Wednesday, though Sean McVay still expects Garrett to play at San Francisco. Davante Adams stays on IR this week, and Puka Nacua is out for the season after knee surgery. (Adam Grosbard, Dec 9)
+- SF: A report had Brock Purdy limited Wednesday with his ankle, but he isn't on the 49ers' official injury report. He threw four touchdown passes at the Giants last week. (National Football Post, Dec 9)
+- CIN: Bengals WR Tee Higgins (hamstring) was limited Wednesday after missing the last two games. (Yahoo Sports, Dec 9)
+- MIA: Dolphins QB Malik Willis (groin) is practicing off injured reserve on a limited basis. Jeff Hafley says a start Sunday vs the Bears depends on how he progresses; Kyle McCord starts if Willis isn't activated. (Draft Sharks, Dec 8)
+- NE: Patriots RB Rhamondre Stevenson practiced fully Tuesday (Monday was a rest day) and leads the backfield Thursday vs Minnesota. QB Tommy DeVito (chest) was full too; Drake Maye (fibula) did not practice. (Patriots injury report, Dec 8)
 - SEA: Seahawks rookie RB Jadarian Price tore his ACL and is out for the season, GM John Schneider confirmed. Zach Charbonnet is the clear lead back, and Emanuel Wilson moves up to RB2, per Brady Henderson. (Brady Henderson, Dec 7)
 - DAL: Cowboys TE Jake Ferguson (knee/ankle) is inactive for Monday night at Seattle. WR/KR KaVontae Turpin and WR Jonathan Mingo are inactive too, per Calvin Watkins. (Calvin Watkins, Dec 7)
 - SEA: Seahawks rookie RB Jadarian Price (knee) was inactive for Monday night against Dallas. WR Cooper Kupp is active, per Corbin Smith. (Corbin Smith, Dec 7)
 - SF: 49ers DT C.J. West has an MCL sprain, no surgery, and is out 3-4 weeks, Kyle Shanahan said. S Malik Mustapha has a broken forearm and needs surgery, out 4-6 weeks. Both look on track to be back by the playoffs, per David Lombardi and Sleeper 49ers. (David Lombardi and Sleeper 49ers, Dec 7)
-- ARI: Cardinals coach Mike LaFleur said it's "all looking good" for RB Jeremiyah Love (ankle) and QB Carson Beck (back) to return in Week 15 against the Jets, after Arizona's Week 14 bye. LaFleur did not commit to which quarterback will start, per Dani Sureck. (Dani Sureck, Dec 7)
-- PHI: Eagles QB Jalen Hurts' agent Nicole Lynn said last week's tests showed positive progress and his blood clots have shrunk. Some clots remain, he is still on injured reserve, and there is no timeline for a return, per Tom Pelissero and Ian Rapoport. (Tom Pelissero and Ian Rapoport, Dec 7)
-- NYG: Giants coach John Harbaugh is "pretty optimistic" that RB Cam Skattebo (calf) and RB Tyrone Tracy Jr. (hamstring) will be back soon, maybe this week at Seattle. Harbaugh also said LB Abdul Carter's neck stinger is not a long-term concern, per Jordan Raanan. (Jordan Raanan, Dec 7)
-- DAL: Cowboys roster moves before Monday night at Seattle: G T.J. Bass (knee) and DT L.T. Overton (shoulder) go on injured reserve, rookie OLB Malachi Lawrence is activated off IR and will play tonight, and RB Kendre Miller and WR Marquez Valdes-Scantling were elevated from the practice squad, per Adam Schefter and Tom Pelissero. (Adam Schefter and Tom Pelissero, Dec 7)
-- WAS: Commanders coach Dan Quinn said the ankle MRI on QB Jayden Daniels came back clean. It's just a sprain, and he will practice this week ahead of Houston, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 7)
-- MIA: Miami is opening QB Malik Willis' 21-day practice window off injured reserve (groin, no surgery), per Cameron Wolfe. Coach Jeff Hafley isn't sure yet if Willis starts Sunday against the Bears. Opening the window is not a clearance that he'll play. (Cameron Wolfe, Dec 7)
-- DET: Lions LT Penei Sewell has an MCL sprain, with no surgery, just rest and rehab, and a second opinion coming, per Ian Rapoport and Jeremy Fowler. The timeline is still about six weeks. (Ian Rapoport and Jeremy Fowler, Dec 7)
-- DET: Lions coach Dan Campbell said OT Penei Sewell has a shot to come back in about six weeks, per Ian Rapoport, Mike Garafolo and Adam Schefter. That would make him basically done for the regular season, with IR likely, and a possible return for the playoffs. That's Campbell's timeline, not an official IR designation yet. (Ian Rapoport, Mike Garafolo and Adam Schefter, Dec 7)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
