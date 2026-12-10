@@ -141,17 +141,17 @@ def dig(d, *ks):
 def week_games(now, days=8):
     """Games that haven't kicked off and start within `days` (so on a Monday the page has Monday night AND the next week's
     slate, which Kalshi already lists): [{game_id, away, home, kickoff_et, day}] from data/site_data.json. The week label is
-    the latest week in the window."""
+    the week most of those games belong to (Monday night's game, or next Thursday's, doesn't relabel the page)."""
     site = json.load(open(f'{D}/site_data.json'))
-    out, wks = [], set()
+    out, wks = [], []
     for g in site['games']:
         if g.get('hs') is not None: continue
         k = datetime.datetime.fromisoformat(f"{g['day']}T{g.get('time') or '13:00'}").replace(tzinfo=ET)
         if k <= now or k > now + datetime.timedelta(days=days): continue
         out.append({'game_id': g['id'], 'away': g['a'], 'home': g['h'], 'kickoff_et': k.isoformat(timespec='minutes'), 'day': g['day']})
-        wks.add(g['wk'])
+        wks.append(g['wk'])
     out.sort(key=lambda g: g['kickoff_et'])
-    return out, (max(wks) if wks else None)
+    return out, (max(set(wks), key=lambda w: (wks.count(w), -w)) if wks else None)
 
 
 def kalshi_code(team):
