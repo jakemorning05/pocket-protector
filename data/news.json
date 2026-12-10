@@ -2192,6 +2192,38 @@
    "snap": 0.83
   },
   {
+   "team": "MIN",
+   "name": "Blake Cashman",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.93
+  },
+  {
+   "team": "MIN",
+   "name": "Isaiah Rodgers",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Thigh",
+   "snap": 0.71
+  },
+  {
+   "team": "MIN",
+   "name": "Andrew Van Ginkel",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.6
+  },
+  {
+   "team": "NE",
+   "name": "Drake Maye",
+   "pos": "QB",
+   "status": "Out",
+   "injury": "Fibula",
+   "snap": 0.66
+  },
+  {
    "team": "PIT",
    "name": "Aaron Rodgers",
    "pos": "QB",

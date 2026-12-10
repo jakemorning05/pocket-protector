@@ -1,6 +1,6 @@
 {
  "week": 14,
- "asof": "Thu, Dec 10, 1:59 AM ET",
+ "asof": "Thu, Dec 10, 2:04 AM ET",
  "games": [
   {
    "id": "2026_14_MIN_NE",
@@ -139,14 +139,26 @@
    "time": "13:00",
    "leans": [
     {
+     "player": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 80.5,
+     "proj": 62.2,
+     "p_over": 0.289,
+     "conf": 0.606,
+     "side": "Under",
+     "games": 4
+    },
+    {
      "player": "Garrett Wilson",
      "team": "NYJ",
      "pos": "WR",
      "stat": "rec_yds",
      "line": 79.5,
-     "proj": 63.2,
-     "p_over": 0.302,
-     "conf": 0.599,
+     "proj": 61.8,
+     "p_over": 0.292,
+     "conf": 0.604,
      "side": "Under",
      "games": 11
     },
@@ -156,23 +168,11 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 59.5,
-     "proj": 46.6,
-     "p_over": 0.305,
-     "conf": 0.598,
+     "proj": 45.5,
+     "p_over": 0.302,
+     "conf": 0.599,
      "side": "Under",
      "games": 8
-    },
-    {
-     "player": "Breece Hall",
-     "team": "NYJ",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 41.5,
-     "proj": 58.1,
-     "p_over": 0.662,
-     "conf": 0.581,
-     "side": "Over",
-     "games": 7
     }
    ],
    "td": [
@@ -183,10 +183,10 @@
      "p": 0.589
     },
     {
-     "player": "Pat Bryant",
-     "team": "DEN",
+     "player": "Omar Cooper Jr.",
+     "team": "NYJ",
      "pos": "WR",
-     "p": 0.342
+     "p": 0.351
     }
    ]
   },
@@ -304,6 +304,18 @@
    "time": "13:00",
    "leans": [
     {
+     "player": "Tee Higgins",
+     "team": "CIN",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 78.5,
+     "proj": 63.3,
+     "p_over": 0.312,
+     "conf": 0.594,
+     "side": "Under",
+     "games": 10
+    },
+    {
      "player": "Joe Burrow",
      "team": "CIN",
      "pos": "QB",
@@ -324,18 +336,6 @@
      "proj": 36.5,
      "p_over": 0.342,
      "conf": 0.579,
-     "side": "Under",
-     "games": 12
-    },
-    {
-     "player": "Travis Kelce",
-     "team": "KC",
-     "pos": "TE",
-     "stat": "rec_yds",
-     "line": 63.5,
-     "proj": 59.1,
-     "p_over": 0.384,
-     "conf": 0.558,
      "side": "Under",
      "games": 12
     }

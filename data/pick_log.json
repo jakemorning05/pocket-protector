@@ -1685,8 +1685,8 @@
 "wk": 14,
 "a": "MIN",
 "h": "NE",
-"p": 0.3377,
-"m": -5.39,
+"p": 0.3554,
+"m": -4.78,
 "tot": 39.4,
 "c": {
 "Home field": 2.63,
@@ -1697,22 +1697,22 @@
 "Special teams": -0.94,
 "Rest & travel": -0.63,
 "Division game": 0.0,
-"Injuries": 0.0,
+"Injuries": 0.62,
 "Past betting lines": -0.39
 },
 "pick": "MIN",
 "mk_spread": -4.5,
 "mk_total": 39.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-10T20:15:00-05:00"
 },
 "2026_14_ATL_CLE": {
 "wk": 14,
 "a": "ATL",
 "h": "CLE",
-"p": 0.4959,
-"m": -0.13,
+"p": 0.4848,
+"m": -0.49,
 "tot": 37.4,
 "c": {
 "Home field": 2.63,
@@ -1723,22 +1723,22 @@
 "Special teams": 0.34,
 "Rest & travel": -0.03,
 "Division game": 0.0,
-"Injuries": 1.15,
+"Injuries": 0.79,
 "Past betting lines": -0.75
 },
 "pick": "ATL",
 "mk_spread": 3.0,
 "mk_total": 35.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_CHI_MIA": {
 "wk": 14,
 "a": "CHI",
 "h": "MIA",
-"p": 0.1062,
-"m": -16.07,
+"p": 0.1079,
+"m": -15.95,
 "tot": 41.0,
 "c": {
 "Home field": 2.63,
@@ -1749,14 +1749,14 @@
 "Special teams": -2.79,
 "Rest & travel": -0.64,
 "Division game": 0.0,
-"Injuries": -0.33,
+"Injuries": -0.2,
 "Past betting lines": -6.25
 },
 "pick": "CHI",
 "mk_spread": -15.5,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_DEN_NYJ": {
@@ -1782,15 +1782,15 @@
 "mk_spread": -3.0,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_HOU_WAS": {
 "wk": 14,
 "a": "HOU",
 "h": "WAS",
-"p": 0.4774,
-"m": -0.73,
+"p": 0.4564,
+"m": -1.41,
 "tot": 43.0,
 "c": {
 "Home field": 2.63,
@@ -1801,22 +1801,22 @@
 "Special teams": 0.71,
 "Rest & travel": -0.64,
 "Division game": 0.0,
-"Injuries": 0.13,
+"Injuries": -0.55,
 "Past betting lines": -3.25
 },
 "pick": "HOU",
 "mk_spread": -3.0,
 "mk_total": 44.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_IND_PHI": {
 "wk": 14,
 "a": "IND",
 "h": "PHI",
-"p": 0.571,
-"m": 2.3,
+"p": 0.5993,
+"m": 3.24,
 "tot": 39.8,
 "c": {
 "Home field": 2.63,
@@ -1827,14 +1827,14 @@
 "Special teams": 0.54,
 "Rest & travel": -0.22,
 "Division game": 0.0,
-"Injuries": -0.28,
+"Injuries": 0.66,
 "Past betting lines": 0.6
 },
 "pick": "PHI",
 "mk_spread": 2.5,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_NO_CAR": {
@@ -1860,7 +1860,7 @@
 "mk_spread": 5.5,
 "mk_total": 45.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_TB_BAL": {
@@ -1886,15 +1886,15 @@
 "mk_spread": 2.5,
 "mk_total": 43.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_TEN_DET": {
 "wk": 14,
 "a": "TEN",
 "h": "DET",
-"p": 0.9041,
-"m": 16.82,
+"p": 0.8893,
+"m": 15.76,
 "tot": 52.0,
 "c": {
 "Home field": 2.63,
@@ -1905,14 +1905,14 @@
 "Special teams": 1.02,
 "Rest & travel": -0.6,
 "Division game": 0.0,
-"Injuries": 1.34,
+"Injuries": 0.28,
 "Past betting lines": 5.24
 },
 "pick": "DET",
 "mk_spread": 9.5,
 "mk_total": 54.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_LAC_LV": {
@@ -1938,15 +1938,15 @@
 "mk_spread": 3.0,
 "mk_total": 43.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T16:05:00-05:00"
 },
 "2026_14_KC_CIN": {
 "wk": 14,
 "a": "KC",
 "h": "CIN",
-"p": 0.4687,
-"m": -1.01,
+"p": 0.4665,
+"m": -1.08,
 "tot": 48.6,
 "c": {
 "Home field": 2.63,
@@ -1957,22 +1957,22 @@
 "Special teams": 0.56,
 "Rest & travel": -1.18,
 "Division game": 0.0,
-"Injuries": 0.47,
+"Injuries": 0.4,
 "Past betting lines": -0.14
 },
 "pick": "KC",
 "mk_spread": -2.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T13:00:00-05:00"
 },
 "2026_14_LA_SF": {
 "wk": 14,
 "a": "LA",
 "h": "SF",
-"p": 0.5547,
-"m": 1.77,
+"p": 0.5676,
+"m": 2.19,
 "tot": 50.2,
 "c": {
 "Home field": 2.63,
@@ -1983,22 +1983,22 @@
 "Special teams": 0.11,
 "Rest & travel": -0.6,
 "Division game": -0.87,
-"Injuries": -1.24,
+"Injuries": -0.82,
 "Past betting lines": -0.14
 },
 "pick": "SF",
 "mk_spread": 5.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T16:25:00-05:00"
 },
 "2026_14_NYG_SEA": {
 "wk": 14,
 "a": "NYG",
 "h": "SEA",
-"p": 0.7694,
-"m": 9.5,
+"p": 0.7576,
+"m": 9.0,
 "tot": 40.3,
 "c": {
 "Home field": 2.63,
@@ -2009,14 +2009,14 @@
 "Special teams": 0.04,
 "Rest & travel": -2.04,
 "Division game": 0.0,
-"Injuries": -0.24,
+"Injuries": -0.74,
 "Past betting lines": 4.13
 },
 "pick": "SEA",
 "mk_spread": 7.5,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T16:25:00-05:00"
 },
 "2026_14_BUF_GB": {
@@ -2042,7 +2042,7 @@
 "mk_spread": -2.5,
 "mk_total": 49.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-13T20:20:00-05:00"
 },
 "2026_14_PIT_JAX": {
@@ -2068,7 +2068,7 @@
 "mk_spread": 6.5,
 "mk_total": 38.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-14T20:15:00-05:00"
 },
 "2026_15_SF_LAC": {
@@ -2094,7 +2094,7 @@
 "mk_spread": -13.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-17T20:15:00-05:00"
 },
 "2026_15_SEA_PHI": {
@@ -2120,7 +2120,7 @@
 "mk_spread": -7.5,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-19T17:00:00-05:00"
 },
 "2026_15_CHI_BUF": {
@@ -2146,7 +2146,7 @@
 "mk_spread": 1.5,
 "mk_total": 52.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-19T20:20:00-05:00"
 },
 "2026_15_ATL_WAS": {
@@ -2172,7 +2172,7 @@
 "mk_spread": 5.5,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_BAL_PIT": {
@@ -2198,7 +2198,7 @@
 "mk_spread": 2.5,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_CIN_CAR": {
@@ -2224,7 +2224,7 @@
 "mk_spread": -3.5,
 "mk_total": 50.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_CLE_NYG": {
@@ -2250,7 +2250,7 @@
 "mk_spread": 3.0,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_IND_TEN": {
@@ -2276,7 +2276,7 @@
 "mk_spread": 2.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_JAX_HOU": {
@@ -2302,7 +2302,7 @@
 "mk_spread": -1.5,
 "mk_total": 47.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_MIA_GB": {
@@ -2328,7 +2328,7 @@
 "mk_spread": 14.5,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_NO_TB": {
@@ -2354,7 +2354,7 @@
 "mk_spread": 6.0,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T13:00:00-05:00"
 },
 "2026_15_NYJ_ARI": {
@@ -2380,7 +2380,7 @@
 "mk_spread": -3.0,
 "mk_total": 45.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T16:05:00-05:00"
 },
 "2026_15_DAL_LA": {
@@ -2406,7 +2406,7 @@
 "mk_spread": 6.5,
 "mk_total": 51.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T16:25:00-05:00"
 },
 "2026_15_DEN_LV": {
@@ -2432,7 +2432,7 @@
 "mk_spread": -4.5,
 "mk_total": 43.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T16:25:00-05:00"
 },
 "2026_15_DET_MIN": {
@@ -2458,7 +2458,7 @@
 "mk_spread": 2.5,
 "mk_total": 45.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-20T20:20:00-05:00"
 },
 "2026_15_NE_KC": {
@@ -2484,7 +2484,7 @@
 "mk_spread": 9.5,
 "mk_total": 42.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-21T20:15:00-05:00"
 },
 "2026_16_HOU_PHI": {
@@ -2510,7 +2510,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-24T20:15:00-05:00"
 },
 "2026_16_GB_CHI": {
@@ -2536,7 +2536,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-25T13:00:00-05:00"
 },
 "2026_16_BUF_DEN": {
@@ -2562,7 +2562,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-25T16:30:00-05:00"
 },
 "2026_16_LA_SEA": {
@@ -2588,7 +2588,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-25T20:15:00-05:00"
 },
 "2026_16_ARI_NO": {
@@ -2614,7 +2614,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_CAR_PIT": {
@@ -2640,7 +2640,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_CIN_IND": {
@@ -2666,7 +2666,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_CLE_BAL": {
@@ -2692,7 +2692,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_LAC_MIA": {
@@ -2718,7 +2718,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_NE_NYJ": {
@@ -2744,7 +2744,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_TB_ATL": {
@@ -2770,7 +2770,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_WAS_MIN": {
@@ -2796,7 +2796,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T13:00:00-05:00"
 },
 "2026_16_TEN_LV": {
@@ -2822,7 +2822,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T16:05:00-05:00"
 },
 "2026_16_SF_KC": {
@@ -2848,7 +2848,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T16:25:00-05:00"
 },
 "2026_16_JAX_DAL": {
@@ -2874,7 +2874,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-27T20:20:00-05:00"
 },
 "2026_16_NYG_DET": {
@@ -2900,7 +2900,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-28T20:15:00-05:00"
 },
 "2026_17_BAL_CIN": {
@@ -2926,7 +2926,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2026-12-31T20:15:00-05:00"
 },
 "2026_17_BUF_MIA": {
@@ -2952,7 +2952,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_DEN_NE": {
@@ -2978,7 +2978,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_IND_CLE": {
@@ -3004,7 +3004,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_KC_LAC": {
@@ -3030,7 +3030,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_LA_TB": {
@@ -3056,7 +3056,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_MIN_NYJ": {
@@ -3082,7 +3082,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_NO_ATL": {
@@ -3108,7 +3108,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_NYG_DAL": {
@@ -3134,7 +3134,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_PIT_TEN": {
@@ -3160,7 +3160,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_SEA_CAR": {
@@ -3186,7 +3186,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_WAS_JAX": {
@@ -3212,7 +3212,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_LV_ARI": {
@@ -3238,7 +3238,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T16:05:00-05:00"
 },
 "2026_17_DET_CHI": {
@@ -3264,7 +3264,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T16:25:00-05:00"
 },
 "2026_17_PHI_SF": {
@@ -3290,7 +3290,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-03T20:20:00-05:00"
 },
 "2026_17_HOU_GB": {
@@ -3316,7 +3316,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-04T20:15:00-05:00"
 },
 "2026_18_ATL_CAR": {
@@ -3342,7 +3342,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_CHI_MIN": {
@@ -3368,7 +3368,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_CLE_CIN": {
@@ -3394,7 +3394,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_DAL_WAS": {
@@ -3420,7 +3420,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_DET_GB": {
@@ -3446,7 +3446,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_JAX_IND": {
@@ -3472,7 +3472,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_LAC_DEN": {
@@ -3498,7 +3498,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_LV_KC": {
@@ -3524,7 +3524,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_MIA_NE": {
@@ -3550,7 +3550,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_NYJ_BUF": {
@@ -3576,7 +3576,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_PHI_NYG": {
@@ -3602,7 +3602,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_PIT_BAL": {
@@ -3628,7 +3628,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_SEA_LA": {
@@ -3654,7 +3654,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_SF_ARI": {
@@ -3680,7 +3680,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_TB_NO": {
@@ -3706,7 +3706,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_TEN_HOU": {
@@ -3732,7 +3732,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 10, 1:59 AM ET",
+"stamp": "Dec 10, 2:04 AM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 }
 }
