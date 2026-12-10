@@ -36,6 +36,7 @@ if [ "$SAT" = auto ]; then if [ "$(TZ=America/New_York date +%u)" = 6 ]; then SA
 echo "Rebuilding model outputs"
 "${PYTHON:-python3}" scripts/test_availability.py > /tmp/availability_test.log 2>&1 || { echo "WARNING: availability test failed"; cat /tmp/availability_test.log; }
 "${PYTHON:-python3}" scripts/test_edges.py > /tmp/edges_test.log 2>&1 || { echo "WARNING: Edge Finder tests failed"; tail -25 /tmp/edges_test.log; }
+"${PYTHON:-python3}" scripts/test_qb_watch.py > /tmp/qb_watch_test.log 2>&1 || { echo "WARNING: QB watch tests failed"; tail -25 /tmp/qb_watch_test.log; }
 rm -f data/inj_cache.pkl   # injury reports may have changed
 PY="${PYTHON:-python3}"
 cd pipeline

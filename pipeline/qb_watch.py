@@ -20,6 +20,28 @@ SUFFIX = re.compile(r'\b(jr|sr|ii|iii|iv|v)\b')
 norm = lambda s: ' '.join(SUFFIX.sub(' ', re.sub(r"[^a-z ]", ' ', str(s or '').lower().replace("'", '').replace('.', ''))).split())
 OUTISH = re.compile(r'\bout\b|doubtful|\bIR\b|injured reserve|indefinite|season[- ]ending|out for the (season|year)|torn|will not play|won.t play|ruled out', re.I)
 LONG = re.compile(r'season|\bIR\b|injured reserve|torn|indefinite|out for the year|surgery', re.I)
+# news notes are filed under the player and leave out the subject: "Starts at QB ..." is about him starting, even when the
+# rest of the note mentions someone else's IR stint
+STARTS = re.compile(r'^\s*(starts|will start|expected to start|named (the )?starter|remains the starter|is the starter|stays the starter)\b', re.I)
+RETURNING = re.compile(r'practice window|designated (for|to) return|activated|return(s|ed)? (to practice|from)|cleared', re.I)
+WEEKS = re.compile(r'\bweeks?\s+(\d{1,2})(?:\s*(?:-|to|and|through)\s*(\d{1,2}))?', re.I)
+
+
+def note_says_out(note, cw):
+    """(out, long_term) for a news note filed under the quarterback the model expects to start in week `cw`.
+
+    Out means the note says he won't play: an IR / season-ending / indefinite note, or an out-ish note that names this week.
+    Not out: a note saying he starts, a note about returning from IR (a person decides that one), or a note that only
+    mentions weeks that are already over ("through Week 13" in Week 14)."""
+    if not note or not OUTISH.search(note) or STARTS.search(note) or RETURNING.search(note):
+        return False, False
+    wks = [int(x) for m in WEEKS.finditer(note) for x in m.groups() if x]
+    if wks and max(wks) < cw:
+        return False, False
+    long_term = bool(LONG.search(note))
+    if long_term or cw in wks or re.search(r'\bthis week\b', note, re.I):
+        return True, long_term
+    return False, False
 
 
 def main(now=None, write=True):
@@ -53,21 +75,25 @@ def main(now=None, write=True):
             why.append(f"official Week {cw} injury report: {r.report_status.iloc[0]}" + (f' ({inj_txt})' if inj_txt else ''))
         texts = []
         for w in news.get('watch', []):
-            if w.get('team') == team and norm(w.get('player')) == norm(qb) and OUTISH.search(f"{w.get('status', '')} {w.get('note', '')}"):
-                why.append(f"news watch: {w.get('status')} — {w.get('note', '')} ({w.get('src', '')})")
-                long_term |= bool(LONG.search(f"{w.get('status', '')} {w.get('note', '')}"))
+            if w.get('team') == team and norm(w.get('player')) == norm(qb):
+                out_, long_ = note_says_out(f"{w.get('status', '')}: {w.get('note', '')}", cw)
+                if out_:
+                    why.append(f"news watch: {w.get('status')} — {w.get('note', '')} ({w.get('src', '')})")
+                    long_term |= long_
             if w.get('team') == team: texts.append(f"{w.get('status', '')}: {w.get('note', '')}")
-        note = news.get('flags', {}).get(qb)
-        if note and OUTISH.search(note) and LONG.search(note):
-            why.append(f'news flag: {note}'); long_term = True
+        note = next((v for k, v in news.get('flags', {}).items() if norm(k) == norm(qb)), None)
+        out_, long_ = note_says_out(note, cw)
+        if out_:
+            why.append(f'news flag: {note}'); long_term |= long_
         if not why: continue
         # who replaces him: a QB the team's news names as the starter, else the other QB with the most attempts
         qbs = W[(W.team == team) & (W.player_display_name.map(norm) != norm(qb))]
         cands = qbs.groupby(['player_display_name', 'player_name']).attempts.sum().sort_values(ascending=False)
         texts += [i.get('text', '') for i in news.get('items', []) if i.get('team') == team][:6]
         texts += [v for k, v in news.get('flags', {}).items() if norm(k) in {norm(n) for n, _ in cands.index}]
-        named = None
-        for t in texts:
+        flags_n = {norm(k): v for k, v in news.get('flags', {}).items()}
+        named = next(((full, short) for (full, short) in cands.index if STARTS.search(flags_n.get(norm(full), ''))), None)
+        for t in ([] if named else texts):
             for (full, short) in cands.index:
                 if re.search(re.escape(full) + r"[^.;]{0,40}\b(QB1|starter|start|starting|takes over|under center)", t, re.I) or \
                    re.search(r"\b(QB1|starter|start|starting)\b[^.;]{0,25}" + re.escape(full), t, re.I):
@@ -107,7 +133,8 @@ def apply(branch):
             'Check the source first: if the starter is cleared, or a different backup gets the start, close this or edit the file in the PR.',
             '', '_Opened by the Update site Action (pipeline/qb_watch.py)._']
     open('/tmp/qb_pr_body.md', 'w').write('\n'.join(body) + '\n')
-    title = f"QB change: {p['team']} start {p['name']} in Week {p['week']} ({p['out']} {('out' if 'Out' in p['why'][0] or 'out' in p['why'][0].lower() else 'doubtful')})"
+    status = 'doubtful' if all(re.search(r'doubtful', w, re.I) and not re.search(r'\bout\b|\bIR\b|injured reserve|season', w, re.I) for w in p['why']) else 'out'
+    title = f"QB change: {p['team']} start {p['name']} in Week {p['week']} ({p['out']} {status})"
     print(title)
 
 
