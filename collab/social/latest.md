@@ -1,58 +1,34 @@
-# Latest social pack: Wednesday, Week 14 (Wed Dec 9, 6:03 PM ET)
+# Latest social pack: Thursday, Week 14 (Thu Dec 10, 4:29 PM ET)
 
-**When to post:** X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.
+**When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week14_injury_impact (lead with this)
+## X card: week14_min_ne
 
-1 image: x/week14_injury_impact.png
-
-Caption:
-
-```
-Week 14 injuries that move the needle 🚑
-
-Drake Maye (out) costs the Patriots about 7.3 points in our model; Tommy DeVito steps in.
-
-Every injured starter, backup and fantasy pickup: https://pocketprotector.live/#injuries
-```
-
-## TikTok: injuries (lead with this)
-
-1 image: tiktok-injuries/week14-injury-fallout.png
+1 image: x/week14_min_ne.png
 
 Caption:
 
 ```
-Week 14 injury fallout 🚑 Who’s out, who steps in, and who gets a fantasy boost. Who are you adding? Every injured starter: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week14
+Thursday night: Vikings at Patriots 🏈
+
+Model: Vikings 64%, projects MIN 22-17 NE
+Top prop lean: Mack Hollins Under 45.5 receiving yds (model 42)
+Model this season: 134-58 · logged props 94-100
+
+Full preview: https://pocketprotector.live/
 ```
 
-## X card: week14_playoff_picture
+## TikTok: tnf
 
-1 image: x/week14_playoff_picture.png
+1 image: tiktok-tnf/week14-min-ne-fantasy.png
 
 Caption:
 
 ```
-If the season ended today 🏈
-
-AFC: 1 BUF 2 DEN 3 JAX 4 PIT 5 KC 6 CIN 7 NE
-NFC: 1 SF 2 CHI 3 NYG 4 CAR 5 DET 6 MIN 7 GB
-
-Pick every game left and watch the seeds change, with every tiebreaker: https://pocketprotector.live/#machine
+Vikings @ Patriots fantasy preview 🏈 Our model’s top projected players for Thursday night. Who are you starting? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #tnf #week14
 ```
 
-## TikTok: playoffs
-
-1 image: tiktok-playoffs/week14-playoff-picture.png
-
-Caption:
-
-```
-If the season ended today, these 14 teams are in 🏈 Is your team safe? Build your own bracket with our Playoff Machine: link in bio
-#nfl #nflplayoffs #football #week14
-```
-
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-wed).
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-thu).
