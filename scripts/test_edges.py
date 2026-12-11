@@ -182,6 +182,22 @@ if os.path.isdir(fx):
         check('graded fixture edge', out.get('_graded', 0) >= 1, out.get('_graded'))
         check('all sources failing keeps the last data, marked stale', out.get('_all_fail_stale') is True, out.get('_all_fail_stale'))
 
+# ---------- track record counts each bet once ----------
+os.environ.setdefault('PP_EDGE_FIXTURES', os.path.join(ROOT, 'tests', 'fixtures', 'edges'))
+import edges as EG0
+LOG = [
+    {'id': 'G1:game:PHI', 'type': 'game', 'game_id': 'G1', 'side': 'PHI', 'result': 'win', 'edge_pts': 5, 'clv': 1},
+    {'id': 'G1:p1:rec_yds:Over:30', 'type': 'prop', 'game_id': 'G1', 'gsis': 'p1', 'stat': 'rec_yds', 'side': 'Over', 'tier': 'A', 'result': 'win', 'edge_pts': 12, 'clv': 0},
+    {'id': 'G1:game:IND', 'type': 'game', 'game_id': 'G1', 'side': 'IND', 'result': 'loss', 'edge_pts': 4, 'clv': 0},          # lean flipped: same game
+    {'id': 'G1:p1:rec_yds:Over:25', 'type': 'prop', 'game_id': 'G1', 'gsis': 'p1', 'stat': 'rec_yds', 'side': 'Over', 'tier': 'A', 'result': 'win', 'edge_pts': 11, 'clv': 0},   # another rung
+    {'id': 'G1:p1:rec_yds:Under:60', 'type': 'prop', 'game_id': 'G1', 'gsis': 'p1', 'stat': 'rec_yds', 'side': 'Under', 'tier': 'B', 'result': 'loss', 'edge_pts': 6, 'clv': 0},  # other side counts
+]
+check('mark_dups: a second rung and a flipped lean are repeats', EG0.mark_dups(LOG) == 2 and LOG[2]['dup_of'] == 'G1:game:PHI' and LOG[3]['dup_of'] == 'G1:p1:rec_yds:Over:30',
+      [(e['id'], e.get('dup_of')) for e in LOG])
+T0 = EG0.track(LOG)
+check('track: each bet once (3 bets, 2-1)', T0['all']['n'] == 3 and T0['all']['wins'] == 2 and len(T0['entries']) == 3, T0['all'])
+check('mark_dups is idempotent', EG0.mark_dups(LOG) == 2)
+
 # ---------- the model's QB vs the news ----------
 os.environ.setdefault('PP_EDGE_FIXTURES', os.path.join(ROOT, 'tests', 'fixtures', 'edges'))
 import edges as EG

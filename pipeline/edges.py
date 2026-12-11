@@ -357,26 +357,49 @@ def context(gs, pos, stat, team, g, log, x, DEF, team_tg, snaps, AV, env):
 
 
 # ---------- log, close, grade ----------
+def bet_key(e):
+    """What counts as one bet in the track record: one lean per game, and one prop per game + player + stat + side. As lines
+    move a prop can headline a different Kalshi rung (Henry 30+, then 25+, then 20+); the same bet at another rung isn't a
+    second bet and would count one result several times."""
+    if e['type'] == 'game': return f"{e['game_id']}:game"
+    return f"{e['game_id']}:{e['gsis']}:{e['stat']}:{e['side']}"
+
+
+def mark_dups(log):
+    """Entries are kept in the order they were flagged; any later entry for the same bet gets dup_of = the first one's id and is
+    left out of the record. Returns how many entries are marked."""
+    first = {}
+    for e in log:
+        k = bet_key(e)
+        if k in first and first[k] != e['id']: e['dup_of'] = first[k]
+        else:
+            first[k] = e['id']; e.pop('dup_of', None)
+    return sum(1 for e in log if e.get('dup_of'))
+
+
 def update_log(games_out, props_out, now, cfg):
     log = load('edge_log.json', [])
+    mark_dups(log)
     have = {e['id'] for e in log}
+    bets = {bet_key(e) for e in log}
     new = 0
     for g in games_out:
         if g.get('lean_side') and g.get('lean_edge_pts') is not None and not g.get('model_stale'):   # a lean built on the wrong QB isn't logged
             gid = f"{g['game_id']}:game:{g['lean_side']}"
-            if gid not in have:
+            if gid not in have and f"{g['game_id']}:game" not in bets:
                 log.append({'id': gid, 'type': 'game', 'game_id': g['game_id'], 'flagged_et': stamp(now), 'side': g['lean_side'], 'vs': g['lean_vs'],
                             'price': g.get('lean_price'), 'model_p': r(g['p_away']['model'] if g['lean_side'] == g['away'] else 1 - g['p_away']['model']),
                             'edge_pts': g['lean_edge_pts'], 'gaps': {f"{z['a']}-{z['b']}": z['pts'] for z in g['gaps']}, 'close': None, 'clv': None, 'result': None})
-                have.add(gid); new += 1
+                have.add(gid); bets.add(f"{g['game_id']}:game"); new += 1
     for p in props_out:
-        if p['tier'] in ('A', 'B') and not p['hidden'] and p['id'] not in have:
+        k = f"{p['game_id']}:{p['gsis']}:{p['stat']}:{p['side']}"
+        if p['tier'] in ('A', 'B') and not p['hidden'] and p['id'] not in have and k not in bets:
             paid = p['market']['ask'] if p['side'] == 'Over' else round(1 - p['market']['bid'], 4)
             log.append({'id': p['id'], 'type': 'prop', 'game_id': p['game_id'], 'flagged_et': stamp(now), 'player': p['player'], 'gsis': p['gsis'],
                         'stat': p['stat'], 'side': p['side'], 'threshold': p['threshold'], 'price': paid, 'mid': p['market']['mid'], 'tier': p['tier'],
                         'edge_pts': p['edge_adj_pts'], 'hits_side': p['window']['hits_side'], 'n': p['window']['n'],
                         'line': p['line_sources'][0]['line'], 'line_src': p['line_sources'][0]['src'], 'close': None, 'clv': None, 'result': None})
-            have.add(p['id']); new += 1
+            have.add(p['id']); bets.add(k); new += 1
     # closing price: refresh every open entry whose game hasn't kicked off from this run's prices
     cur_g = {f"{g['game_id']}:game:{g['lean_side']}": g for g in games_out if g.get('lean_side')}
     cur_g_any = {g['game_id']: g for g in games_out}
@@ -422,6 +445,7 @@ def grade(log, W):
 
 
 def track(log):
+    log = [e for e in log if not e.get('dup_of')]   # each bet once (see bet_key)
     done = [e for e in log if e.get('result') in ('win', 'loss')]
     def summ(es):
         w = sum(e['result'] == 'win' for e in es)
