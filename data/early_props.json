@@ -1,6 +1,6 @@
 {
  "week": 14,
- "asof": "Fri, Dec 11, 4:59 PM ET",
+ "asof": "Fri, Dec 11, 6:23 PM ET",
  "games": [
   {
    "id": "2026_14_ATL_CLE",
@@ -30,10 +30,10 @@
      "p": 0.496
     },
     {
-     "player": "Quinshon Judkins",
-     "team": "CLE",
-     "pos": "RB",
-     "p": 0.336
+     "player": "Kyle Pitts",
+     "team": "ATL",
+     "pos": "TE",
+     "p": 0.253
     }
    ]
   },

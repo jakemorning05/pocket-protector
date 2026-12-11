@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Dec 11, 12:37 PM ET)
+# Model briefing (updated Fri, Dec 11, 6:21 PM ET)
 
 - Picking winners this season: 135-58. Betting favorites on the same games: 131-62.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
@@ -7,8 +7,8 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 48% | 61% | -0.5 | -3.0 | 37.8 | 35.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 10% | -15.9 | +15.5 | 41.0 | 40.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 47% | 61% | -0.9 | -3.0 | 37.8 | 35.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 11% | -16.4 | +15.5 | 41.0 | 40.5 |
 | DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 41% | -5.5 | +3.0 | 41.7 | 42.5 |
 | HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 47% | 41% | -1.0 | +3.0 | 43.0 | 45.5 |
 | IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 60% | 58% | +3.2 | -3.0 | 39.5 | 42.5 |
@@ -16,7 +16,7 @@
 | NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 68% | +9.0 | -5.5 | 44.8 | 45.5 |
 | TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 48% | 56% | -0.8 | -2.5 | 43.9 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 89% | 82% | +15.8 | -10.0 | 52.0 | 53.5 |
-| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 60% | +0.6 | -3.0 | 45.7 | 43.5 |
+| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 61% | +0.6 | -3.0 | 45.7 | 43.5 |
 | LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 57% | 70% | +2.2 | -5.5 | 49.9 | 46.5 |
 | NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 78% | 79% | +9.7 | -9.5 | 41.6 | 39.5 |
 | BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.6 | 50.5 |
@@ -37,7 +37,7 @@
 - Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
-- Kyle McCord: Starts at QB while Malik Willis works back from injured reserve; Willis's return date is open.
+- Kyle McCord: Starts unless Miami activates Malik Willis (questionable to come off IR); Hafley hasn't named a starter.
 - Mason Rudolph: Starts for Pittsburgh after the Steelers released Aaron Rodgers
 - Colston Loveland: IR (knee); Ben Johnson says he should be back at some point this year
 - Shedeur Sanders: Browns starting QB with Deshaun Watson out for the season (knee).
@@ -45,7 +45,7 @@
 - Mac Jones: Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
-- Tee Higgins: Hamstring; limited Wednesday after missing two games. Week 14 vs Kansas City is open.
+- Tee Higgins: Hamstring; no game designation for Kansas City.
 - Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
@@ -82,16 +82,16 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
-- Myles Garrett: Hamstring/knee; missed Wednesday's practice, but McVay expects him to play at San Francisco.
+- Myles Garrett: Hamstring; questionable, trending toward playing at San Francisco.
 - Brandon Aiyuk: Debut with Washington still to be determined after Dan Quinn’s Saturday call.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
 - Deebo Samuel: Shoulder; missed the Giants game.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
 - Andy Dalton: Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).
-- Jayden Daniels: Ankle sprain, MRI clean; limited Wednesday, aiming for full practices Thursday and Friday before Houston.
+- Jayden Daniels: Ankle; full practices Thursday and Friday, no game designation.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.
 - Penei Sewell: MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.
-- Jahmyr Gibbs: Low ankle sprain; no practice Wednesday or Thursday. Sione Vaki leads if he sits; Pacheco could come off IR.
+- Jahmyr Gibbs: Low ankle sprain; questionable for Tennessee after missing practice. Sione Vaki leads if he sits.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -102,32 +102,34 @@
 - Aireontae Ersery: Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.
 - Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
-- Malik Willis: On IR, practicing in his 21-day window (groin). Hafley says a start depends on how he progresses; McCord starts until he's activated.
+- Malik Willis: Questionable to come off IR (groin); Hafley hasn't named a starter. McCord starts if Willis isn't activated.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
 - Zach Charbonnet: Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)
 - Puka Nacua: Out for the season after knee surgery.
-- Quinshon Judkins: Concussion protocol; no practice Wednesday or Thursday. Sunday vs Atlanta is open.
-- Kyle Pitts: Foot; no practice Thursday after a limited Wednesday. Sunday at Cleveland is open.
+- Quinshon Judkins: Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.
+- Kyle Pitts: Foot; questionable for Sunday at Cleveland.
 - David Montgomery: Out for Week 14 (foot); Woody Marks leads Houston's backfield.
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
-- Brock Bowers: Ankle; back at practice and expected to play vs the Chargers, per Kubiak.
+- Brock Bowers: Ankle; questionable, but Kubiak expects him to play vs the Chargers.
+- Dylan Sampson: Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).
+- Josh Jacobs: Finger/ankle; questionable for Sunday night vs Buffalo.
 
 ## Recent headlines
 
+- CLE: The Browns ruled out RB Quinshon Judkins (concussion) for Sunday vs Atlanta after he missed every practice this week. Dylan Sampson and Raheim Sanders will share the backfield. TE Harold Fannin Jr. is off the final injury report. (News 5 Cleveland and ESPN's Daniel Oyefusi, Dec 11)
+- ATL: Falcons TE Kyle Pitts (foot) is questionable for Sunday at Cleveland. (RotoBaller, Dec 11)
+- MIA: Malik Willis (groin) is questionable to come off injured reserve. Jeff Hafley still hasn't named a starter and wants to see how Willis handles Friday's practice; Kyle McCord starts if Miami doesn't activate him. RB Ollie Gordon II (ankle) is doubtful. (Yahoo Sports, Dec 11)
+- DET: Lions RB Jahmyr Gibbs (ankle) is questionable for Tennessee; Isiah Pacheco (back) is questionable too. Penei Sewell is out. (Yahoo Sports injury tracker, Dec 11)
+- WAS: Jayden Daniels practiced fully Thursday and Friday and has no game designation for Houston. (Commanders On SI, Dec 11)
+- LA: Rams RB Kyren Williams (toe) practiced fully Friday and has no designation for the 49ers. Myles Garrett (hamstring) is questionable but trending toward playing. For San Francisco, WRs Mike Evans (Achilles) and Deebo Samuel (shoulder) are questionable. (Rams injury report and ESPN's Sarah Barshop, Dec 11)
+- LV: Raiders TE Brock Bowers (ankle) is listed questionable; Klint Kubiak has said he expects him to play. (Yahoo Sports injury tracker, Dec 11)
+- GB: Packers RB Josh Jacobs (finger/ankle) is questionable for Sunday night vs Buffalo. (Yahoo Sports injury tracker, Dec 11)
 - CLE: Browns RB Quinshon Judkins (concussion) didn't practice Wednesday or Thursday and remains in the protocol; his Sunday status likely won't be clear until after Friday's practice. Dylan Sampson and Raheim Sanders took the running back reps. TE Harold Fannin Jr. (groin), WR Jerry Jeudy and WR Denzel Boston were limited Thursday. (Browns injury report via Spreely and Dawg Pound Daily, Dec 10)
 - ATL: Falcons TE Kyle Pitts was downgraded to a non-participant Thursday with a foot injury after a limited practice Wednesday, putting Sunday at Cleveland in question with Andy Dalton starting at QB. (Draft Sharks, Dec 10)
 - HOU: Texans RB David Montgomery (foot) is out, so Woody Marks leads Houston's backfield against Washington. WR Tank Dell (shoulder) was upgraded to limited after sitting out Wednesday. (Yahoo Sports injury tracker, Dec 11)
 - LV: Raiders TE Brock Bowers (ankle) is back at practice after missing two games, and Klint Kubiak expects him to play against the Chargers. (Yahoo Sports injury tracker, Dec 11)
-- DET: Lions RB Jahmyr Gibbs (low ankle sprain) still hasn't practiced this week. Sione Vaki would lead the backfield if he's ruled out. (Yahoo Sports injury tracker, Dec 11)
-- JAX: Jaguars RB Bhayshul Tuten (ankle/foot) and WR Parker Washington (shoulder) were limited Thursday after missing time. (Yahoo Sports injury tracker, Dec 11)
-- GB: Packers RB Josh Jacobs (surgically repaired finger) was limited Thursday and says he should be fine for Sunday night against the Bills. (Yahoo Sports injury tracker, Dec 11)
-- ATL: The Falcons placed QB Michael Penix Jr. on injured reserve Wednesday with his left throwing shoulder injury, ruling him out at least four weeks and likely for the season. Andy Dalton starts Sunday at Cleveland. (Yahoo Sports, Dec 9)
-- DET: Lions RB Jahmyr Gibbs (low ankle sprain) sat out Wednesday's walkthrough. Dan Campbell says he's feeling better but is day to day; if Gibbs can't play Sunday vs Tennessee, Detroit plans to activate Isiah Pacheco off IR to pair with Sione Vaki. (Pride of Detroit, Dec 9)
-- WAS: Commanders QB Jayden Daniels (ankle) was limited Wednesday after a clean MRI. Dan Quinn's goal is full practices Thursday and Friday before Sunday's game against Houston. (The Washington Post, Dec 9)
-- LA: Rams DE Myles Garrett (hamstring) and RB Kyren Williams (toe) didn't practice Wednesday, though Sean McVay still expects Garrett to play at San Francisco. Davante Adams stays on IR this week, and Puka Nacua is out for the season after knee surgery. (Adam Grosbard, Dec 9)
-- SF: A report had Brock Purdy limited Wednesday with his ankle, but he isn't on the 49ers' official injury report. He threw four touchdown passes at the Giants last week. (National Football Post, Dec 9)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
