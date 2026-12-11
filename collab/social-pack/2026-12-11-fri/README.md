@@ -1,4 +1,4 @@
-# Social pack: Friday, Week 14 (Fri Dec 11, 4:29 PM ET)
+# Social pack: Friday, Week 14 (Fri Dec 11, 5:01 PM ET)
 
 **When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
 
