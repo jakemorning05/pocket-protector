@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 11, 12:37 PM ET",
+ "asof": "Fri, Dec 11, 6:21 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -20,7 +20,8 @@
   "T.J. Bass",
   "L.T. Overton",
   "Jadarian Price",
-  "David Montgomery"
+  "David Montgomery",
+  "Quinshon Judkins"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -31,7 +32,7 @@
   "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
   "Travis Etienne": "Activated from IR; first game since Week 3",
-  "Kyle McCord": "Starts at QB while Malik Willis works back from injured reserve; Willis's return date is open.",
+  "Kyle McCord": "Starts unless Miami activates Malik Willis (questionable to come off IR); Hafley hasn't named a starter.",
   "Mason Rudolph": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
   "Colston Loveland": "IR (knee); Ben Johnson says he should be back at some point this year",
   "Shedeur Sanders": "Browns starting QB with Deshaun Watson out for the season (knee).",
@@ -39,7 +40,7 @@
   "Mac Jones": "Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.",
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
-  "Tee Higgins": "Hamstring; limited Wednesday after missing two games. Week 14 vs Kansas City is open.",
+  "Tee Higgins": "Hamstring; no game designation for Kansas City.",
   "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
@@ -76,16 +77,16 @@
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
-  "Myles Garrett": "Hamstring/knee; missed Wednesday's practice, but McVay expects him to play at San Francisco.",
+  "Myles Garrett": "Hamstring; questionable, trending toward playing at San Francisco.",
   "Brandon Aiyuk": "Debut with Washington still to be determined after Dan Quinn\u2019s Saturday call.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Deebo Samuel": "Shoulder; missed the Giants game.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
-  "Jayden Daniels": "Ankle sprain, MRI clean; limited Wednesday, aiming for full practices Thursday and Friday before Houston.",
+  "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
   "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.",
   "Penei Sewell": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
-  "Jahmyr Gibbs": "Low ankle sprain; no practice Wednesday or Thursday. Sione Vaki leads if he sits; Pacheco could come off IR.",
+  "Jahmyr Gibbs": "Low ankle sprain; questionable for Tennessee after missing practice. Sione Vaki leads if he sits.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)",
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
@@ -96,19 +97,77 @@
   "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
-  "Malik Willis": "On IR, practicing in his 21-day window (groin). Hafley says a start depends on how he progresses; McCord starts until he's activated.",
+  "Malik Willis": "Questionable to come off IR (groin); Hafley hasn't named a starter. McCord starts if Willis isn't activated.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
   "Zach Charbonnet": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)",
   "Puka Nacua": "Out for the season after knee surgery.",
-  "Quinshon Judkins": "Concussion protocol; no practice Wednesday or Thursday. Sunday vs Atlanta is open.",
-  "Kyle Pitts": "Foot; no practice Thursday after a limited Wednesday. Sunday at Cleveland is open.",
+  "Quinshon Judkins": "Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.",
+  "Kyle Pitts": "Foot; questionable for Sunday at Cleveland.",
   "David Montgomery": "Out for Week 14 (foot); Woody Marks leads Houston's backfield.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
-  "Brock Bowers": "Ankle; back at practice and expected to play vs the Chargers, per Kubiak."
+  "Brock Bowers": "Ankle; questionable, but Kubiak expects him to play vs the Chargers.",
+  "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
+  "Josh Jacobs": "Finger/ankle; questionable for Sunday night vs Buffalo."
  },
  "items": [
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "The Browns ruled out RB Quinshon Judkins (concussion) for Sunday vs Atlanta after he missed every practice this week. Dylan Sampson and Raheim Sanders will share the backfield. TE Harold Fannin Jr. is off the final injury report.",
+   "src": "News 5 Cleveland and ESPN's Daniel Oyefusi, Dec 11",
+   "url": "https://www.news5cleveland.com/sports/browns/browns-rule-out-rb-quinshon-judkins-for-game-against-falcons"
+  },
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons TE Kyle Pitts (foot) is questionable for Sunday at Cleveland.",
+   "src": "RotoBaller, Dec 11",
+   "url": "https://www.rotoballer.com/player-news/quinshon-judkins-ruled-out-vs-falcons/2018562"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Malik Willis (groin) is questionable to come off injured reserve. Jeff Hafley still hasn't named a starter and wants to see how Willis handles Friday's practice; Kyle McCord starts if Miami doesn't activate him. RB Ollie Gordon II (ankle) is doubtful.",
+   "src": "Yahoo Sports, Dec 11",
+   "url": "https://sports.yahoo.com/nfl/articles/malik-willis-listed-questionable-come-214244476.html"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Jahmyr Gibbs (ankle) is questionable for Tennessee; Isiah Pacheco (back) is questionable too. Penei Sewell is out.",
+   "src": "Yahoo Sports injury tracker, Dec 11",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-questionable-parker-washington-shoulder-bhayshul-tuten-anklefoot-limited-205330681.html"
+  },
+  {
+   "team": "WAS",
+   "tag": "QB",
+   "text": "Jayden Daniels practiced fully Thursday and Friday and has no game designation for Houston.",
+   "src": "Commanders On SI, Dec 11",
+   "url": "https://www.si.com/nfl/commanders/onsi/commanders-texans-final-injury-report-week-14"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams RB Kyren Williams (toe) practiced fully Friday and has no designation for the 49ers. Myles Garrett (hamstring) is questionable but trending toward playing. For San Francisco, WRs Mike Evans (Achilles) and Deebo Samuel (shoulder) are questionable.",
+   "src": "Rams injury report and ESPN's Sarah Barshop, Dec 11",
+   "url": "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders TE Brock Bowers (ankle) is listed questionable; Klint Kubiak has said he expects him to play.",
+   "src": "Yahoo Sports injury tracker, Dec 11",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-questionable-parker-washington-shoulder-bhayshul-tuten-anklefoot-limited-205330681.html"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs (finger/ankle) is questionable for Sunday night vs Buffalo.",
+   "src": "Yahoo Sports injury tracker, Dec 11",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-questionable-parker-washington-shoulder-bhayshul-tuten-anklefoot-limited-205330681.html"
+  },
   {
    "team": "CLE",
    "tag": "Injury",
@@ -2306,12 +2365,30 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "pos": "RB",
+   "game": "2026_14_BUF_GB",
+   "status": "Questionable",
+   "note": "Finger/ankle; limited Thursday and says he should be fine.",
+   "src": "Yahoo Sports injury tracker, Dec 11"
+  },
+  {
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "pos": "RB",
+   "game": "2026_14_CHI_MIA",
+   "status": "Doubtful",
+   "note": "Ankle.",
+   "src": "Yahoo Sports injury tracker, Dec 11"
+  },
+  {
    "player": "Brock Bowers",
    "team": "LV",
    "pos": "TE",
    "game": "2026_14_LAC_LV",
-   "status": "Expected to play",
-   "note": "Ankle; back at practice after missing two games. Kubiak expects him to play vs LAC.",
+   "status": "Expected to play (questionable)",
+   "note": "Ankle; listed questionable, but Kubiak expects him to play vs LAC.",
    "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
@@ -2328,54 +2405,54 @@
    "team": "CLE",
    "pos": "TE",
    "game": "2026_14_ATL_CLE",
-   "status": "Limited Thu",
-   "note": "Groin; missed Wednesday, back as limited Thursday.",
-   "src": "Dawgs By Nature, Dec 10"
+   "status": "Off the injury report",
+   "note": "Groin; no designation for Sunday.",
+   "src": "RotoBaller, Dec 11"
   },
   {
    "player": "Kyle Pitts",
    "team": "ATL",
    "pos": "TE",
    "game": "2026_14_ATL_CLE",
-   "status": "DNP Thu",
-   "note": "Foot; downgraded from limited Wednesday to no practice Thursday.",
-   "src": "Draft Sharks, Dec 10"
+   "status": "Questionable",
+   "note": "Foot; limited Wednesday, no practice Thursday.",
+   "src": "RotoBaller, Dec 11"
   },
   {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "pos": "RB",
    "game": "2026_14_ATL_CLE",
-   "status": "Concussion protocol",
-   "note": "Didn't practice Wednesday or Thursday; status likely clear after Friday's practice. Dylan Sampson and Raheim Sanders took the RB reps.",
-   "src": "Browns injury report, Dec 10"
+   "status": "Out",
+   "note": "Concussion; missed every practice this week. Dylan Sampson and Raheim Sanders share the backfield.",
+   "src": "News 5 Cleveland, Dec 11"
   },
   {
    "player": "Kyren Williams",
    "team": "LA",
    "pos": "RB",
    "game": "2026_14_LA_SF",
-   "status": "DNP Wed",
-   "note": "Toe; didn't practice Wednesday. McVay says the toe has limited his workload.",
-   "src": "Adam Grosbard, Dec 9"
+   "status": "Off the injury report",
+   "note": "Toe; full practice Friday, no designation for SF.",
+   "src": "ESPN via RotoWire, Dec 11"
   },
   {
    "player": "Jayden Daniels",
    "team": "WAS",
    "pos": "QB",
    "game": "2026_14_HOU_WAS",
-   "status": "Limited Wed",
-   "note": "Ankle sprain, MRI clean. Limited Wednesday; Quinn's goal is full practices Thursday and Friday before Houston.",
-   "src": "The Washington Post, Dec 9"
+   "status": "Full participant, no designation",
+   "note": "Ankle; full Thursday and Friday, no game designation for Houston.",
+   "src": "Commanders On SI, Dec 11"
   },
   {
    "player": "Malik Willis",
    "team": "MIA",
    "pos": "QB",
    "game": "2026_14_CHI_MIA",
-   "status": "Limited, on IR",
-   "note": "Practicing in his 21-day window (groin). Hafley says a start vs CHI depends on how he progresses; Kyle McCord starts if Willis isn't activated.",
-   "src": "Draft Sharks, Dec 8"
+   "status": "Questionable (on IR)",
+   "note": "Questionable to come off IR (groin). Hafley hasn't named a starter; McCord starts if Willis isn't activated.",
+   "src": "Yahoo Sports, Dec 11"
   },
   {
    "player": "Penei Sewell",
@@ -2391,8 +2468,8 @@
    "team": "DET",
    "pos": "RB",
    "game": "2026_14_TEN_DET",
-   "status": "No practice Wed-Thu",
-   "note": "Low ankle sprain; hasn't practiced this week. Sione Vaki leads the backfield if he's out; Pacheco could come off IR.",
+   "status": "Questionable",
+   "note": "Low ankle sprain; didn't practice Wednesday or Thursday. Sione Vaki leads if he sits; Pacheco (back, questionable) could come off IR.",
    "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
@@ -2400,9 +2477,9 @@
    "team": "LA",
    "pos": "DE",
    "game": "2026_14_LA_SF",
-   "status": "DNP Wed",
-   "note": "Hamstring/knee; missed Wednesday's practice, but McVay still expects him to play at SF.",
-   "src": "Adam Grosbard, Dec 9"
+   "status": "Questionable",
+   "note": "Hamstring; McVay says he's trending toward playing barring a setback.",
+   "src": "Rams injury report, Dec 11"
   },
   {
    "player": "Davante Adams",
@@ -2472,9 +2549,9 @@
    "team": "CIN",
    "pos": "WR",
    "game": "2026_14_KC_CIN",
-   "status": "Limited Wed",
-   "note": "Hamstring; limited Wednesday after missing the last two games. Zac Taylor was noncommittal on Week 14.",
-   "src": "Yahoo Sports, Dec 9"
+   "status": "Off the injury report",
+   "note": "Hamstring; the Bengals listed no game designations for Kansas City.",
+   "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
    "player": "Brandon Aiyuk",
@@ -2535,9 +2612,9 @@
    "team": "NYG",
    "pos": "RB",
    "game": "2026_14_NYG_SEA",
-   "status": "Could return soon",
-   "note": "Calf. Harbaugh is \"pretty optimistic\" Skattebo is back soon, maybe this week at SEA. Not an official clearance.",
-   "src": "Jordan Raanan, Dec 7"
+   "status": "Expected to play",
+   "note": "Calf; no designation, expected to play at Seattle.",
+   "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
    "player": "Tyrone Tracy Jr.",
