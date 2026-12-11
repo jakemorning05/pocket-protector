@@ -1,91 +1,81 @@
 {
- "cw": 14,
+ "cw": 15,
  "window": [
-  11,
-  16
+  12,
+  17
  ],
- "c": 0.077,
+ "c": 0.0991,
  "sigma_k": [
   12.886,
-  13.878,
-  14.87,
-  15.861,
-  16.853,
-  17.845,
-  18.837,
-  19.829,
-  20.82,
-  21.812,
-  22.804,
-  23.796,
-  24.788,
-  25.779,
-  26.771,
-  27.763,
-  28.755,
-  29.747,
-  30.739
+  14.163,
+  15.441,
+  16.718,
+  17.995,
+  19.273,
+  20.55,
+  21.827,
+  23.105,
+  24.382,
+  25.66,
+  26.937,
+  28.214,
+  29.492,
+  30.769,
+  32.046,
+  33.324,
+  34.601,
+  35.878
  ],
  "table": [
   {
    "k": 1,
-   "n": 836,
-   "drift_sd": 2.19,
-   "sigma_kickoff": 11.85,
-   "sigma_ahead": 12.95,
-   "ratio": 1.093,
-   "acc_kickoff": 0.6719,
-   "acc_ahead": 0.6539
-  },
-  {
-   "k": 2,
    "n": 781,
-   "drift_sd": 2.88,
+   "drift_sd": 2.42,
    "sigma_kickoff": 13.1,
-   "sigma_ahead": 14.95,
-   "ratio": 1.141,
+   "sigma_ahead": 14.7,
+   "ratio": 1.122,
    "acc_kickoff": 0.6667,
    "acc_ahead": 0.65
   },
   {
-   "k": 3,
+   "k": 2,
    "n": 644,
-   "drift_sd": 3.32,
+   "drift_sd": 2.97,
    "sigma_kickoff": 13.0,
-   "sigma_ahead": 15.45,
-   "ratio": 1.188,
+   "sigma_ahead": 14.95,
+   "ratio": 1.15,
    "acc_kickoff": 0.6755,
-   "acc_ahead": 0.6475
+   "acc_ahead": 0.6506
+  },
+  {
+   "k": 3,
+   "n": 511,
+   "drift_sd": 3.47,
+   "sigma_kickoff": 12.8,
+   "sigma_ahead": 16.1,
+   "ratio": 1.258,
+   "acc_kickoff": 0.6849,
+   "acc_ahead": 0.6458
   },
   {
    "k": 4,
-   "n": 511,
-   "drift_sd": 3.7,
-   "sigma_kickoff": 12.8,
-   "sigma_ahead": 15.45,
-   "ratio": 1.207,
-   "acc_kickoff": 0.6849,
-   "acc_ahead": 0.6556
+   "n": 367,
+   "drift_sd": 3.85,
+   "sigma_kickoff": 13.15,
+   "sigma_ahead": 17.7,
+   "ratio": 1.346,
+   "acc_kickoff": 0.6894,
+   "acc_ahead": 0.6485
   },
   {
    "k": 5,
-   "n": 367,
-   "drift_sd": 4.05,
-   "sigma_kickoff": 13.15,
-   "sigma_ahead": 18.8,
-   "ratio": 1.43,
-   "acc_kickoff": 0.6894,
-   "acc_ahead": 0.6267
-  },
-  {
-   "k": 6,
    "n": 223,
-   "drift_sd": 4.42,
+   "drift_sd": 4.35,
    "sigma_kickoff": 12.65,
-   "sigma_ahead": 20.5,
-   "ratio": 1.621,
+   "sigma_ahead": 20.95,
+   "ratio": 1.656,
    "acc_kickoff": 0.713,
-   "acc_ahead": 0.6143
+   "acc_ahead": 0.6278
   }
  ]
 }

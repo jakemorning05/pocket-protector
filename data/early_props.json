@@ -1,42 +1,7 @@
 {
  "week": 14,
- "asof": "Thu, Dec 10, 5:17 PM ET",
+ "asof": "Fri, Dec 11, 8:58 AM ET",
  "games": [
-  {
-   "id": "2026_14_MIN_NE",
-   "a": "MIN",
-   "h": "NE",
-   "day": "2026-12-10",
-   "time": "20:15",
-   "leans": [
-    {
-     "player": "Mack Hollins",
-     "team": "NE",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 45.5,
-     "proj": 41.9,
-     "p_over": 0.39,
-     "conf": 0.555,
-     "side": "Under",
-     "games": 8
-    }
-   ],
-   "td": [
-    {
-     "player": "Rhamondre Stevenson",
-     "team": "NE",
-     "pos": "RB",
-     "p": 0.463
-    },
-    {
-     "player": "Justin Jefferson",
-     "team": "MIN",
-     "pos": "WR",
-     "p": 0.407
-    }
-   ]
-  },
   {
    "id": "2026_14_ATL_CLE",
    "a": "ATL",
@@ -85,8 +50,8 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 70.5,
-     "proj": 62.9,
-     "p_over": 0.365,
+     "proj": 63.0,
+     "p_over": 0.366,
      "conf": 0.567,
      "side": "Under",
      "games": 9
@@ -97,9 +62,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 56.5,
-     "proj": 75.8,
-     "p_over": 0.621,
-     "conf": 0.56,
+     "proj": 75.9,
+     "p_over": 0.623,
+     "conf": 0.561,
      "side": "Over",
      "games": 12
     },
@@ -109,9 +74,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 185.5,
-     "proj": 191.2,
-     "p_over": 0.609,
-     "conf": 0.554,
+     "proj": 191.3,
+     "p_over": 0.611,
+     "conf": 0.555,
      "side": "Over",
      "games": 4
     }
@@ -145,8 +110,8 @@
      "stat": "rec_yds",
      "line": 80.5,
      "proj": 62.2,
-     "p_over": 0.289,
-     "conf": 0.606,
+     "p_over": 0.29,
+     "conf": 0.605,
      "side": "Under",
      "games": 4
     },
@@ -157,8 +122,8 @@
      "stat": "rec_yds",
      "line": 79.5,
      "proj": 61.8,
-     "p_over": 0.292,
-     "conf": 0.604,
+     "p_over": 0.29,
+     "conf": 0.605,
      "side": "Under",
      "games": 11
     },
@@ -168,9 +133,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 59.5,
-     "proj": 45.5,
-     "p_over": 0.302,
-     "conf": 0.599,
+     "proj": 45.6,
+     "p_over": 0.304,
+     "conf": 0.598,
      "side": "Under",
      "games": 8
     }
@@ -204,22 +169,10 @@
      "stat": "rush_yds",
      "line": 44.5,
      "proj": 42.1,
-     "p_over": 0.383,
+     "p_over": 0.382,
      "conf": 0.559,
      "side": "Under",
      "games": 8
-    },
-    {
-     "player": "Nico Collins",
-     "team": "HOU",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 66.5,
-     "proj": 63.1,
-     "p_over": 0.398,
-     "conf": 0.551,
-     "side": "Under",
-     "games": 10
     }
    ],
    "td": [
@@ -233,7 +186,7 @@
      "player": "Nico Collins",
      "team": "HOU",
      "pos": "WR",
-     "p": 0.43
+     "p": 0.429
     }
    ]
   },
@@ -250,7 +203,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 162.5,
-     "proj": 223.2,
+     "proj": 223.4,
      "p_over": 0.806,
      "conf": 0.653,
      "side": "Over",
@@ -262,7 +215,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 87.5,
-     "proj": 69.9,
+     "proj": 70.0,
      "p_over": 0.286,
      "conf": 0.607,
      "side": "Under",
@@ -274,9 +227,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 65.5,
-     "proj": 95.0,
-     "p_over": 0.632,
-     "conf": 0.566,
+     "proj": 95.1,
+     "p_over": 0.631,
+     "conf": 0.565,
      "side": "Over",
      "games": 7
     }
@@ -309,8 +262,8 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 78.5,
-     "proj": 63.3,
-     "p_over": 0.312,
+     "proj": 63.4,
+     "p_over": 0.313,
      "conf": 0.594,
      "side": "Under",
      "games": 10
@@ -321,9 +274,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 287.5,
-     "proj": 259.7,
-     "p_over": 0.322,
-     "conf": 0.589,
+     "proj": 259.9,
+     "p_over": 0.32,
+     "conf": 0.59,
      "side": "Under",
      "games": 12
     },
@@ -380,7 +333,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 47.5,
-     "proj": 63.3,
+     "proj": 63.4,
      "p_over": 0.659,
      "conf": 0.58,
      "side": "Over",
@@ -393,7 +346,7 @@
      "stat": "rec_yds",
      "line": 36.5,
      "proj": 57.3,
-     "p_over": 0.655,
+     "p_over": 0.654,
      "conf": 0.577,
      "side": "Over",
      "games": 11
@@ -427,8 +380,8 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 272.5,
-     "proj": 216.3,
-     "p_over": 0.243,
+     "proj": 216.4,
+     "p_over": 0.245,
      "conf": 0.628,
      "side": "Under",
      "games": 11
@@ -439,23 +392,23 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 84.5,
-     "proj": 77.4,
-     "p_over": 0.316,
-     "conf": 0.592,
+     "proj": 77.5,
+     "p_over": 0.312,
+     "conf": 0.594,
      "side": "Under",
      "games": 11
     },
     {
-     "player": "Derrick Henry",
-     "team": "BAL",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 70.5,
-     "proj": 65.2,
-     "p_over": 0.383,
+     "player": "Cade Otton",
+     "team": "TB",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 26.5,
+     "proj": 37.4,
+     "p_over": 0.617,
      "conf": 0.559,
-     "side": "Under",
-     "games": 12
+     "side": "Over",
+     "games": 11
     }
    ],
    "td": [
@@ -481,18 +434,6 @@
    "time": "13:00",
    "leans": [
     {
-     "player": "Jahmyr Gibbs",
-     "team": "DET",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 107.5,
-     "proj": 107.5,
-     "p_over": 0.359,
-     "conf": 0.57,
-     "side": "Under",
-     "games": 12
-    },
-    {
      "player": "Sam LaPorta",
      "team": "DET",
      "pos": "TE",
@@ -516,7 +457,7 @@
      "player": "Tony Pollard",
      "team": "TEN",
      "pos": "RB",
-     "p": 0.491
+     "p": 0.49
     }
    ]
   },
@@ -533,11 +474,23 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 158.5,
-     "proj": 203.5,
+     "proj": 203.7,
      "p_over": 0.756,
      "conf": 0.628,
      "side": "Over",
      "games": 4
+    },
+    {
+     "player": "Brock Bowers",
+     "team": "LV",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 89.5,
+     "proj": 88.3,
+     "p_over": 0.328,
+     "conf": 0.586,
+     "side": "Under",
+     "games": 8
     },
     {
      "player": "Ladd McConkey",
@@ -546,36 +499,24 @@
      "stat": "rec_yds",
      "line": 38.5,
      "proj": 59.8,
-     "p_over": 0.655,
-     "conf": 0.577,
+     "p_over": 0.656,
+     "conf": 0.578,
      "side": "Over",
      "games": 9
-    },
-    {
-     "player": "Justin Herbert",
-     "team": "LAC",
-     "pos": "QB",
-     "stat": "pass_yds",
-     "line": 192.5,
-     "proj": 205.4,
-     "p_over": 0.636,
-     "conf": 0.568,
-     "side": "Over",
-     "games": 11
     }
    ],
    "td": [
+    {
+     "player": "Brock Bowers",
+     "team": "LV",
+     "pos": "TE",
+     "p": 0.436
+    },
     {
      "player": "Omarion Hampton",
      "team": "LAC",
      "pos": "RB",
      "p": 0.379
-    },
-    {
-     "player": "Ashton Jeanty",
-     "team": "LV",
-     "pos": "RB",
-     "p": 0.334
     }
    ]
   },
@@ -604,9 +545,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 264.5,
-     "proj": 242.5,
-     "p_over": 0.384,
-     "conf": 0.558,
+     "proj": 242.7,
+     "p_over": 0.391,
+     "conf": 0.554,
      "side": "Under",
      "games": 11
     },
@@ -616,9 +557,9 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 63.5,
-     "proj": 55.9,
-     "p_over": 0.388,
-     "conf": 0.556,
+     "proj": 56.0,
+     "p_over": 0.394,
+     "conf": 0.553,
      "side": "Under",
      "games": 12
     }
@@ -651,7 +592,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 125.5,
-     "proj": 96.4,
+     "proj": 96.5,
      "p_over": 0.165,
      "conf": 0.668,
      "side": "Under",
@@ -663,7 +604,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 240.5,
-     "proj": 191.0,
+     "proj": 191.2,
      "p_over": 0.309,
      "conf": 0.596,
      "side": "Under",
@@ -675,7 +616,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 62.5,
-     "proj": 55.9,
+     "proj": 56.0,
      "p_over": 0.374,
      "conf": 0.563,
      "side": "Under",
@@ -693,7 +634,7 @@
      "player": "Isaiah Likely",
      "team": "NYG",
      "pos": "TE",
-     "p": 0.449
+     "p": 0.448
     }
    ]
   },
@@ -711,7 +652,7 @@
      "stat": "rec_yds",
      "line": 87.5,
      "proj": 72.4,
-     "p_over": 0.279,
+     "p_over": 0.281,
      "conf": 0.61,
      "side": "Under",
      "games": 12
@@ -722,9 +663,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 80.5,
-     "proj": 70.1,
-     "p_over": 0.321,
-     "conf": 0.589,
+     "proj": 70.2,
+     "p_over": 0.32,
+     "conf": 0.59,
      "side": "Under",
      "games": 12
     },
@@ -734,9 +675,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 282.5,
-     "proj": 254.3,
-     "p_over": 0.333,
-     "conf": 0.584,
+     "proj": 254.5,
+     "p_over": 0.334,
+     "conf": 0.583,
      "side": "Under",
      "games": 12
     }
@@ -774,20 +715,44 @@
      "conf": 0.619,
      "side": "Under",
      "games": 12
+    },
+    {
+     "player": "Bhayshul Tuten",
+     "team": "JAX",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 69.5,
+     "proj": 56.4,
+     "p_over": 0.342,
+     "conf": 0.579,
+     "side": "Under",
+     "games": 10
+    },
+    {
+     "player": "Parker Washington",
+     "team": "JAX",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 73.5,
+     "proj": 69.9,
+     "p_over": 0.37,
+     "conf": 0.565,
+     "side": "Under",
+     "games": 10
     }
    ],
    "td": [
     {
-     "player": "Chris Rodriguez Jr.",
+     "player": "Bhayshul Tuten",
      "team": "JAX",
      "pos": "RB",
-     "p": 0.396
+     "p": 0.506
     },
     {
-     "player": "Pat Freiermuth",
-     "team": "PIT",
-     "pos": "TE",
-     "p": 0.309
+     "player": "Parker Washington",
+     "team": "JAX",
+     "pos": "WR",
+     "p": 0.452
     }
    ]
   }
