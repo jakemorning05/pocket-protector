@@ -1,34 +1,32 @@
-# Latest social pack: Thursday, Week 14 (Thu Dec 10, 5:19 PM ET)
+# Latest social pack: Friday, Week 14 (Fri Dec 11, 4:29 PM ET)
 
-**When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
+**When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week14_min_ne
+## X card: week14_picks
 
-1 image: x/week14_min_ne.png
-
-Caption:
-
-```
-Thursday night: Vikings at Patriots 🏈
-
-Model: Vikings 64%, projects MIN 22-17 NE
-Top prop lean: Mack Hollins Under 45.5 receiving yds (model 42)
-Model this season: 134-58 · logged props 94-100
-
-Full preview: https://pocketprotector.live/
-```
-
-## TikTok: tnf
-
-1 image: tiktok-tnf/week14-min-ne-fantasy.png
+1 image: x/week14_picks.png
 
 Caption:
 
 ```
-Vikings @ Patriots fantasy preview 🏈 Our model’s top projected players for Thursday night. Who are you starting? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #tnf #week14
+Week 14 picks from the Pocket Protector model 🏈 Every game left, the side it likes and how sure it is.
+
+Last week: 8-6 · Season: 135-58
+
+Full breakdown: https://pocketprotector.live/
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-thu).
+## TikTok: rankings
+
+6 images: tiktok-rankings/00-cover.png, tiktok-rankings/01-qb.png, tiktok-rankings/02-rb.png, tiktok-rankings/03-wr.png, tiktok-rankings/04-te.png, tiktok-rankings/05-end.png · QB1 Caleb Williams, RB1 Jahmyr Gibbs, WR1 Jaxon Smith-Njigba, TE1 Brock Bowers
+
+Caption:
+
+```
+Week 14 fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #fantasyrankings #week14
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-fri).

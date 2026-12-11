@@ -8,17 +8,17 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 48% | 61% | -0.5 | -3.0 | 37.8 | 35.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 11% | -15.9 | +15.5 | 40.6 | 40.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 42% | -5.5 | +3.0 | 41.7 | 42.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 47% | 41% | -1.0 | +3.0 | 43.1 | 44.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 11% | -15.9 | +15.5 | 41.0 | 40.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 41% | -5.5 | +3.0 | 41.7 | 42.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 47% | 41% | -1.0 | +3.0 | 43.0 | 45.5 |
 | IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 60% | 58% | +3.2 | -3.0 | 39.5 | 42.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 48.1 | 47.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 69% | +9.0 | -5.5 | 44.7 | 45.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 48.2 | 47.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 68% | +9.0 | -5.5 | 44.8 | 45.5 |
 | TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 48% | 56% | -0.8 | -2.5 | 43.9 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 89% | 82% | +15.8 | -10.0 | 52.0 | 53.5 |
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 61% | +0.6 | -3.0 | 45.7 | 43.5 |
 | LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 57% | 70% | +2.2 | -5.5 | 49.9 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 78% | 78% | +9.7 | -8.5 | 41.6 | 39.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 78% | 79% | +9.7 | -9.5 | 41.6 | 39.5 |
 | BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.6 | 50.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 76% | 72% | +9.1 | -6.5 | 40.0 | 38.5 |
 
