@@ -45,8 +45,8 @@
    "seen": "2026-12-01"
   },
   "Shedeur Sanders": {
-   "note": "Starts Week 13 vs Cincinnati; Deshaun Watson is out for the season (knee)",
-   "seen": "2026-12-01"
+   "note": "Browns starting QB with Deshaun Watson out for the season (knee).",
+   "seen": "2026-12-11"
   },
   "Deshaun Watson": {
    "note": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
@@ -173,8 +173,8 @@
    "seen": "2026-12-07"
   },
   "Bhayshul Tuten": {
-   "note": "Ankle and foot; missed the Bears game.",
-   "seen": "2026-12-06"
+   "note": "Ankle and foot; limited Thursday after missing two games.",
+   "seen": "2026-12-11"
   },
   "Parker Washington": {
    "note": "Shoulder; missed the Bears game.",
@@ -249,8 +249,8 @@
    "seen": "2026-12-07"
   },
   "Jahmyr Gibbs": {
-   "note": "Low ankle sprain; sat out Wednesday, day to day for Tennessee. Pacheco would come off IR if he can't play.",
-   "seen": "2026-12-10"
+   "note": "Low ankle sprain; no practice Wednesday or Thursday. Sione Vaki leads if he sits; Pacheco could come off IR.",
+   "seen": "2026-12-11"
   },
   "Carson Schwesinger": {
    "note": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
@@ -277,8 +277,8 @@
    "seen": "2026-12-07"
   },
   "Tank Dell": {
-   "note": "Shoulder injury on Sunday night vs Pittsburgh; was listed as questionable but played through it, per Schefter.",
-   "seen": "2026-12-07"
+   "note": "Shoulder; limited Thursday after sitting out Wednesday.",
+   "seen": "2026-12-11"
   },
   "Aireontae Ersery": {
    "note": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
@@ -315,6 +315,26 @@
   "Puka Nacua": {
    "note": "Out for the season after knee surgery.",
    "seen": "2026-12-10"
+  },
+  "Quinshon Judkins": {
+   "note": "Concussion protocol; no practice Wednesday or Thursday. Sunday vs Atlanta is open.",
+   "seen": "2026-12-11"
+  },
+  "Kyle Pitts": {
+   "note": "Foot; no practice Thursday after a limited Wednesday. Sunday at Cleveland is open.",
+   "seen": "2026-12-11"
+  },
+  "David Montgomery": {
+   "note": "Out for Week 14 (foot); Woody Marks leads Houston's backfield.",
+   "seen": "2026-12-11"
+  },
+  "Woody Marks": {
+   "note": "Lead back for Houston with David Montgomery out (foot).",
+   "seen": "2026-12-11"
+  },
+  "Brock Bowers": {
+   "note": "Ankle; back at practice and expected to play vs the Chargers, per Kubiak.",
+   "seen": "2026-12-11"
   }
  }
 }

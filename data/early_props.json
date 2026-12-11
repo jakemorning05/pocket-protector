@@ -1,6 +1,6 @@
 {
  "week": 14,
- "asof": "Fri, Dec 11, 8:58 AM ET",
+ "asof": "Fri, Dec 11, 12:41 PM ET",
  "games": [
   {
    "id": "2026_14_ATL_CLE",
@@ -173,6 +173,18 @@
      "conf": 0.559,
      "side": "Under",
      "games": 8
+    },
+    {
+     "player": "Woody Marks",
+     "team": "HOU",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 45.5,
+     "proj": 39.9,
+     "p_over": 0.392,
+     "conf": 0.554,
+     "side": "Under",
+     "games": 11
     }
    ],
    "td": [
