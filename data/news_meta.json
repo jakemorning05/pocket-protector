@@ -33,16 +33,16 @@
    "seen": "2026-12-01"
   },
   "Kyle McCord": {
-   "note": "Starts unless Miami activates Malik Willis (questionable to come off IR); Hafley hasn't named a starter.",
-   "seen": "2026-12-11"
+   "note": "Starts Sunday vs Chicago, per Ian Rapoport; Malik Willis (groin) is still working his way back.",
+   "seen": "2026-12-12"
   },
   "Mason Rudolph": {
    "note": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
    "seen": "2026-12-01"
   },
   "Colston Loveland": {
-   "note": "IR (knee); Ben Johnson says he should be back at some point this year",
-   "seen": "2026-12-01"
+   "note": "Knee; out for Sunday at Miami after missing every practice this week.",
+   "seen": "2026-12-12"
   },
   "Shedeur Sanders": {
    "note": "Browns starting QB with Deshaun Watson out for the season (knee).",
@@ -81,12 +81,12 @@
    "seen": "2026-12-06"
   },
   "Tyler Shough": {
-   "note": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
-   "seen": "2026-12-02"
+   "note": "Shoulder; officially out for Week 14 at Carolina.",
+   "seen": "2026-12-12"
   },
   "Spencer Rattler": {
-   "note": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
-   "seen": "2026-12-02"
+   "note": "Starts again at Carolina with Tyler Shough (shoulder) out.",
+   "seen": "2026-12-12"
   },
   "Jaycee Horn": {
    "note": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
@@ -141,8 +141,8 @@
    "seen": "2026-12-07"
   },
   "J.K. Dobbins": {
-   "note": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
-   "seen": "2026-12-07"
+   "note": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
+   "seen": "2026-12-12"
   },
   "Nick Mullens": {
    "note": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
@@ -173,12 +173,12 @@
    "seen": "2026-12-07"
   },
   "Bhayshul Tuten": {
-   "note": "Ankle and foot; limited Thursday after missing two games.",
-   "seen": "2026-12-11"
+   "note": "Foot/ankle; questionable for Monday night vs Pittsburgh. Coen says he's \"definitely close.\"",
+   "seen": "2026-12-12"
   },
   "Parker Washington": {
-   "note": "Shoulder; missed the Bears game.",
-   "seen": "2026-12-06"
+   "note": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
+   "seen": "2026-12-12"
   },
   "Brenton Strange": {
    "note": "Concussion; missed the Bears game.",
@@ -189,8 +189,8 @@
    "seen": "2026-12-03"
   },
   "Tyrone Tracy Jr.": {
-   "note": "On IR (hamstring). Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
-   "seen": "2026-12-07"
+   "note": "Hamstring; questionable at Seattle and Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
+   "seen": "2026-12-12"
   },
   "Von Miller": {
    "note": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
@@ -217,8 +217,8 @@
    "seen": "2026-12-11"
   },
   "Brandon Aiyuk": {
-   "note": "Debut with Washington still to be determined after Dan Quinn’s Saturday call.",
-   "seen": "2026-12-06"
+   "note": "Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.",
+   "seen": "2026-12-12"
   },
   "Matthew Golden": {
    "note": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
@@ -241,8 +241,8 @@
    "seen": "2026-12-11"
   },
   "Michael Penix Jr.": {
-   "note": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.",
-   "seen": "2026-12-10"
+   "note": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
+   "seen": "2026-12-12"
   },
   "Penei Sewell": {
    "note": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
@@ -273,8 +273,8 @@
    "seen": "2026-12-07"
   },
   "Rico Dowdle": {
-   "note": "Ruled out of Sunday night vs Houston with a concussion after a hit from Jalen Pitre; in concussion protocol this week, per Rapoport.",
-   "seen": "2026-12-07"
+   "note": "Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.",
+   "seen": "2026-12-12"
   },
   "Tank Dell": {
    "note": "Shoulder; limited Thursday after sitting out Wednesday.",
@@ -293,8 +293,8 @@
    "seen": "2026-12-07"
   },
   "Malik Willis": {
-   "note": "Questionable to come off IR (groin); Hafley hasn't named a starter. McCord starts if Willis isn't activated.",
-   "seen": "2026-12-11"
+   "note": "Groin; took first-team reps this week but is still progressing in his return, and Kyle McCord starts vs Chicago per Rapoport.",
+   "seen": "2026-12-12"
   },
   "L.T. Overton": {
    "note": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
@@ -343,6 +343,38 @@
   "Josh Jacobs": {
    "note": "Finger/ankle; questionable for Sunday night vs Buffalo.",
    "seen": "2026-12-11"
+  },
+  "Gavin Bartholomew": {
+   "note": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
+   "seen": "2026-12-12"
+  },
+  "D'Andre Swift": {
+   "note": "Knee; questionable for Sunday at Miami after limited practices.",
+   "seen": "2026-12-12"
+  },
+  "Greg Rousseau": {
+   "note": "Knee; out for Sunday night at Green Bay.",
+   "seen": "2026-12-12"
+  },
+  "Trey Hendrickson": {
+   "note": "Elbow; out for Sunday vs Tampa Bay.",
+   "seen": "2026-12-12"
+  },
+  "Rashod Bateman": {
+   "note": "Illness; doubtful for Sunday vs Tampa Bay.",
+   "seen": "2026-12-12"
+  },
+  "Chris Godwin Jr.": {
+   "note": "Shoulder; questionable for Sunday at Baltimore after a full practice Friday.",
+   "seen": "2026-12-12"
+  },
+  "Tre' Harris": {
+   "note": "Back; questionable for Sunday at Las Vegas.",
+   "seen": "2026-12-12"
+  },
+  "Sam LaPorta": {
+   "note": "Signed a four-year, $76M extension with Detroit on Dec 11.",
+   "seen": "2026-12-12"
   }
  }
 }

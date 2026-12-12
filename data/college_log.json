@@ -2424,5 +2424,29 @@
   "pick": "Army",
   "line": 2.5,
   "logged": "Wed Dec 9, 4:27 PM ET"
+ },
+ {
+  "id": 401874403,
+  "wk": 21,
+  "day": "2026-12-15",
+  "a": "Kennesaw State",
+  "h": "Tulsa",
+  "m": 8.3,
+  "p": 0.704,
+  "pick": "Tulsa",
+  "line": -6.5,
+  "logged": "Sat Dec 12, 4:07 PM ET"
+ },
+ {
+  "id": 401874404,
+  "wk": 21,
+  "day": "2026-12-15",
+  "a": "Buffalo",
+  "h": "North Texas",
+  "m": 15.0,
+  "p": 0.833,
+  "pick": "North Texas",
+  "line": -11.5,
+  "logged": "Sat Dec 12, 4:07 PM ET"
  }
 ]
