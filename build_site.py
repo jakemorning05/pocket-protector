@@ -12,6 +12,7 @@ read = lambda *a: open(P(*a), encoding='utf-8').read()
 
 import gamepages
 import legal
+import recap
 
 # ---- site settings (site_config.json): custom domain, newsletter sign-up, partner links ----
 SITE_DOMAIN = 'pocketprotector.live'   # the live address (GitHub Pages custom domain). Used if the config and docs/CNAME are both blank.
@@ -239,8 +240,9 @@ def main():
     open(P('build_check.js'), 'w', encoding='utf-8').write('\n;\n'.join(re.findall(r'<script>(.*?)</script>', preview, re.S)))
     n = gamepages.build(SITE_URL, ANALYTICS, CFG.get('newsletter', {}))
     legal.build(SITE_URL, ANALYTICS, CFG.get('contact', {}))   # docs/privacy.html + docs/terms.html
+    rc = recap.build(SITE_URL, ANALYTICS)   # docs/recap/: Sleeper league recaps + Fantasy Wrapped
     lz = sum(os.path.getsize(P('docs', 'data', k + '.json')) for k in lazy) + sum(os.path.getsize(P('docs', k + '.js')) for k in modules())
-    print(f'{n} game pages · docs/index.html {len(doc.encode()):,} bytes (+{lz:,} loaded on demand) · pocket-protector.html {len(frag.encode()):,} bytes')
+    print(f'{n} game pages · recap: {rc["players"]:,} Sleeper players, {rc["proj"]} projections · docs/index.html {len(doc.encode()):,} bytes (+{lz:,} loaded on demand) · pocket-protector.html {len(frag.encode()):,} bytes')
 
 
 if __name__ == '__main__':

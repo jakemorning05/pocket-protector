@@ -37,6 +37,7 @@ echo "Rebuilding model outputs"
 "${PYTHON:-python3}" scripts/test_availability.py > /tmp/availability_test.log 2>&1 || { echo "WARNING: availability test failed"; cat /tmp/availability_test.log; }
 "${PYTHON:-python3}" scripts/test_edges.py > /tmp/edges_test.log 2>&1 || { echo "WARNING: Edge Finder tests failed"; tail -25 /tmp/edges_test.log; }
 "${PYTHON:-python3}" scripts/test_qb_watch.py > /tmp/qb_watch_test.log 2>&1 || { echo "WARNING: QB watch tests failed"; tail -25 /tmp/qb_watch_test.log; }
+node scripts/test_recap.js > /tmp/recap_test.log 2>&1 || { echo "WARNING: League Recap tests failed"; tail -25 /tmp/recap_test.log; }
 rm -f data/inj_cache.pkl   # injury reports may have changed
 PY="${PYTHON:-python3}"
 cd pipeline
@@ -49,6 +50,7 @@ cd pipeline
 "$PY" picks.py            # lock picks: refresh games not yet kicked off, grade finished ones
 "$PY" players.py
 "$PY" fantasy.py
+"$PY" sleeper_players.py || echo "Sleeper player list failed; keeping the last one"   # League Recap page (once a day at most)
 "$PY" player_impact.py || echo "impact ratings failed; keeping the last player_impact.json"   # Player Impact Ratings (0-100) from play-by-play
 "$PY" play_data.py || echo "play data failed; keeping the last play.json"   # cards + daily game (bio, pool, daily answers)
 "$PY" injury_list.py

@@ -269,7 +269,7 @@ def build(site_url, analytics='', newsletter=None):
     out = P('docs', 'games'); os.makedirs(out, exist_ok=True)
     css = open(P('src', 'style.css.html'), encoding='utf-8').read().replace('<style>', '').replace('</style>', '')
     open(os.path.join(out, 'site.css'), 'w', encoding='utf-8').write(css + EXTRA_CSS)
-    urls = [site_url]
+    urls = [site_url, f'{site_url}recap/']
     imgdir = os.path.join(out, 'img'); os.makedirs(imgdir, exist_ok=True)
     from social.game_card import make_card, write_if_changed
     changed = 0

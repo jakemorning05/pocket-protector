@@ -45,6 +45,7 @@ on:
       - 'pipeline/**'
       - 'build_site.py'
       - 'gamepages.py'
+      - 'recap.py'
       - 'site_config.json'
       - 'scripts/**'
       - 'social/**'
