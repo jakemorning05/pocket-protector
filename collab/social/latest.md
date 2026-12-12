@@ -1,4 +1,4 @@
-# Latest social pack: Saturday, Week 14 (Sat Dec 12, 8:39 AM ET)
+# Latest social pack: Saturday, Week 14 (Sat Dec 12, 12:03 PM ET)
 
 **When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
 

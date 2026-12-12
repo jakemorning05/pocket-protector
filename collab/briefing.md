@@ -7,25 +7,215 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 61% | -0.3 | -3.0 | 38.0 | 35.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 10% | -16.5 | +15.5 | 41.8 | 40.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 41% | -5.5 | +3.0 | 41.4 | 42.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 41% | +0.1 | +3.0 | 43.0 | 45.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 61% | -0.3 | -3.0 | 38.1 | 35.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 10% | -16.5 | +15.5 | 41.9 | 40.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 41% | -5.5 | +3.0 | 41.6 | 42.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 41% | +0.1 | +3.0 | 42.8 | 45.5 |
 | IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 56% | 58% | +1.9 | -3.0 | 39.7 | 42.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 43% | -1.1 | +2.5 | 48.3 | 48.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 48.6 | 48.5 |
 | NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 77% | 68% | +9.4 | -5.5 | 44.7 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 44% | 56% | -1.9 | -2.5 | 43.8 | 43.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 44% | 56% | -1.9 | -2.5 | 43.9 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 90% | 82% | +16.2 | -10.0 | 52.0 | 53.5 |
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 61% | +0.6 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 70% | +3.1 | -5.5 | 48.3 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.7 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.5 | 50.5 |
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 76% | 73% | +9.1 | -6.5 | 41.9 | 38.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 70% | +3.1 | -5.5 | 48.5 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 80% | +9.5 | -9.5 | 41.0 | 40.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.4 | 51.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 76% | 72% | +9.1 | -6.5 | 41.9 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
+| ATL @ CLE | Dylan Sampson | 50+ rush yds | 48% | 8% | NO |
+| ATL @ CLE | Andy Dalton | 175+ pass yds | 46% | 67% | YES |
+| ATL @ CLE | Shedeur Sanders | 30+ rush yds | 48% | 33% | NO |
+| ATL @ CLE | Drake London | 60+ rec yds | 46% | 56% | PASS |
+| ATL @ CLE | KC Concepcion | 30+ rec yds | 56% | 63% | PASS |
+| ATL @ CLE | Bijan Robinson | 90+ rush yds | 50% | 44% | PASS |
+| ATL @ CLE | Bijan Robinson | 30+ rec yds | 46% | 42% | PASS |
+| ATL @ CLE | Dylan Sampson | 20+ rec yds | 48% | 52% | PASS |
+| ATL @ CLE | Harold Fannin Jr. | 40+ rec yds | 52% | 56% | PASS |
+| ATL @ CLE | Shedeur Sanders | 175+ pass yds | 54% | 49% | PASS |
+| BUF @ GB | Kaleb Johnson | 10+ rush yds | 38% | 76% | YES |
+| BUF @ GB | James Cook | 10+ rec yds | 40% | 67% | YES |
+| BUF @ GB | DJ Moore | 50+ rec yds | 52% | 38% | PASS |
+| BUF @ GB | Christian Watson | 70+ rec yds | 52% | 42% | PASS |
+| BUF @ GB | Josh Allen | 30+ rush yds | 54% | 45% | PASS |
+| BUF @ GB | Jordan Love | 275+ pass yds | 44% | 36% | PASS |
+| BUF @ GB | Matthew Golden | 70+ rec yds | 50% | 44% | PASS |
+| BUF @ GB | Dalton Kincaid | 40+ rec yds | 48% | 44% | PASS |
+| BUF @ GB | Khalil Shakir | 40+ rec yds | 50% | 53% | PASS |
+| BUF @ GB | Josh Allen | 225+ pass yds | 48% | 49% | PASS |
+| BUF @ GB | Tucker Kraft | 35+ rec yds | 47% | 46% | PASS |
+| BUF @ GB | James Cook | 95+ rush yds | 49% | 49% | PASS |
+| CHI @ MIA | Kalif Raymond | 20+ rec yds | 50% | 68% | YES |
+| CHI @ MIA | Rome Odunze | 50+ rec yds | 52% | 68% | YES |
+| CHI @ MIA | Caleb Williams | 225+ pass yds | 52% | 67% | YES |
+| CHI @ MIA | Stephen Carlson | 10+ rec yds | 52% | 66% | PASS |
+| CHI @ MIA | Jaylen Wright | 10+ rec yds | 38% | 50% | YES |
+| CHI @ MIA | Kyle Monangai | 10+ rec yds | 38% | 50% | PASS |
+| CHI @ MIA | Kyle Monangai | 60+ rush yds | 52% | 41% | PASS |
+| CHI @ MIA | Caleb Williams | 10+ rush yds | 56% | 46% | PASS |
+| CHI @ MIA | Luther Burden III | 55+ rec yds | 52% | 58% | PASS |
+| CHI @ MIA | Jaylen Wright | 30+ rush yds | 46% | 50% | PASS |
+| DEN @ NYJ | Omar Cooper Jr. | 30+ rec yds | 53% | 77% | YES |
+| DEN @ NYJ | Braelon Allen | 40+ rush yds | 54% | 73% | YES |
+| DEN @ NYJ | Breece Hall | 50+ rush yds | 46% | 60% | PASS |
+| DEN @ NYJ | Jonah Coleman | 15+ rec yds | 48% | 62% | YES |
+| DEN @ NYJ | Adonai Mitchell | 30+ rec yds | 48% | 62% | YES |
+| DEN @ NYJ | Jonah Coleman | 70+ rush yds | 48% | 38% | PASS |
+| DEN @ NYJ | Breece Hall | 15+ rec yds | 51% | 61% | PASS |
+| DEN @ NYJ | Geno Smith | 200+ pass yds | 50% | 58% | PASS |
+| DEN @ NYJ | Courtland Sutton | 20+ rec yds | 52% | 59% | PASS |
+| DEN @ NYJ | Bo Nix | 200+ pass yds | 54% | 59% | PASS |
+| DEN @ NYJ | Jaylen Waddle | 40+ rec yds | 50% | 44% | PASS |
+| DEN @ NYJ | Braelon Allen | 10+ rec yds | 42% | 47% | PASS |
+| DEN @ NYJ | Bo Nix | 10+ rush yds | 46% | 50% | PASS |
+| DEN @ NYJ | Geno Smith | 5+ rush yds | 46% | 50% | PASS |
+| DEN @ NYJ | Garrett Wilson | 50+ rec yds | 52% | 56% | PASS |
+| DEN @ NYJ | Pat Bryant | 40+ rec yds | 44% | 48% | PASS |
+| DEN @ NYJ | Kenyon Sadiq | 20+ rec yds | 46% | 48% | PASS |
+| HOU @ WAS | Woody Marks | 50+ rush yds | 53% | 34% | NO |
+| HOU @ WAS | Jacory Croskey-Merritt | 50+ rush yds | 47% | 33% | NO |
+| HOU @ WAS | Austin Ekeler | 15+ rec yds | 46% | 38% | PASS |
+| HOU @ WAS | Nico Collins | 60+ rec yds | 54% | 46% | PASS |
+| HOU @ WAS | C.J. Stroud | 10+ rush yds | 57% | 50% | PASS |
+| HOU @ WAS | Jayden Daniels | 25+ rush yds | 54% | 47% | PASS |
+| HOU @ WAS | Woody Marks | 15+ rec yds | 52% | 46% | PASS |
+| HOU @ WAS | C.J. Stroud | 250+ pass yds | 57% | 52% | PASS |
+| HOU @ WAS | Chig Okonkwo | 40+ rec yds | 51% | 47% | PASS |
+| HOU @ WAS | Xavier Hutchinson | 30+ rec yds | 54% | 57% | PASS |
+| HOU @ WAS | Austin Ekeler | 15+ rush yds | 48% | 52% | PASS |
+| HOU @ WAS | Stefon Diggs | 50+ rec yds | 50% | 46% | PASS |
+| HOU @ WAS | Jacory Croskey-Merritt | 10+ rec yds | 48% | 50% | PASS |
+| HOU @ WAS | Jayden Daniels | 225+ pass yds | 53% | 52% | PASS |
+| HOU @ WAS | Marvin Harrison Jr. | 30+ rec yds | 50% | 49% | PASS |
+| IND @ PHI | Anthony Richardson | 45+ rush yds | 48% | 19% | NO |
+| IND @ PHI | Will Shipley | 15+ rush yds | 46% | 63% | YES |
+| IND @ PHI | Jonathan Taylor | 80+ rush yds | 50% | 35% | NO |
+| IND @ PHI | Saquon Barkley | 10+ rec yds | 38% | 50% | YES |
+| IND @ PHI | DeVonta Smith | 70+ rec yds | 51% | 59% | PASS |
+| IND @ PHI | Joe Milton III | 200+ pass yds | 56% | 63% | PASS |
+| IND @ PHI | Saquon Barkley | 60+ rush yds | 46% | 42% | PASS |
+| IND @ PHI | Anthony Richardson | 175+ pass yds | 46% | 42% | PASS |
+| IND @ PHI | Tyler Warren | 40+ rec yds | 50% | 47% | PASS |
+| IND @ PHI | Makai Lemon | 40+ rec yds | 44% | 45% | PASS |
+| IND @ PHI | Laquon Treadwell | 20+ rec yds | 48% | 47% | PASS |
+| IND @ PHI | Joe Milton III | 20+ rush yds | 50% | 52% | PASS |
+| IND @ PHI | Jonathan Taylor | 20+ rec yds | 44% | 45% | PASS |
+| KC @ CIN | Emmett Johnson | 10+ rush yds | 52% | 91% | YES |
+| KC @ CIN | Xavier Worthy | 20+ rec yds | 50% | 65% | YES |
+| KC @ CIN | Samaje Perine | 30+ rush yds | 56% | 40% | PASS |
+| KC @ CIN | Emmett Johnson | 15+ rec yds | 54% | 69% | YES |
+| KC @ CIN | Ja'Marr Chase | 80+ rec yds | 54% | 39% | NO |
+| KC @ CIN | Chase Brown | 20+ rec yds | 50% | 60% | PASS |
+| KC @ CIN | Kenneth Walker III | 85+ rush yds | 48% | 58% | PASS |
+| KC @ CIN | Joe Burrow | 275+ pass yds | 48% | 38% | PASS |
+| KC @ CIN | Josh Downs | 50+ rec yds | 50% | 41% | PASS |
+| KC @ CIN | Travis Kelce | 50+ rec yds | 48% | 54% | PASS |
+| KC @ CIN | Joe Burrow | 10+ rush yds | 44% | 50% | PASS |
+| KC @ CIN | Patrick Mahomes | 15+ rush yds | 44% | 50% | PASS |
+| KC @ CIN | Andrei Iosivas | 20+ rec yds | 46% | 52% | PASS |
+| KC @ CIN | Kenneth Walker III | 20+ rec yds | 44% | 50% | PASS |
+| KC @ CIN | Tee Higgins | 60+ rec yds | 52% | 46% | PASS |
+| KC @ CIN | Chase Brown | 30+ rush yds | 48% | 52% | PASS |
+| KC @ CIN | Patrick Mahomes | 275+ pass yds | 44% | 40% | PASS |
+| KC @ CIN | Rashee Rice | 40+ rec yds | 56% | 59% | PASS |
+| LAC @ LV | Jack Bech | 15+ rec yds | 44% | 69% | YES |
+| LAC @ LV | Ashton Jeanty | 40+ rush yds | 56% | 39% | NO |
+| LAC @ LV | Omarion Hampton | 10+ rec yds | 37% | 50% | YES |
+| LAC @ LV | Quentin Johnston | 20+ rec yds | 52% | 65% | YES |
+| LAC @ LV | Tre Tucker | 30+ rec yds | 50% | 62% | PASS |
+| LAC @ LV | Keaton Mitchell | 10+ rush yds | 56% | 66% | PASS |
+| LAC @ LV | Omarion Hampton | 70+ rush yds | 52% | 42% | PASS |
+| LAC @ LV | Fernando Mendoza | 20+ rush yds | 46% | 37% | PASS |
+| LAC @ LV | Ashton Jeanty | 25+ rec yds | 55% | 63% | PASS |
+| LAC @ LV | Fernando Mendoza | 200+ pass yds | 52% | 58% | PASS |
+| LAC @ LV | Mike Washington Jr. | 30+ rush yds | 51% | 45% | PASS |
+| LAC @ LV | Keaton Mitchell | 10+ rec yds | 53% | 58% | PASS |
+| LAC @ LV | Justin Herbert | 200+ pass yds | 54% | 58% | PASS |
+| LAC @ LV | Justin Herbert | 25+ rush yds | 50% | 47% | PASS |
+| LAC @ LV | Ladd McConkey | 60+ rec yds | 46% | 44% | PASS |
+| LAC @ LV | David Njoku | 20+ rec yds | 50% | 53% | PASS |
+| LA @ SF | Konata Mumpfield | 50+ rec yds | 50% | 19% | NO |
+| LA @ SF | Kyren Williams | 25+ rush yds | 45% | 72% | YES |
+| LA @ SF | Blake Corum | 15+ rec yds | 52% | 36% | NO |
+| LA @ SF | Blake Corum | 80+ rush yds | 46% | 31% | NO |
+| LA @ SF | Colby Parkinson | 20+ rec yds | 54% | 41% | PASS |
+| LA @ SF | George Kittle | 50+ rec yds | 50% | 41% | PASS |
+| LA @ SF | Brock Purdy | 15+ rush yds | 54% | 46% | PASS |
+| LA @ SF | Brock Purdy | 250+ pass yds | 55% | 47% | PASS |
+| LA @ SF | Matthew Stafford | 200+ pass yds | 53% | 61% | PASS |
+| LA @ SF | Kyren Williams | 15+ rec yds | 52% | 59% | PASS |
+| LA @ SF | Christian McCaffrey | 30+ rec yds | 56% | 62% | PASS |
+| LA @ SF | Tyler Higbee | 30+ rec yds | 46% | 42% | PASS |
+| LA @ SF | Christian McCaffrey | 60+ rush yds | 48% | 44% | PASS |
+| NO @ CAR | Travis Etienne | 50+ rush yds | 48% | 64% | YES |
+| NO @ CAR | Audric Estime | 40+ rush yds | 48% | 63% | YES |
+| NO @ CAR | Spencer Rattler | 200+ pass yds | 46% | 58% | YES |
+| NO @ CAR | Travis Etienne | 10+ rec yds | 50% | 60% | PASS |
+| NO @ CAR | Chuba Hubbard | 20+ rec yds | 54% | 63% | PASS |
+| NO @ CAR | Devaughn Vele | 30+ rec yds | 48% | 57% | PASS |
+| NO @ CAR | Tommy Tremble | 20+ rec yds | 50% | 58% | PASS |
+| NO @ CAR | Jonathon Brooks | 15+ rush yds | 44% | 50% | PASS |
+| NO @ CAR | Chuba Hubbard | 90+ rush yds | 45% | 40% | PASS |
+| NO @ CAR | Bryce Young | 250+ pass yds | 50% | 55% | PASS |
+| NO @ CAR | Spencer Rattler | 15+ rush yds | 54% | 50% | PASS |
+| NO @ CAR | Jalen Coker | 50+ rec yds | 49% | 52% | PASS |
+| NO @ CAR | Noah Fant | 10+ rec yds | 56% | 58% | PASS |
+| NO @ CAR | Chris Olave | 60+ rec yds | 55% | 56% | PASS |
+| NO @ CAR | Jordyn Tyson | 30+ rec yds | 55% | 55% | PASS |
+| NO @ CAR | Tetairoa McMillan | 70+ rec yds | 48% | 49% | PASS |
+| NYG @ SEA | Jaxon Smith-Njigba | 100+ rec yds | 50% | 29% | NO |
+| NYG @ SEA | Cam Skattebo | 30+ rush yds | 57% | 77% | YES |
+| NYG @ SEA | Malik Nabers | 60+ rec yds | 52% | 40% | NO |
+| NYG @ SEA | J.J. McCarthy | 200+ pass yds | 42% | 55% | YES |
+| NYG @ SEA | Sam Darnold | 225+ pass yds | 44% | 37% | PASS |
+| NYG @ SEA | Cam Skattebo | 10+ rec yds | 48% | 54% | PASS |
+| NYG @ SEA | Zach Charbonnet | 80+ rush yds | 44% | 38% | PASS |
+| NYG @ SEA | Sam Darnold | 10+ rush yds | 44% | 50% | PASS |
+| NYG @ SEA | Darnell Mooney | 15+ rec yds | 50% | 56% | PASS |
+| NYG @ SEA | Malachi Fields | 30+ rec yds | 52% | 57% | PASS |
+| NYG @ SEA | Zach Charbonnet | 15+ rec yds | 45% | 40% | PASS |
+| NYG @ SEA | AJ Barner | 25+ rec yds | 47% | 42% | PASS |
+| NYG @ SEA | Isaiah Likely | 40+ rec yds | 57% | 55% | PASS |
+| NYG @ SEA | Cooper Kupp | 20+ rec yds | 51% | 53% | PASS |
+| NYG @ SEA | J.J. McCarthy | 15+ rush yds | 48% | 50% | PASS |
+| NYG @ SEA | Rashid Shaheed | 20+ rec yds | 48% | 47% | PASS |
+| PIT @ JAX | Michael Pittman | 10+ rec yds | 55% | 70% | YES |
+| PIT @ JAX | Darnell Washington | 15+ rec yds | 44% | 56% | PASS |
+| PIT @ JAX | Jaylen Warren | 60+ rush yds | 42% | 53% | PASS |
+| PIT @ JAX | Mason Rudolph | 175+ pass yds | 54% | 44% | PASS |
+| PIT @ JAX | Trevor Lawrence | 225+ pass yds | 53% | 60% | PASS |
+| PIT @ JAX | Pat Freiermuth | 20+ rec yds | 52% | 47% | PASS |
+| PIT @ JAX | DK Metcalf | 40+ rec yds | 52% | 49% | PASS |
+| PIT @ JAX | Jaylen Warren | 20+ rec yds | 48% | 50% | PASS |
+| PIT @ JAX | Trevor Lawrence | 10+ rush yds | 50% | 50% | PASS |
+| TB @ BAL | Bucky Irving | 20+ rec yds | 48% | 20% | NO |
+| TB @ BAL | Baker Mayfield | 15+ rush yds | 52% | 38% | NO |
+| TB @ BAL | Zay Flowers | 80+ rec yds | 50% | 35% | NO |
+| TB @ BAL | Cade Otton | 25+ rec yds | 50% | 64% | YES |
+| TB @ BAL | Jacoby Brissett | 250+ pass yds | 46% | 36% | PASS |
+| TB @ BAL | Baker Mayfield | 200+ pass yds | 53% | 60% | PASS |
+| TB @ BAL | Emeka Egbuka | 40+ rec yds | 56% | 62% | PASS |
+| TB @ BAL | Justice Hill | 15+ rec yds | 56% | 50% | PASS |
+| TB @ BAL | Bucky Irving | 90+ rush yds | 46% | 41% | PASS |
+| TB @ BAL | Justice Hill | 20+ rush yds | 50% | 54% | PASS |
+| TB @ BAL | Derrick Henry | 10+ rec yds | 54% | 50% | PASS |
+| TB @ BAL | Ted Hurst III | 30+ rec yds | 50% | 52% | PASS |
+| TB @ BAL | Derrick Henry | 60+ rush yds | 54% | 53% | PASS |
+| TB @ BAL | Mark Andrews | 25+ rec yds | 52% | 52% | PASS |
+| TEN @ DET | Xavier Restrepo | 35+ rec yds | 48% | 23% | NO |
+| TEN @ DET | Carnell Tate | 80+ rec yds | 50% | 33% | NO |
+| TEN @ DET | Cam Ward | 250+ pass yds | 44% | 30% | NO |
+| TEN @ DET | Amon-Ra St. Brown | 80+ rec yds | 55% | 46% | PASS |
+| TEN @ DET | Jared Goff | 275+ pass yds | 56% | 48% | PASS |
+| TEN @ DET | Sam LaPorta | 40+ rec yds | 54% | 47% | PASS |
+| TEN @ DET | Cam Ward | 20+ rush yds | 44% | 37% | PASS |
+| TEN @ DET | Jameson Williams | 60+ rec yds | 54% | 46% | PASS |
+| TEN @ DET | Elic Ayomanor | 30+ rec yds | 53% | 46% | PASS |
+| TEN @ DET | Tony Pollard | 70+ rush yds | 46% | 53% | PASS |
+| TEN @ DET | Tony Pollard | 15+ rec yds | 56% | 53% | PASS |
 
 ## Injury and role notes the model is using
 
