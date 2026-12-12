@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 11, 6:21 PM ET",
+ "asof": "Sat, Dec 12, 4:05 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -21,7 +21,13 @@
   "L.T. Overton",
   "Jadarian Price",
   "David Montgomery",
-  "Quinshon Judkins"
+  "Quinshon Judkins",
+  "Parker Washington",
+  "Tyler Shough",
+  "Colston Loveland",
+  "Greg Rousseau",
+  "Trey Hendrickson",
+  "Antoine Winfield Jr."
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -32,9 +38,9 @@
   "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
   "Travis Etienne": "Activated from IR; first game since Week 3",
-  "Kyle McCord": "Starts unless Miami activates Malik Willis (questionable to come off IR); Hafley hasn't named a starter.",
+  "Kyle McCord": "Starts Sunday vs Chicago, per Ian Rapoport; Malik Willis (groin) is still working his way back.",
   "Mason Rudolph": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
-  "Colston Loveland": "IR (knee); Ben Johnson says he should be back at some point this year",
+  "Colston Loveland": "Knee; out for Sunday at Miami after missing every practice this week.",
   "Shedeur Sanders": "Browns starting QB with Deshaun Watson out for the season (knee).",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Mac Jones": "Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.",
@@ -44,8 +50,8 @@
   "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
-  "Tyler Shough": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said he'd be out a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
-  "Spencer Rattler": "Saints QB1 with Tyler Shough out (AC joint sprain). The team is not putting Shough on IR, but PFT is unsure if he'll return in 2026.",
+  "Tyler Shough": "Shoulder; officially out for Week 14 at Carolina.",
+  "Spencer Rattler": "Starts again at Carolina with Tyler Shough (shoulder) out.",
   "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
   "Derrick Harmon": "Placed on IR (foot)",
   "Drew Lock": "Elbow surgery; likely out for the season.",
@@ -59,7 +65,7 @@
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
   "Jeremiyah Love": "IR-DFR (ankle); LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)",
-  "J.K. Dobbins": "Signing a one-year deal with the Jaguars; could play as soon as next week at home, per Rapoport. Ameer Abdullah led the Jacksonville backfield Sunday.",
+  "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
@@ -67,24 +73,24 @@
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
   "Cam Skattebo": "Calf; missed the 49ers game. Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
-  "Bhayshul Tuten": "Ankle and foot; limited Thursday after missing two games.",
-  "Parker Washington": "Shoulder; missed the Bears game.",
+  "Bhayshul Tuten": "Foot/ankle; questionable for Monday night vs Pittsburgh. Coen says he's \"definitely close.\"",
+  "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
   "Brenton Strange": "Concussion; missed the Bears game.",
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
-  "Tyrone Tracy Jr.": "On IR (hamstring). Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
+  "Tyrone Tracy Jr.": "Hamstring; questionable at Seattle and Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
   "Myles Garrett": "Hamstring; questionable, trending toward playing at San Francisco.",
-  "Brandon Aiyuk": "Debut with Washington still to be determined after Dan Quinn\u2019s Saturday call.",
+  "Brandon Aiyuk": "Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Deebo Samuel": "Shoulder; missed the Giants game.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
   "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
-  "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts.",
+  "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
   "Penei Sewell": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
   "Jahmyr Gibbs": "Low ankle sprain; questionable for Tennessee after missing practice. Sione Vaki leads if he sits.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
@@ -92,12 +98,12 @@
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
-  "Rico Dowdle": "Ruled out of Sunday night vs Houston with a concussion after a hit from Jalen Pitre; in concussion protocol this week, per Rapoport.",
+  "Rico Dowdle": "Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.",
   "Tank Dell": "Shoulder; limited Thursday after sitting out Wednesday.",
   "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
-  "Malik Willis": "Questionable to come off IR (groin); Hafley hasn't named a starter. McCord starts if Willis isn't activated.",
+  "Malik Willis": "Groin; took first-team reps this week but is still progressing in his return, and Kyle McCord starts vs Chicago per Rapoport.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
@@ -109,9 +115,150 @@
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
   "Brock Bowers": "Ankle; questionable, but Kubiak expects him to play vs the Chargers.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
-  "Josh Jacobs": "Finger/ankle; questionable for Sunday night vs Buffalo."
+  "Josh Jacobs": "Finger/ankle; questionable for Sunday night vs Buffalo.",
+  "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
+  "D'Andre Swift": "Knee; questionable for Sunday at Miami after limited practices.",
+  "Greg Rousseau": "Knee; out for Sunday night at Green Bay.",
+  "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
+  "Rashod Bateman": "Illness; doubtful for Sunday vs Tampa Bay.",
+  "Chris Godwin Jr.": "Shoulder; questionable for Sunday at Baltimore after a full practice Friday.",
+  "Tre' Harris": "Back; questionable for Sunday at Las Vegas.",
+  "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11."
  },
  "items": [
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "The Dolphins will start Kyle McCord at QB against Chicago, per Ian Rapoport. Malik Willis (groin) took some first-team reps this week but is still working his way back, so McCord gets the call again. RB Ollie Gordon II (ankle) is doubtful.",
+   "src": "Ian Rapoport, Dec 12",
+   "url": "https://x.com/RapSheet/status/2131855808279568878"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars WR Parker Washington (shoulder) is out for Monday night vs Pittsburgh, and RB Bhayshul Tuten (foot/ankle) is questionable. Liam Coen said both did some good things in practice and are \"definitely close\" after returning this week.",
+   "src": "Adam Schefter and Jaguars Wire, Dec 12",
+   "url": "https://jaguarswire.usatoday.com/story/sports/nfl/jaguars/2026/12/12/coen-with-week-14-injury-updates-on-parker-washington-bhayshul-tuten/93206662007/"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers RB Rico Dowdle (concussion/illness) is questionable for Monday night at Jacksonville. He cleared the concussion protocol and was a full participant Friday, but an illness kept him from practicing Saturday. Jaylen Warren is good to go, and Jack Sawyer, Brandin Echols and Donte Kent are out.",
+   "src": "RotoWire via CBS Sports, citing Mike DeFabo, and Steelers.com, Dec 12",
+   "url": "https://www.cbssports.com/fantasy/football/news/steelers-rico-dowdle-receives-questionable-tag/"
+  },
+  {
+   "team": "CLE",
+   "tag": "Roster",
+   "text": "The Browns elevated RB Hassan Haskins and LB Krys Barnes from the practice squad for Sunday vs Atlanta, with Quinshon Judkins out.",
+   "src": "Ian Rapoport, Dec 12",
+   "url": "https://x.com/RapSheet/status/2131832126400233755"
+  },
+  {
+   "team": "HOU",
+   "tag": "Roster",
+   "text": "The Texans elevated RB Jawhar Jordan for Sunday's game against the Commanders. David Montgomery (foot) is out, and Woody Marks leads the backfield.",
+   "src": "Adam Schefter, Dec 12",
+   "url": "https://x.com/AdamSchefter/status/2131809339304218679"
+  },
+  {
+   "team": "JAX",
+   "tag": "Roster",
+   "text": "RB J.K. Dobbins will make his Jaguars debut Monday night vs the Steelers, Liam Coen said. Dobbins signed a one-year deal with Jacksonville this week.",
+   "src": "Adam Schefter, Dec 12",
+   "url": "https://x.com/AdamSchefter/status/2131775524360040770"
+  },
+  {
+   "team": "WAS",
+   "tag": "Roster",
+   "text": "The Commanders are not activating WR Brandon Aiyuk off the practice squad for Sunday vs Houston, per sources. The team will keep getting him ready, but he isn't ready to make his season debut yet.",
+   "src": "Adam Schefter, Dec 12",
+   "url": "https://x.com/AdamSchefter/status/2131772910193016996"
+  },
+  {
+   "team": "LAC",
+   "tag": "Trade",
+   "text": "The Chargers haven't discussed trading Justin Herbert after firing OC Mike McDaniel, but other teams are watching closely and Herbert would have multiple suitors if L.A. listened.",
+   "src": "Tom Pelissero, Dec 12",
+   "url": "https://x.com/TomPelissero/status/2131759454651908582"
+  },
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "The Falcons haven't made any decisions about Michael Penix Jr.'s future. All QB options are on the table as Atlanta's new regime moves to the next stage of its rebuild.",
+   "src": "Tom Pelissero, Dec 12",
+   "url": "https://x.com/TomPelissero/status/2131760460521496877"
+  },
+  {
+   "team": "LA",
+   "tag": "Roster",
+   "text": "Former Panthers DC Ejiro Evero has rejoined the Rams as a consultant, studying opposing defenses each week to help the L.A. offense.",
+   "src": "Tom Pelissero, Dec 12",
+   "url": "https://x.com/TomPelissero/status/2131761828929610218"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills OLB Greg Rousseau (knee), second in the NFL with 12 sacks, is out for Sunday night at Green Bay after not practicing all week. Joe Brady said he's hoping Rousseau is back next week.",
+   "src": "ESPN's Nick Suss, Dec 11",
+   "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "Vikings TE Gavin Bartholomew has an MCL sprain and will miss time over the next few weeks, per Ian Rapoport. He was carted off Thursday vs New England. With Josh Oliver (biceps) on IR, T.J. Hockenson and Ben Yurosek are the only healthy TEs on the 53.",
+   "src": "RotoWire via CBS Sports and Ian Rapoport, Dec 11",
+   "url": "https://www.cbssports.com/fantasy/football/news/vikings-gavin-bartholomew-diagnosed-with-mcl-sprain/"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants RB Tyrone Tracy Jr. (hamstring) is questionable for Sunday at Seattle, and John Harbaugh expects him to play. New York has to activate him from IR by 4 PM ET Saturday. With Cam Skattebo back from his calf injury, Tracy would likely share work.",
+   "src": "RotoWire via CBS Sports, citing Dan Duggan, Dec 11",
+   "url": "https://www.cbssports.com/fantasy/football/news/giants-tyrone-tracy-deemed-questionable-should-play/"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "The Seahawks ruled out RT Abraham Lucas (ankle) and CB Nehemiah Pritchett (hamstring) vs the Giants, and DT Jarran Reed (toe) is doubtful. LG Quenton Nelson (knee) is questionable, but Mike Macdonald expects him to play.",
+   "src": "Pro Football Talk, Dec 11",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-two-list-dt-jarran-reed-as-doubtful"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "The Ravens ruled out OLB Trey Hendrickson (elbow) and listed WR Rashod Bateman (illness) as doubtful vs Tampa Bay. For the Bucs, S Antoine Winfield Jr. (ankle) is out, and WR Chris Godwin Jr. (shoulder) is questionable after a full practice Friday.",
+   "src": "Ravens Wire's Glenn Erby and CBS Sports, Dec 11",
+   "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-buccaneers-week-14-friday-injury-report-game-status/93191732007/"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "The Saints made it official: QB Tyler Shough (shoulder) is out for Week 14 at Carolina, so Spencer Rattler gets a second straight start. Panthers TE Darren Waller (knee) is questionable after missing most of the week.",
+   "src": "NBC Sports' Mark Garcia and Saints Wire, Dec 11",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/tyler-shough-officially-ruled-out-for-week-14"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears TE Colston Loveland (knee) is out for Sunday at Miami after not practicing all week, and RB D'Andre Swift (knee) is questionable after limited practices. CB Kyler Gordon (shoulder) was full all week and has no designation.",
+   "src": "On Tap Sports Net, Dec 11",
+   "url": "https://ontapsportsnet.com/nfl/chicago-bears/bears-injury-report-friday-blackwell-loveland-out-dolphins/"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers LB Daiyan Henley (knee) and RB Kimani Vidal (knee) are out at Las Vegas. WR Tre' Harris (back), OT Travis Burke (shoulder) and WR Theo Wease (groin) are questionable, and TE David Njoku (shoulder) has no designation.",
+   "src": "Chargers.com, Dec 11",
+   "url": "https://www.chargers.com/news/raiders-injury-report-xxx"
+  },
+  {
+   "team": "DET",
+   "tag": "Roster",
+   "text": "The Lions and TE Sam LaPorta agreed to a four-year, $76 million extension, his agent announced. It averages about $19M per year, with a $12.5M signing bonus.",
+   "src": "Tom Pelissero, Adam Schefter and Ian Rapoport, Dec 11",
+   "url": "https://x.com/TomPelissero/status/2131488594187649469"
+  },
   {
    "team": "CLE",
    "tag": "Injury",
@@ -2773,6 +2920,132 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "pos": "QB",
+   "game": "2026_14_CHI_MIA",
+   "status": "Starting",
+   "note": "Starts vs Chicago per Rapoport; Malik Willis (groin) is still progressing.",
+   "src": "Ian Rapoport, Dec 12"
+  },
+  {
+   "player": "Malik Willis",
+   "team": "MIA",
+   "pos": "QB",
+   "game": "2026_14_CHI_MIA",
+   "status": "Not starting; still progressing",
+   "note": "Groin; took first-team reps this week, but Kyle McCord starts vs Chicago.",
+   "src": "Ian Rapoport, Dec 12"
+  },
+  {
+   "player": "Parker Washington",
+   "team": "JAX",
+   "pos": "WR",
+   "game": "2026_14_PIT_JAX",
+   "status": "Out",
+   "note": "Shoulder; ruled out for Monday night vs Pittsburgh.",
+   "src": "Adam Schefter, Dec 12"
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "pos": "RB",
+   "game": "2026_14_PIT_JAX",
+   "status": "Questionable",
+   "note": "Foot/ankle; Coen says he's \"definitely close.\"",
+   "src": "Adam Schefter and Jaguars Wire, Dec 12"
+  },
+  {
+   "player": "J.K. Dobbins",
+   "team": "JAX",
+   "pos": "RB",
+   "game": "2026_14_PIT_JAX",
+   "status": "Debut Monday",
+   "note": "Will make his Jaguars debut Monday night vs Pittsburgh, per Liam Coen.",
+   "src": "Adam Schefter, Dec 12"
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "pos": "RB",
+   "game": "2026_14_PIT_JAX",
+   "status": "Questionable",
+   "note": "Concussion/illness; cleared the protocol, but illness kept him from Saturday's practice. Jaylen Warren is good to go.",
+   "src": "RotoWire via CBS Sports, Dec 12"
+  },
+  {
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_14_HOU_WAS",
+   "status": "Not activated",
+   "note": "Won't play Sunday vs Houston; the Commanders are still getting him ready.",
+   "src": "Adam Schefter, Dec 12"
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "pos": "TE",
+   "game": "2026_14_CHI_MIA",
+   "status": "Out",
+   "note": "Knee; did not practice all week.",
+   "src": "On Tap Sports Net, Dec 11"
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "pos": "RB",
+   "game": "2026_14_CHI_MIA",
+   "status": "Questionable",
+   "note": "Knee; limited all week.",
+   "src": "On Tap Sports Net, Dec 11"
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "pos": "QB",
+   "game": "2026_14_NO_CAR",
+   "status": "Out",
+   "note": "Shoulder; Spencer Rattler starts again at Carolina.",
+   "src": "NBC Sports, Dec 11"
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "pos": "RB",
+   "game": "2026_14_NYG_SEA",
+   "status": "Questionable",
+   "note": "Hamstring; Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
+   "src": "RotoWire via CBS Sports, Dec 11"
+  },
+  {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "pos": "WR",
+   "game": "2026_14_TB_BAL",
+   "status": "Doubtful",
+   "note": "Illness; did not practice all week.",
+   "src": "Ravens Wire, Dec 11"
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "pos": "WR",
+   "game": "2026_14_TB_BAL",
+   "status": "Questionable",
+   "note": "Shoulder; full participant Friday.",
+   "src": "Ravens Wire and CBS Sports, Dec 11"
+  },
+  {
+   "player": "Tre' Harris",
+   "team": "LAC",
+   "pos": "WR",
+   "game": "2026_14_LAC_LV",
+   "status": "Questionable",
+   "note": "Back; did not practice Wednesday or Friday.",
+   "src": "Chargers.com, Dec 11"
+  },
+  {
    "player": "Josh Jacobs",
    "team": "GB",
    "pos": "RB",
@@ -2854,15 +3127,6 @@
    "src": "Commanders On SI, Dec 11"
   },
   {
-   "player": "Malik Willis",
-   "team": "MIA",
-   "pos": "QB",
-   "game": "2026_14_CHI_MIA",
-   "status": "Questionable (on IR)",
-   "note": "Questionable to come off IR (groin). Hafley hasn't named a starter; McCord starts if Willis isn't activated.",
-   "src": "Yahoo Sports, Dec 11"
-  },
-  {
    "player": "Penei Sewell",
    "team": "DET",
    "pos": "OT",
@@ -2897,15 +3161,6 @@
    "status": "Out, window not opened",
    "note": "McVay said they will not open his practice window this week, so he remains out.",
    "src": "Adam Schefter, Dec 7"
-  },
-  {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "pos": "RB",
-   "game": "2026_14_PIT_JAX",
-   "status": "Concussion protocol",
-   "note": "Ruled out of Sunday night vs HOU with a concussion after a hit from Jalen Pitre. In concussion protocol this week. Next week vs JAX is open.",
-   "src": "Ian Rapoport, Dec 6"
   },
   {
    "player": "Tank Dell",
@@ -2962,15 +3217,6 @@
    "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
-   "player": "Brandon Aiyuk",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_14_HOU_WAS",
-   "status": "Debut TBD",
-   "note": "Debut still to be determined; Dan Quinn was set to decide Saturday.",
-   "src": "Pro Football Talk, Dec 4"
-  },
-  {
    "player": "Dallas Goedert",
    "team": "PHI",
    "pos": "TE",
@@ -2998,15 +3244,6 @@
    "src": "Ian Rapoport, Dec 2"
   },
   {
-   "player": "Tyler Shough",
-   "team": "NO",
-   "pos": "QB",
-   "game": "2026_14_NO_CAR",
-   "status": "Out, no IR",
-   "note": "AC joint sprain; not going on IR, but PFT is unsure if he'll return in 2026. Moore earlier said a few weeks and they'd see how he responds. Spencer Rattler is QB1.",
-   "src": "Pro Football Talk, Dec 2"
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "pos": "RB",
@@ -3023,15 +3260,6 @@
    "status": "Expected to play",
    "note": "Calf; no designation, expected to play at Seattle.",
    "src": "Yahoo Sports injury tracker, Dec 11"
-  },
-  {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "pos": "RB",
-   "game": "2026_14_NYG_SEA",
-   "status": "IR, could return soon",
-   "note": "Hamstring. Harbaugh is \"pretty optimistic\" Tracy is back soon, maybe this week at SEA. Not an official activation.",
-   "src": "Jordan Raanan, Dec 7"
   },
   {
    "player": "Jeremiyah Love",
