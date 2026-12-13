@@ -1,0 +1,42 @@
+.contest { display: grid; gap: 16px; padding-top: 22px; }
+.contest h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 800; line-height: 1.1; }
+.contest h2 { font-size: 1.2rem; margin-bottom: 10px; }
+.contest .hero { display: grid; gap: 10px; }
+.contest .hero p { color: var(--ink-2); max-width: 60ch; }
+.ct-score { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+.ct-score > div { display: grid; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 12px 16px; }
+.ct-score b { font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; }
+.ct-weeks { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; margin-bottom: 8px; }
+.ct-weeks button { flex: none; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 8px 14px; cursor: pointer; font-family: var(--font-display); font-weight: 500; color: var(--ink-2); }
+.ct-weeks button[aria-selected="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.ct-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; margin-top: 10px; }
+.ct-game { display: grid; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 12px; }
+.ct-sides { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; }
+.ct-sides .at { color: var(--muted); font-size: 0.85rem; }
+.ct-team { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 2px 8px; text-align: left; border: 1px solid var(--line-strong); background: var(--surface-2); border-radius: 12px; padding: 10px 12px; cursor: pointer; color: var(--ink); min-width: 0; }
+.ct-team .ab { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; }
+.ct-team .nm { font-size: 0.82rem; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ct-team .sc { font-family: var(--font-display); font-size: 1.1rem; }
+.ct-team.mine { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.ct-team.mine .nm { color: var(--on-accent); }
+.ct-team:disabled { cursor: default; }
+.ct-game.locked .ct-team:not(.mine) { opacity: 0.75; }
+.ct-team.lost:not(.mine) { opacity: 0.5; }
+.ct-team.mine.lost { background: color-mix(in oklab, var(--bad) 30%, var(--surface)); border-color: var(--bad); color: var(--ink); }
+.ct-team.mine.lost .nm { color: var(--ink-2); }
+.ct-foot { display: flex; justify-content: space-between; gap: 6px 12px; flex-wrap: wrap; font-size: 0.86rem; color: var(--ink-2); }
+.ct-foot .hot { color: var(--accent); font-weight: 700; }
+.ct-tb { margin-top: 12px; }
+.ct-tb input { width: 6em; font-size: 16px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface-2); margin-left: 6px; }
+.ct-share canvas { width: 100%; max-width: 420px; height: auto; border-radius: 16px; display: block; }
+.ct-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.contest table { width: 100%; border-collapse: collapse; }
+.contest td, .contest th { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+.contest td.num, .contest th.num { text-align: right; }
+.contest tr.me td { background: var(--accent-weak); }
+.contest tr.model td { color: var(--ink-2); font-style: italic; }
+.rc-form { display: flex; gap: 8px; flex-wrap: wrap; }
+.rc-form input { flex: 1 1 220px; min-width: 0; font-size: 16px; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface-2); }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; text-decoration: underline; font: inherit; }
+.rc-fine { font-size: 0.82rem; }
+.good { color: var(--good); font-weight: 700; } .bad { color: var(--bad); font-weight: 700; }

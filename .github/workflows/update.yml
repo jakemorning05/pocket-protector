@@ -46,6 +46,7 @@ on:
       - 'build_site.py'
       - 'gamepages.py'
       - 'recap.py'
+      - 'contest.py'
       - 'site_config.json'
       - 'scripts/**'
       - 'social/**'

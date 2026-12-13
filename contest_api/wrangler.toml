@@ -1,0 +1,12 @@
+# Beat the Model leaderboard. Deploy steps are in README.md.
+name = "pp-contest"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE = "https://pocketprotector.live"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pp-contest"
+database_id = "PASTE-THE-ID-FROM-wrangler-d1-create"

@@ -14,6 +14,10 @@
   "thin_spread": 0.05, "thin_volume": 10, "model_disagree_pts": 2.0, "polymarket": true,
   "odds_api_schedule": {"min_hours_between": 6, "stop_below": 50}
  },
+ "contest": {
+  "_help": "Beat the Model (pocketprotector.live/contest/). api: the leaderboard service address from contest_api/README.md. Empty keeps picks on each visitor's device with no public leaderboard.",
+  "api": ""
+ },
  "contact": {
   "_help": "How people reach you, shown on the privacy policy and terms pages. Leave email empty unless it's an address you're happy to publish (a dedicated one like pocketprotector.help@... is best).",
   "email": "",
