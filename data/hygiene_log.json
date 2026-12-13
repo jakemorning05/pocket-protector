@@ -1663,5 +1663,41 @@
   "name": "Austin Booker",
   "why": "game-status note; CHI has played since (2026_14_CHI_MIA)",
   "source": "Oblique; questionable to return at Miami, per Cassie Carlson."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "NO",
+  "name": "Tyler Shough",
+  "why": "game-status note; NO has played since (2026_14_NO_CAR)",
+  "source": "Right shoulder (AC joint); not expected back for Week 15 vs Tampa Bay, per Kellen Moore via Nick Underhill. Spencer Rattler is expected to start."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "DET",
+  "name": "Sione Vaki",
+  "why": "game-status note; DET has played since (2026_14_TEN_DET)",
+  "source": "Cleared the concussion protocol after being ruled out vs Tennessee (ribs/neck); more rib testing Monday. Possible rib cartilage injury, could miss some time, per Dave Birkett."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "HOU",
+  "name": "Blake Fisher",
+  "why": "game-status note; HOU has played since (2026_14_HOU_WAS)",
+  "source": "Hamstring; questionable to return vs Washington, per the Texans."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "NO",
+  "name": "Spencer Rattler",
+  "why": "game-status note; NO has played since (2026_14_NO_CAR)",
+  "source": "Projected to start for New Orleans in Week 15 vs Tampa Bay with Tyler Shough (right shoulder, AC joint) not expected back, per Kellen Moore via Nick Underhill."
  }
 ]

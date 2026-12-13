@@ -1,16 +1,16 @@
-# Model briefing (updated Sun, Dec 13, 4:14 PM ET)
+# Model briefing (updated Sun, Dec 13, 5:10 PM ET)
 
 - Picking winners this season: 140-62. Betting favorites on the same games: 136-66.
-- Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
+- Prop test vs. Kalshi (since Week 9): 107-118, -7.85 units at one contract each.
 
 ## Week 14 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 49.0 | 46.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 49.1 | 46.5 |
 | NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.5 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.9 | 51.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.8 | 51.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.2 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -104,7 +104,6 @@
 - Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
-- Tyler Shough: Shoulder; officially out for Week 14 at Carolina.
 - Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: Elbow surgery; likely out for the season.
@@ -176,16 +175,18 @@
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
-- Sione Vaki: Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs, per Rapoport. Isiah Pacheco takes over the backfield.
 - Mike Evans: Active vs the Rams, per the 49ers.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Jarran Reed: Toe; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
-- Blake Fisher: Hamstring; questionable to return vs Washington, per the Texans.
+- Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
 
 ## Recent headlines
 
+- NO: Saints QB Tyler Shough (right shoulder, AC joint) is not expected back for Week 15 vs Tampa Bay, per Kellen Moore via Nick Underhill. Spencer Rattler is expected to start again. (Nick Underhill, Dec 13)
+- DET: Lions RB Sione Vaki, who was ruled out vs Tennessee with ribs and neck injuries, has cleared the concussion protocol but will have more testing on his ribs Monday, per Dave Birkett. Birkett reports the concern is possible rib cartilage damage, and Vaki could miss some time. (Dave Birkett, Dec 13)
+- DET: Lions rookie RT Blake Miller has a knee injury. Dan Campbell said "it's just knee pain" for now, with tests Monday, per Dave Birkett. (Dave Birkett, Dec 13)
 - DET: Lions RB Sione Vaki (ribs/neck) has been downgraded to out after filling in for Jahmyr Gibbs, per Ian Rapoport. Isiah Pacheco takes over the backfield. (Ian Rapoport, Dec 13)
 - KC: Chiefs QB Patrick Mahomes was grabbing at the back of his leg after a run, apparently at his left hamstring, per Ian Rapoport. (Ian Rapoport, Dec 13)
 - BAL: Ravens CB Nate Wiggins was carted off in the 4th quarter vs Tampa Bay after colliding with Buccaneers WR Ted Hurst. The team said he is being evaluated for a concussion, per the Baltimore Sun. (Baltimore Sun, Dec 13)
@@ -195,9 +196,6 @@
 - CHI: Bears pass rusher Austin Booker (oblique) is questionable to return at Miami, per Cassie Carlson. (Cassie Carlson, Dec 13)
 - DET: Lions RB Sione Vaki, starting with Jahmyr Gibbs out, is questionable to return vs Tennessee with ribs and neck injuries, per the Lions via Adam Schefter. Isiah Pacheco is next in line. (Adam Schefter, Dec 13)
 - LV: Raiders TE Brock Bowers (ankle) is active vs the Chargers, per Mike Garafolo. (Mike Garafolo, Dec 13)
-- SF: 49ers WRs Deebo Samuel and Mike Evans are both active vs the Rams, per the 49ers. WR Jacob Cowing is inactive, so San Francisco will use a new punt returner. (San Francisco 49ers and Rob Lowder, Dec 13)
-- CLE: Browns rookie WR Denzel Boston has been ruled out vs Atlanta with a concussion, per Ian Rapoport. (Ian Rapoport, Dec 13)
-- IND: Colts CB Sauce Gardner (neck) has been ruled out at Philadelphia, per Ian Rapoport. (Ian Rapoport, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
