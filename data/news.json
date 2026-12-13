@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 12:20 PM ET",
+ "asof": "Sun, Dec 13, 1:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -78,7 +78,7 @@
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
   "Cam Skattebo": "Calf; missed the 49ers game. Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
-  "Bhayshul Tuten": "Foot/ankle; questionable for Monday night vs Pittsburgh. Coen says he's \"definitely close.\"",
+  "Bhayshul Tuten": "Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).",
   "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
   "Brenton Strange": "Concussion; missed the Bears game.",
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
@@ -131,9 +131,24 @@
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Darren Waller": "Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.",
-  "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport."
+  "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
+  "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport."
  },
  "items": [
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams QB Matthew Stafford is playing through a UCL sprain in his throwing elbow, per Ian Rapoport. He hasn't missed a game, but the injury needs ice and treatment every week, a real concern for the Rams at San Francisco today.",
+   "src": "Ian Rapoport, Dec 13",
+   "url": "https://x.com/RapSheet/status/2132169750012920189"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars RB Bhayshul Tuten (foot/ankle) is likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders Ian Rapoport and Mike Garafolo.",
+   "src": "NFL GameDay Insiders (Ian Rapoport and Mike Garafolo), Dec 13",
+   "url": "https://x.com/RapSheet/status/2132169076340371748"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -2999,6 +3014,15 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "pos": "QB",
+   "game": "2026_14_LA_SF",
+   "status": "Playing through UCL sprain",
+   "note": "UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week.",
+   "src": "Ian Rapoport, Dec 13"
+  },
+  {
    "player": "Tommy DeVito",
    "team": "NE",
    "pos": "QB",
@@ -3102,9 +3126,9 @@
    "team": "JAX",
    "pos": "RB",
    "game": "2026_14_PIT_JAX",
-   "status": "Questionable",
-   "note": "Foot/ankle; Coen says he's \"definitely close.\"",
-   "src": "Adam Schefter and Jaguars Wire, Dec 12"
+   "status": "Likely back",
+   "note": "Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders.",
+   "src": "Ian Rapoport and Mike Garafolo, Dec 13"
   },
   {
    "player": "J.K. Dobbins",
