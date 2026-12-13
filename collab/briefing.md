@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 13, 2:11 PM ET)
+# Model briefing (updated Sun, Dec 13, 3:15 PM ET)
 
 - Picking winners this season: 135-58. Betting favorites on the same games: 131-62.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
@@ -7,20 +7,20 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 63% | -0.3 | -3.5 | 37.6 | 37.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 11% | 10% | -15.9 | +16.5 | 41.8 | 39.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 38% | -5.5 | +3.0 | 41.5 | 43.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 40% | +0.1 | +3.0 | 42.7 | 44.5 |
-| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 56% | 59% | +1.9 | -3.0 | 39.4 | 41.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 46% | -1.1 | +2.5 | 48.9 | 49.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 71% | +9.1 | -6.0 | 44.7 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 46% | 55% | -1.3 | -2.5 | 43.4 | 43.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 48% | 63% | -0.7 | -3.5 | 37.9 | 37.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 12% | 10% | -15.1 | +16.5 | 41.5 | 39.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 38% | -5.5 | +3.0 | 41.6 | 43.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 40% | +0.1 | +3.0 | 42.8 | 44.5 |
+| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 57% | 59% | +2.2 | -3.0 | 39.6 | 41.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 46% | -1.1 | +2.5 | 48.4 | 49.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 74% | 71% | +8.3 | -6.0 | 44.7 | 45.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 46% | 55% | -1.3 | -2.5 | 43.5 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 89% | 81% | +15.7 | -9.5 | 52.0 | 53.5 |
-| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 60% | +0.6 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 67% | +3.1 | -4.5 | 48.6 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.3 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.5 | 51.5 |
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.9 | 37.5 |
+| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 67% | +3.1 | -4.5 | 48.8 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.7 | 39.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 48.1 | 51.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.2 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -275,7 +275,7 @@
 - Myles Garrett: Hamstring; questionable, trending toward playing at San Francisco.
 - Brandon Aiyuk: Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
-- Deebo Samuel: Shoulder; missed the Giants game.
+- Deebo Samuel: Shoulder; active vs the Rams, per the 49ers.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
 - Andy Dalton: Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).
 - Jayden Daniels: Ankle; full practices Thursday and Friday, no game designation.
@@ -302,7 +302,7 @@
 - Kyle Pitts: Foot; active for Sunday at Cleveland, per Schefter.
 - David Montgomery: Out for Week 14 (foot); Woody Marks leads Houston's backfield.
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
-- Brock Bowers: Ankle; questionable, but Kubiak expects him to play vs the Chargers.
+- Brock Bowers: Ankle; active vs the Chargers, per Garafolo.
 - Dylan Sampson: Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).
 - Josh Jacobs: Finger/ankle; questionable for Sunday night vs Buffalo.
 - Gavin Bartholomew: MCL sprain; will miss time over the next few weeks, per Rapoport.
@@ -311,34 +311,40 @@
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Rashod Bateman: Illness; doubtful for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
-- Tre' Harris: Back; questionable for Sunday at Las Vegas.
+- Tre' Harris: Back; inactive at Las Vegas, per ESPN.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Darren Waller: Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
-- Denzel Boston: Concussion evaluation; went to the locker room in the 2Q vs Atlanta with the concussion specialist and is questionable to return, per Cabot and Rotoworld.
+- Denzel Boston: Concussion; ruled out vs Atlanta, per Rapoport.
 - Sam Cosmi: Ankle; limped to the locker room vs Houston and is questionable to return, per Garafolo and the Commanders.
-- Sauce Gardner: Neck; questionable to return at Philadelphia, per Brooks Kubena.
+- Sauce Gardner: Neck; ruled out at Philadelphia, per Rapoport.
 - Stephen Carlson: Knee; doubtful to return at Miami, per Bears PR.
-- Jalyx Hunt: Hand; questionable to return vs the Colts, per NBC Sports Philadelphia.
+- Jalyx Hunt: Hand; ruled out vs the Colts, per John McMullen.
 - Justin Strnad: Shoulder; questionable to return vs the Jets, per Romi Bean.
 - Chukwuebuka Godrick: Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle.
+- Sione Vaki: Ribs and neck; questionable to return vs Tennessee after starting with Jahmyr Gibbs out, per the Lions via Schefter. Isiah Pacheco is next in line.
+- Mike Evans: Active vs the Rams, per the 49ers.
+- Devin Bush: Knee; carted off at Miami and ruled out, per Garafolo.
+- Devin Lloyd: Groin; ruled out vs New Orleans, per Pro Football Talk.
+- Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
+- Jarran Reed: Toe; inactive vs the Giants, per Brady Henderson.
 
 ## Recent headlines
 
+- DET: Lions RB Sione Vaki, starting with Jahmyr Gibbs out, is questionable to return vs Tennessee with ribs and neck injuries, per the Lions via Adam Schefter. Isiah Pacheco is next in line. (Adam Schefter, Dec 13)
+- LV: Raiders TE Brock Bowers (ankle) is active vs the Chargers, per Mike Garafolo. (Mike Garafolo, Dec 13)
+- SF: 49ers WRs Deebo Samuel and Mike Evans are both active vs the Rams, per the 49ers. WR Jacob Cowing is inactive, so San Francisco will use a new punt returner. (San Francisco 49ers and Rob Lowder, Dec 13)
+- CLE: Browns rookie WR Denzel Boston has been ruled out vs Atlanta with a concussion, per Ian Rapoport. (Ian Rapoport, Dec 13)
+- IND: Colts CB Sauce Gardner (neck) has been ruled out at Philadelphia, per Ian Rapoport. (Ian Rapoport, Dec 13)
+- CHI: Bears LB Devin Bush was carted off with a knee injury at Miami and quickly ruled out, per Mike Garafolo. (Mike Garafolo, Dec 13)
+- PHI: Eagles OLB Jalyx Hunt has been ruled out vs the Colts with his hand injury, with Mason Reiger getting some run on the edge, per John McMullen. (John McMullen, Dec 13)
+- CAR: Panthers LB Devin Lloyd has been ruled out vs New Orleans with a groin injury, per Pro Football Talk. (Pro Football Talk, Dec 13)
+- LAC: Chargers WR Tre' Harris (back) is inactive at Las Vegas, per ESPN. (ESPN, Dec 13)
+- SEA: Seahawks RT Abe Lucas (ankle) and DT Jarran Reed (toe) are inactive vs the Giants, along with CB Nehemiah Pritchett (hamstring), per Brady Henderson. (Brady Henderson, Dec 13)
 - DEN: Broncos LB Justin Strnad (shoulder) is questionable to return vs the Jets after heading to the locker room, per Romi Bean. (Romi Bean, Dec 13)
 - IND: Colts CB Sauce Gardner (neck) is questionable to return at Philadelphia, per Brooks Kubena. (Brooks Kubena, Dec 13)
-- CLE: Browns rookie WR Denzel Boston went to the locker room in the 2Q vs Atlanta with the concussion specialist, per Mary Kay Cabot, and is questionable to return, per Rotoworld. The Browns said he is being evaluated for a concussion. (Mary Kay Cabot and Rotoworld, Dec 13)
-- PHI: Eagles OLB Jalyx Hunt (hand) is questionable to return vs the Colts, per NBC Sports Philadelphia. (NBC Sports Philadelphia, Dec 13)
-- CHI: Bears TE Stephen Carlson (knee) is doubtful to return at Miami, per Bears PR. (Bears PR, Dec 13)
-- WAS: Commanders WR Dyami Brown (knee) is questionable to return vs Houston, per Mike Garafolo. (Mike Garafolo, Dec 13)
-- WAS: Commanders G Sam Cosmi (ankle) limped to the locker room vs Houston, per Mike Garafolo, and is questionable to return, per the Commanders. (Mike Garafolo and the Commanders, Dec 13)
-- MIA: Dolphins RT Chukwuebuka Godrick (elbow) is questionable to return vs Chicago, per the Dolphins. He exited in the 1Q while starting in place of Austin Jackson, and Caedan Wallace replaced him at right tackle. (Miami Dolphins, Dec 13)
-- LA: Rams QB Matthew Stafford is playing through a UCL sprain in his throwing elbow, per Ian Rapoport. He hasn't missed a game, but the injury needs ice and treatment every week, a real concern for the Rams at San Francisco today. (Ian Rapoport, Dec 13)
-- JAX: Jaguars RB Bhayshul Tuten (foot/ankle) is likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders Ian Rapoport and Mike Garafolo. (NFL GameDay Insiders (Ian Rapoport and Mike Garafolo), Dec 13)
-- DET: Lions RB Jahmyr Gibbs (ankle) is officially out vs Tennessee. Sione Vaki and Isiah Pacheco, who is active, carry Detroit's backfield, per Adam Schefter. Dave Birkett confirmed the ankle. (Adam Schefter and Dave Birkett, Dec 13)
-- CHI: Bears RB D'Andre Swift (knee) is out for Sunday at Miami, per Adam Schefter. (Adam Schefter, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
