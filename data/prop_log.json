@@ -8253,7 +8253,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8282,7 +8282,7 @@
   "close_bid": 0.55,
   "close_ask": 0.56,
   "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8310,7 +8310,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8335,10 +8335,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037238",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8363,10 +8363,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040162",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8394,7 +8394,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8422,7 +8422,7 @@
   "close_bid": 0.57,
   "close_ask": 0.58,
   "close": 0.575,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8450,7 +8450,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_ATL_CLE",
@@ -8478,7 +8478,7 @@
   "close_bid": 0.41,
   "close_ask": 0.42,
   "close": 0.415,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8507,7 +8507,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8533,10 +8533,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036264",
-  "close_bid": 0.42,
+  "close_bid": 0.44,
   "close_ask": 0.45,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8564,7 +8564,7 @@
   "close_bid": 0.48,
   "close_ask": 0.5,
   "close": 0.49,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8590,9 +8590,9 @@
   "profit": null,
   "pid": "00-0038124",
   "close_bid": 0.5,
-  "close_ask": 0.52,
-  "close": 0.51,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8617,10 +8617,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034827",
-  "close_bid": 0.48,
+  "close_bid": 0.49,
   "close_ask": 0.51,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.5,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8645,10 +8645,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038933",
-  "close_bid": 0.44,
+  "close_bid": 0.45,
   "close_ask": 0.46,
-  "close": 0.45,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8674,9 +8674,9 @@
   "profit": null,
   "pid": "00-0037248",
   "close_bid": 0.39,
-  "close_ask": 0.41,
-  "close": 0.4,
-  "close_at": "2026-12-12 19:52",
+  "close_ask": 0.4,
+  "close": 0.395,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8705,7 +8705,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8731,9 +8731,9 @@
   "profit": null,
   "pid": "00-0040667",
   "close_bid": 0.51,
-  "close_ask": 0.53,
-  "close": 0.52,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8761,7 +8761,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8786,10 +8786,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037248",
-  "close_bid": 0.45,
+  "close_bid": 0.46,
   "close_ask": 0.47,
-  "close": 0.46,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.465,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8814,10 +8814,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034857",
-  "close_bid": 0.52,
-  "close_ask": 0.54,
-  "close": 0.53,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8842,10 +8842,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040142",
-  "close_bid": 0.34,
-  "close_ask": 0.37,
-  "close": 0.355,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.37,
+  "close_ask": 0.39,
+  "close": 0.38,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8872,9 +8872,9 @@
   "profit": null,
   "pid": "00-0039918",
   "close_bid": 0.54,
-  "close_ask": 0.56,
-  "close": 0.55,
-  "close_at": "2026-12-12 19:52",
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8900,10 +8900,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039874",
-  "close_bid": 0.41,
-  "close_ask": 0.42,
-  "close": 0.415,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.42,
+  "close_ask": 0.44,
+  "close": 0.43,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8929,10 +8929,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0032464",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -8958,10 +8958,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040236",
-  "close_bid": 0.38,
-  "close_ask": 0.39,
-  "close": 0.385,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_CHI_MIA",
@@ -8986,10 +8986,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040735",
-  "close_bid": 0.52,
+  "close_bid": 0.51,
   "close_ask": 0.53,
-  "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.52,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_CHI_MIA",
@@ -9014,10 +9014,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039919",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -9043,10 +9043,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0035039",
-  "close_bid": 0.52,
+  "close_bid": 0.51,
   "close_ask": 0.53,
-  "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.52,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_CHI_MIA",
@@ -9071,10 +9071,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039918",
-  "close_bid": 0.56,
-  "close_ask": 0.57,
-  "close": 0.565,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_CHI_MIA",
@@ -9099,10 +9099,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039874",
-  "close_bid": 0.47,
-  "close_ask": 0.48,
-  "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_CHI_MIA",
@@ -9127,10 +9127,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040236",
-  "close_bid": 0.53,
-  "close_ask": 0.55,
-  "close": 0.54,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.68,
+  "close_ask": 0.69,
+  "close": 0.685,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9158,7 +9158,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9183,10 +9183,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0030565",
-  "close_bid": 0.5,
-  "close_ask": 0.51,
-  "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9214,7 +9214,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -9240,10 +9240,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039794",
-  "close_bid": 0.38,
-  "close_ask": 0.39,
-  "close": 0.385,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.4,
+  "close_ask": 0.41,
+  "close": 0.405,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9271,7 +9271,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9299,7 +9299,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9327,7 +9327,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9355,7 +9355,7 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9383,7 +9383,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -9412,7 +9412,7 @@
   "close_bid": 0.41,
   "close_ask": 0.42,
   "close": 0.415,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9437,10 +9437,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0041511",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -9466,10 +9466,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040134",
-  "close_bid": 0.43,
+  "close_bid": 0.44,
   "close_ask": 0.45,
-  "close": 0.44,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9497,7 +9497,7 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9525,7 +9525,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -9554,7 +9554,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9579,10 +9579,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0030565",
-  "close_bid": 0.46,
-  "close_ask": 0.47,
-  "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_DEN_NYJ",
@@ -9607,10 +9607,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0041496",
-  "close_bid": 0.48,
-  "close_ask": 0.49,
-  "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9635,10 +9635,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039163",
-  "close_bid": 0.57,
-  "close_ask": 0.58,
-  "close": 0.575,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.56,
+  "close_ask": 0.57,
+  "close": 0.565,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9666,7 +9666,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9691,10 +9691,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0033699",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.43,
+  "close_ask": 0.44,
+  "close": 0.435,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9722,7 +9722,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9750,7 +9750,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9778,7 +9778,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9806,7 +9806,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9831,10 +9831,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0031588",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9859,10 +9859,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040583",
-  "close_bid": 0.49,
-  "close_ask": 0.51,
-  "close": 0.5,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9887,10 +9887,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038618",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9918,7 +9918,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9943,10 +9943,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039163",
-  "close_bid": 0.55,
-  "close_ask": 0.57,
-  "close": 0.56,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -9971,10 +9971,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040242",
-  "close_bid": 0.45,
-  "close_ask": 0.46,
-  "close": 0.455,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10000,10 +10000,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039910",
-  "close_bid": 0.54,
-  "close_ask": 0.55,
-  "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.55,
+  "close_ask": 0.56,
+  "close": 0.555,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_HOU_WAS",
@@ -10028,10 +10028,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040583",
-  "close_bid": 0.46,
-  "close_ask": 0.47,
-  "close": 0.465,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10057,10 +10057,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039164",
-  "close_bid": 0.46,
-  "close_ask": 0.47,
-  "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10086,9 +10086,9 @@
   "profit": null,
   "pid": "00-0039398",
   "close_bid": 0.55,
-  "close_ask": 0.56,
-  "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.57,
+  "close": 0.56,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10113,10 +10113,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036912",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10142,9 +10142,9 @@
   "profit": null,
   "pid": "00-0036223",
   "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.46,
+  "close": 0.45,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10172,7 +10172,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10200,7 +10200,7 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10225,10 +10225,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034844",
-  "close_bid": 0.37,
-  "close_ask": 0.38,
-  "close": 0.375,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.36,
+  "close_ask": 0.37,
+  "close": 0.365,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10257,7 +10257,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10282,10 +10282,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039164",
-  "close_bid": 0.46,
-  "close_ask": 0.47,
-  "close": 0.465,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10311,10 +10311,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039398",
-  "close_bid": 0.5,
-  "close_ask": 0.51,
-  "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.48,
+  "close_ask": 0.49,
+  "close": 0.485,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10342,7 +10342,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10368,10 +10368,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034844",
-  "close_bid": 0.45,
-  "close_ask": 0.46,
-  "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.46,
+  "close_ask": 0.47,
+  "close": 0.465,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_IND_PHI",
@@ -10399,7 +10399,7 @@
   "close_bid": 0.4,
   "close_ask": 0.41,
   "close": 0.405,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10425,10 +10425,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036442",
-  "close_bid": 0.48,
-  "close_ask": 0.49,
-  "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10456,7 +10456,7 @@
   "close_bid": 0.43,
   "close_ask": 0.44,
   "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10484,7 +10484,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10512,7 +10512,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10540,7 +10540,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10566,10 +10566,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036900",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10598,7 +10598,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10626,7 +10626,7 @@
   "close_bid": 0.44,
   "close_ask": 0.45,
   "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10651,10 +10651,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039067",
-  "close_bid": 0.55,
-  "close_ask": 0.56,
-  "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10682,7 +10682,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10710,7 +10710,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10738,7 +10738,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10767,7 +10767,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10792,10 +10792,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0041013",
-  "close_bid": 0.52,
-  "close_ask": 0.53,
-  "close": 0.525,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.53,
+  "close_ask": 0.54,
+  "close": 0.535,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -10821,10 +10821,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036442",
-  "close_bid": 0.43,
-  "close_ask": 0.44,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10850,9 +10850,9 @@
   "profit": null,
   "pid": "00-0038134",
   "close_bid": 0.47,
-  "close_ask": 0.48,
-  "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.49,
+  "close": 0.48,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10880,7 +10880,7 @@
   "close_bid": 0.44,
   "close_ask": 0.45,
   "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_KC_CIN",
@@ -10908,7 +10908,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -10933,10 +10933,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0041562",
-  "close_bid": 0.55,
-  "close_ask": 0.56,
-  "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.56,
+  "close_ask": 0.57,
+  "close": 0.565,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -10961,10 +10961,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036355",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -10989,10 +10989,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040122",
-  "close_bid": 0.54,
-  "close_ask": 0.55,
-  "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11020,7 +11020,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11045,10 +11045,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040729",
-  "close_bid": 0.43,
-  "close_ask": 0.44,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11077,7 +11077,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11105,7 +11105,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11133,7 +11133,7 @@
   "close_bid": 0.4,
   "close_ask": 0.41,
   "close": 0.405,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11160,9 +11160,9 @@
   "profit": null,
   "pid": "00-0038544",
   "close_bid": 0.53,
-  "close_ask": 0.55,
-  "close": 0.54,
-  "close_at": "2026-12-12 19:52",
+  "close_ask": 0.54,
+  "close": 0.535,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11191,7 +11191,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11219,7 +11219,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11248,7 +11248,7 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11276,7 +11276,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11304,7 +11304,7 @@
   "close_bid": 0.55,
   "close_ask": 0.56,
   "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11332,7 +11332,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LAC_LV",
@@ -11360,7 +11360,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11388,7 +11388,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11413,10 +11413,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0026498",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11444,7 +11444,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11470,10 +11470,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0033280",
-  "close_bid": 0.56,
-  "close_ask": 0.57,
-  "close": 0.565,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.55,
+  "close_ask": 0.56,
+  "close": 0.555,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11498,10 +11498,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036244",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.55,
+  "close_ask": 0.56,
+  "close": 0.555,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11529,7 +11529,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11554,10 +11554,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040590",
-  "close_bid": 0.48,
-  "close_ask": 0.49,
-  "close": 0.485,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11583,10 +11583,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037840",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11614,7 +11614,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11642,7 +11642,7 @@
   "close_bid": 0.44,
   "close_ask": 0.45,
   "close": 0.445,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11668,10 +11668,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037834",
-  "close_bid": 0.54,
-  "close_ask": 0.55,
-  "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.55,
+  "close_ask": 0.56,
+  "close": 0.555,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11696,10 +11696,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0033280",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.43,
+  "close_ask": 0.44,
+  "close": 0.435,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_LA_SF",
@@ -11724,10 +11724,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037840",
-  "close_bid": 0.45,
+  "close_bid": 0.44,
   "close_ask": 0.46,
-  "close": 0.455,
-  "close_at": "2026-12-12 19:52",
+  "close": 0.45,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11753,10 +11753,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039150",
-  "close_bid": 0.51,
-  "close_ask": 0.52,
-  "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11781,10 +11781,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039376",
-  "close_bid": 0.45,
-  "close_ask": 0.46,
-  "close": 0.455,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -11813,7 +11813,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11838,10 +11838,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036555",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11869,7 +11869,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11894,10 +11894,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039491",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.48,
+  "close_ask": 0.49,
+  "close": 0.485,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11925,7 +11925,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11951,9 +11951,9 @@
   "profit": null,
   "pid": "00-0035644",
   "close_bid": 0.54,
-  "close_ask": 0.56,
-  "close": 0.55,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -11979,9 +11979,9 @@
   "profit": null,
   "pid": "00-0040124",
   "close_bid": 0.48,
-  "close_ask": 0.5,
-  "close": 0.49,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.49,
+  "close": 0.485,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12006,10 +12006,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037005",
-  "close_bid": 0.5,
-  "close_ask": 0.51,
-  "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12034,10 +12034,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036973",
-  "close_bid": 0.49,
+  "close_bid": 0.48,
   "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.49,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12062,10 +12062,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039373",
-  "close_bid": 0.46,
-  "close_ask": 0.47,
-  "close": 0.465,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12094,7 +12094,7 @@
   "close_bid": 0.43,
   "close_ask": 0.44,
   "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12119,10 +12119,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039344",
-  "close_bid": 0.43,
-  "close_ask": 0.44,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12148,9 +12148,9 @@
   "profit": null,
   "pid": "00-0039376",
   "close_bid": 0.52,
-  "close_ask": 0.54,
-  "close": 0.53,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NO_CAR",
@@ -12178,7 +12178,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12207,7 +12207,7 @@
   "close_bid": 0.42,
   "close_ask": 0.43,
   "close": 0.425,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12236,7 +12236,7 @@
   "close_bid": 0.44,
   "close_ask": 0.45,
   "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12264,7 +12264,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12292,7 +12292,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12320,7 +12320,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12348,7 +12348,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12373,10 +12373,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037838",
-  "close_bid": 0.54,
-  "close_ask": 0.55,
-  "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.53,
+  "close_ask": 0.54,
+  "close": 0.535,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12401,10 +12401,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038543",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.48,
+  "close_ask": 0.49,
+  "close": 0.485,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12431,9 +12431,9 @@
   "profit": null,
   "pid": "00-0041042",
   "close_bid": 0.5,
-  "close_ask": 0.52,
-  "close": 0.51,
-  "close_at": "2026-12-12 19:52"
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12461,7 +12461,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12490,7 +12490,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12515,10 +12515,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039165",
-  "close_bid": 0.43,
-  "close_ask": 0.44,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.41,
+  "close_ask": 0.42,
+  "close": 0.415,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12546,7 +12546,7 @@
   "close_bid": 0.57,
   "close_ask": 0.58,
   "close": 0.575,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12572,10 +12572,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039923",
-  "close_bid": 0.48,
-  "close_ask": 0.49,
-  "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.47,
+  "close_ask": 0.48,
+  "close": 0.475,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12600,10 +12600,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034869",
-  "close_bid": 0.43,
+  "close_bid": 0.44,
   "close_ask": 0.45,
-  "close": 0.44,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_NYG_SEA",
@@ -12628,10 +12628,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039165",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.42,
+  "close_ask": 0.43,
+  "close": 0.425,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12656,10 +12656,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034771",
-  "close_bid": 0.54,
-  "close_ask": 0.56,
-  "close": 0.55,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.52,
+  "close_ask": 0.54,
+  "close": 0.53,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12684,10 +12684,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036971",
-  "close_bid": 0.5,
-  "close_ask": 0.52,
-  "close": 0.51,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.53,
+  "close": 0.52,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12712,10 +12712,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0035640",
-  "close_bid": 0.51,
+  "close_bid": 0.49,
   "close_ask": 0.53,
-  "close": 0.52,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.51,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12743,7 +12743,7 @@
   "close_bid": 0.42,
   "close_ask": 0.44,
   "close": 0.43,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12771,7 +12771,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12796,10 +12796,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036252",
-  "close_bid": 0.59,
-  "close_ask": 0.6,
-  "close": 0.595,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.58,
+  "close_ask": 0.59,
+  "close": 0.585,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12825,10 +12825,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036894",
-  "close_bid": 0.5,
+  "close_bid": 0.52,
   "close_ask": 0.53,
-  "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12853,10 +12853,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037228",
-  "close_bid": 0.43,
-  "close_ask": 0.44,
-  "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.44,
+  "close_ask": 0.45,
+  "close": 0.445,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12884,7 +12884,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -12912,7 +12912,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -12937,10 +12937,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0033119",
-  "close_bid": 0.45,
-  "close_ask": 0.46,
-  "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.42,
+  "close_ask": 0.43,
+  "close": 0.425,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -12965,10 +12965,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039361",
-  "close_bid": 0.48,
+  "close_bid": 0.47,
   "close_ask": 0.49,
-  "close": 0.485,
-  "close_at": "2026-12-12 19:52",
+  "close": 0.48,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -12994,10 +12994,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038129",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13026,7 +13026,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13051,10 +13051,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040129",
-  "close_bid": 0.55,
-  "close_ask": 0.56,
-  "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.56,
+  "close_ask": 0.57,
+  "close": 0.565,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13082,7 +13082,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13107,10 +13107,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034753",
-  "close_bid": 0.5,
-  "close_ask": 0.51,
-  "close": 0.505,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13135,10 +13135,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0041048",
-  "close_bid": 0.52,
-  "close_ask": 0.53,
-  "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13166,7 +13166,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13192,10 +13192,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034855",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13224,7 +13224,7 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13252,7 +13252,7 @@
   "close_bid": 0.53,
   "close_ask": 0.54,
   "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TB_BAL",
@@ -13280,7 +13280,7 @@
   "close_bid": 0.48,
   "close_ask": 0.49,
   "close": 0.485,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13305,10 +13305,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040676",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-12 19:52",
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13334,10 +13334,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0033106",
-  "close_bid": 0.56,
-  "close_ask": 0.57,
-  "close": 0.565,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.57,
+  "close_ask": 0.58,
+  "close": 0.575,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13365,7 +13365,7 @@
   "close_bid": 0.55,
   "close_ask": 0.56,
   "close": 0.555,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13393,7 +13393,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13419,10 +13419,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040170",
-  "close_bid": 0.52,
-  "close_ask": 0.53,
-  "close": 0.525,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13447,10 +13447,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037240",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.52,
+  "close_ask": 0.53,
+  "close": 0.525,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13475,10 +13475,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0039065",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-12 19:52"
+  "close_bid": 0.55,
+  "close_ask": 0.56,
+  "close": 0.555,
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13506,7 +13506,7 @@
   "close_bid": 0.56,
   "close_ask": 0.57,
   "close": 0.565,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13531,10 +13531,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040522",
-  "close_bid": 0.49,
+  "close_bid": 0.48,
   "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-12 19:52",
+  "close": 0.49,
+  "close_at": "2026-12-13 08:37",
   "clv": 0.0
  },
  {
@@ -13563,7 +13563,7 @@
   "close_bid": 0.43,
   "close_ask": 0.44,
   "close": 0.435,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  },
  {
   "game": "2026_14_TEN_DET",
@@ -13591,6 +13591,6 @@
   "close_bid": 0.45,
   "close_ask": 0.46,
   "close": 0.455,
-  "close_at": "2026-12-12 19:52"
+  "close_at": "2026-12-13 08:37"
  }
 ]

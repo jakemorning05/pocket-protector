@@ -1,29 +1,37 @@
-# Latest social pack: Saturday, Week 14 (Sat Dec 12, 12:03 PM ET)
+# Latest social pack: Sunday, Week 14 (Sun Dec 13, 8:39 AM ET)
 
-**When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
+**When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week14_edge_picks
+## Substack draft: sunday-week-14
 
-1 image: x/week14_edge_picks.png
+In collab/substack/sunday-week-14.md, ready to paste into Substack.
+
+## X card: week14_sunday
+
+1 image: x/week14_sunday.png
 
 Caption:
 
 ```
-Week 14 model edge picks 📈 Biggest gaps between our model and the line:
+Lineups lock at 1 PM ET 🔒
 
-• DET −10 (6.2 pts)
-• TB +2.5 (4.4 pts)
-• CAR −5.5 (3.9 pts)
-• ATL +3 (3.3 pts)
-• WAS +3 (3.1 pts)
+Ruled out: Malik Willis, Deshaun Watson, Jalen Hurts and more
+Survivor: the model’s safest pick is the Bears (90%)
 
-For fun, not advice. Full board: https://pocketprotector.live/#betting
+Every injury swing and projection: https://pocketprotector.live/#injuries
 ```
 
-## Not built
+## TikTok: sunday
 
-- ⚠️ start / sit carousel: RuntimeError: not enough players (1 start, 3 sit)
+1 image: tiktok-sunday/week14-sunday-lineup-check.png
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sat).
+Caption:
+
+```
+Sunday lineup check 🚨 Who’s out for Week 14, who to pivot to, and who’s a game-time call. Who are you starting? Every injury: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week14
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sun).

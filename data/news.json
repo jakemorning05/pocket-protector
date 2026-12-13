@@ -2589,6 +2589,14 @@
    "snap": 1.0
   },
   {
+   "team": "JAX",
+   "name": "Parker Washington",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.76
+  },
+  {
    "team": "KC",
    "name": "Tyquan Thornton",
    "pos": "WR",

@@ -7,20 +7,20 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 61% | -0.3 | -3.0 | 38.1 | 35.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 9% | -16.5 | +17.5 | 42.6 | 40.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 40% | -5.5 | +3.0 | 41.7 | 43.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 42% | +0.1 | +3.0 | 42.8 | 45.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 60% | -0.3 | -3.0 | 37.8 | 36.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 9% | -16.5 | +16.5 | 41.7 | 39.5 |
+| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 41% | -5.5 | +3.0 | 41.6 | 43.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 40% | +0.1 | +3.0 | 42.6 | 45.5 |
 | IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 56% | 58% | +1.9 | -3.0 | 39.7 | 42.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 48.6 | 48.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 77% | 69% | +9.4 | -5.5 | 45.3 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 44% | 55% | -1.9 | -2.5 | 44.0 | 43.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 43% | -1.1 | +2.5 | 48.5 | 48.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 77% | 69% | +9.4 | -5.5 | 44.5 | 44.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 44% | 55% | -1.9 | -2.5 | 43.7 | 43.5 |
 | TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 90% | 82% | +16.2 | -9.5 | 52.0 | 53.5 |
-| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 62% | +0.6 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 69% | +3.1 | -5.5 | 48.5 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 40.8 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.3 | 50.5 |
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 74% | 72% | +8.5 | -6.5 | 42.5 | 37.5 |
+| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 61% | +0.6 | -3.0 | 45.7 | 43.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -5.5 | 48.8 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.1 | 39.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.4 | 51.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 72% | +8.8 | -6.5 | 42.3 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 

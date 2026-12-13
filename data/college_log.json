@@ -2423,7 +2423,11 @@
   "p": 0.549,
   "pick": "Army",
   "line": 2.5,
-  "logged": "Wed Dec 9, 4:27 PM ET"
+  "logged": "Wed Dec 9, 4:27 PM ET",
+  "as": 24,
+  "hs": 27,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874403,
@@ -2448,5 +2452,17 @@
   "pick": "North Texas",
   "line": -11.5,
   "logged": "Sat Dec 12, 4:07 PM ET"
+ },
+ {
+  "id": 401932016,
+  "wk": 21,
+  "day": "2026-12-16",
+  "a": "South Alabama",
+  "h": "Fresno State",
+  "m": 7.9,
+  "p": 0.696,
+  "pick": "Fresno State",
+  "line": -4.0,
+  "logged": "Sun Dec 13, 8:37 AM ET"
  }
 ]
