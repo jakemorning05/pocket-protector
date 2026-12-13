@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 1:17 PM ET",
+ "asof": "Sun, Dec 13, 2:11 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -63,7 +63,7 @@
   "Jalen Milroe": "Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.",
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
-  "Dyami Brown": "Back at practice, per PFT.",
+  "Dyami Brown": "Knee; questionable to return vs Houston, per Garafolo.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
   "Isiah Pacheco": "Active vs Tennessee; pairs with Sione Vaki in the backfield with Jahmyr Gibbs (ankle) out.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
@@ -132,9 +132,72 @@
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Darren Waller": "Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
-  "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport."
+  "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
+  "Denzel Boston": "Concussion evaluation; went to the locker room in the 2Q vs Atlanta with the concussion specialist and is questionable to return, per Cabot and Rotoworld.",
+  "Sam Cosmi": "Ankle; limped to the locker room vs Houston and is questionable to return, per Garafolo and the Commanders.",
+  "Sauce Gardner": "Neck; questionable to return at Philadelphia, per Brooks Kubena.",
+  "Stephen Carlson": "Knee; doubtful to return at Miami, per Bears PR.",
+  "Jalyx Hunt": "Hand; questionable to return vs the Colts, per NBC Sports Philadelphia.",
+  "Justin Strnad": "Shoulder; questionable to return vs the Jets, per Romi Bean.",
+  "Chukwuebuka Godrick": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle."
  },
  "items": [
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Broncos LB Justin Strnad (shoulder) is questionable to return vs the Jets after heading to the locker room, per Romi Bean.",
+   "src": "Romi Bean, Dec 13",
+   "url": "https://x.com/Romi_Bean/status/2132190775719137557"
+  },
+  {
+   "team": "IND",
+   "tag": "Injury",
+   "text": "Colts CB Sauce Gardner (neck) is questionable to return at Philadelphia, per Brooks Kubena.",
+   "src": "Brooks Kubena, Dec 13",
+   "url": "https://x.com/BKubena/status/2132190090332103063"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns rookie WR Denzel Boston went to the locker room in the 2Q vs Atlanta with the concussion specialist, per Mary Kay Cabot, and is questionable to return, per Rotoworld. The Browns said he is being evaluated for a concussion.",
+   "src": "Mary Kay Cabot and Rotoworld, Dec 13",
+   "url": "https://x.com/MaryKayCabot/status/2132187031459758475"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles OLB Jalyx Hunt (hand) is questionable to return vs the Colts, per NBC Sports Philadelphia.",
+   "src": "NBC Sports Philadelphia, Dec 13",
+   "url": "https://x.com/NBCSPhilly/status/2132183426564301139"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears TE Stephen Carlson (knee) is doubtful to return at Miami, per Bears PR.",
+   "src": "Bears PR, Dec 13",
+   "url": "https://x.com/BearsPR/status/2132177673296433540"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders WR Dyami Brown (knee) is questionable to return vs Houston, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 13",
+   "url": "https://x.com/MikeGarafolo/status/2132181697877975072"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders G Sam Cosmi (ankle) limped to the locker room vs Houston, per Mike Garafolo, and is questionable to return, per the Commanders.",
+   "src": "Mike Garafolo and the Commanders, Dec 13",
+   "url": "https://x.com/MikeGarafolo/status/2132181697877975072"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins RT Chukwuebuka Godrick (elbow) is questionable to return vs Chicago, per the Dolphins. He exited in the 1Q while starting in place of Austin Jackson, and Caedan Wallace replaced him at right tackle.",
+   "src": "Miami Dolphins, Dec 13",
+   "url": "https://x.com/MiamiDolphins/status/2132181038055182504"
+  },
   {
    "team": "LA",
    "tag": "Injury",
@@ -3013,6 +3076,78 @@
  ],
  "injury_week": 14,
  "watch": [
+  {
+   "player": "Justin Strnad",
+   "team": "DEN",
+   "pos": "LB",
+   "game": "2026_14_DEN_NYJ",
+   "status": "Questionable to return",
+   "note": "Shoulder; headed to the locker room, questionable to return vs the Jets.",
+   "src": "Romi Bean, Dec 13"
+  },
+  {
+   "player": "Sauce Gardner",
+   "team": "IND",
+   "pos": "CB",
+   "game": "2026_14_IND_PHI",
+   "status": "Questionable to return",
+   "note": "Neck; questionable to return at Philadelphia.",
+   "src": "Brooks Kubena, Dec 13"
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "pos": "WR",
+   "game": "2026_14_ATL_CLE",
+   "status": "Questionable to return",
+   "note": "Concussion evaluation; went to the locker room in the 2Q vs Atlanta with the concussion specialist.",
+   "src": "Mary Kay Cabot and Rotoworld, Dec 13"
+  },
+  {
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "pos": "OLB",
+   "game": "2026_14_IND_PHI",
+   "status": "Questionable to return",
+   "note": "Hand; questionable to return vs the Colts.",
+   "src": "NBC Sports Philadelphia, Dec 13"
+  },
+  {
+   "player": "Stephen Carlson",
+   "team": "CHI",
+   "pos": "TE",
+   "game": "2026_14_CHI_MIA",
+   "status": "Doubtful to return",
+   "note": "Knee; doubtful to return at Miami.",
+   "src": "Bears PR, Dec 13"
+  },
+  {
+   "player": "Dyami Brown",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_14_HOU_WAS",
+   "status": "Questionable to return",
+   "note": "Knee; questionable to return vs Houston.",
+   "src": "Mike Garafolo, Dec 13"
+  },
+  {
+   "player": "Sam Cosmi",
+   "team": "WAS",
+   "pos": "G",
+   "game": "2026_14_HOU_WAS",
+   "status": "Questionable to return",
+   "note": "Ankle; limped to the locker room vs Houston.",
+   "src": "Mike Garafolo and the Commanders, Dec 13"
+  },
+  {
+   "player": "Chukwuebuka Godrick",
+   "team": "MIA",
+   "pos": "RT",
+   "game": "2026_14_CHI_MIA",
+   "status": "Questionable to return",
+   "note": "Elbow; questionable to return vs Chicago. Started in place of Austin Jackson; Caedan Wallace replaced him.",
+   "src": "Miami Dolphins, Dec 13"
+  },
   {
    "player": "Matthew Stafford",
    "team": "LA",
