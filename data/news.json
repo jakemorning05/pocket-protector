@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 3:15 PM ET",
+ "asof": "Sun, Dec 13, 4:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -40,7 +40,8 @@
   "Devin Lloyd",
   "Tre' Harris",
   "Abe Lucas",
-  "Jarran Reed"
+  "Jarran Reed",
+  "Sione Vaki"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -73,7 +74,7 @@
   "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Dyami Brown": "Knee; questionable to return vs Houston, per Garafolo.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
-  "Isiah Pacheco": "Active vs Tennessee; pairs with Sione Vaki in the backfield with Jahmyr Gibbs (ankle) out.",
+  "Isiah Pacheco": "Leads the Lions backfield vs Tennessee with Jahmyr Gibbs out and Sione Vaki (ribs/neck) downgraded to out.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
@@ -148,14 +149,69 @@
   "Jalyx Hunt": "Hand; ruled out vs the Colts, per John McMullen.",
   "Justin Strnad": "Shoulder; questionable to return vs the Jets, per Romi Bean.",
   "Chukwuebuka Godrick": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle.",
-  "Sione Vaki": "Ribs and neck; questionable to return vs Tennessee after starting with Jahmyr Gibbs out, per the Lions via Schefter. Isiah Pacheco is next in line.",
+  "Sione Vaki": "Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs, per Rapoport. Isiah Pacheco takes over the backfield.",
   "Mike Evans": "Active vs the Rams, per the 49ers.",
   "Devin Bush": "Knee; carted off at Miami and ruled out, per Garafolo.",
   "Devin Lloyd": "Groin; ruled out vs New Orleans, per Pro Football Talk.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
-  "Jarran Reed": "Toe; inactive vs the Giants, per Brady Henderson."
+  "Jarran Reed": "Toe; inactive vs the Giants, per Brady Henderson.",
+  "Patrick Mahomes": "Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.",
+  "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
+  "Pete Werner": "Hamstring; questionable to return at Carolina, per Saints PR.",
+  "Will Kacmarek": "Ankle; questionable to return vs Chicago, per the Dolphins.",
+  "Blake Fisher": "Hamstring; questionable to return vs Washington, per the Texans.",
+  "Austin Booker": "Oblique; questionable to return at Miami, per Cassie Carlson."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Sione Vaki (ribs/neck) has been downgraded to out after filling in for Jahmyr Gibbs, per Ian Rapoport. Isiah Pacheco takes over the backfield.",
+   "src": "Ian Rapoport, Dec 13",
+   "url": "https://x.com/RapSheet/status/2132218375350989179"
+  },
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs QB Patrick Mahomes was grabbing at the back of his leg after a run, apparently at his left hamstring, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 13",
+   "url": "https://x.com/RapSheet/status/2132215611174621259"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens CB Nate Wiggins was carted off in the 4th quarter vs Tampa Bay after colliding with Buccaneers WR Ted Hurst. The team said he is being evaluated for a concussion, per the Baltimore Sun.",
+   "src": "Baltimore Sun, Dec 13",
+   "url": "https://x.com/baltimoresun/status/2132217222315598136"
+  },
+  {
+   "team": "NO",
+   "tag": "Injury",
+   "text": "Saints LB Pete Werner (hamstring) is questionable to return at Carolina, per Saints PR.",
+   "src": "Saints PR, Dec 13",
+   "url": "https://x.com/SaintsPR/status/2132217522111836208"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins TE Will Kacmarek (ankle) is questionable to return vs Chicago, per the Dolphins.",
+   "src": "Miami Dolphins, Dec 13",
+   "url": "https://x.com/MiamiDolphins/status/2132217014668218378"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans T Blake Fisher (hamstring) is questionable to return vs Washington, per the Texans.",
+   "src": "Houston Texans, Dec 13",
+   "url": "https://x.com/doorman812/status/2132220218017542398"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears pass rusher Austin Booker (oblique) is questionable to return at Miami, per Cassie Carlson.",
+   "src": "Cassie Carlson, Dec 13",
+   "url": "https://x.com/CassieCarlsonTV/status/2132216600120197600"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -3161,13 +3217,67 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "pos": "QB",
+   "game": "2026_14_KC_CIN",
+   "status": "Apparent left hamstring",
+   "note": "Grabbing at the back of his leg after a run, apparently at his left hamstring.",
+   "src": "Ian Rapoport, Dec 13"
+  },
+  {
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "pos": "CB",
+   "game": "2026_14_TB_BAL",
+   "status": "Concussion evaluation",
+   "note": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion.",
+   "src": "Baltimore Sun, Dec 13"
+  },
+  {
+   "player": "Pete Werner",
+   "team": "NO",
+   "pos": "LB",
+   "game": "2026_14_NO_CAR",
+   "status": "Questionable to return",
+   "note": "Hamstring; questionable to return at Carolina.",
+   "src": "Saints PR, Dec 13"
+  },
+  {
+   "player": "Will Kacmarek",
+   "team": "MIA",
+   "pos": "TE",
+   "game": "2026_14_CHI_MIA",
+   "status": "Questionable to return",
+   "note": "Ankle; questionable to return vs Chicago.",
+   "src": "Miami Dolphins, Dec 13"
+  },
+  {
+   "player": "Blake Fisher",
+   "team": "HOU",
+   "pos": "T",
+   "game": "2026_14_HOU_WAS",
+   "status": "Questionable to return",
+   "note": "Hamstring; questionable to return vs Washington.",
+   "src": "Houston Texans, Dec 13"
+  },
+  {
+   "player": "Austin Booker",
+   "team": "CHI",
+   "pos": "EDGE",
+   "game": "2026_14_CHI_MIA",
+   "status": "Questionable to return",
+   "note": "Oblique; questionable to return at Miami.",
+   "src": "Cassie Carlson, Dec 13"
+  },
+  {
    "player": "Sione Vaki",
    "team": "DET",
    "pos": "RB",
    "game": "2026_14_TEN_DET",
-   "status": "Questionable to return",
-   "note": "Ribs and neck; questionable to return vs Tennessee. Isiah Pacheco is next in line.",
-   "src": "Adam Schefter, Dec 13"
+   "status": "Out",
+   "note": "Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs. Isiah Pacheco takes over the backfield.",
+   "src": "Ian Rapoport, Dec 13"
   },
   {
    "player": "Devin Bush",
