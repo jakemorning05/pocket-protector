@@ -1,4 +1,4 @@
-# Model briefing (updated Sat, Dec 12, 4:05 PM ET)
+# Model briefing (updated Sun, Dec 13, 12:20 PM ET)
 
 - Picking winners this season: 135-58. Betting favorites on the same games: 131-62.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
@@ -7,19 +7,19 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 60% | -0.3 | -3.0 | 38.0 | 37.5 |
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 8% | -16.5 | +16.5 | 41.7 | 39.5 |
+| ATL @ CLE | 2026-12-13 13:00 | Andy Dalton / Shedeur Sanders | 49% | 61% | -0.3 | -3.0 | 38.1 | 37.5 |
+| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 10% | 9% | -16.2 | +16.5 | 41.7 | 39.5 |
 | DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 38% | -5.5 | +3.0 | 41.6 | 43.5 |
-| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 41% | +0.1 | +3.0 | 42.7 | 45.5 |
-| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 56% | 59% | +1.9 | -3.0 | 39.5 | 41.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 49.1 | 49.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 77% | 69% | +9.4 | -5.5 | 44.6 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 44% | 55% | -1.9 | -2.5 | 43.8 | 43.5 |
-| TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 90% | 81% | +16.2 | -9.5 | 52.0 | 53.5 |
+| HOU @ WAS | 2026-12-13 13:00 | C.J. Stroud / Jayden Daniels | 50% | 40% | +0.1 | +3.0 | 42.8 | 45.5 |
+| IND @ PHI | 2026-12-13 13:00 | Anthony Richardson / Joe Milton III | 56% | 59% | +1.9 | -3.0 | 39.8 | 41.5 |
+| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 44% | -1.1 | +2.5 | 48.8 | 49.5 |
+| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 76% | 69% | +9.1 | -5.5 | 44.6 | 45.5 |
+| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 46% | 55% | -1.3 | -2.5 | 43.7 | 43.5 |
+| TEN @ DET | 2026-12-13 13:00 | Cam Ward / Jared Goff | 89% | 80% | +15.7 | -9.5 | 52.0 | 53.5 |
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 52% | 60% | +0.6 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 67% | +3.1 | -5.5 | 48.7 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 77% | +9.5 | -8.5 | 41.4 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.5 | 51.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 67% | +3.1 | -5.5 | 48.9 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.2 | 39.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 43% | -3.6 | +2.5 | 47.4 | 51.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 72% | +8.8 | -6.5 | 42.9 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -249,7 +249,7 @@
 - T.J. Bass: Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Dyami Brown: Back at practice, per PFT.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
-- Isiah Pacheco: Lions opened his practice window, per Schefter.
+- Isiah Pacheco: Active vs Tennessee; pairs with Sione Vaki in the backfield with Jahmyr Gibbs (ankle) out.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - Kedon Slovis: Started vs the Eagles with Carson Beck (back) sidelined.
@@ -281,14 +281,14 @@
 - Jayden Daniels: Ankle; full practices Thursday and Friday, no game designation.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.
 - Penei Sewell: MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.
-- Jahmyr Gibbs: Low ankle sprain; questionable for Tennessee after missing practice. Sione Vaki leads if he sits.
+- Jahmyr Gibbs: Ankle; officially out vs Tennessee. Sione Vaki and Isiah Pacheco (active) carry the backfield, per Schefter.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
 - Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
 - Rico Dowdle: Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.
-- Tank Dell: Shoulder; limited Thursday after sitting out Wednesday.
+- Tank Dell: Shoulder; active for Sunday vs Washington, per Schefter.
 - Aireontae Ersery: Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.
 - Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
@@ -299,35 +299,38 @@
 - Zach Charbonnet: Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)
 - Puka Nacua: Out for the season after knee surgery.
 - Quinshon Judkins: Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.
-- Kyle Pitts: Foot; questionable for Sunday at Cleveland.
+- Kyle Pitts: Foot; active for Sunday at Cleveland, per Schefter.
 - David Montgomery: Out for Week 14 (foot); Woody Marks leads Houston's backfield.
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
 - Brock Bowers: Ankle; questionable, but Kubiak expects him to play vs the Chargers.
 - Dylan Sampson: Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).
 - Josh Jacobs: Finger/ankle; questionable for Sunday night vs Buffalo.
 - Gavin Bartholomew: MCL sprain; will miss time over the next few weeks, per Rapoport.
-- D'Andre Swift: Knee; questionable for Sunday at Miami after limited practices.
+- D'Andre Swift: Knee; out for Sunday at Miami, per Schefter.
 - Greg Rousseau: Knee; out for Sunday night at Green Bay.
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Rashod Bateman: Illness; doubtful for Sunday vs Tampa Bay.
-- Chris Godwin Jr.: Shoulder; questionable for Sunday at Baltimore after a full practice Friday.
+- Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Tre' Harris: Back; questionable for Sunday at Las Vegas.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
+- Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
+- Darren Waller: Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.
+- Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 
 ## Recent headlines
 
+- DET: Lions RB Jahmyr Gibbs (ankle) is officially out vs Tennessee. Sione Vaki and Isiah Pacheco, who is active, carry Detroit's backfield, per Adam Schefter. Dave Birkett confirmed the ankle. (Adam Schefter and Dave Birkett, Dec 13)
+- CHI: Bears RB D'Andre Swift (knee) is out for Sunday at Miami, per Adam Schefter. (Adam Schefter, Dec 13)
+- TB: Buccaneers WR Chris Godwin Jr. (shoulder) is out for Sunday at Baltimore, per Adam Schefter. (Adam Schefter, Dec 13)
+- MIA: Dolphins RB Ollie Gordon II (ankle) is out for Sunday vs Chicago, per Adam Schefter. (Adam Schefter, Dec 13)
+- ATL: Falcons TE Kyle Pitts (foot) is active for Sunday at Cleveland, per Adam Schefter. (Adam Schefter, Dec 13)
+- HOU: Texans WR Tank Dell (shoulder) is active for Sunday vs Washington, per Adam Schefter. (Adam Schefter, Dec 13)
+- CAR: Panthers TE Darren Waller (knee) is inactive vs New Orleans after being listed questionable, per Joseph Person. (Joseph Person, Dec 13)
+- NE: Patriots QB Tommy DeVito has a rib injury, and his status is in doubt for next Monday night's game vs Kansas City, per Ian Rapoport. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him. (Ian Rapoport, Dec 13)
+- BAL: Ravens rookie G Vega Ioane (hand) is inactive, per Mike Garafolo. (Mike Garafolo, Dec 13)
 - MIA: The Dolphins will start Kyle McCord at QB against Chicago, per Ian Rapoport. Malik Willis (groin) took some first-team reps this week but is still working his way back, so McCord gets the call again. RB Ollie Gordon II (ankle) is doubtful. (Ian Rapoport, Dec 12)
 - JAX: Jaguars WR Parker Washington (shoulder) is out for Monday night vs Pittsburgh, and RB Bhayshul Tuten (foot/ankle) is questionable. Liam Coen said both did some good things in practice and are "definitely close" after returning this week. (Adam Schefter and Jaguars Wire, Dec 12)
 - PIT: Steelers RB Rico Dowdle (concussion/illness) is questionable for Monday night at Jacksonville. He cleared the concussion protocol and was a full participant Friday, but an illness kept him from practicing Saturday. Jaylen Warren is good to go, and Jack Sawyer, Brandin Echols and Donte Kent are out. (RotoWire via CBS Sports, citing Mike DeFabo, and Steelers.com, Dec 12)
-- CLE: The Browns elevated RB Hassan Haskins and LB Krys Barnes from the practice squad for Sunday vs Atlanta, with Quinshon Judkins out. (Ian Rapoport, Dec 12)
-- HOU: The Texans elevated RB Jawhar Jordan for Sunday's game against the Commanders. David Montgomery (foot) is out, and Woody Marks leads the backfield. (Adam Schefter, Dec 12)
-- JAX: RB J.K. Dobbins will make his Jaguars debut Monday night vs the Steelers, Liam Coen said. Dobbins signed a one-year deal with Jacksonville this week. (Adam Schefter, Dec 12)
-- WAS: The Commanders are not activating WR Brandon Aiyuk off the practice squad for Sunday vs Houston, per sources. The team will keep getting him ready, but he isn't ready to make his season debut yet. (Adam Schefter, Dec 12)
-- LAC: The Chargers haven't discussed trading Justin Herbert after firing OC Mike McDaniel, but other teams are watching closely and Herbert would have multiple suitors if L.A. listened. (Tom Pelissero, Dec 12)
-- ATL: The Falcons haven't made any decisions about Michael Penix Jr.'s future. All QB options are on the table as Atlanta's new regime moves to the next stage of its rebuild. (Tom Pelissero, Dec 12)
-- LA: Former Panthers DC Ejiro Evero has rejoined the Rams as a consultant, studying opposing defenses each week to help the L.A. offense. (Tom Pelissero, Dec 12)
-- BUF: Bills OLB Greg Rousseau (knee), second in the NFL with 12 sacks, is out for Sunday night at Green Bay after not practicing all week. Joe Brady said he's hoping Rousseau is back next week. (ESPN's Nick Suss, Dec 11)
-- MIN: Vikings TE Gavin Bartholomew has an MCL sprain and will miss time over the next few weeks, per Ian Rapoport. He was carted off Thursday vs New England. With Josh Oliver (biceps) on IR, T.J. Hockenson and Ben Yurosek are the only healthy TEs on the 53. (RotoWire via CBS Sports and Ian Rapoport, Dec 11)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
