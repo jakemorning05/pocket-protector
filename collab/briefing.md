@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 13, 12:20 PM ET)
+# Model briefing (updated Sun, Dec 13, 1:17 PM ET)
 
 - Picking winners this season: 135-58. Betting favorites on the same games: 131-62.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
@@ -262,7 +262,7 @@
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
 - Abdul Carter: Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.
 - Cam Skattebo: Calf; missed the 49ers game. Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
-- Bhayshul Tuten: Foot/ankle; questionable for Monday night vs Pittsburgh. Coen says he's "definitely close."
+- Bhayshul Tuten: Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).
 - Parker Washington: Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.
 - Brenton Strange: Concussion; missed the Bears game.
 - Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
@@ -316,9 +316,12 @@
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Darren Waller: Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
+- Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 
 ## Recent headlines
 
+- LA: Rams QB Matthew Stafford is playing through a UCL sprain in his throwing elbow, per Ian Rapoport. He hasn't missed a game, but the injury needs ice and treatment every week, a real concern for the Rams at San Francisco today. (Ian Rapoport, Dec 13)
+- JAX: Jaguars RB Bhayshul Tuten (foot/ankle) is likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders Ian Rapoport and Mike Garafolo. (NFL GameDay Insiders (Ian Rapoport and Mike Garafolo), Dec 13)
 - DET: Lions RB Jahmyr Gibbs (ankle) is officially out vs Tennessee. Sione Vaki and Isiah Pacheco, who is active, carry Detroit's backfield, per Adam Schefter. Dave Birkett confirmed the ankle. (Adam Schefter and Dave Birkett, Dec 13)
 - CHI: Bears RB D'Andre Swift (knee) is out for Sunday at Miami, per Adam Schefter. (Adam Schefter, Dec 13)
 - TB: Buccaneers WR Chris Godwin Jr. (shoulder) is out for Sunday at Baltimore, per Adam Schefter. (Adam Schefter, Dec 13)
@@ -329,8 +332,6 @@
 - NE: Patriots QB Tommy DeVito has a rib injury, and his status is in doubt for next Monday night's game vs Kansas City, per Ian Rapoport. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him. (Ian Rapoport, Dec 13)
 - BAL: Ravens rookie G Vega Ioane (hand) is inactive, per Mike Garafolo. (Mike Garafolo, Dec 13)
 - MIA: The Dolphins will start Kyle McCord at QB against Chicago, per Ian Rapoport. Malik Willis (groin) took some first-team reps this week but is still working his way back, so McCord gets the call again. RB Ollie Gordon II (ankle) is doubtful. (Ian Rapoport, Dec 12)
-- JAX: Jaguars WR Parker Washington (shoulder) is out for Monday night vs Pittsburgh, and RB Bhayshul Tuten (foot/ankle) is questionable. Liam Coen said both did some good things in practice and are "definitely close" after returning this week. (Adam Schefter and Jaguars Wire, Dec 12)
-- PIT: Steelers RB Rico Dowdle (concussion/illness) is questionable for Monday night at Jacksonville. He cleared the concussion protocol and was a full participant Friday, but an illness kept him from practicing Saturday. Jaylen Warren is good to go, and Jack Sawyer, Brandin Echols and Donte Kent are out. (RotoWire via CBS Sports, citing Mike DeFabo, and Steelers.com, Dec 12)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
