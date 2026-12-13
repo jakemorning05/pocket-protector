@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 13, 5:10 PM ET)
+# Model briefing (updated Sun, Dec 13, 6:12 PM ET)
 
 - Picking winners this season: 140-62. Betting favorites on the same games: 136-66.
 - Prop test vs. Kalshi (since Week 9): 107-118, -7.85 units at one contract each.
@@ -8,9 +8,9 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 49.1 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.5 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.8 | 51.5 |
+| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 48.8 | 46.5 |
+| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.7 | 39.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 48.0 | 51.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.2 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -178,12 +178,15 @@
 - Mike Evans: Active vs the Rams, per the 49ers.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Jarran Reed: Toe; inactive vs the Giants, per Brady Henderson.
-- Patrick Mahomes: Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.
+- Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
 - Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
 
 ## Recent headlines
 
+- KC: Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT. (Arrowhead Pride, PFT, Dec 13)
+- CHI: Bears LB Devin Bush was on crutches after the win at Miami with his right knee wrapped and in a brace, and S Cam Lewis was in a walking boot, per Adam Jahns. (Adam Jahns, PFT, Dec 13)
+- SEA: Seahawks WR Irvin Charles was ruled out vs the Giants with a concussion, per Seahawks PR. (Seahawks PR, Dec 13)
 - NO: Saints QB Tyler Shough (right shoulder, AC joint) is not expected back for Week 15 vs Tampa Bay, per Kellen Moore via Nick Underhill. Spencer Rattler is expected to start again. (Nick Underhill, Dec 13)
 - DET: Lions RB Sione Vaki, who was ruled out vs Tennessee with ribs and neck injuries, has cleared the concussion protocol but will have more testing on his ribs Monday, per Dave Birkett. Birkett reports the concern is possible rib cartilage damage, and Vaki could miss some time. (Dave Birkett, Dec 13)
 - DET: Lions rookie RT Blake Miller has a knee injury. Dan Campbell said "it's just knee pain" for now, with tests Monday, per Dave Birkett. (Dave Birkett, Dec 13)
@@ -193,9 +196,6 @@
 - NO: Saints LB Pete Werner (hamstring) is questionable to return at Carolina, per Saints PR. (Saints PR, Dec 13)
 - MIA: Dolphins TE Will Kacmarek (ankle) is questionable to return vs Chicago, per the Dolphins. (Miami Dolphins, Dec 13)
 - HOU: Texans T Blake Fisher (hamstring) is questionable to return vs Washington, per the Texans. (Houston Texans, Dec 13)
-- CHI: Bears pass rusher Austin Booker (oblique) is questionable to return at Miami, per Cassie Carlson. (Cassie Carlson, Dec 13)
-- DET: Lions RB Sione Vaki, starting with Jahmyr Gibbs out, is questionable to return vs Tennessee with ribs and neck injuries, per the Lions via Adam Schefter. Isiah Pacheco is next in line. (Adam Schefter, Dec 13)
-- LV: Raiders TE Brock Bowers (ankle) is active vs the Chargers, per Mike Garafolo. (Mike Garafolo, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
