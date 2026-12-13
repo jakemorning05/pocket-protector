@@ -1330,5 +1330,338 @@
   "name": "Jalyx Hunt",
   "why": "game-status note; PHI has played since (2026_14_IND_PHI)",
   "source": "Hand; ruled out vs the Colts, per John McMullen."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "KC",
+  "name": "Patrick Mahomes",
+  "why": "2026_14_KC_CIN is final",
+  "source": "Ian Rapoport, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Nate Wiggins",
+  "why": "2026_14_TB_BAL is final",
+  "source": "Baltimore Sun, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "NO",
+  "name": "Pete Werner",
+  "why": "2026_14_NO_CAR is final",
+  "source": "Saints PR, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Will Kacmarek",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Miami Dolphins, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Austin Booker",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Cassie Carlson, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Devin Bush",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Mike Garafolo, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Devin Lloyd",
+  "why": "2026_14_NO_CAR is final",
+  "source": "Pro Football Talk, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "DEN",
+  "name": "Justin Strnad",
+  "why": "2026_14_DEN_NYJ is final",
+  "source": "Romi Bean, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Stephen Carlson",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Bears PR, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Chukwuebuka Godrick",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Miami Dolphins, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CHI",
+  "name": "D'Andre Swift",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Adam Schefter, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "TB",
+  "name": "Chris Godwin Jr.",
+  "why": "2026_14_TB_BAL is final",
+  "source": "Adam Schefter, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Ollie Gordon II",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Adam Schefter, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Darren Waller",
+  "why": "2026_14_NO_CAR is final",
+  "source": "Joseph Person, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Kyle McCord",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Ian Rapoport, Dec 12"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Malik Willis",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Ian Rapoport, Dec 12"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Colston Loveland",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "On Tap Sports Net, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "NO",
+  "name": "Tyler Shough",
+  "why": "2026_14_NO_CAR is final",
+  "source": "NBC Sports, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Rashod Bateman",
+  "why": "2026_14_TB_BAL is final",
+  "source": "Ravens Wire, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "MIA",
+  "name": "Seydou Traore",
+  "why": "2026_14_CHI_MIA is final",
+  "source": "Marcel Louis-Jacques, Dec 6"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CIN",
+  "name": "Tee Higgins",
+  "why": "2026_14_KC_CIN is final",
+  "source": "Yahoo Sports injury tracker, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "TB",
+  "name": "Kenny Gainwell",
+  "why": "2026_14_TB_BAL is final",
+  "source": "Adam Schefter, Dec 2"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Xavier Legette",
+  "why": "2026_14_NO_CAR is final",
+  "source": "Mike Garafolo, Dec 2"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "MIA",
+  "name": "Kyle McCord",
+  "why": "game-status note; MIA has played since (2026_14_CHI_MIA)",
+  "source": "Starts Sunday vs Chicago, per Ian Rapoport; Malik Willis (groin) is still working his way back."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CHI",
+  "name": "Colston Loveland",
+  "why": "game-status note; CHI has played since (2026_14_CHI_MIA)",
+  "source": "Knee; out for Sunday at Miami after missing every practice this week."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "NO",
+  "name": "Spencer Rattler",
+  "why": "game-status note; NO has played since (2026_14_NO_CAR)",
+  "source": "Starts again at Carolina with Tyler Shough (shoulder) out."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "MIA",
+  "name": "Malik Willis",
+  "why": "game-status note; MIA has played since (2026_14_CHI_MIA)",
+  "source": "Groin; took first-team reps this week but is still progressing in his return, and Kyle McCord starts vs Chicago per Rapoport."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Rashod Bateman",
+  "why": "game-status note; BAL has played since (2026_14_TB_BAL)",
+  "source": "Illness; doubtful for Sunday vs Tampa Bay."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CAR",
+  "name": "Darren Waller",
+  "why": "game-status note; CAR has played since (2026_14_NO_CAR)",
+  "source": "Knee; inactive vs New Orleans after being listed questionable, per Joseph Person."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CHI",
+  "name": "Stephen Carlson",
+  "why": "game-status note; CHI has played since (2026_14_CHI_MIA)",
+  "source": "Knee; doubtful to return at Miami, per Bears PR."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "DEN",
+  "name": "Justin Strnad",
+  "why": "game-status note; DEN has played since (2026_14_DEN_NYJ)",
+  "source": "Shoulder; questionable to return vs the Jets, per Romi Bean."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "MIA",
+  "name": "Chukwuebuka Godrick",
+  "why": "game-status note; MIA has played since (2026_14_CHI_MIA)",
+  "source": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CHI",
+  "name": "Devin Bush",
+  "why": "game-status note; CHI has played since (2026_14_CHI_MIA)",
+  "source": "Knee; carted off at Miami and ruled out, per Garafolo."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CAR",
+  "name": "Devin Lloyd",
+  "why": "game-status note; CAR has played since (2026_14_NO_CAR)",
+  "source": "Groin; ruled out vs New Orleans, per Pro Football Talk."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "NO",
+  "name": "Pete Werner",
+  "why": "game-status note; NO has played since (2026_14_NO_CAR)",
+  "source": "Hamstring; questionable to return at Carolina, per Saints PR."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "MIA",
+  "name": "Will Kacmarek",
+  "why": "game-status note; MIA has played since (2026_14_CHI_MIA)",
+  "source": "Ankle; questionable to return vs Chicago, per the Dolphins."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "CHI",
+  "name": "Austin Booker",
+  "why": "game-status note; CHI has played since (2026_14_CHI_MIA)",
+  "source": "Oblique; questionable to return at Miami, per Cassie Carlson."
  }
 ]

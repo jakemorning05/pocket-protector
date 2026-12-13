@@ -1,17 +1,12 @@
 # Model briefing (updated Sun, Dec 13, 4:14 PM ET)
 
-- Picking winners this season: 136-61. Betting favorites on the same games: 133-64.
+- Picking winners this season: 140-62. Betting favorites on the same games: 136-66.
 - Prop test vs. Kalshi (since Week 9): 94-100, -5.24 units at one contract each.
 
 ## Week 14 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CHI @ MIA | 2026-12-13 13:00 | Caleb Williams / Kyle McCord | 12% | 10% | -15.1 | +16.5 | 41.5 | 39.5 |
-| DEN @ NYJ | 2026-12-13 13:00 | Bo Nix / Geno Smith | 34% | 38% | -5.5 | +3.0 | 41.6 | 43.5 |
-| KC @ CIN | 2026-12-13 13:00 | Patrick Mahomes / Joe Burrow | 47% | 46% | -1.1 | +2.5 | 48.4 | 49.5 |
-| NO @ CAR | 2026-12-13 13:00 | Spencer Rattler / Bryce Young | 74% | 71% | +8.3 | -6.0 | 44.7 | 45.5 |
-| TB @ BAL | 2026-12-13 13:00 | Baker Mayfield / Jacoby Brissett | 46% | 55% | -1.3 | -2.5 | 43.5 | 43.5 |
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
 | LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 49.0 | 46.5 |
 | NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.5 | 39.5 |
@@ -34,51 +29,6 @@
 | BUF @ GB | Josh Allen | 225+ pass yds | 48% | 49% | PASS |
 | BUF @ GB | Tucker Kraft | 35+ rec yds | 47% | 46% | PASS |
 | BUF @ GB | James Cook | 95+ rush yds | 49% | 49% | PASS |
-| CHI @ MIA | Kalif Raymond | 20+ rec yds | 50% | 68% | YES |
-| CHI @ MIA | Rome Odunze | 50+ rec yds | 52% | 68% | YES |
-| CHI @ MIA | Caleb Williams | 225+ pass yds | 52% | 67% | YES |
-| CHI @ MIA | Stephen Carlson | 10+ rec yds | 52% | 66% | PASS |
-| CHI @ MIA | Jaylen Wright | 10+ rec yds | 38% | 50% | YES |
-| CHI @ MIA | Kyle Monangai | 10+ rec yds | 38% | 50% | PASS |
-| CHI @ MIA | Kyle Monangai | 60+ rush yds | 52% | 41% | PASS |
-| CHI @ MIA | Caleb Williams | 10+ rush yds | 56% | 46% | PASS |
-| CHI @ MIA | Luther Burden III | 55+ rec yds | 52% | 58% | PASS |
-| CHI @ MIA | Jaylen Wright | 30+ rush yds | 46% | 50% | PASS |
-| DEN @ NYJ | Omar Cooper Jr. | 30+ rec yds | 53% | 77% | YES |
-| DEN @ NYJ | Braelon Allen | 40+ rush yds | 54% | 73% | YES |
-| DEN @ NYJ | Breece Hall | 50+ rush yds | 46% | 60% | PASS |
-| DEN @ NYJ | Jonah Coleman | 15+ rec yds | 48% | 62% | YES |
-| DEN @ NYJ | Adonai Mitchell | 30+ rec yds | 48% | 62% | YES |
-| DEN @ NYJ | Jonah Coleman | 70+ rush yds | 48% | 38% | PASS |
-| DEN @ NYJ | Breece Hall | 15+ rec yds | 51% | 61% | PASS |
-| DEN @ NYJ | Geno Smith | 200+ pass yds | 50% | 58% | PASS |
-| DEN @ NYJ | Courtland Sutton | 20+ rec yds | 52% | 59% | PASS |
-| DEN @ NYJ | Bo Nix | 200+ pass yds | 54% | 59% | PASS |
-| DEN @ NYJ | Jaylen Waddle | 40+ rec yds | 50% | 44% | PASS |
-| DEN @ NYJ | Braelon Allen | 10+ rec yds | 42% | 47% | PASS |
-| DEN @ NYJ | Bo Nix | 10+ rush yds | 46% | 50% | PASS |
-| DEN @ NYJ | Geno Smith | 5+ rush yds | 46% | 50% | PASS |
-| DEN @ NYJ | Garrett Wilson | 50+ rec yds | 52% | 56% | PASS |
-| DEN @ NYJ | Pat Bryant | 40+ rec yds | 44% | 48% | PASS |
-| DEN @ NYJ | Kenyon Sadiq | 20+ rec yds | 46% | 48% | PASS |
-| KC @ CIN | Emmett Johnson | 10+ rush yds | 52% | 91% | YES |
-| KC @ CIN | Xavier Worthy | 20+ rec yds | 50% | 65% | YES |
-| KC @ CIN | Samaje Perine | 30+ rush yds | 56% | 40% | PASS |
-| KC @ CIN | Emmett Johnson | 15+ rec yds | 54% | 69% | YES |
-| KC @ CIN | Ja'Marr Chase | 80+ rec yds | 54% | 39% | NO |
-| KC @ CIN | Chase Brown | 20+ rec yds | 50% | 60% | PASS |
-| KC @ CIN | Kenneth Walker III | 85+ rush yds | 48% | 58% | PASS |
-| KC @ CIN | Joe Burrow | 275+ pass yds | 48% | 38% | PASS |
-| KC @ CIN | Josh Downs | 50+ rec yds | 50% | 41% | PASS |
-| KC @ CIN | Travis Kelce | 50+ rec yds | 48% | 54% | PASS |
-| KC @ CIN | Joe Burrow | 10+ rush yds | 44% | 50% | PASS |
-| KC @ CIN | Patrick Mahomes | 15+ rush yds | 44% | 50% | PASS |
-| KC @ CIN | Andrei Iosivas | 20+ rec yds | 46% | 52% | PASS |
-| KC @ CIN | Kenneth Walker III | 20+ rec yds | 44% | 50% | PASS |
-| KC @ CIN | Tee Higgins | 60+ rec yds | 52% | 46% | PASS |
-| KC @ CIN | Chase Brown | 30+ rush yds | 48% | 52% | PASS |
-| KC @ CIN | Patrick Mahomes | 275+ pass yds | 44% | 40% | PASS |
-| KC @ CIN | Rashee Rice | 40+ rec yds | 56% | 59% | PASS |
 | LAC @ LV | Jack Bech | 15+ rec yds | 44% | 69% | YES |
 | LAC @ LV | Ashton Jeanty | 40+ rush yds | 56% | 39% | NO |
 | LAC @ LV | Omarion Hampton | 10+ rec yds | 37% | 50% | YES |
@@ -108,22 +58,6 @@
 | LA @ SF | Christian McCaffrey | 30+ rec yds | 56% | 62% | PASS |
 | LA @ SF | Tyler Higbee | 30+ rec yds | 46% | 42% | PASS |
 | LA @ SF | Christian McCaffrey | 60+ rush yds | 48% | 44% | PASS |
-| NO @ CAR | Travis Etienne | 50+ rush yds | 48% | 64% | YES |
-| NO @ CAR | Audric Estime | 40+ rush yds | 48% | 63% | YES |
-| NO @ CAR | Spencer Rattler | 200+ pass yds | 46% | 58% | YES |
-| NO @ CAR | Travis Etienne | 10+ rec yds | 50% | 60% | PASS |
-| NO @ CAR | Chuba Hubbard | 20+ rec yds | 54% | 63% | PASS |
-| NO @ CAR | Devaughn Vele | 30+ rec yds | 48% | 57% | PASS |
-| NO @ CAR | Tommy Tremble | 20+ rec yds | 50% | 58% | PASS |
-| NO @ CAR | Jonathon Brooks | 15+ rush yds | 44% | 50% | PASS |
-| NO @ CAR | Chuba Hubbard | 90+ rush yds | 45% | 40% | PASS |
-| NO @ CAR | Bryce Young | 250+ pass yds | 50% | 55% | PASS |
-| NO @ CAR | Spencer Rattler | 15+ rush yds | 54% | 50% | PASS |
-| NO @ CAR | Jalen Coker | 50+ rec yds | 49% | 52% | PASS |
-| NO @ CAR | Noah Fant | 10+ rec yds | 56% | 58% | PASS |
-| NO @ CAR | Chris Olave | 60+ rec yds | 55% | 56% | PASS |
-| NO @ CAR | Jordyn Tyson | 30+ rec yds | 55% | 55% | PASS |
-| NO @ CAR | Tetairoa McMillan | 70+ rec yds | 48% | 49% | PASS |
 | NYG @ SEA | Jaxon Smith-Njigba | 100+ rec yds | 50% | 29% | NO |
 | NYG @ SEA | Cam Skattebo | 30+ rush yds | 57% | 77% | YES |
 | NYG @ SEA | Malik Nabers | 60+ rec yds | 52% | 40% | NO |
@@ -149,20 +83,6 @@
 | PIT @ JAX | DK Metcalf | 40+ rec yds | 52% | 49% | PASS |
 | PIT @ JAX | Jaylen Warren | 20+ rec yds | 48% | 50% | PASS |
 | PIT @ JAX | Trevor Lawrence | 10+ rush yds | 50% | 50% | PASS |
-| TB @ BAL | Bucky Irving | 20+ rec yds | 48% | 20% | NO |
-| TB @ BAL | Baker Mayfield | 15+ rush yds | 52% | 38% | NO |
-| TB @ BAL | Zay Flowers | 80+ rec yds | 50% | 35% | NO |
-| TB @ BAL | Cade Otton | 25+ rec yds | 50% | 64% | YES |
-| TB @ BAL | Jacoby Brissett | 250+ pass yds | 46% | 36% | PASS |
-| TB @ BAL | Baker Mayfield | 200+ pass yds | 53% | 60% | PASS |
-| TB @ BAL | Emeka Egbuka | 40+ rec yds | 56% | 62% | PASS |
-| TB @ BAL | Justice Hill | 15+ rec yds | 56% | 50% | PASS |
-| TB @ BAL | Bucky Irving | 90+ rush yds | 46% | 41% | PASS |
-| TB @ BAL | Justice Hill | 20+ rush yds | 50% | 54% | PASS |
-| TB @ BAL | Derrick Henry | 10+ rec yds | 54% | 50% | PASS |
-| TB @ BAL | Ted Hurst III | 30+ rec yds | 50% | 52% | PASS |
-| TB @ BAL | Derrick Henry | 60+ rush yds | 54% | 53% | PASS |
-| TB @ BAL | Mark Andrews | 25+ rec yds | 52% | 52% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -174,9 +94,7 @@
 - Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
-- Kyle McCord: Starts Sunday vs Chicago, per Ian Rapoport; Malik Willis (groin) is still working his way back.
 - Mason Rudolph: Starts for Pittsburgh after the Steelers released Aaron Rodgers
-- Colston Loveland: Knee; out for Sunday at Miami after missing every practice this week.
 - Shedeur Sanders: Browns starting QB with Deshaun Watson out for the season (knee).
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
 - Mac Jones: Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.
@@ -187,7 +105,6 @@
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Tyler Shough: Shoulder; officially out for Week 14 at Carolina.
-- Spencer Rattler: Starts again at Carolina with Tyler Shough (shoulder) out.
 - Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: Elbow surgery; likely out for the season.
@@ -237,7 +154,6 @@
 - Tank Dell: Shoulder; active for Sunday vs Washington, per Schefter.
 - Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
-- Malik Willis: Groin; took first-team reps this week but is still progressing in his return, and Kyle McCord starts vs Chicago per Rapoport.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
@@ -254,29 +170,19 @@
 - D'Andre Swift: Knee; out for Sunday at Miami, per Schefter.
 - Greg Rousseau: Knee; out for Sunday night at Green Bay.
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
-- Rashod Bateman: Illness; doubtful for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Tre' Harris: Back; inactive at Las Vegas, per ESPN.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
-- Darren Waller: Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
-- Stephen Carlson: Knee; doubtful to return at Miami, per Bears PR.
-- Justin Strnad: Shoulder; questionable to return vs the Jets, per Romi Bean.
-- Chukwuebuka Godrick: Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle.
 - Sione Vaki: Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs, per Rapoport. Isiah Pacheco takes over the backfield.
 - Mike Evans: Active vs the Rams, per the 49ers.
-- Devin Bush: Knee; carted off at Miami and ruled out, per Garafolo.
-- Devin Lloyd: Groin; ruled out vs New Orleans, per Pro Football Talk.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Jarran Reed: Toe; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
-- Pete Werner: Hamstring; questionable to return at Carolina, per Saints PR.
-- Will Kacmarek: Ankle; questionable to return vs Chicago, per the Dolphins.
 - Blake Fisher: Hamstring; questionable to return vs Washington, per the Texans.
-- Austin Booker: Oblique; questionable to return at Miami, per Cassie Carlson.
 
 ## Recent headlines
 
