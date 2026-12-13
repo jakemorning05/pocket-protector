@@ -72,7 +72,6 @@
   "Jalen Milroe": "Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.",
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
-  "Dyami Brown": "Knee; questionable to return vs Houston, per Garafolo.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
   "Isiah Pacheco": "Leads the Lions backfield vs Tennessee with Jahmyr Gibbs out and Sione Vaki (ribs/neck) downgraded to out.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
@@ -114,7 +113,6 @@
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
   "Rico Dowdle": "Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.",
   "Tank Dell": "Shoulder; active for Sunday vs Washington, per Schefter.",
-  "Aireontae Ersery": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
   "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "Malik Willis": "Groin; took first-team reps this week but is still progressing in his return, and Kyle McCord starts vs Chicago per Rapoport.",
@@ -142,11 +140,7 @@
   "Darren Waller": "Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
-  "Denzel Boston": "Concussion; ruled out vs Atlanta, per Rapoport.",
-  "Sam Cosmi": "Ankle; limped to the locker room vs Houston and is questionable to return, per Garafolo and the Commanders.",
-  "Sauce Gardner": "Neck; ruled out at Philadelphia, per Rapoport.",
   "Stephen Carlson": "Knee; doubtful to return at Miami, per Bears PR.",
-  "Jalyx Hunt": "Hand; ruled out vs the Colts, per John McMullen.",
   "Justin Strnad": "Shoulder; questionable to return vs the Jets, per Romi Bean.",
   "Chukwuebuka Godrick": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle.",
   "Sione Vaki": "Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs, per Rapoport. Isiah Pacheco takes over the backfield.",
@@ -3253,15 +3247,6 @@
    "src": "Miami Dolphins, Dec 13"
   },
   {
-   "player": "Blake Fisher",
-   "team": "HOU",
-   "pos": "T",
-   "game": "2026_14_HOU_WAS",
-   "status": "Questionable to return",
-   "note": "Hamstring; questionable to return vs Washington.",
-   "src": "Houston Texans, Dec 13"
-  },
-  {
    "player": "Austin Booker",
    "team": "CHI",
    "pos": "EDGE",
@@ -3269,15 +3254,6 @@
    "status": "Questionable to return",
    "note": "Oblique; questionable to return at Miami.",
    "src": "Cassie Carlson, Dec 13"
-  },
-  {
-   "player": "Sione Vaki",
-   "team": "DET",
-   "pos": "RB",
-   "game": "2026_14_TEN_DET",
-   "status": "Out",
-   "note": "Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs. Isiah Pacheco takes over the backfield.",
-   "src": "Ian Rapoport, Dec 13"
   },
   {
    "player": "Devin Bush",
@@ -3325,33 +3301,6 @@
    "src": "Romi Bean, Dec 13"
   },
   {
-   "player": "Sauce Gardner",
-   "team": "IND",
-   "pos": "CB",
-   "game": "2026_14_IND_PHI",
-   "status": "Out",
-   "note": "Neck; ruled out at Philadelphia.",
-   "src": "Ian Rapoport, Dec 13"
-  },
-  {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "pos": "WR",
-   "game": "2026_14_ATL_CLE",
-   "status": "Out",
-   "note": "Concussion; ruled out vs Atlanta.",
-   "src": "Ian Rapoport, Dec 13"
-  },
-  {
-   "player": "Jalyx Hunt",
-   "team": "PHI",
-   "pos": "OLB",
-   "game": "2026_14_IND_PHI",
-   "status": "Out",
-   "note": "Hand; ruled out vs the Colts.",
-   "src": "John McMullen, Dec 13"
-  },
-  {
    "player": "Stephen Carlson",
    "team": "CHI",
    "pos": "TE",
@@ -3359,24 +3308,6 @@
    "status": "Doubtful to return",
    "note": "Knee; doubtful to return at Miami.",
    "src": "Bears PR, Dec 13"
-  },
-  {
-   "player": "Dyami Brown",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_14_HOU_WAS",
-   "status": "Questionable to return",
-   "note": "Knee; questionable to return vs Houston.",
-   "src": "Mike Garafolo, Dec 13"
-  },
-  {
-   "player": "Sam Cosmi",
-   "team": "WAS",
-   "pos": "G",
-   "game": "2026_14_HOU_WAS",
-   "status": "Questionable to return",
-   "note": "Ankle; limped to the locker room vs Houston.",
-   "src": "Mike Garafolo and the Commanders, Dec 13"
   },
   {
    "player": "Chukwuebuka Godrick",
@@ -3404,15 +3335,6 @@
    "status": "Rib injury, status in doubt",
    "note": "Ribs; status in doubt for next Monday night at Kansas City. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him.",
    "src": "Ian Rapoport, Dec 13"
-  },
-  {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "pos": "RB",
-   "game": "2026_14_TEN_DET",
-   "status": "Out",
-   "note": "Ankle; officially out vs Tennessee. Sione Vaki and Isiah Pacheco (active) carry the backfield.",
-   "src": "Adam Schefter, Dec 13"
   },
   {
    "player": "D'Andre Swift",
@@ -3449,24 +3371,6 @@
    "status": "Inactive",
    "note": "Knee; inactive vs New Orleans after being listed questionable.",
    "src": "Joseph Person, Dec 13"
-  },
-  {
-   "player": "Kyle Pitts",
-   "team": "ATL",
-   "pos": "TE",
-   "game": "2026_14_ATL_CLE",
-   "status": "Active",
-   "note": "Foot; active at Cleveland.",
-   "src": "Adam Schefter, Dec 13"
-  },
-  {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "pos": "WR",
-   "game": "2026_14_HOU_WAS",
-   "status": "Active",
-   "note": "Shoulder; active vs Washington.",
-   "src": "Adam Schefter, Dec 13"
   },
   {
    "player": "Kyle McCord",
@@ -3521,15 +3425,6 @@
    "status": "Questionable",
    "note": "Concussion/illness; cleared the protocol, but illness kept him from Saturday's practice. Jaylen Warren is good to go.",
    "src": "RotoWire via CBS Sports, Dec 12"
-  },
-  {
-   "player": "Brandon Aiyuk",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_14_HOU_WAS",
-   "status": "Not activated",
-   "note": "Won't play Sunday vs Houston; the Commanders are still getting him ready.",
-   "src": "Adam Schefter, Dec 12"
   },
   {
    "player": "Colston Loveland",
@@ -3595,33 +3490,6 @@
    "src": "Mike Garafolo, Dec 13"
   },
   {
-   "player": "David Montgomery",
-   "team": "HOU",
-   "pos": "RB",
-   "game": "2026_14_HOU_WAS",
-   "status": "Out",
-   "note": "Foot. Woody Marks leads the backfield.",
-   "src": "Yahoo Sports injury tracker, Dec 11"
-  },
-  {
-   "player": "Harold Fannin Jr.",
-   "team": "CLE",
-   "pos": "TE",
-   "game": "2026_14_ATL_CLE",
-   "status": "Off the injury report",
-   "note": "Groin; no designation for Sunday.",
-   "src": "RotoBaller, Dec 11"
-  },
-  {
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "pos": "RB",
-   "game": "2026_14_ATL_CLE",
-   "status": "Out",
-   "note": "Concussion; missed every practice this week. Dylan Sampson and Raheim Sanders share the backfield.",
-   "src": "News 5 Cleveland, Dec 11"
-  },
-  {
    "player": "Kyren Williams",
    "team": "LA",
    "pos": "RB",
@@ -3629,24 +3497,6 @@
    "status": "Off the injury report",
    "note": "Toe; full practice Friday, no designation for SF.",
    "src": "ESPN via RotoWire, Dec 11"
-  },
-  {
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "pos": "QB",
-   "game": "2026_14_HOU_WAS",
-   "status": "Full participant, no designation",
-   "note": "Ankle; full Thursday and Friday, no game designation for Houston.",
-   "src": "Commanders On SI, Dec 11"
-  },
-  {
-   "player": "Penei Sewell",
-   "team": "DET",
-   "pos": "OT",
-   "game": "2026_14_TEN_DET",
-   "status": "MCL sprain, ~6 weeks",
-   "note": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, might return for the playoffs. That's a coach timeline, not an official IR designation.",
-   "src": "Ian Rapoport and Jeremy Fowler, Dec 7"
   },
   {
    "player": "Myles Garrett",
@@ -3665,24 +3515,6 @@
    "status": "Out, window not opened",
    "note": "McVay said they will not open his practice window this week, so he remains out.",
    "src": "Adam Schefter, Dec 7"
-  },
-  {
-   "player": "Aireontae Ersery",
-   "team": "HOU",
-   "pos": "OT",
-   "game": "2026_14_HOU_WAS",
-   "status": "Groin",
-   "note": "Ruled out of Sunday night vs PIT with a groin injury. Next week vs WAS is open.",
-   "src": "Aaron Wilson, Dec 6"
-  },
-  {
-   "player": "Jeremiah Trotter Jr.",
-   "team": "PHI",
-   "pos": "LB",
-   "game": "2026_14_IND_PHI",
-   "status": "Concussion",
-   "note": "Ruled out Sunday vs ARI (concussion). Jihaad Campbell takes the green dot. Next week vs IND is open.",
-   "src": "Adam Schefter, Dec 6"
   },
   {
    "player": "Seydou Traore",
@@ -3712,15 +3544,6 @@
    "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "pos": "TE",
-   "game": "2026_14_IND_PHI",
-   "status": "Week to week",
-   "note": "Shoulder from Thanksgiving; out Sunday vs ARI and week to week.",
-   "src": "Jeff McLane, Dec 4"
-  },
-  {
    "player": "Dominick Puni",
    "team": "SF",
    "pos": "OG",
@@ -3728,15 +3551,6 @@
    "status": "Week to week",
    "note": "Knee, from Week 12 vs Seattle; no set return date.",
    "src": "Jeremy Fowler, Nov 30"
-  },
-  {
-   "player": "Antonio Williams",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_14_HOU_WAS",
-   "status": "Weeks, not months",
-   "note": "Quinn says recovery is weeks and not months, per Rapoport, indicating a meniscus trim rather than a repair. ACL intact.",
-   "src": "Ian Rapoport, Dec 2"
   },
   {
    "player": "Kenny Gainwell",

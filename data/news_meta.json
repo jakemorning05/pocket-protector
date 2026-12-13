@@ -112,16 +112,12 @@
    "note": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
    "seen": "2026-12-07"
   },
-  "Dyami Brown": {
-   "note": "Knee; questionable to return vs Houston, per Garafolo.",
-   "seen": "2026-12-13"
-  },
   "Xavier Legette": {
    "note": "IR (knee); expected out the rest of the regular season, per Garafolo.",
    "seen": "2026-12-02"
   },
   "Isiah Pacheco": {
-   "note": "Active vs Tennessee; pairs with Sione Vaki in the backfield with Jahmyr Gibbs (ankle) out.",
+   "note": "Leads the Lions backfield vs Tennessee with Jahmyr Gibbs out and Sione Vaki (ribs/neck) downgraded to out.",
    "seen": "2026-12-13"
   },
   "DeShon Elliott": {
@@ -280,10 +276,6 @@
    "note": "Shoulder; active for Sunday vs Washington, per Schefter.",
    "seen": "2026-12-13"
   },
-  "Aireontae Ersery": {
-   "note": "Ruled out of Sunday night vs Pittsburgh with a groin injury, per Aaron Wilson.",
-   "seen": "2026-12-07"
-  },
   "Davante Adams": {
    "note": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
    "seen": "2026-12-07"
@@ -392,24 +384,8 @@
    "note": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
    "seen": "2026-12-13"
   },
-  "Denzel Boston": {
-   "note": "Concussion; ruled out vs Atlanta, per Rapoport.",
-   "seen": "2026-12-13"
-  },
-  "Sam Cosmi": {
-   "note": "Ankle; limped to the locker room vs Houston and is questionable to return, per Garafolo and the Commanders.",
-   "seen": "2026-12-13"
-  },
-  "Sauce Gardner": {
-   "note": "Neck; ruled out at Philadelphia, per Rapoport.",
-   "seen": "2026-12-13"
-  },
   "Stephen Carlson": {
    "note": "Knee; doubtful to return at Miami, per Bears PR.",
-   "seen": "2026-12-13"
-  },
-  "Jalyx Hunt": {
-   "note": "Hand; ruled out vs the Colts, per John McMullen.",
    "seen": "2026-12-13"
   },
   "Justin Strnad": {
@@ -421,7 +397,7 @@
    "seen": "2026-12-13"
   },
   "Sione Vaki": {
-   "note": "Ribs and neck; questionable to return vs Tennessee after starting with Jahmyr Gibbs out, per the Lions via Schefter. Isiah Pacheco is next in line.",
+   "note": "Ribs and neck; downgraded to out after filling in for Jahmyr Gibbs, per Rapoport. Isiah Pacheco takes over the backfield.",
    "seen": "2026-12-13"
   },
   "Mike Evans": {
@@ -442,6 +418,30 @@
   },
   "Jarran Reed": {
    "note": "Toe; inactive vs the Giants, per Brady Henderson.",
+   "seen": "2026-12-13"
+  },
+  "Patrick Mahomes": {
+   "note": "Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.",
+   "seen": "2026-12-13"
+  },
+  "Nate Wiggins": {
+   "note": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
+   "seen": "2026-12-13"
+  },
+  "Pete Werner": {
+   "note": "Hamstring; questionable to return at Carolina, per Saints PR.",
+   "seen": "2026-12-13"
+  },
+  "Will Kacmarek": {
+   "note": "Ankle; questionable to return vs Chicago, per the Dolphins.",
+   "seen": "2026-12-13"
+  },
+  "Blake Fisher": {
+   "note": "Hamstring; questionable to return vs Washington, per the Texans.",
+   "seen": "2026-12-13"
+  },
+  "Austin Booker": {
+   "note": "Oblique; questionable to return at Miami, per Cassie Carlson.",
    "seen": "2026-12-13"
   }
  }
