@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 2:11 PM ET",
+ "asof": "Sun, Dec 13, 3:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -32,7 +32,15 @@
   "D'Andre Swift",
   "Chris Godwin Jr.",
   "Ollie Gordon II",
-  "Darren Waller"
+  "Darren Waller",
+  "Denzel Boston",
+  "Sauce Gardner",
+  "Devin Bush",
+  "Jalyx Hunt",
+  "Devin Lloyd",
+  "Tre' Harris",
+  "Abe Lucas",
+  "Jarran Reed"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -91,7 +99,7 @@
   "Myles Garrett": "Hamstring; questionable, trending toward playing at San Francisco.",
   "Brandon Aiyuk": "Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
-  "Deebo Samuel": "Shoulder; missed the Giants game.",
+  "Deebo Samuel": "Shoulder; active vs the Rams, per the 49ers.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
   "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
@@ -118,7 +126,7 @@
   "Kyle Pitts": "Foot; active for Sunday at Cleveland, per Schefter.",
   "David Montgomery": "Out for Week 14 (foot); Woody Marks leads Houston's backfield.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
-  "Brock Bowers": "Ankle; questionable, but Kubiak expects him to play vs the Chargers.",
+  "Brock Bowers": "Ankle; active vs the Chargers, per Garafolo.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Josh Jacobs": "Finger/ankle; questionable for Sunday night vs Buffalo.",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
@@ -127,21 +135,97 @@
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Rashod Bateman": "Illness; doubtful for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
-  "Tre' Harris": "Back; questionable for Sunday at Las Vegas.",
+  "Tre' Harris": "Back; inactive at Las Vegas, per ESPN.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Darren Waller": "Knee; inactive vs New Orleans after being listed questionable, per Joseph Person.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
-  "Denzel Boston": "Concussion evaluation; went to the locker room in the 2Q vs Atlanta with the concussion specialist and is questionable to return, per Cabot and Rotoworld.",
+  "Denzel Boston": "Concussion; ruled out vs Atlanta, per Rapoport.",
   "Sam Cosmi": "Ankle; limped to the locker room vs Houston and is questionable to return, per Garafolo and the Commanders.",
-  "Sauce Gardner": "Neck; questionable to return at Philadelphia, per Brooks Kubena.",
+  "Sauce Gardner": "Neck; ruled out at Philadelphia, per Rapoport.",
   "Stephen Carlson": "Knee; doubtful to return at Miami, per Bears PR.",
-  "Jalyx Hunt": "Hand; questionable to return vs the Colts, per NBC Sports Philadelphia.",
+  "Jalyx Hunt": "Hand; ruled out vs the Colts, per John McMullen.",
   "Justin Strnad": "Shoulder; questionable to return vs the Jets, per Romi Bean.",
-  "Chukwuebuka Godrick": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle."
+  "Chukwuebuka Godrick": "Elbow; questionable to return vs Chicago, per the Dolphins. Caedan Wallace replaced him at right tackle.",
+  "Sione Vaki": "Ribs and neck; questionable to return vs Tennessee after starting with Jahmyr Gibbs out, per the Lions via Schefter. Isiah Pacheco is next in line.",
+  "Mike Evans": "Active vs the Rams, per the 49ers.",
+  "Devin Bush": "Knee; carted off at Miami and ruled out, per Garafolo.",
+  "Devin Lloyd": "Groin; ruled out vs New Orleans, per Pro Football Talk.",
+  "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
+  "Jarran Reed": "Toe; inactive vs the Giants, per Brady Henderson."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Sione Vaki, starting with Jahmyr Gibbs out, is questionable to return vs Tennessee with ribs and neck injuries, per the Lions via Adam Schefter. Isiah Pacheco is next in line.",
+   "src": "Adam Schefter, Dec 13",
+   "url": "https://x.com/AdamSchefter/status/2132205995543634117"
+  },
+  {
+   "team": "LV",
+   "tag": "Status",
+   "text": "Raiders TE Brock Bowers (ankle) is active vs the Chargers, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 13",
+   "url": "https://x.com/MikeGarafolo/status/2132197898469478860"
+  },
+  {
+   "team": "SF",
+   "tag": "Status",
+   "text": "49ers WRs Deebo Samuel and Mike Evans are both active vs the Rams, per the 49ers. WR Jacob Cowing is inactive, so San Francisco will use a new punt returner.",
+   "src": "San Francisco 49ers and Rob Lowder, Dec 13",
+   "url": "https://x.com/Rob_Lowder/status/2132205311658528829"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns rookie WR Denzel Boston has been ruled out vs Atlanta with a concussion, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 13",
+   "url": "https://x.com/RapSheet/status/2132193462489583787"
+  },
+  {
+   "team": "IND",
+   "tag": "Injury",
+   "text": "Colts CB Sauce Gardner (neck) has been ruled out at Philadelphia, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 13",
+   "url": "https://x.com/RapSheet/status/2132201014719910103"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears LB Devin Bush was carted off with a knee injury at Miami and quickly ruled out, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 13",
+   "url": "https://x.com/MikeGarafolo/status/2132202117666587032"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles OLB Jalyx Hunt has been ruled out vs the Colts with his hand injury, with Mason Reiger getting some run on the edge, per John McMullen.",
+   "src": "John McMullen, Dec 13",
+   "url": "https://x.com/JFMcMullen/status/2132206497274773676"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers LB Devin Lloyd has been ruled out vs New Orleans with a groin injury, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 13",
+   "url": "https://x.com/ProFootballTalk/status/2132206657560302031"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers WR Tre' Harris (back) is inactive at Las Vegas, per ESPN.",
+   "src": "ESPN, Dec 13",
+   "url": "https://x.com/PropSims/status/2132206768813936962"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks RT Abe Lucas (ankle) and DT Jarran Reed (toe) are inactive vs the Giants, along with CB Nehemiah Pritchett (hamstring), per Brady Henderson.",
+   "src": "Brady Henderson, Dec 13",
+   "url": "https://x.com/BradyHenderson/status/2132206626740506792"
+  },
   {
    "team": "DEN",
    "tag": "Injury",
@@ -3077,6 +3161,51 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Sione Vaki",
+   "team": "DET",
+   "pos": "RB",
+   "game": "2026_14_TEN_DET",
+   "status": "Questionable to return",
+   "note": "Ribs and neck; questionable to return vs Tennessee. Isiah Pacheco is next in line.",
+   "src": "Adam Schefter, Dec 13"
+  },
+  {
+   "player": "Devin Bush",
+   "team": "CHI",
+   "pos": "LB",
+   "game": "2026_14_CHI_MIA",
+   "status": "Out",
+   "note": "Knee; carted off at Miami and ruled out.",
+   "src": "Mike Garafolo, Dec 13"
+  },
+  {
+   "player": "Devin Lloyd",
+   "team": "CAR",
+   "pos": "LB",
+   "game": "2026_14_NO_CAR",
+   "status": "Out",
+   "note": "Groin; ruled out vs New Orleans.",
+   "src": "Pro Football Talk, Dec 13"
+  },
+  {
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_14_LA_SF",
+   "status": "Active",
+   "note": "Shoulder; active vs the Rams.",
+   "src": "San Francisco 49ers and Rob Lowder, Dec 13"
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_14_LA_SF",
+   "status": "Active",
+   "note": "Active vs the Rams.",
+   "src": "San Francisco 49ers and Rob Lowder, Dec 13"
+  },
+  {
    "player": "Justin Strnad",
    "team": "DEN",
    "pos": "LB",
@@ -3090,27 +3219,27 @@
    "team": "IND",
    "pos": "CB",
    "game": "2026_14_IND_PHI",
-   "status": "Questionable to return",
-   "note": "Neck; questionable to return at Philadelphia.",
-   "src": "Brooks Kubena, Dec 13"
+   "status": "Out",
+   "note": "Neck; ruled out at Philadelphia.",
+   "src": "Ian Rapoport, Dec 13"
   },
   {
    "player": "Denzel Boston",
    "team": "CLE",
    "pos": "WR",
    "game": "2026_14_ATL_CLE",
-   "status": "Questionable to return",
-   "note": "Concussion evaluation; went to the locker room in the 2Q vs Atlanta with the concussion specialist.",
-   "src": "Mary Kay Cabot and Rotoworld, Dec 13"
+   "status": "Out",
+   "note": "Concussion; ruled out vs Atlanta.",
+   "src": "Ian Rapoport, Dec 13"
   },
   {
    "player": "Jalyx Hunt",
    "team": "PHI",
    "pos": "OLB",
    "game": "2026_14_IND_PHI",
-   "status": "Questionable to return",
-   "note": "Hand; questionable to return vs the Colts.",
-   "src": "NBC Sports Philadelphia, Dec 13"
+   "status": "Out",
+   "note": "Hand; ruled out vs the Colts.",
+   "src": "John McMullen, Dec 13"
   },
   {
    "player": "Stephen Carlson",
@@ -3333,9 +3462,9 @@
    "team": "LAC",
    "pos": "WR",
    "game": "2026_14_LAC_LV",
-   "status": "Questionable",
-   "note": "Back; did not practice Wednesday or Friday.",
-   "src": "Chargers.com, Dec 11"
+   "status": "Inactive",
+   "note": "Back; inactive at Las Vegas.",
+   "src": "ESPN, Dec 13"
   },
   {
    "player": "Josh Jacobs",
@@ -3351,9 +3480,9 @@
    "team": "LV",
    "pos": "TE",
    "game": "2026_14_LAC_LV",
-   "status": "Expected to play (questionable)",
-   "note": "Ankle; listed questionable, but Kubiak expects him to play vs LAC.",
-   "src": "Yahoo Sports injury tracker, Dec 11"
+   "status": "Active",
+   "note": "Ankle; active vs the Chargers.",
+   "src": "Mike Garafolo, Dec 13"
   },
   {
    "player": "David Montgomery",
