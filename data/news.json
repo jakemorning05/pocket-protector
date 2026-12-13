@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 5:10 PM ET",
+ "asof": "Sun, Dec 13, 6:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -136,11 +136,32 @@
   "Mike Evans": "Active vs the Rams, per the 49ers.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Jarran Reed": "Toe; inactive vs the Giants, per Brady Henderson.",
-  "Patrick Mahomes": "Apparent left hamstring; grabbing at the back of his leg after a run, per Rapoport.",
+  "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
   "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
   "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett."
  },
  "items": [
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT.",
+   "src": "Arrowhead Pride, PFT, Dec 13",
+   "url": "https://x.com/ArrowheadPride/status/2132244174258974988"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears LB Devin Bush was on crutches after the win at Miami with his right knee wrapped and in a brace, and S Cam Lewis was in a walking boot, per Adam Jahns.",
+   "src": "Adam Jahns, PFT, Dec 13",
+   "url": "https://x.com/adamjahns/status/2132241107102961793"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks WR Irvin Charles was ruled out vs the Giants with a concussion, per Seahawks PR.",
+   "src": "Seahawks PR, Dec 13",
+   "url": "https://x.com/seahawksPR/status/2132239728061940023"
+  },
   {
    "team": "NO",
    "tag": "QB",
@@ -3215,6 +3236,33 @@
  ],
  "injury_week": 14,
  "watch": [
+  {
+   "player": "Devin Bush",
+   "team": "CHI",
+   "pos": "LB",
+   "game": "2026_15_CHI_BUF",
+   "status": "Knee; on crutches postgame",
+   "note": "On crutches after the win at Miami with his right knee wrapped and in a brace. Was carted off and ruled out with a knee injury in Week 14.",
+   "src": "Adam Jahns, Dec 13"
+  },
+  {
+   "player": "Cam Lewis",
+   "team": "CHI",
+   "pos": "S",
+   "game": "2026_15_CHI_BUF",
+   "status": "Walking boot postgame",
+   "note": "Seen in a walking boot after the win at Miami.",
+   "src": "Adam Jahns, Dec 13"
+  },
+  {
+   "player": "Irvin Charles",
+   "team": "SEA",
+   "pos": "WR",
+   "game": "2026_15_SEA_PHI",
+   "status": "Ruled out (concussion)",
+   "note": "Ruled out vs the Giants with a concussion in Week 14; monitor the concussion protocol.",
+   "src": "Seahawks PR, Dec 13"
+  },
   {
    "player": "Tyler Shough",
    "team": "NO",
