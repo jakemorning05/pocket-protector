@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 7:15 PM ET",
+ "asof": "Sun, Dec 13, 8:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -141,6 +141,34 @@
   "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett."
  },
  "items": [
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers CB Deommodore Lenoir may have an MCL injury. Kyle Shanahan said there's \"some concern,\" with more imaging expected in the next 24 hours, per Nick Wagoner.",
+   "src": "Nick Wagoner, Dec 13",
+   "url": "https://x.com/nwagoner/status/2132276431199916495"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants WR Darnell Mooney (knee) and S Jevon Holland (shoulder) both got hurt vs Seattle and were questionable to return, per the Giants via Art Stapleton.",
+   "src": "Art Stapleton, Dec 13",
+   "url": "https://x.com/art_stapleton/status/2132270786337812538"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants WR Malik Nabers has seven stitches inside his right ring finger after getting stepped on at Thursday's practice, per Pat Leonard via Underdog.",
+   "src": "Pat Leonard, Underdog, Dec 13",
+   "url": "https://x.com/UnderdogNFL/status/2132281493569384816"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks S Ty Okada is getting an MRI on his knee after being ruled out vs the Giants, and Mike Macdonald said the early signals are \"mixed,\" per Gregg Bell.",
+   "src": "Gregg Bell, Dec 13",
+   "url": "https://x.com/gbellseattle/status/2132277520410325295"
+  },
   {
    "team": "GB",
    "tag": "Injury",
@@ -3251,13 +3279,49 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Deommodore Lenoir",
+   "team": "SF",
+   "pos": "CB",
+   "game": "2026_15_SF_LAC",
+   "status": "Possible MCL injury",
+   "note": "May have an MCL injury in the Week 14 win over the Rams. Shanahan says there's \"some concern,\" with more imaging in the next 24 hours.",
+   "src": "Nick Wagoner, Dec 13"
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "pos": "WR",
+   "game": "2026_15_CLE_NYG",
+   "status": "Knee; questionable to return",
+   "note": "Hurt his knee vs Seattle in Week 14 and was questionable to return.",
+   "src": "Art Stapleton, Dec 13"
+  },
+  {
+   "player": "Jevon Holland",
+   "team": "NYG",
+   "pos": "S",
+   "game": "2026_15_CLE_NYG",
+   "status": "Shoulder; questionable to return",
+   "note": "Hurt his shoulder vs Seattle in Week 14 and was questionable to return.",
+   "src": "Art Stapleton, Dec 13"
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "pos": "WR",
+   "game": "2026_15_CLE_NYG",
+   "status": "Seven stitches, right ring finger",
+   "note": "Got seven stitches inside his right ring finger after being stepped on at Thursday's practice.",
+   "src": "Pat Leonard, Underdog, Dec 13"
+  },
+  {
    "player": "Ty Okada",
    "team": "SEA",
    "pos": "S",
    "game": "2026_15_SEA_PHI",
-   "status": "Ruled out (knee)",
-   "note": "Ruled out vs the Giants with a knee injury in Week 14; the injury reportedly didn't look great.",
-   "src": "Seahawks PR, Gregg Bell, Dec 13"
+   "status": "Knee MRI pending",
+   "note": "Ruled out vs the Giants with a knee injury in Week 14 and getting an MRI. Macdonald says the early signals are \"mixed.\"",
+   "src": "Gregg Bell, Dec 13"
   },
   {
    "player": "Devin Bush",
