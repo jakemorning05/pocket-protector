@@ -2920,14 +2920,6 @@
   },
   {
    "team": "IND",
-   "name": "Jalen Travis",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Knee (late news)",
-   "snap": 1.0
-  },
-  {
-   "team": "IND",
    "name": "Daniel Jones",
    "pos": "QB",
    "status": "Out",
@@ -3425,24 +3417,6 @@
    "status": "Questionable",
    "note": "Concussion/illness; cleared the protocol, but illness kept him from Saturday's practice. Jaylen Warren is good to go.",
    "src": "RotoWire via CBS Sports, Dec 12"
-  },
-  {
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "pos": "RB",
-   "game": "2026_14_BUF_GB",
-   "status": "Active",
-   "note": "Active for Sunday night vs Buffalo after carrying a questionable tag (finger/ankle).",
-   "src": "Ian Rapoport, Rob Demovsky, Dec 13"
-  },
-  {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "pos": "WR",
-   "game": "2026_14_BUF_GB",
-   "status": "Ankle",
-   "note": "Active Sunday vs NO, then questionable to return with an ankle. Next week vs BUF is open.",
-   "src": "Packers, Dec 6"
   },
   {
    "player": "Jeremiyah Love",

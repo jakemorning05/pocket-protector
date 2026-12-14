@@ -1,31 +1,18 @@
 # Model briefing (updated Sun, Dec 13, 8:13 PM ET)
 
-- Picking winners this season: 143-62. Betting favorites on the same games: 138-67.
-- Prop test vs. Kalshi (since Week 9): 112-125, -8.69 units at one contract each.
+- Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
+- Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
 
 ## Week 14 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 47.8 | 51.5 |
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 41.6 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.6 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| BUF @ GB | Kaleb Johnson | 10+ rush yds | 38% | 76% | YES |
-| BUF @ GB | James Cook | 10+ rec yds | 40% | 67% | YES |
-| BUF @ GB | DJ Moore | 50+ rec yds | 52% | 38% | PASS |
-| BUF @ GB | Christian Watson | 70+ rec yds | 52% | 42% | PASS |
-| BUF @ GB | Josh Allen | 30+ rush yds | 54% | 45% | PASS |
-| BUF @ GB | Jordan Love | 275+ pass yds | 44% | 36% | PASS |
-| BUF @ GB | Matthew Golden | 70+ rec yds | 50% | 44% | PASS |
-| BUF @ GB | Dalton Kincaid | 40+ rec yds | 48% | 44% | PASS |
-| BUF @ GB | Khalil Shakir | 40+ rec yds | 50% | 53% | PASS |
-| BUF @ GB | Josh Allen | 225+ pass yds | 48% | 49% | PASS |
-| BUF @ GB | Tucker Kraft | 35+ rec yds | 47% | 46% | PASS |
-| BUF @ GB | James Cook | 95+ rush yds | 49% | 49% | PASS |
 | PIT @ JAX | Michael Pittman | 10+ rec yds | 55% | 70% | YES |
 | PIT @ JAX | Darnell Washington | 15+ rec yds | 44% | 56% | PASS |
 | PIT @ JAX | Jaylen Warren | 60+ rush yds | 42% | 53% | PASS |

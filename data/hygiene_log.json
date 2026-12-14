@@ -1843,5 +1843,32 @@
   "name": "Jarran Reed",
   "why": "game-status note; SEA has played since (2026_14_NYG_SEA)",
   "source": "Toe; inactive vs the Giants, per Brady Henderson."
+ },
+ {
+  "date": "2026-12-14",
+  "week": 14,
+  "what": "players_out",
+  "team": "IND",
+  "name": "Jalen Travis",
+  "why": "played in Week 14 after this note",
+  "source": "DK Network, Nov 10: out 2-4 weeks (knee)"
+ },
+ {
+  "date": "2026-12-14",
+  "week": 14,
+  "what": "watch",
+  "team": "GB",
+  "name": "Josh Jacobs",
+  "why": "2026_14_BUF_GB is final",
+  "source": "Ian Rapoport, Rob Demovsky, Dec 13"
+ },
+ {
+  "date": "2026-12-14",
+  "week": 14,
+  "what": "watch",
+  "team": "GB",
+  "name": "Matthew Golden",
+  "why": "2026_14_BUF_GB is final",
+  "source": "Packers, Dec 6"
  }
 ]
