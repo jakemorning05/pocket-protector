@@ -8533,10 +8533,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036264",
-  "close_bid": 0.44,
-  "close_ask": 0.45,
-  "close": 0.445,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.45,
+  "close_ask": 0.46,
+  "close": 0.455,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8561,10 +8561,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034857",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8589,10 +8589,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038124",
-  "close_bid": 0.5,
-  "close_ask": 0.51,
-  "close": 0.505,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.51,
+  "close_ask": 0.52,
+  "close": 0.515,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8620,7 +8620,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8645,10 +8645,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038933",
-  "close_bid": 0.42,
-  "close_ask": 0.43,
-  "close": 0.425,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.43,
+  "close_ask": 0.44,
+  "close": 0.435,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8673,10 +8673,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037248",
-  "close_bid": 0.39,
-  "close_ask": 0.4,
-  "close": 0.395,
-  "close_at": "2026-12-13 18:15",
+  "close_bid": 0.4,
+  "close_ask": 0.41,
+  "close": 0.405,
+  "close_at": "2026-12-13 19:17",
   "clv": 0.0
  },
  {
@@ -8703,9 +8703,9 @@
   "profit": null,
   "pid": "00-0037261",
   "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-13 18:15"
+  "close_ask": 0.55,
+  "close": 0.54,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8730,10 +8730,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040667",
-  "close_bid": 0.52,
-  "close_ask": 0.54,
-  "close": 0.53,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8758,10 +8758,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038996",
-  "close_bid": 0.47,
-  "close_ask": 0.48,
-  "close": 0.475,
-  "close_at": "2026-12-13 18:15"
+  "close_bid": 0.48,
+  "close_ask": 0.49,
+  "close": 0.485,
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8789,7 +8789,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8817,7 +8817,7 @@
   "close_bid": 0.54,
   "close_ask": 0.55,
   "close": 0.545,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_BUF_GB",
@@ -8842,10 +8842,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0040142",
-  "close_bid": 0.37,
-  "close_ask": 0.38,
-  "close": 0.375,
-  "close_at": "2026-12-13 18:15",
+  "close_bid": 0.39,
+  "close_ask": 0.4,
+  "close": 0.395,
+  "close_at": "2026-12-13 19:17",
   "clv": 0.0
  },
  {
@@ -12659,7 +12659,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12687,7 +12687,7 @@
   "close_bid": 0.51,
   "close_ask": 0.52,
   "close": 0.515,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12715,7 +12715,7 @@
   "close_bid": 0.5,
   "close_ask": 0.51,
   "close": 0.505,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12743,7 +12743,7 @@
   "close_bid": 0.43,
   "close_ask": 0.45,
   "close": 0.44,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12771,7 +12771,7 @@
   "close_bid": 0.46,
   "close_ask": 0.47,
   "close": 0.465,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12799,7 +12799,7 @@
   "close_bid": 0.58,
   "close_ask": 0.59,
   "close": 0.585,
-  "close_at": "2026-12-13 18:15",
+  "close_at": "2026-12-13 19:17",
   "clv": 0.0
  },
  {
@@ -12828,7 +12828,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12856,7 +12856,7 @@
   "close_bid": 0.41,
   "close_ask": 0.42,
   "close": 0.415,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12884,7 +12884,7 @@
   "close_bid": 0.49,
   "close_ask": 0.5,
   "close": 0.495,
-  "close_at": "2026-12-13 18:15"
+  "close_at": "2026-12-13 19:17"
  },
  {
   "game": "2026_14_TB_BAL",

@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 13, 6:12 PM ET)
+# Model briefing (updated Sun, Dec 13, 7:15 PM ET)
 
 - Picking winners this season: 140-62. Betting favorites on the same games: 136-66.
 - Prop test vs. Kalshi (since Week 9): 107-118, -7.85 units at one contract each.
@@ -10,7 +10,7 @@
 | LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
 | LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 48.8 | 46.5 |
 | NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.7 | 39.5 |
-| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 48.0 | 51.5 |
+| BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 48.2 | 51.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.2 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -164,7 +164,6 @@
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
 - Brock Bowers: Ankle; active vs the Chargers, per Garafolo.
 - Dylan Sampson: Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).
-- Josh Jacobs: Finger/ankle; questionable for Sunday night vs Buffalo.
 - Gavin Bartholomew: MCL sprain; will miss time over the next few weeks, per Rapoport.
 - D'Andre Swift: Knee; out for Sunday at Miami, per Schefter.
 - Greg Rousseau: Knee; out for Sunday night at Green Bay.
@@ -184,6 +183,8 @@
 
 ## Recent headlines
 
+- GB: Packers RB Josh Jacobs is active for Sunday night vs Buffalo after carrying a questionable tag, per Ian Rapoport and Rob Demovsky. G Aaron Banks is inactive, and C Sean Rhyan is active. (Ian Rapoport, Rob Demovsky, Dec 13)
+- SEA: Seahawks S Ty Okada was ruled out vs the Giants with a knee injury, per Seahawks PR and Gregg Bell. (Seahawks PR, Gregg Bell, Dec 13)
 - KC: Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT. (Arrowhead Pride, PFT, Dec 13)
 - CHI: Bears LB Devin Bush was on crutches after the win at Miami with his right knee wrapped and in a brace, and S Cam Lewis was in a walking boot, per Adam Jahns. (Adam Jahns, PFT, Dec 13)
 - SEA: Seahawks WR Irvin Charles was ruled out vs the Giants with a concussion, per Seahawks PR. (Seahawks PR, Dec 13)
@@ -194,8 +195,6 @@
 - KC: Chiefs QB Patrick Mahomes was grabbing at the back of his leg after a run, apparently at his left hamstring, per Ian Rapoport. (Ian Rapoport, Dec 13)
 - BAL: Ravens CB Nate Wiggins was carted off in the 4th quarter vs Tampa Bay after colliding with Buccaneers WR Ted Hurst. The team said he is being evaluated for a concussion, per the Baltimore Sun. (Baltimore Sun, Dec 13)
 - NO: Saints LB Pete Werner (hamstring) is questionable to return at Carolina, per Saints PR. (Saints PR, Dec 13)
-- MIA: Dolphins TE Will Kacmarek (ankle) is questionable to return vs Chicago, per the Dolphins. (Miami Dolphins, Dec 13)
-- HOU: Texans T Blake Fisher (hamstring) is questionable to return vs Washington, per the Texans. (Houston Texans, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
