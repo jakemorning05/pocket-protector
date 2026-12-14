@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 5:11 PM ET",
+ "asof": "Mon, Dec 14, 6:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -47,7 +47,9 @@
   "Tucker Kraft",
   "Stephen Carlson",
   "Blake Miller",
-  "Dyami Brown"
+  "Dyami Brown",
+  "Davante Adams",
+  "Denzel Perryman"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -99,7 +101,7 @@
   "Chimere Dike": "Season-ending shoulder surgery.",
   "Brandon Aiyuk": "Nearing a return, per Rapoport.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
-  "Deebo Samuel": "Shoulder; active vs the Rams, per the 49ers.",
+  "Deebo Samuel": "Monday injury estimate: limited.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
   "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
@@ -118,7 +120,7 @@
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
   "Zach Charbonnet": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)",
-  "Puka Nacua": "Out for the season after knee surgery.",
+  "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
   "Quinshon Judkins": "Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.",
   "Kyle Pitts": "Foot; active for Sunday at Cleveland, per Schefter.",
   "David Montgomery": "Out for Week 14 (foot); Woody Marks leads Houston's backfield.",
@@ -134,10 +136,10 @@
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
-  "Mike Evans": "Active vs the Rams, per the 49ers.",
+  "Mike Evans": "Monday injury estimate: DNP.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
-  "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
+  "Nate Wiggins": "In concussion protocol; more expected by Wednesday.",
   "Blake Miller": "Kneecap issue; out about six weeks, no surgery, done for the regular season, per Rapoport.",
   "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
   "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
@@ -148,9 +150,62 @@
   "Ty Okada": "Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport.",
   "Devin Lloyd": "Out for Week 15 as well, per Pro Football Talk.",
   "Sauce Gardner": "Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.",
-  "Tyler Shough": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay."
+  "Tyler Shough": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.",
+  "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
+  "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
+  "Derwin James": "Back at practice, listed as limited Monday.",
+  "Denzel Perryman": "Placed on injured reserve."
  },
  "items": [
+  {
+   "team": "BAL",
+   "tag": "QB",
+   "text": "Ravens coach Jesse Minter said nothing is ruled out for QB Lamar Jackson (thumb) returning this season. He is still rehabbing, but a late comeback remains possible, per the Baltimore Sun.",
+   "src": "Baltimore Sun, Dec 14",
+   "url": "https://x.com/baltimoresun/status/2132597930003468798"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens CB Nate Wiggins is in the concussion protocol, and the team expects to know more by Wednesday, per coach Jesse Minter.",
+   "src": "NFL Presser Wire, Dec 14",
+   "url": "https://x.com/nflpresserwire_/status/2132602398648717416"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "The 49ers' Monday injury estimate lists WR Mike Evans as a DNP and WR Deebo Samuel as limited, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 14",
+   "url": "https://x.com/ProFootballTalk/status/2132610922074042394"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams coach Sean McVay said he is not aware of WR Davante Adams' practice window opening this week, so Adams is on track to miss his 8th game, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 14",
+   "url": "https://x.com/MikeGarafolo/status/2132599570999968238"
+  },
+  {
+   "team": "LA",
+   "tag": "Status",
+   "text": "The NFL lifted Rams WR Puka Nacua's suspension, but he remains out with a knee injury, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 14",
+   "url": "https://x.com/AaronWilson_NFL/status/2132601808468222323"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers S Derwin James is back at practice and listed as limited Monday, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 14",
+   "url": "https://x.com/ProFootballTalk/status/2132612385987047488"
+  },
+  {
+   "team": "LAC",
+   "tag": "Roster",
+   "text": "The Chargers placed LB Denzel Perryman on injured reserve, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 14",
+   "url": "https://x.com/ProFootballTalk/status/2132606755096182985"
+  },
   {
    "team": "IND",
    "tag": "Injury",
@@ -3434,6 +3489,51 @@
  ],
  "injury_week": 14,
  "watch": [
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "pos": "QB",
+   "game": "2026_15_BAL_PIT",
+   "status": "Nothing ruled out for a return this season",
+   "note": "Minter says nothing is ruled out for Lamar returning from the thumb this season. He is still rehabbing.",
+   "src": "Baltimore Sun, Dec 14"
+  },
+  {
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "pos": "CB",
+   "game": "2026_15_BAL_PIT",
+   "status": "Concussion protocol",
+   "note": "In concussion protocol; more expected by Wednesday.",
+   "src": "NFL Presser Wire, Dec 14"
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_15_SF_LAC",
+   "status": "Monday estimate: DNP",
+   "note": "Did not practice on Monday's estimate.",
+   "src": "Pro Football Talk, Dec 14"
+  },
+  {
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_15_SF_LAC",
+   "status": "Monday estimate: limited",
+   "note": "Limited on Monday's estimate.",
+   "src": "Pro Football Talk, Dec 14"
+  },
+  {
+   "player": "Derwin James",
+   "team": "LAC",
+   "pos": "S",
+   "game": "2026_15_SF_LAC",
+   "status": "Back at practice, limited",
+   "note": "Back at practice and listed as limited Monday.",
+   "src": "Pro Football Talk, Dec 14"
+  },
   {
    "player": "Chuck Clark",
    "team": "DET",
