@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 2:17 PM ET",
+ "asof": "Mon, Dec 14, 3:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -46,7 +46,8 @@
   "Dee Alford",
   "Tucker Kraft",
   "Stephen Carlson",
-  "Blake Miller"
+  "Blake Miller",
+  "Dyami Brown"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -96,7 +97,7 @@
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
-  "Brandon Aiyuk": "Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.",
+  "Brandon Aiyuk": "Nearing a return, per Rapoport.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Deebo Samuel": "Shoulder; active vs the Rams, per the 49ers.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
@@ -141,9 +142,17 @@
   "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
   "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
   "Tucker Kraft": "Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.",
-  "Stephen Carlson": "Torn ACL in Sunday's win over Miami; out, per Rapoport."
+  "Stephen Carlson": "Torn ACL in Sunday's win over Miami; out, per Rapoport.",
+  "Dyami Brown": "Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport."
  },
  "items": [
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders WR Dyami Brown has a knee sprain that will keep him out a few weeks, so he is almost certainly done for the regular season, per Ian Rapoport. Rapoport also says Brandon Aiyuk is nearing a return.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132563277221879901"
+  },
   {
    "team": "NE",
    "tag": "Roster",
@@ -3364,6 +3373,15 @@
  ],
  "injury_week": 14,
  "watch": [
+  {
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_15_ATL_WSH",
+   "status": "Nearing a return",
+   "note": "Rapoport says Brandon Aiyuk is nearing a return, with Dyami Brown expected to miss a few weeks.",
+   "src": "Ian Rapoport, Dec 14"
+  },
   {
    "player": "Jaycee Horn",
    "team": "CAR",
