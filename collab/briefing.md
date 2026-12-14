@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 1:13 PM ET)
+# Model briefing (updated Mon, Dec 14, 2:17 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 42.1 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.8 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -43,7 +43,7 @@
 - Carson Beck: Back; LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)
 - David Bailey: Knee MRI encouraging; not expected to miss time
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
-- Jaycee Horn: IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule
+- Jaycee Horn: Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: Elbow surgery; likely out for the season.
 - Jalen Milroe: Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.
@@ -113,7 +113,7 @@
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
-- Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
+- Blake Miller: Kneecap issue; out about six weeks, no surgery, done for the regular season, per Rapoport.
 - Devin Bush: Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.
 - Dee Alford: Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.
 - Tucker Kraft: Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.
@@ -121,6 +121,11 @@
 
 ## Recent headlines
 
+- NE: The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
+- CAR: Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport. (Ian Rapoport, Dec 14)
+- DET: Lions OT Blake Miller is out about six weeks with a kneecap issue and does not need surgery, which ends his regular season, per Ian Rapoport. Field Yates confirmed the timeline, and Detroit heads to Minnesota Sunday night without its starting LT and RT. (Ian Rapoport, Dec 14)
+- LAC: The Chargers are releasing veteran edge rusher Bud Dupree at his request, and he is headed to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
+- PHI: Eagles LB Jalyx Hunt broke his hand in the loss to the Colts, and his status going forward is up in the air, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - GB: Packers TE Tucker Kraft has a significant MCL tear that will likely require surgery, so his season is almost certainly over, per Ian Rapoport. The ACL is intact. (Ian Rapoport, Dec 14)
 - CHI: Bears TE Stephen Carlson tore his ACL in Sunday's win over the Dolphins, per Ian Rapoport. He is the third Chicago tight end down, after Cole Kmet (ACL) and Colston Loveland (MCL). (Ian Rapoport, Dec 14)
 - CHI: Bears DB Cam Lewis is week-to-week with an ankle sprain, and the injury is not considered serious, per Jeremy Fowler. (Jeremy Fowler, Dec 14)
@@ -128,11 +133,6 @@
 - GB: Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and "I don't think it's anything long term," per Ian Rapoport. (Ian Rapoport, Dec 14)
 - BUF: Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well. (Jordan Schultz, Dec 14)
 - NE: Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF, and his recovery is on the cusp of injured reserve, per Ian Rapoport. It's possible he has played his last down this season. (Ian Rapoport, Dec 14)
-- GB: Packers CB Brandon Cisse suffered a high ankle sprain Sunday night vs Buffalo, per Jeremy Fowler. (Jeremy Fowler, Dec 14)
-- SF: 49ers CB Deommodore Lenoir may have an MCL injury. Kyle Shanahan said there's "some concern," with more imaging expected in the next 24 hours, per Nick Wagoner. (Nick Wagoner, Dec 13)
-- NYG: Giants WR Darnell Mooney (knee) and S Jevon Holland (shoulder) both got hurt vs Seattle and were questionable to return, per the Giants via Art Stapleton. (Art Stapleton, Dec 13)
-- NYG: Giants WR Malik Nabers has seven stitches inside his right ring finger after getting stepped on at Thursday's practice, per Pat Leonard via Underdog. (Pat Leonard, Underdog, Dec 13)
-- SEA: Seahawks S Ty Okada is getting an MRI on his knee after being ruled out vs the Giants, and Mike Macdonald said the early signals are "mixed," per Gregg Bell. (Gregg Bell, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
