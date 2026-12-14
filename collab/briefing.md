@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 2:17 PM ET)
+# Model briefing (updated Mon, Dec 14, 3:10 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.8 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.3 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -72,7 +72,7 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
-- Brandon Aiyuk: Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.
+- Brandon Aiyuk: Nearing a return, per Rapoport.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
 - Deebo Samuel: Shoulder; active vs the Rams, per the 49ers.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
@@ -118,9 +118,11 @@
 - Dee Alford: Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.
 - Tucker Kraft: Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.
 - Stephen Carlson: Torn ACL in Sunday's win over Miami; out, per Rapoport.
+- Dyami Brown: Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport.
 
 ## Recent headlines
 
+- WAS: Commanders WR Dyami Brown has a knee sprain that will keep him out a few weeks, so he is almost certainly done for the regular season, per Ian Rapoport. Rapoport also says Brandon Aiyuk is nearing a return. (Ian Rapoport, Dec 14)
 - NE: The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - CAR: Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - DET: Lions OT Blake Miller is out about six weeks with a kneecap issue and does not need surgery, which ends his regular season, per Ian Rapoport. Field Yates confirmed the timeline, and Detroit heads to Minnesota Sunday night without its starting LT and RT. (Ian Rapoport, Dec 14)
@@ -132,7 +134,6 @@
 - CHI: Bears LB Devin Bush suffered a torn ACL and a torn lateral meniscus in Sunday's win over the Dolphins, per Jordan Schultz. Ian Rapoport said the MRI confirmed the torn ACL among other damage. (Jordan Schultz, Dec 14)
 - GB: Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and "I don't think it's anything long term," per Ian Rapoport. (Ian Rapoport, Dec 14)
 - BUF: Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well. (Jordan Schultz, Dec 14)
-- NE: Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF, and his recovery is on the cusp of injured reserve, per Ian Rapoport. It's possible he has played his last down this season. (Ian Rapoport, Dec 14)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
