@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 13, 8:13 PM ET",
+ "asof": "Mon, Dec 14, 12:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -42,7 +42,8 @@
   "Abe Lucas",
   "Jarran Reed",
   "Sione Vaki",
-  "Aaron Banks"
+  "Aaron Banks",
+  "Dee Alford"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -133,9 +134,46 @@
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
   "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
-  "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett."
+  "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett.",
+  "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
+  "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz."
  },
  "items": [
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears LB Devin Bush suffered a torn ACL and a torn lateral meniscus in Sunday's win over the Dolphins, per Jordan Schultz. Ian Rapoport said the MRI confirmed the torn ACL among other damage.",
+   "src": "Jordan Schultz, Dec 14",
+   "url": "https://x.com/Schultz_Report/status/2132510147818017183"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and \"I don't think it's anything long term,\" per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132445605523796389"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well.",
+   "src": "Jordan Schultz, Dec 14",
+   "url": "https://x.com/Schultz_Report/status/2132499520562840026"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF, and his recovery is on the cusp of injured reserve, per Ian Rapoport. It's possible he has played his last down this season.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132444267213918671"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers CB Brandon Cisse suffered a high ankle sprain Sunday night vs Buffalo, per Jeremy Fowler.",
+   "src": "Jeremy Fowler, Dec 14",
+   "url": "https://x.com/JFowlerESPN/status/2132516869857054990"
+  },
   {
    "team": "SF",
    "tag": "Injury",
@@ -3266,6 +3304,42 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "pos": "TE",
+   "game": "2026_15_MIA_GB",
+   "status": "Knee, not ACL; could miss rest of regular season",
+   "note": "Knee injury Sunday night vs Buffalo that could end his season with four games left. LaFleur says it's not an ACL and \"I don't think it's anything long term.\"",
+   "src": "Ian Rapoport, Dec 14"
+  },
+  {
+   "player": "Dee Alford",
+   "team": "BUF",
+   "pos": "CB",
+   "game": "2026_15_CHI_BUF",
+   "status": "Broken forearm and wrist; likely done for season",
+   "note": "Broken forearm Sunday night vs the Packers, and his wrist too. Likely out for the season, with surgery Monday.",
+   "src": "Jordan Schultz, Dec 14"
+  },
+  {
+   "player": "Caleb Lomu",
+   "team": "NE",
+   "pos": "OT",
+   "game": "2026_15_NE_KC",
+   "status": "Knee; will miss time, IR cusp",
+   "note": "Will miss time with the knee injury from TNF. Recovery is on the cusp of injured reserve, and it's possible he has played his last down this season.",
+   "src": "Ian Rapoport, Dec 14"
+  },
+  {
+   "player": "Brandon Cisse",
+   "team": "GB",
+   "pos": "CB",
+   "game": "2026_15_MIA_GB",
+   "status": "High ankle sprain",
+   "note": "Suffered a high ankle sprain Sunday night vs Buffalo.",
+   "src": "Jeremy Fowler, Dec 14"
+  },
+  {
    "player": "Deommodore Lenoir",
    "team": "SF",
    "pos": "CB",
@@ -3315,9 +3389,9 @@
    "team": "CHI",
    "pos": "LB",
    "game": "2026_15_CHI_BUF",
-   "status": "Knee; on crutches postgame",
-   "note": "On crutches after the win at Miami with his right knee wrapped and in a brace. Was carted off and ruled out with a knee injury in Week 14.",
-   "src": "Adam Jahns, Dec 13"
+   "status": "Torn ACL and lateral meniscus; done for the year",
+   "note": "MRI confirmed a torn ACL and a torn lateral meniscus from Sunday's win over the Dolphins, after he was carted off and ruled out with a knee injury.",
+   "src": "Jordan Schultz, Dec 14"
   },
   {
    "player": "Cam Lewis",
