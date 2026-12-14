@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 12:15 PM ET)
+# Model briefing (updated Mon, Dec 14, 1:13 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.5 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 42.1 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -116,9 +116,14 @@
 - Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
 - Devin Bush: Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.
 - Dee Alford: Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.
+- Tucker Kraft: Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.
+- Stephen Carlson: Torn ACL in Sunday's win over Miami; out, per Rapoport.
 
 ## Recent headlines
 
+- GB: Packers TE Tucker Kraft has a significant MCL tear that will likely require surgery, so his season is almost certainly over, per Ian Rapoport. The ACL is intact. (Ian Rapoport, Dec 14)
+- CHI: Bears TE Stephen Carlson tore his ACL in Sunday's win over the Dolphins, per Ian Rapoport. He is the third Chicago tight end down, after Cole Kmet (ACL) and Colston Loveland (MCL). (Ian Rapoport, Dec 14)
+- CHI: Bears DB Cam Lewis is week-to-week with an ankle sprain, and the injury is not considered serious, per Jeremy Fowler. (Jeremy Fowler, Dec 14)
 - CHI: Bears LB Devin Bush suffered a torn ACL and a torn lateral meniscus in Sunday's win over the Dolphins, per Jordan Schultz. Ian Rapoport said the MRI confirmed the torn ACL among other damage. (Jordan Schultz, Dec 14)
 - GB: Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and "I don't think it's anything long term," per Ian Rapoport. (Ian Rapoport, Dec 14)
 - BUF: Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well. (Jordan Schultz, Dec 14)
@@ -128,9 +133,6 @@
 - NYG: Giants WR Darnell Mooney (knee) and S Jevon Holland (shoulder) both got hurt vs Seattle and were questionable to return, per the Giants via Art Stapleton. (Art Stapleton, Dec 13)
 - NYG: Giants WR Malik Nabers has seven stitches inside his right ring finger after getting stepped on at Thursday's practice, per Pat Leonard via Underdog. (Pat Leonard, Underdog, Dec 13)
 - SEA: Seahawks S Ty Okada is getting an MRI on his knee after being ruled out vs the Giants, and Mike Macdonald said the early signals are "mixed," per Gregg Bell. (Gregg Bell, Dec 13)
-- GB: Packers RB Josh Jacobs is active for Sunday night vs Buffalo after carrying a questionable tag, per Ian Rapoport and Rob Demovsky. G Aaron Banks is inactive, and C Sean Rhyan is active. (Ian Rapoport, Rob Demovsky, Dec 13)
-- SEA: Seahawks S Ty Okada was ruled out vs the Giants with a knee injury, per Seahawks PR and Gregg Bell. (Seahawks PR, Gregg Bell, Dec 13)
-- KC: Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT. (Arrowhead Pride, PFT, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
