@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 13, 8:13 PM ET)
+# Model briefing (updated Mon, Dec 14, 12:15 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -114,9 +114,16 @@
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
 - Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
+- Devin Bush: Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.
+- Dee Alford: Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.
 
 ## Recent headlines
 
+- CHI: Bears LB Devin Bush suffered a torn ACL and a torn lateral meniscus in Sunday's win over the Dolphins, per Jordan Schultz. Ian Rapoport said the MRI confirmed the torn ACL among other damage. (Jordan Schultz, Dec 14)
+- GB: Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and "I don't think it's anything long term," per Ian Rapoport. (Ian Rapoport, Dec 14)
+- BUF: Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well. (Jordan Schultz, Dec 14)
+- NE: Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF, and his recovery is on the cusp of injured reserve, per Ian Rapoport. It's possible he has played his last down this season. (Ian Rapoport, Dec 14)
+- GB: Packers CB Brandon Cisse suffered a high ankle sprain Sunday night vs Buffalo, per Jeremy Fowler. (Jeremy Fowler, Dec 14)
 - SF: 49ers CB Deommodore Lenoir may have an MCL injury. Kyle Shanahan said there's "some concern," with more imaging expected in the next 24 hours, per Nick Wagoner. (Nick Wagoner, Dec 13)
 - NYG: Giants WR Darnell Mooney (knee) and S Jevon Holland (shoulder) both got hurt vs Seattle and were questionable to return, per the Giants via Art Stapleton. (Art Stapleton, Dec 13)
 - NYG: Giants WR Malik Nabers has seven stitches inside his right ring finger after getting stepped on at Thursday's practice, per Pat Leonard via Underdog. (Pat Leonard, Underdog, Dec 13)
@@ -124,11 +131,6 @@
 - GB: Packers RB Josh Jacobs is active for Sunday night vs Buffalo after carrying a questionable tag, per Ian Rapoport and Rob Demovsky. G Aaron Banks is inactive, and C Sean Rhyan is active. (Ian Rapoport, Rob Demovsky, Dec 13)
 - SEA: Seahawks S Ty Okada was ruled out vs the Giants with a knee injury, per Seahawks PR and Gregg Bell. (Seahawks PR, Gregg Bell, Dec 13)
 - KC: Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT. (Arrowhead Pride, PFT, Dec 13)
-- CHI: Bears LB Devin Bush was on crutches after the win at Miami with his right knee wrapped and in a brace, and S Cam Lewis was in a walking boot, per Adam Jahns. (Adam Jahns, PFT, Dec 13)
-- SEA: Seahawks WR Irvin Charles was ruled out vs the Giants with a concussion, per Seahawks PR. (Seahawks PR, Dec 13)
-- NO: Saints QB Tyler Shough (right shoulder, AC joint) is not expected back for Week 15 vs Tampa Bay, per Kellen Moore via Nick Underhill. Spencer Rattler is expected to start again. (Nick Underhill, Dec 13)
-- DET: Lions RB Sione Vaki, who was ruled out vs Tennessee with ribs and neck injuries, has cleared the concussion protocol but will have more testing on his ribs Monday, per Dave Birkett. Birkett reports the concern is possible rib cartilage damage, and Vaki could miss some time. (Dave Birkett, Dec 13)
-- DET: Lions rookie RT Blake Miller has a knee injury. Dan Campbell said "it's just knee pain" for now, with tests Monday, per Dave Birkett. (Dave Birkett, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
