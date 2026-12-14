@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 12:15 PM ET",
+ "asof": "Mon, Dec 14, 1:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -43,7 +43,9 @@
   "Jarran Reed",
   "Sione Vaki",
   "Aaron Banks",
-  "Dee Alford"
+  "Dee Alford",
+  "Tucker Kraft",
+  "Stephen Carlson"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -136,9 +138,32 @@
   "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
   "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett.",
   "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
-  "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz."
+  "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
+  "Tucker Kraft": "Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.",
+  "Stephen Carlson": "Torn ACL in Sunday's win over Miami; out, per Rapoport."
  },
  "items": [
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers TE Tucker Kraft has a significant MCL tear that will likely require surgery, so his season is almost certainly over, per Ian Rapoport. The ACL is intact.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132537309765787999"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears TE Stephen Carlson tore his ACL in Sunday's win over the Dolphins, per Ian Rapoport. He is the third Chicago tight end down, after Cole Kmet (ACL) and Colston Loveland (MCL).",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132527686840897730"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears DB Cam Lewis is week-to-week with an ankle sprain, and the injury is not considered serious, per Jeremy Fowler.",
+   "src": "Jeremy Fowler, Dec 14",
+   "url": "https://x.com/JFowlerESPN/status/2132535994356248820"
+  },
   {
    "team": "CHI",
    "tag": "Injury",
@@ -3304,15 +3329,6 @@
  "injury_week": 14,
  "watch": [
   {
-   "player": "Tucker Kraft",
-   "team": "GB",
-   "pos": "TE",
-   "game": "2026_15_MIA_GB",
-   "status": "Knee, not ACL; could miss rest of regular season",
-   "note": "Knee injury Sunday night vs Buffalo that could end his season with four games left. LaFleur says it's not an ACL and \"I don't think it's anything long term.\"",
-   "src": "Ian Rapoport, Dec 14"
-  },
-  {
    "player": "Dee Alford",
    "team": "BUF",
    "pos": "CB",
@@ -3398,9 +3414,9 @@
    "team": "CHI",
    "pos": "S",
    "game": "2026_15_CHI_BUF",
-   "status": "Walking boot postgame",
-   "note": "Seen in a walking boot after the win at Miami.",
-   "src": "Adam Jahns, Dec 13"
+   "status": "Ankle sprain; week-to-week",
+   "note": "Week-to-week with an ankle sprain. Not considered serious.",
+   "src": "Jeremy Fowler, Dec 14"
   },
   {
    "player": "Irvin Charles",
