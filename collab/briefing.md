@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 3:10 PM ET)
+# Model briefing (updated Mon, Dec 14, 4:19 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.3 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.6 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -119,9 +119,17 @@
 - Tucker Kraft: Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.
 - Stephen Carlson: Torn ACL in Sunday's win over Miami; out, per Rapoport.
 - Dyami Brown: Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport.
+- Chuck Clark: Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.
+- Ty Okada: Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport.
+- Devin Lloyd: Out for Week 15 as well, per Pro Football Talk.
 
 ## Recent headlines
 
+- DET: Lions S Chuck Clark was suspended one game without pay for returning to the field after his ejection and swinging at Titans OT JC Latham, per Adam Schefter. Clark is appealing, but if the suspension holds he misses Sunday night vs the Vikings. (Adam Schefter, Dec 14)
+- SEA: Seahawks S Ty Okada's knee MRI came back clean on the ACL and other ligaments, so he should only miss limited time, per Ian Rapoport. (Ian Rapoport, Dec 14)
+- CAR: Panthers LB Devin Lloyd will be out for Week 15 as well, per Pro Football Talk. (Pro Football Talk, Dec 14)
+- NYJ: Jets HC Aaron Glenn is reportedly getting fired unless New York runs the table to close the season, per Mike Garafolo. The Jets are 4-9. (Mike Garafolo via NFL DovKleiman, Dec 14)
+- PHI: Eagles head team doctor Dr. Arsh Dhanota is on a personal leave of absence that is partly tied to the Jalen Hurts situation, per Jeff McLane. (Jeff McLane via MySportsUpdate, Dec 14)
 - WAS: Commanders WR Dyami Brown has a knee sprain that will keep him out a few weeks, so he is almost certainly done for the regular season, per Ian Rapoport. Rapoport also says Brandon Aiyuk is nearing a return. (Ian Rapoport, Dec 14)
 - NE: The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - CAR: Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport. (Ian Rapoport, Dec 14)
@@ -129,11 +137,6 @@
 - LAC: The Chargers are releasing veteran edge rusher Bud Dupree at his request, and he is headed to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - PHI: Eagles LB Jalyx Hunt broke his hand in the loss to the Colts, and his status going forward is up in the air, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - GB: Packers TE Tucker Kraft has a significant MCL tear that will likely require surgery, so his season is almost certainly over, per Ian Rapoport. The ACL is intact. (Ian Rapoport, Dec 14)
-- CHI: Bears TE Stephen Carlson tore his ACL in Sunday's win over the Dolphins, per Ian Rapoport. He is the third Chicago tight end down, after Cole Kmet (ACL) and Colston Loveland (MCL). (Ian Rapoport, Dec 14)
-- CHI: Bears DB Cam Lewis is week-to-week with an ankle sprain, and the injury is not considered serious, per Jeremy Fowler. (Jeremy Fowler, Dec 14)
-- CHI: Bears LB Devin Bush suffered a torn ACL and a torn lateral meniscus in Sunday's win over the Dolphins, per Jordan Schultz. Ian Rapoport said the MRI confirmed the torn ACL among other damage. (Jordan Schultz, Dec 14)
-- GB: Packers TE Tucker Kraft suffered a knee injury that could end his season with four regular-season games left, but coach Matt LaFleur said it's not an ACL and "I don't think it's anything long term," per Ian Rapoport. (Ian Rapoport, Dec 14)
-- BUF: Bills CB Dee Alford suffered a broken forearm Sunday night vs the Packers that will likely end his season, and he will have surgery today, per Jordan Schultz, who later said Alford broke his wrist as well. (Jordan Schultz, Dec 14)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
