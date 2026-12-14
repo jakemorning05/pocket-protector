@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 5:11 PM ET)
+# Model briefing (updated Mon, Dec 14, 6:18 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 70% | +8.8 | -5.5 | 41.6 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 69% | +8.8 | -5.5 | 42.0 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -74,7 +74,7 @@
 - Chimere Dike: Season-ending shoulder surgery.
 - Brandon Aiyuk: Nearing a return, per Rapoport.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
-- Deebo Samuel: Shoulder; active vs the Rams, per the 49ers.
+- Deebo Samuel: Monday injury estimate: limited.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
 - Andy Dalton: Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).
 - Jayden Daniels: Ankle; full practices Thursday and Friday, no game designation.
@@ -93,7 +93,7 @@
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
 - Zach Charbonnet: Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)
-- Puka Nacua: Out for the season after knee surgery.
+- Puka Nacua: Suspension lifted, but still out with the knee injury.
 - Quinshon Judkins: Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.
 - Kyle Pitts: Foot; active for Sunday at Cleveland, per Schefter.
 - David Montgomery: Out for Week 14 (foot); Woody Marks leads Houston's backfield.
@@ -109,10 +109,10 @@
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
-- Mike Evans: Active vs the Rams, per the 49ers.
+- Mike Evans: Monday injury estimate: DNP.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
-- Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
+- Nate Wiggins: In concussion protocol; more expected by Wednesday.
 - Blake Miller: Kneecap issue; out about six weeks, no surgery, done for the regular season, per Rapoport.
 - Devin Bush: Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.
 - Dee Alford: Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.
@@ -124,21 +124,25 @@
 - Devin Lloyd: Out for Week 15 as well, per Pro Football Talk.
 - Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
 - Tyler Shough: Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.
+- Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
+- Davante Adams: McVay not aware of his practice window opening this week; on track to miss his 8th game.
+- Derwin James: Back at practice, listed as limited Monday.
+- Denzel Perryman: Placed on injured reserve.
 
 ## Recent headlines
 
+- BAL: Ravens coach Jesse Minter said nothing is ruled out for QB Lamar Jackson (thumb) returning this season. He is still rehabbing, but a late comeback remains possible, per the Baltimore Sun. (Baltimore Sun, Dec 14)
+- BAL: Ravens CB Nate Wiggins is in the concussion protocol, and the team expects to know more by Wednesday, per coach Jesse Minter. (NFL Presser Wire, Dec 14)
+- SF: The 49ers' Monday injury estimate lists WR Mike Evans as a DNP and WR Deebo Samuel as limited, per Pro Football Talk. (Pro Football Talk, Dec 14)
+- LA: Rams coach Sean McVay said he is not aware of WR Davante Adams' practice window opening this week, so Adams is on track to miss his 8th game, per Mike Garafolo. (Mike Garafolo, Dec 14)
+- LA: The NFL lifted Rams WR Puka Nacua's suspension, but he remains out with a knee injury, per Aaron Wilson. (Aaron Wilson, Dec 14)
+- LAC: Chargers S Derwin James is back at practice and listed as limited Monday, per Pro Football Talk. (Pro Football Talk, Dec 14)
+- LAC: The Chargers placed LB Denzel Perryman on injured reserve, per Pro Football Talk. (Pro Football Talk, Dec 14)
 - IND: Colts CB Sauce Gardner's season is over because of the neck injury he suffered Sunday, per Ian Rapoport. There is nothing alarming long-term, and he is expected to make a full recovery in a few months. (Ian Rapoport, Dec 14)
 - NO: The Saints officially ruled QB Tyler Shough (shoulder) out for Week 15, so Spencer Rattler starts again vs Tampa Bay, per Pro Football Talk. (Pro Football Talk, Dec 14)
 - LAC: The Chargers claimed RB Gregory Desrosiers off waivers from the Giants, per Adam Schefter. (Adam Schefter, Dec 14)
 - DET: Lions S Chuck Clark was suspended one game without pay for returning to the field after his ejection and swinging at Titans OT JC Latham, per Adam Schefter. Clark is appealing, but if the suspension holds he misses Sunday night vs the Vikings. (Adam Schefter, Dec 14)
 - SEA: Seahawks S Ty Okada's knee MRI came back clean on the ACL and other ligaments, so he should only miss limited time, per Ian Rapoport. (Ian Rapoport, Dec 14)
-- CAR: Panthers LB Devin Lloyd will be out for Week 15 as well, per Pro Football Talk. (Pro Football Talk, Dec 14)
-- NYJ: Jets HC Aaron Glenn is reportedly getting fired unless New York runs the table to close the season, per Mike Garafolo. The Jets are 4-9. (Mike Garafolo via NFL DovKleiman, Dec 14)
-- PHI: Eagles head team doctor Dr. Arsh Dhanota is on a personal leave of absence that is partly tied to the Jalen Hurts situation, per Jeff McLane. (Jeff McLane via MySportsUpdate, Dec 14)
-- WAS: Commanders WR Dyami Brown has a knee sprain that will keep him out a few weeks, so he is almost certainly done for the regular season, per Ian Rapoport. Rapoport also says Brandon Aiyuk is nearing a return. (Ian Rapoport, Dec 14)
-- NE: The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
-- CAR: Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport. (Ian Rapoport, Dec 14)
-- DET: Lions OT Blake Miller is out about six weeks with a kneecap issue and does not need surgery, which ends his regular season, per Ian Rapoport. Field Yates confirmed the timeline, and Detroit heads to Minnesota Sunday night without its starting LT and RT. (Ian Rapoport, Dec 14)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
