@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 1:13 PM ET",
+ "asof": "Mon, Dec 14, 2:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -45,7 +45,8 @@
   "Aaron Banks",
   "Dee Alford",
   "Tucker Kraft",
-  "Stephen Carlson"
+  "Stephen Carlson",
+  "Blake Miller"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -66,7 +67,7 @@
   "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
-  "Jaycee Horn": "IR (quad); Canales says he's eyeing a return over the next few weeks, ahead of schedule",
+  "Jaycee Horn": "Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.",
   "Derrick Harmon": "Placed on IR (foot)",
   "Drew Lock": "Elbow surgery; likely out for the season.",
   "Jalen Milroe": "Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.",
@@ -136,13 +137,48 @@
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
   "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
-  "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett.",
+  "Blake Miller": "Kneecap issue; out about six weeks, no surgery, done for the regular season, per Rapoport.",
   "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
   "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
   "Tucker Kraft": "Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.",
   "Stephen Carlson": "Torn ACL in Sunday's win over Miami; out, per Rapoport."
  },
  "items": [
+  {
+   "team": "NE",
+   "tag": "Roster",
+   "text": "The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132541894353719730"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132548278453723364"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions OT Blake Miller is out about six weeks with a kneecap issue and does not need surgery, which ends his regular season, per Ian Rapoport. Field Yates confirmed the timeline, and Detroit heads to Minnesota Sunday night without its starting LT and RT.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132553081024049432"
+  },
+  {
+   "team": "LAC",
+   "tag": "Roster",
+   "text": "The Chargers are releasing veteran edge rusher Bud Dupree at his request, and he is headed to waivers, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132554743700488314"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles LB Jalyx Hunt broke his hand in the loss to the Colts, and his status going forward is up in the air, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132539182547452261"
+  },
   {
    "team": "GB",
    "tag": "Injury",
@@ -3329,6 +3365,24 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Jaycee Horn",
+   "team": "CAR",
+   "pos": "CB",
+   "game": "2026_15_CIN_CAR",
+   "status": "21-day window open; long shot for Week 15",
+   "note": "Back at practice as his 21-day window off injured reserve opens. Canales called him playing vs the Bengals a long shot.",
+   "src": "Ian Rapoport, Dec 14"
+  },
+  {
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "pos": "LB",
+   "game": "2026_15_SEA_PHI",
+   "status": "Broken hand; status uncertain",
+   "note": "Broke his hand in the loss to the Colts. His status going forward is up in the air.",
+   "src": "Ian Rapoport, Dec 14"
+  },
+  {
    "player": "Dee Alford",
    "team": "BUF",
    "pos": "CB",
@@ -3459,9 +3513,9 @@
    "team": "DET",
    "pos": "RT",
    "game": "2026_15_DET_MIN",
-   "status": "Knee, tests Monday",
-   "note": "Knee injury; Campbell says \"it's just knee pain\" for now, with tests Monday.",
-   "src": "Dave Birkett, Dec 13"
+   "status": "Kneecap; out about six weeks",
+   "note": "Out about six weeks with a kneecap issue, no surgery needed, which ends his regular season. Detroit heads to Minnesota without its starting LT and RT.",
+   "src": "Ian Rapoport, Dec 14"
   },
   {
    "player": "Tommy DeVito",
