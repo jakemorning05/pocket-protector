@@ -1,15 +1,12 @@
-# Model briefing (updated Sun, Dec 13, 7:15 PM ET)
+# Model briefing (updated Sun, Dec 13, 8:13 PM ET)
 
-- Picking winners this season: 140-62. Betting favorites on the same games: 136-66.
-- Prop test vs. Kalshi (since Week 9): 107-118, -7.85 units at one contract each.
+- Picking winners this season: 143-62. Betting favorites on the same games: 138-67.
+- Prop test vs. Kalshi (since Week 9): 112-125, -8.69 units at one contract each.
 
 ## Week 14 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| LAC @ LV | 2026-12-13 16:05 | Justin Herbert / Fernando Mendoza | 53% | 60% | +1.0 | -3.0 | 45.7 | 43.5 |
-| LA @ SF | 2026-12-13 16:25 | Matthew Stafford / Brock Purdy | 60% | 68% | +3.1 | -4.5 | 48.8 | 46.5 |
-| NYG @ SEA | 2026-12-13 16:25 | J.J. McCarthy / Sam Darnold | 77% | 79% | +9.5 | -9.5 | 41.7 | 39.5 |
 | BUF @ GB | 2026-12-13 20:20 | Josh Allen / Jordan Love | 39% | 42% | -3.6 | +2.5 | 48.2 | 51.5 |
 | PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.5 | 42.2 | 37.5 |
 
@@ -29,51 +26,6 @@
 | BUF @ GB | Josh Allen | 225+ pass yds | 48% | 49% | PASS |
 | BUF @ GB | Tucker Kraft | 35+ rec yds | 47% | 46% | PASS |
 | BUF @ GB | James Cook | 95+ rush yds | 49% | 49% | PASS |
-| LAC @ LV | Jack Bech | 15+ rec yds | 44% | 69% | YES |
-| LAC @ LV | Ashton Jeanty | 40+ rush yds | 56% | 39% | NO |
-| LAC @ LV | Omarion Hampton | 10+ rec yds | 37% | 50% | YES |
-| LAC @ LV | Quentin Johnston | 20+ rec yds | 52% | 65% | YES |
-| LAC @ LV | Tre Tucker | 30+ rec yds | 50% | 62% | PASS |
-| LAC @ LV | Keaton Mitchell | 10+ rush yds | 56% | 66% | PASS |
-| LAC @ LV | Omarion Hampton | 70+ rush yds | 52% | 42% | PASS |
-| LAC @ LV | Fernando Mendoza | 20+ rush yds | 46% | 37% | PASS |
-| LAC @ LV | Ashton Jeanty | 25+ rec yds | 55% | 63% | PASS |
-| LAC @ LV | Fernando Mendoza | 200+ pass yds | 52% | 58% | PASS |
-| LAC @ LV | Mike Washington Jr. | 30+ rush yds | 51% | 45% | PASS |
-| LAC @ LV | Keaton Mitchell | 10+ rec yds | 53% | 58% | PASS |
-| LAC @ LV | Justin Herbert | 200+ pass yds | 54% | 58% | PASS |
-| LAC @ LV | Justin Herbert | 25+ rush yds | 50% | 47% | PASS |
-| LAC @ LV | Ladd McConkey | 60+ rec yds | 46% | 44% | PASS |
-| LAC @ LV | David Njoku | 20+ rec yds | 50% | 53% | PASS |
-| LA @ SF | Konata Mumpfield | 50+ rec yds | 50% | 19% | NO |
-| LA @ SF | Kyren Williams | 25+ rush yds | 45% | 72% | YES |
-| LA @ SF | Blake Corum | 15+ rec yds | 52% | 36% | NO |
-| LA @ SF | Blake Corum | 80+ rush yds | 46% | 31% | NO |
-| LA @ SF | Colby Parkinson | 20+ rec yds | 54% | 41% | PASS |
-| LA @ SF | George Kittle | 50+ rec yds | 50% | 41% | PASS |
-| LA @ SF | Brock Purdy | 15+ rush yds | 54% | 46% | PASS |
-| LA @ SF | Brock Purdy | 250+ pass yds | 55% | 47% | PASS |
-| LA @ SF | Matthew Stafford | 200+ pass yds | 53% | 61% | PASS |
-| LA @ SF | Kyren Williams | 15+ rec yds | 52% | 59% | PASS |
-| LA @ SF | Christian McCaffrey | 30+ rec yds | 56% | 62% | PASS |
-| LA @ SF | Tyler Higbee | 30+ rec yds | 46% | 42% | PASS |
-| LA @ SF | Christian McCaffrey | 60+ rush yds | 48% | 44% | PASS |
-| NYG @ SEA | Jaxon Smith-Njigba | 100+ rec yds | 50% | 29% | NO |
-| NYG @ SEA | Cam Skattebo | 30+ rush yds | 57% | 77% | YES |
-| NYG @ SEA | Malik Nabers | 60+ rec yds | 52% | 40% | NO |
-| NYG @ SEA | J.J. McCarthy | 200+ pass yds | 42% | 55% | YES |
-| NYG @ SEA | Sam Darnold | 225+ pass yds | 44% | 37% | PASS |
-| NYG @ SEA | Cam Skattebo | 10+ rec yds | 48% | 54% | PASS |
-| NYG @ SEA | Zach Charbonnet | 80+ rush yds | 44% | 38% | PASS |
-| NYG @ SEA | Sam Darnold | 10+ rush yds | 44% | 50% | PASS |
-| NYG @ SEA | Darnell Mooney | 15+ rec yds | 50% | 56% | PASS |
-| NYG @ SEA | Malachi Fields | 30+ rec yds | 52% | 57% | PASS |
-| NYG @ SEA | Zach Charbonnet | 15+ rec yds | 45% | 40% | PASS |
-| NYG @ SEA | AJ Barner | 25+ rec yds | 47% | 42% | PASS |
-| NYG @ SEA | Isaiah Likely | 40+ rec yds | 57% | 55% | PASS |
-| NYG @ SEA | Cooper Kupp | 20+ rec yds | 51% | 53% | PASS |
-| NYG @ SEA | J.J. McCarthy | 15+ rush yds | 48% | 50% | PASS |
-| NYG @ SEA | Rashid Shaheed | 20+ rec yds | 48% | 47% | PASS |
 | PIT @ JAX | Michael Pittman | 10+ rec yds | 55% | 70% | YES |
 | PIT @ JAX | Darnell Washington | 15+ rec yds | 44% | 56% | PASS |
 | PIT @ JAX | Jaylen Warren | 60+ rush yds | 42% | 53% | PASS |
@@ -123,7 +75,6 @@
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
 - Abdul Carter: Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.
-- Cam Skattebo: Calf; missed the 49ers game. Harbaugh is "pretty optimistic" he's back soon, maybe this week at Seattle.
 - Bhayshul Tuten: Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).
 - Parker Washington: Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.
 - Brenton Strange: Concussion; missed the Bears game.
@@ -134,7 +85,6 @@
 - Monroe Freeling: Knee; missed Thursday practice for a second straight day (PFT, Dec 3)
 - James Cook: Illness; missed Thursday practice after not appearing on Wednesday’s report, Friday update still ahead (PFT, Dec 3)
 - Chimere Dike: Season-ending shoulder surgery.
-- Myles Garrett: Hamstring; questionable, trending toward playing at San Francisco.
 - Brandon Aiyuk: Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
 - Deebo Samuel: Shoulder; active vs the Rams, per the 49ers.
@@ -151,7 +101,6 @@
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
 - Rico Dowdle: Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.
 - Tank Dell: Shoulder; active for Sunday vs Washington, per Schefter.
-- Davante Adams: McVay said they will not open his practice window this week, so he remains out, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
@@ -169,20 +118,22 @@
 - Greg Rousseau: Knee; out for Sunday night at Green Bay.
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
-- Tre' Harris: Back; inactive at Las Vegas, per ESPN.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Mike Evans: Active vs the Rams, per the 49ers.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
-- Jarran Reed: Toe; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
 - Nate Wiggins: Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.
 - Blake Miller: Knee; Campbell says "it's just knee pain" for now, tests Monday, per Dave Birkett.
 
 ## Recent headlines
 
+- SF: 49ers CB Deommodore Lenoir may have an MCL injury. Kyle Shanahan said there's "some concern," with more imaging expected in the next 24 hours, per Nick Wagoner. (Nick Wagoner, Dec 13)
+- NYG: Giants WR Darnell Mooney (knee) and S Jevon Holland (shoulder) both got hurt vs Seattle and were questionable to return, per the Giants via Art Stapleton. (Art Stapleton, Dec 13)
+- NYG: Giants WR Malik Nabers has seven stitches inside his right ring finger after getting stepped on at Thursday's practice, per Pat Leonard via Underdog. (Pat Leonard, Underdog, Dec 13)
+- SEA: Seahawks S Ty Okada is getting an MRI on his knee after being ruled out vs the Giants, and Mike Macdonald said the early signals are "mixed," per Gregg Bell. (Gregg Bell, Dec 13)
 - GB: Packers RB Josh Jacobs is active for Sunday night vs Buffalo after carrying a questionable tag, per Ian Rapoport and Rob Demovsky. G Aaron Banks is inactive, and C Sean Rhyan is active. (Ian Rapoport, Rob Demovsky, Dec 13)
 - SEA: Seahawks S Ty Okada was ruled out vs the Giants with a knee injury, per Seahawks PR and Gregg Bell. (Seahawks PR, Gregg Bell, Dec 13)
 - KC: Chiefs QB Patrick Mahomes doesn't expect to miss time with his hamstring injury, per Arrowhead Pride and PFT. (Arrowhead Pride, PFT, Dec 13)
@@ -191,10 +142,6 @@
 - NO: Saints QB Tyler Shough (right shoulder, AC joint) is not expected back for Week 15 vs Tampa Bay, per Kellen Moore via Nick Underhill. Spencer Rattler is expected to start again. (Nick Underhill, Dec 13)
 - DET: Lions RB Sione Vaki, who was ruled out vs Tennessee with ribs and neck injuries, has cleared the concussion protocol but will have more testing on his ribs Monday, per Dave Birkett. Birkett reports the concern is possible rib cartilage damage, and Vaki could miss some time. (Dave Birkett, Dec 13)
 - DET: Lions rookie RT Blake Miller has a knee injury. Dan Campbell said "it's just knee pain" for now, with tests Monday, per Dave Birkett. (Dave Birkett, Dec 13)
-- DET: Lions RB Sione Vaki (ribs/neck) has been downgraded to out after filling in for Jahmyr Gibbs, per Ian Rapoport. Isiah Pacheco takes over the backfield. (Ian Rapoport, Dec 13)
-- KC: Chiefs QB Patrick Mahomes was grabbing at the back of his leg after a run, apparently at his left hamstring, per Ian Rapoport. (Ian Rapoport, Dec 13)
-- BAL: Ravens CB Nate Wiggins was carted off in the 4th quarter vs Tampa Bay after colliding with Buccaneers WR Ted Hurst. The team said he is being evaluated for a concussion, per the Baltimore Sun. (Baltimore Sun, Dec 13)
-- NO: Saints LB Pete Werner (hamstring) is questionable to return at Carolina, per Saints PR. (Saints PR, Dec 13)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

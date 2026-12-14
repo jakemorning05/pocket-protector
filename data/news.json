@@ -82,7 +82,6 @@
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
-  "Cam Skattebo": "Calf; missed the 49ers game. Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle.",
   "Bhayshul Tuten": "Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).",
   "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
   "Brenton Strange": "Concussion; missed the Bears game.",
@@ -93,7 +92,6 @@
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
-  "Myles Garrett": "Hamstring; questionable, trending toward playing at San Francisco.",
   "Brandon Aiyuk": "Not being activated for Sunday vs Houston; the Commanders are still getting him ready, per Schefter.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Deebo Samuel": "Shoulder; active vs the Rams, per the 49ers.",
@@ -110,7 +108,6 @@
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
   "Rico Dowdle": "Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.",
   "Tank Dell": "Shoulder; active for Sunday vs Washington, per Schefter.",
-  "Davante Adams": "McVay said they will not open his practice window this week, so he remains out, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
@@ -128,14 +125,12 @@
   "Greg Rousseau": "Knee; out for Sunday night at Green Bay.",
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
-  "Tre' Harris": "Back; inactive at Las Vegas, per ESPN.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Mike Evans": "Active vs the Rams, per the 49ers.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
-  "Jarran Reed": "Toe; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
   "Nate Wiggins": "Carted off in the 4th quarter vs Tampa Bay after a collision; being evaluated for a concussion, per the Baltimore Sun.",
   "Blake Miller": "Knee; Campbell says \"it's just knee pain\" for now, tests Monday, per Dave Birkett."
@@ -3387,33 +3382,6 @@
    "src": "Dave Birkett, Dec 13"
   },
   {
-   "player": "Deebo Samuel",
-   "team": "SF",
-   "pos": "WR",
-   "game": "2026_14_LA_SF",
-   "status": "Active",
-   "note": "Shoulder; active vs the Rams.",
-   "src": "San Francisco 49ers and Rob Lowder, Dec 13"
-  },
-  {
-   "player": "Mike Evans",
-   "team": "SF",
-   "pos": "WR",
-   "game": "2026_14_LA_SF",
-   "status": "Active",
-   "note": "Active vs the Rams.",
-   "src": "San Francisco 49ers and Rob Lowder, Dec 13"
-  },
-  {
-   "player": "Matthew Stafford",
-   "team": "LA",
-   "pos": "QB",
-   "game": "2026_14_LA_SF",
-   "status": "Playing through UCL sprain",
-   "note": "UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week.",
-   "src": "Ian Rapoport, Dec 13"
-  },
-  {
    "player": "Tommy DeVito",
    "team": "NE",
    "pos": "QB",
@@ -3459,24 +3427,6 @@
    "src": "RotoWire via CBS Sports, Dec 12"
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "pos": "RB",
-   "game": "2026_14_NYG_SEA",
-   "status": "Questionable",
-   "note": "Hamstring; Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
-   "src": "RotoWire via CBS Sports, Dec 11"
-  },
-  {
-   "player": "Tre' Harris",
-   "team": "LAC",
-   "pos": "WR",
-   "game": "2026_14_LAC_LV",
-   "status": "Inactive",
-   "note": "Back; inactive at Las Vegas.",
-   "src": "ESPN, Dec 13"
-  },
-  {
    "player": "Josh Jacobs",
    "team": "GB",
    "pos": "RB",
@@ -3486,42 +3436,6 @@
    "src": "Ian Rapoport, Rob Demovsky, Dec 13"
   },
   {
-   "player": "Brock Bowers",
-   "team": "LV",
-   "pos": "TE",
-   "game": "2026_14_LAC_LV",
-   "status": "Active",
-   "note": "Ankle; active vs the Chargers.",
-   "src": "Mike Garafolo, Dec 13"
-  },
-  {
-   "player": "Kyren Williams",
-   "team": "LA",
-   "pos": "RB",
-   "game": "2026_14_LA_SF",
-   "status": "Off the injury report",
-   "note": "Toe; full practice Friday, no designation for SF.",
-   "src": "ESPN via RotoWire, Dec 11"
-  },
-  {
-   "player": "Myles Garrett",
-   "team": "LA",
-   "pos": "DE",
-   "game": "2026_14_LA_SF",
-   "status": "Questionable",
-   "note": "Hamstring; McVay says he's trending toward playing barring a setback.",
-   "src": "Rams injury report, Dec 11"
-  },
-  {
-   "player": "Davante Adams",
-   "team": "LA",
-   "pos": "WR",
-   "game": "2026_14_LA_SF",
-   "status": "Out, window not opened",
-   "note": "McVay said they will not open his practice window this week, so he remains out.",
-   "src": "Adam Schefter, Dec 7"
-  },
-  {
    "player": "Matthew Golden",
    "team": "GB",
    "pos": "WR",
@@ -3529,24 +3443,6 @@
    "status": "Ankle",
    "note": "Active Sunday vs NO, then questionable to return with an ankle. Next week vs BUF is open.",
    "src": "Packers, Dec 6"
-  },
-  {
-   "player": "Dominick Puni",
-   "team": "SF",
-   "pos": "OG",
-   "game": "2026_14_LA_SF",
-   "status": "Week to week",
-   "note": "Knee, from Week 12 vs Seattle; no set return date.",
-   "src": "Jeremy Fowler, Nov 30"
-  },
-  {
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "pos": "RB",
-   "game": "2026_14_NYG_SEA",
-   "status": "Expected to play",
-   "note": "Calf; no designation, expected to play at Seattle.",
-   "src": "Yahoo Sports injury tracker, Dec 11"
   },
   {
    "player": "Jeremiyah Love",

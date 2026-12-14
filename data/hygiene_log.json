@@ -1699,5 +1699,149 @@
   "name": "Spencer Rattler",
   "why": "game-status note; NO has played since (2026_14_NO_CAR)",
   "source": "Projected to start for New Orleans in Week 15 vs Tampa Bay with Tyler Shough (right shoulder, AC joint) not expected back, per Kellen Moore via Nick Underhill."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "2026_14_LA_SF is final",
+  "source": "San Francisco 49ers and Rob Lowder, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "SF",
+  "name": "Mike Evans",
+  "why": "2026_14_LA_SF is final",
+  "source": "San Francisco 49ers and Rob Lowder, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LA",
+  "name": "Matthew Stafford",
+  "why": "2026_14_LA_SF is final",
+  "source": "Ian Rapoport, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Tyrone Tracy Jr.",
+  "why": "2026_14_NYG_SEA is final",
+  "source": "RotoWire via CBS Sports, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LAC",
+  "name": "Tre' Harris",
+  "why": "2026_14_LAC_LV is final",
+  "source": "ESPN, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LV",
+  "name": "Brock Bowers",
+  "why": "2026_14_LAC_LV is final",
+  "source": "Mike Garafolo, Dec 13"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LA",
+  "name": "Kyren Williams",
+  "why": "2026_14_LA_SF is final",
+  "source": "ESPN via RotoWire, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LA",
+  "name": "Myles Garrett",
+  "why": "2026_14_LA_SF is final",
+  "source": "Rams injury report, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "LA",
+  "name": "Davante Adams",
+  "why": "2026_14_LA_SF is final",
+  "source": "Adam Schefter, Dec 7"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "SF",
+  "name": "Dominick Puni",
+  "why": "2026_14_LA_SF is final",
+  "source": "Jeremy Fowler, Nov 30"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Cam Skattebo",
+  "why": "2026_14_NYG_SEA is final",
+  "source": "Yahoo Sports injury tracker, Dec 11"
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "NYG",
+  "name": "Cam Skattebo",
+  "why": "game-status note; NYG has played since (2026_14_NYG_SEA)",
+  "source": "Calf; missed the 49ers game. Harbaugh is \"pretty optimistic\" he's back soon, maybe this week at Seattle."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "LA",
+  "name": "Myles Garrett",
+  "why": "game-status note; LA has played since (2026_14_LA_SF)",
+  "source": "Hamstring; questionable, trending toward playing at San Francisco."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "LA",
+  "name": "Davante Adams",
+  "why": "game-status note; LA has played since (2026_14_LA_SF)",
+  "source": "McVay said they will not open his practice window this week, so he remains out, per Schefter."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "LAC",
+  "name": "Tre' Harris",
+  "why": "game-status note; LAC has played since (2026_14_LAC_LV)",
+  "source": "Back; inactive at Las Vegas, per ESPN."
+ },
+ {
+  "date": "2026-12-13",
+  "week": 14,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Jarran Reed",
+  "why": "game-status note; SEA has played since (2026_14_NYG_SEA)",
+  "source": "Toe; inactive vs the Giants, per Brady Henderson."
  }
 ]
