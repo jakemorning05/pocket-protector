@@ -12656,10 +12656,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0034771",
-  "close_bid": 0.53,
-  "close_ask": 0.54,
-  "close": 0.535,
-  "close_at": "2026-12-14 11:35"
+  "close_bid": 0.54,
+  "close_ask": 0.55,
+  "close": 0.545,
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12684,10 +12684,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036971",
-  "close_bid": 0.49,
-  "close_ask": 0.5,
-  "close": 0.495,
-  "close_at": "2026-12-14 11:35"
+  "close_bid": 0.5,
+  "close_ask": 0.51,
+  "close": 0.505,
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12715,7 +12715,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-14 11:35"
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12740,10 +12740,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0038558",
-  "close_bid": 0.43,
+  "close_bid": 0.45,
   "close_ask": 0.46,
-  "close": 0.445,
-  "close_at": "2026-12-14 11:35"
+  "close": 0.455,
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12771,7 +12771,7 @@
   "close_bid": 0.47,
   "close_ask": 0.48,
   "close": 0.475,
-  "close_at": "2026-12-14 11:35"
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12799,7 +12799,7 @@
   "close_bid": 0.57,
   "close_ask": 0.58,
   "close": 0.575,
-  "close_at": "2026-12-14 11:35",
+  "close_at": "2026-12-14 12:08",
   "clv": 0.0
  },
  {
@@ -12828,7 +12828,7 @@
   "close_bid": 0.52,
   "close_ask": 0.53,
   "close": 0.525,
-  "close_at": "2026-12-14 11:35"
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12853,10 +12853,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0037228",
-  "close_bid": 0.4,
+  "close_bid": 0.41,
   "close_ask": 0.42,
-  "close": 0.41,
-  "close_at": "2026-12-14 11:35"
+  "close": 0.415,
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_PIT_JAX",
@@ -12881,10 +12881,10 @@
   "won": null,
   "profit": null,
   "pid": "00-0036971",
-  "close_bid": 0.57,
-  "close_ask": 0.58,
-  "close": 0.575,
-  "close_at": "2026-12-14 11:35"
+  "close_bid": 0.59,
+  "close_ask": 0.6,
+  "close": 0.595,
+  "close_at": "2026-12-14 12:08"
  },
  {
   "game": "2026_14_TB_BAL",
