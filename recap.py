@@ -68,10 +68,20 @@ DEMO_TEAMS = ['Pocket Aces', 'Mahomes Alone', 'Bijan Mustard', 'Hurts Donut', 'W
 DEMO_POS = ['QB', 'RB', 'RB', 'WR', 'WR', 'TE', 'FLEX', 'FLEX', 'DEF', 'BN', 'BN', 'BN', 'BN', 'BN', 'BN']
 
 
-def demo_league(cur_wk=14):
+def demo_week():
+    """The demo league's current week: the week the model projects the most players for (the coming week), so the demo's
+    start/sit always has a full slate. Falls back to 14."""
+    n = {}
+    for g in (_load('data', 'fantasy.json', default={}) or {}).get('games', []):
+        n[g['wk']] = n.get(g['wk'], 0) + 1
+    return max(n, key=lambda w: (n[w], -w)) if n else 14
+
+
+def demo_league(cur_wk=None):
     """A made-up 10-team PPR league in the exact shapes Sleeper's API returns, built from real players' season averages.
     Weeks before cur_wk are final; cur_wk is half played. Same output every run (fixed random seed)."""
     import gamepages
+    cur_wk = cur_wk or demo_week()
     rnd = random.Random(2026)
     fan = _load('data', 'fantasy.json', default={}) or {}
     season, games = fan.get('season', {}), fan.get('games', [])
