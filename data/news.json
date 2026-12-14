@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 3:10 PM ET",
+ "asof": "Mon, Dec 14, 4:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -143,9 +143,47 @@
   "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
   "Tucker Kraft": "Significant MCL tear, likely surgery; season almost certainly over. ACL intact, per Rapoport.",
   "Stephen Carlson": "Torn ACL in Sunday's win over Miami; out, per Rapoport.",
-  "Dyami Brown": "Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport."
+  "Dyami Brown": "Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport.",
+  "Chuck Clark": "Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.",
+  "Ty Okada": "Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport.",
+  "Devin Lloyd": "Out for Week 15 as well, per Pro Football Talk."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Status",
+   "text": "Lions S Chuck Clark was suspended one game without pay for returning to the field after his ejection and swinging at Titans OT JC Latham, per Adam Schefter. Clark is appealing, but if the suspension holds he misses Sunday night vs the Vikings.",
+   "src": "Adam Schefter, Dec 14",
+   "url": "https://x.com/AdamSchefter/status/2132574163852239113"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks S Ty Okada's knee MRI came back clean on the ACL and other ligaments, so he should only miss limited time, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132583269967258041"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers LB Devin Lloyd will be out for Week 15 as well, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 14",
+   "url": "https://x.com/ProFootballTalk/status/2132572339951067196"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Roster",
+   "text": "Jets HC Aaron Glenn is reportedly getting fired unless New York runs the table to close the season, per Mike Garafolo. The Jets are 4-9.",
+   "src": "Mike Garafolo via NFL DovKleiman, Dec 14",
+   "url": "https://x.com/NFL_DovKleiman/status/2132570827120103856"
+  },
+  {
+   "team": "PHI",
+   "tag": "Roster",
+   "text": "Eagles head team doctor Dr. Arsh Dhanota is on a personal leave of absence that is partly tied to the Jalen Hurts situation, per Jeff McLane.",
+   "src": "Jeff McLane via MySportsUpdate, Dec 14",
+   "url": "https://x.com/MySportsUpdate/status/2132575536610455741"
+  },
   {
    "team": "WAS",
    "tag": "Injury",
@@ -3374,6 +3412,15 @@
  "injury_week": 14,
  "watch": [
   {
+   "player": "Chuck Clark",
+   "team": "DET",
+   "pos": "S",
+   "game": "2026_15_DET_MIN",
+   "status": "Suspended 1 game; appealing",
+   "note": "Suspended one game without pay for returning to the field after his ejection and swinging at JC Latham. Appealing; if it holds he misses Sunday night vs the Vikings.",
+   "src": "Adam Schefter, Dec 14"
+  },
+  {
    "player": "Jaycee Horn",
    "team": "CAR",
    "pos": "CB",
@@ -3459,9 +3506,9 @@
    "team": "SEA",
    "pos": "S",
    "game": "2026_15_SEA_PHI",
-   "status": "Knee MRI pending",
-   "note": "Ruled out vs the Giants with a knee injury in Week 14 and getting an MRI. Macdonald says the early signals are \"mixed.\"",
-   "src": "Gregg Bell, Dec 13"
+   "status": "Knee MRI clean; limited time",
+   "note": "MRI came back clean on the ACL and other ligaments, so he should only miss limited time.",
+   "src": "Ian Rapoport, Dec 14"
   },
   {
    "player": "Devin Bush",
