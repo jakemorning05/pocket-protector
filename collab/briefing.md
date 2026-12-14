@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 4:19 PM ET)
+# Model briefing (updated Mon, Dec 14, 5:11 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 71% | +8.8 | -6.0 | 41.6 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 70% | +8.8 | -5.5 | 41.6 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -122,9 +122,14 @@
 - Chuck Clark: Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.
 - Ty Okada: Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport.
 - Devin Lloyd: Out for Week 15 as well, per Pro Football Talk.
+- Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
+- Tyler Shough: Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.
 
 ## Recent headlines
 
+- IND: Colts CB Sauce Gardner's season is over because of the neck injury he suffered Sunday, per Ian Rapoport. There is nothing alarming long-term, and he is expected to make a full recovery in a few months. (Ian Rapoport, Dec 14)
+- NO: The Saints officially ruled QB Tyler Shough (shoulder) out for Week 15, so Spencer Rattler starts again vs Tampa Bay, per Pro Football Talk. (Pro Football Talk, Dec 14)
+- LAC: The Chargers claimed RB Gregory Desrosiers off waivers from the Giants, per Adam Schefter. (Adam Schefter, Dec 14)
 - DET: Lions S Chuck Clark was suspended one game without pay for returning to the field after his ejection and swinging at Titans OT JC Latham, per Adam Schefter. Clark is appealing, but if the suspension holds he misses Sunday night vs the Vikings. (Adam Schefter, Dec 14)
 - SEA: Seahawks S Ty Okada's knee MRI came back clean on the ACL and other ligaments, so he should only miss limited time, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - CAR: Panthers LB Devin Lloyd will be out for Week 15 as well, per Pro Football Talk. (Pro Football Talk, Dec 14)
@@ -134,9 +139,6 @@
 - NE: The Patriots are releasing starting DT Christian Barmore by mutual decision, and he heads to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - CAR: Panthers CB Jaycee Horn is back at practice as his 21-day window off injured reserve opens, but coach Dave Canales called him playing vs the Bengals a long shot, per Ian Rapoport. (Ian Rapoport, Dec 14)
 - DET: Lions OT Blake Miller is out about six weeks with a kneecap issue and does not need surgery, which ends his regular season, per Ian Rapoport. Field Yates confirmed the timeline, and Detroit heads to Minnesota Sunday night without its starting LT and RT. (Ian Rapoport, Dec 14)
-- LAC: The Chargers are releasing veteran edge rusher Bud Dupree at his request, and he is headed to waivers, per Ian Rapoport. (Ian Rapoport, Dec 14)
-- PHI: Eagles LB Jalyx Hunt broke his hand in the loss to the Colts, and his status going forward is up in the air, per Ian Rapoport. (Ian Rapoport, Dec 14)
-- GB: Packers TE Tucker Kraft has a significant MCL tear that will likely require surgery, so his season is almost certainly over, per Ian Rapoport. The ACL is intact. (Ian Rapoport, Dec 14)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

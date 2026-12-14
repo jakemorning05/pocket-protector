@@ -1,7 +1,24 @@
 {
- "asof": "Mon, Dec 14, 4:20 PM ET",
+ "asof": "Mon, Dec 14, 5:12 PM ET",
  "source": "Open-Meteo (open-meteo.com), CC BY 4.0",
- "errors": [],
+ "errors": [
+  "30.32,-81.64: HTTPError HTTP Error 429: Too Many Requests",
+  "39.9,-75.17: HTTPError HTTP Error 429: Too Many Requests",
+  "42.77,-78.79: HTTPError HTTP Error 429: Too Many Requests",
+  "35.23,-80.85: HTTPError HTTP Error 429: Too Many Requests",
+  "44.5,-88.06: HTTPError HTTP Error 429: Too Many Requests",
+  "40.81,-74.07: HTTPError HTTP Error 429: Too Many Requests",
+  "40.45,-80.02: HTTPError HTTP Error 429: Too Many Requests",
+  "27.98,-82.5: HTTPError HTTP Error 429: Too Many Requests",
+  "36.17,-86.77: HTTPError HTTP Error 429: Too Many Requests",
+  "38.91,-76.86: HTTPError HTTP Error 429: Too Many Requests",
+  "39.05,-94.48: HTTPError HTTP Error 429: Too Many Requests",
+  "41.86,-87.62: HTTPError HTTP Error 429: Too Many Requests",
+  "39.74,-105.02: HTTPError HTTP Error 429: Too Many Requests",
+  "47.6,-122.33: HTTPError HTTP Error 429: Too Many Requests",
+  "39.28,-76.62: HTTPError HTTP Error 429: Too Many Requests",
+  "25.96,-80.24: HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "roofs": {
   "2026_15_JAX_HOU": "closed",
   "2026_15_NYJ_ARI": "closed",
