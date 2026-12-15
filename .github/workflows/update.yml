@@ -72,6 +72,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # A run that waited in the update-site queue still checks out the commit it was triggered on, so it would rebuild from
+      # stale data and then conflict with the run that published first. Start from the latest main instead.
+      - name: Start from the latest main
+        run: git fetch -q origin main && git reset -q --hard origin/main && git log -1 --format='Building on %h %s'
+
       - name: Decide which steps run
         id: mode
         env:
@@ -183,7 +188,8 @@ jobs:
           git add docs data/*.json collab/briefing.md collab/news collab/social collab/social-pack collab/substack
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git commit -m "Update site $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
-          git pull --rebase --autostash
+          # everything committed here is generated, so if another run published in the meantime this run's fresh copy wins
+          git pull --rebase --autostash -X theirs || { git rebase --abort; echo "Couldn't rebase onto the latest main"; exit 1; }
           git push
 
       # One pull request per likely QB change (pipeline/qb_watch.py). Merging it is the approval; closing it dismisses it.
@@ -232,6 +238,7 @@ jobs:
           } > collab/ci/last-failure.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rebase --abort 2>/dev/null || true   # a failed publish can leave a rebase half done (detached HEAD)
           git reset -q
           git add collab/ci/last-failure.md
           git commit -m "Action run failed: log in collab/ci/last-failure.md" || exit 0

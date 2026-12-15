@@ -423,8 +423,11 @@ def grade(log, W):
     site = load('site_data.json', {'games': []})
     fin = {g['id']: g for g in site['games'] if g.get('hs') is not None}
     n = 0
+    have_wk = set() if W is None else set(int(w) for w in W.week.unique())
     for e in log:
-        if e.get('result') is not None or e['game_id'] not in fin: continue
+        # a prop voided for "no stats row" is checked again: the weekly stats can land a day or two after the game
+        recheck = e['type'] == 'prop' and e.get('result') == 'void' and e.get('actual') is None
+        if (e.get('result') is not None and not recheck) or e['game_id'] not in fin: continue
         g = fin[e['game_id']]
         if e['type'] == 'game':
             if g['hs'] == g['as']: e['result'] = 'push'
@@ -432,9 +435,12 @@ def grade(log, W):
             e['final'] = f"{g['a']} {g['as']}, {g['h']} {g['hs']}"
         else:
             wk = int(e['game_id'].split('_')[1])
-            x = None if W is None else W[(W.player_id == e['gsis']) & (W.week == wk)]
-            if x is None or x.empty:
-                e['result'] = 'void'   # did not play (Kalshi settles these its own way)
+            if wk not in have_wk:
+                continue   # that week's stats aren't published yet (nflverse posts them a day or two after the games)
+            x = W[(W.player_id == e['gsis']) & (W.week == wk)]
+            if x.empty:
+                if recheck: continue   # still no row: stays void
+                e['result'] = 'void'   # no stats row: did not play (Kalshi settles these its own way)
             else:
                 v = float(x[STAT_COL[e['stat']]].iloc[0])
                 over = v >= e['threshold']
