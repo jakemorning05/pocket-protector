@@ -1,27 +1,33 @@
 # Model briefing (updated Mon, Dec 14, 7:21 PM ET)
 
-- Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
-- Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
+- Picking winners this season: 145-62. Betting favorites on the same games: 140-67.
+- Prop test vs. Kalshi (since Week 9): 113-126, -8.66 units at one contract each.
 
-## Week 14 games still to play
+## Week 15 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 69% | +8.8 | -5.5 | 42.8 | 37.5 |
+| SF @ LAC | 2026-12-17 20:15 | Brock Purdy / Justin Herbert | 24% | 16% | -9.0 | +11.5 | 49.8 | 49.5 |
+| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 14% | 16% | -14.1 | +11.5 | 38.6 | 39.5 |
+| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 61% | 57% | +3.6 | -2.5 | 51.2 | 56.5 |
+| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 69% | 68% | +6.5 | -5.5 | 45.6 | 41.5 |
+| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 58% | 56% | +2.6 | -2.5 | 40.7 | 38.5 |
+| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 44% | 35% | -1.8 | +3.5 | 50.6 | 55.5 |
+| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 67% | 57% | +5.6 | -2.5 | 38.1 | 39.5 |
+| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 43% | 51% | -2.3 | +1.5 | 46.0 | 48.5 |
+| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 40% | 52% | -3.3 | -1.5 | 45.1 | 45.5 |
+| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 92% | 88% | +17.7 | -13.5 | 38.7 | 43.5 |
+| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 81% | 72% | +11.6 | -6.5 | 42.7 | 42.5 |
+| NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 37% | -5.6 | +3.5 | 45.3 | 43.5 |
+| DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 62% | 66% | +4.0 | -3.5 | 54.2 | 51.5 |
+| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 25% | 28% | -8.5 | +6.5 | 44.7 | 45.5 |
+| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 53% | 64% | +1.0 | -3.5 | 48.9 | 45.5 |
+| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 37.9 | 38.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| PIT @ JAX | Michael Pittman | 10+ rec yds | 55% | 70% | YES |
-| PIT @ JAX | Darnell Washington | 15+ rec yds | 44% | 56% | PASS |
-| PIT @ JAX | Jaylen Warren | 60+ rush yds | 42% | 53% | PASS |
-| PIT @ JAX | Mason Rudolph | 175+ pass yds | 54% | 44% | PASS |
-| PIT @ JAX | Trevor Lawrence | 225+ pass yds | 53% | 60% | PASS |
-| PIT @ JAX | Pat Freiermuth | 20+ rec yds | 52% | 47% | PASS |
-| PIT @ JAX | DK Metcalf | 40+ rec yds | 52% | 49% | PASS |
-| PIT @ JAX | Jaylen Warren | 20+ rec yds | 48% | 50% | PASS |
-| PIT @ JAX | Trevor Lawrence | 10+ rush yds | 50% | 50% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -65,7 +71,6 @@
 - Bhayshul Tuten: Active for Monday night vs Pittsburgh, per Ian Rapoport.
 - Parker Washington: Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.
 - Brenton Strange: Concussion; missed the Bears game.
-- Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
 - Tyrone Tracy Jr.: Hamstring; questionable at Seattle and Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.
 - Von Miller: Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.
 - Marvin Harrison Jr.: Hamstring; active Sunday night vs Pittsburgh.
@@ -129,9 +134,6 @@
 - Derwin James: Back at practice, listed as limited Monday.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Jack Sawyer: Inactive for Monday night at Jacksonville.
-- Brandin Echols: Inactive for Monday night at Jacksonville.
-- Chris Rodriguez Jr.: Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active.
 
 ## Recent headlines
 

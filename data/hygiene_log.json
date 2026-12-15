@@ -1879,5 +1879,77 @@
   "name": "Brandon Aiyuk",
   "why": "2026_15_ATL_WSH is final",
   "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "watch",
+  "team": "JAX",
+  "name": "Parker Washington",
+  "why": "2026_14_PIT_JAX is final",
+  "source": "Adam Schefter, Dec 12"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "watch",
+  "team": "JAX",
+  "name": "Bhayshul Tuten",
+  "why": "2026_14_PIT_JAX is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "watch",
+  "team": "JAX",
+  "name": "J.K. Dobbins",
+  "why": "2026_14_PIT_JAX is final",
+  "source": "Fantasy Squawk, Dec 14"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "watch",
+  "team": "PIT",
+  "name": "Rico Dowdle",
+  "why": "2026_14_PIT_JAX is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "flag",
+  "team": "DET",
+  "name": "Bobby Wagner",
+  "why": "about Week 13",
+  "source": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)"
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "flag",
+  "team": "PIT",
+  "name": "Jack Sawyer",
+  "why": "game-status note; PIT has played since (2026_14_PIT_JAX)",
+  "source": "Inactive for Monday night at Jacksonville."
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "flag",
+  "team": "PIT",
+  "name": "Brandin Echols",
+  "why": "game-status note; PIT has played since (2026_14_PIT_JAX)",
+  "source": "Inactive for Monday night at Jacksonville."
+ },
+ {
+  "date": "2026-12-15",
+  "week": 15,
+  "what": "flag",
+  "team": "JAX",
+  "name": "Chris Rodriguez Jr.",
+  "why": "game-status note; JAX has played since (2026_14_PIT_JAX)",
+  "source": "Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active."
  }
 ]

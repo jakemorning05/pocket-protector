@@ -2464,5 +2464,41 @@
   "pick": "Fresno State",
   "line": -4.0,
   "logged": "Sun Dec 13, 8:37 AM ET"
+ },
+ {
+  "id": 401874405,
+  "wk": 21,
+  "day": "2026-12-18",
+  "a": "UConn",
+  "h": "Florida Atlantic",
+  "m": 2.2,
+  "p": 0.556,
+  "pick": "Florida Atlantic",
+  "line": 2.5,
+  "logged": "Tue Dec 15, 8:35 AM ET"
+ },
+ {
+  "id": 401874406,
+  "wk": 21,
+  "day": "2026-12-18",
+  "a": "Cincinnati",
+  "h": "Alabama",
+  "m": 21.1,
+  "p": 0.913,
+  "pick": "Alabama",
+  "line": -14.0,
+  "logged": "Tue Dec 15, 8:35 AM ET"
+ },
+ {
+  "id": 401874295,
+  "wk": 21,
+  "day": "2026-12-18",
+  "a": "Indiana",
+  "h": "BYU",
+  "m": -1.7,
+  "p": 0.457,
+  "pick": "Indiana",
+  "line": -1.5,
+  "logged": "Tue Dec 15, 8:35 AM ET"
  }
 ]

@@ -96,7 +96,6 @@
   "Bhayshul Tuten": "Active for Monday night vs Pittsburgh, per Ian Rapoport.",
   "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
   "Brenton Strange": "Concussion; missed the Bears game.",
-  "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
   "Tyrone Tracy Jr.": "Hamstring; questionable at Seattle and Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
   "Marvin Harrison Jr.": "Hamstring; active Sunday night vs Pittsburgh.",
@@ -159,10 +158,7 @@
   "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
   "Derwin James": "Back at practice, listed as limited Monday.",
   "Denzel Perryman": "Placed on injured reserve.",
-  "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
-  "Jack Sawyer": "Inactive for Monday night at Jacksonville.",
-  "Brandin Echols": "Inactive for Monday night at Jacksonville.",
-  "Chris Rodriguez Jr.": "Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active."
+  "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle."
  },
  "items": [
   {
@@ -3740,42 +3736,6 @@
    "status": "Rib injury, status in doubt",
    "note": "Ribs; status in doubt for next Monday night at Kansas City. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him.",
    "src": "Ian Rapoport, Dec 13"
-  },
-  {
-   "player": "Parker Washington",
-   "team": "JAX",
-   "pos": "WR",
-   "game": "2026_14_PIT_JAX",
-   "status": "Out",
-   "note": "Shoulder; ruled out for Monday night vs Pittsburgh.",
-   "src": "Adam Schefter, Dec 12"
-  },
-  {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "pos": "RB",
-   "game": "2026_14_PIT_JAX",
-   "status": "Active",
-   "note": "Active for Monday night vs Pittsburgh after being questionable.",
-   "src": "Ian Rapoport, Dec 14"
-  },
-  {
-   "player": "J.K. Dobbins",
-   "team": "JAX",
-   "pos": "RB",
-   "game": "2026_14_PIT_JAX",
-   "status": "Active for debut",
-   "note": "Active for his Jaguars debut Monday night vs Pittsburgh. Chris Rodriguez Jr. is inactive.",
-   "src": "Fantasy Squawk, Dec 14"
-  },
-  {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "pos": "RB",
-   "game": "2026_14_PIT_JAX",
-   "status": "Active",
-   "note": "Active for Monday night at Jacksonville after being questionable.",
-   "src": "Ian Rapoport, Dec 14"
   },
   {
    "player": "Jeremiyah Love",
