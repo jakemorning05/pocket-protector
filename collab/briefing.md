@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 14, 6:18 PM ET)
+# Model briefing (updated Mon, Dec 14, 7:21 PM ET)
 
 - Picking winners this season: 144-62. Betting favorites on the same games: 139-67.
 - Prop test vs. Kalshi (since Week 9): 113-125, -8.11 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 69% | +8.8 | -5.5 | 42.0 | 37.5 |
+| PIT @ JAX | 2026-12-14 20:15 | Mason Rudolph / Trevor Lawrence | 75% | 69% | +8.8 | -5.5 | 41.1 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -62,7 +62,7 @@
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
 - Abdul Carter: Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.
-- Bhayshul Tuten: Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).
+- Bhayshul Tuten: Active for Monday night vs Pittsburgh, per Ian Rapoport.
 - Parker Washington: Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.
 - Brenton Strange: Concussion; missed the Bears game.
 - Bobby Wagner: On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)
@@ -86,7 +86,7 @@
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
 - Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
-- Rico Dowdle: Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.
+- Rico Dowdle: Active for Monday night at Jacksonville, per Ian Rapoport.
 - Tank Dell: Shoulder; active for Sunday vs Washington, per Schefter.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
@@ -128,9 +128,17 @@
 - Davante Adams: McVay not aware of his practice window opening this week; on track to miss his 8th game.
 - Derwin James: Back at practice, listed as limited Monday.
 - Denzel Perryman: Placed on injured reserve.
+- Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
+- Jack Sawyer: Inactive for Monday night at Jacksonville.
+- Brandin Echols: Inactive for Monday night at Jacksonville.
+- Chris Rodriguez Jr.: Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active.
 
 ## Recent headlines
 
+- JAX: Jaguars RB Bhayshul Tuten and Steelers RB Rico Dowdle, both questionable, are active for Monday night in Jacksonville, per Ian Rapoport. (Ian Rapoport, Dec 14)
+- LA: Rams starting RT Warren McClendon Jr. is out for the season with a ruptured triceps, so David Quessenberry takes over at right tackle, per the LA Daily News. (LA Daily News, Dec 14)
+- PIT: Steelers OLB Jack Sawyer and CB Brandin Echols are inactive for Monday night at Jacksonville, as expected after both were already listed out, per Mike DeFabo. (Mike DeFabo, Dec 14)
+- JAX: Jaguars RB Chris Rodriguez Jr. is inactive for Monday night vs Pittsburgh, while J.K. Dobbins is active for his Jacksonville debut, per Fantasy Squawk. (Fantasy Squawk, Dec 14)
 - BAL: Ravens coach Jesse Minter said nothing is ruled out for QB Lamar Jackson (thumb) returning this season. He is still rehabbing, but a late comeback remains possible, per the Baltimore Sun. (Baltimore Sun, Dec 14)
 - BAL: Ravens CB Nate Wiggins is in the concussion protocol, and the team expects to know more by Wednesday, per coach Jesse Minter. (NFL Presser Wire, Dec 14)
 - SF: The 49ers' Monday injury estimate lists WR Mike Evans as a DNP and WR Deebo Samuel as limited, per Pro Football Talk. (Pro Football Talk, Dec 14)
@@ -139,10 +147,6 @@
 - LAC: Chargers S Derwin James is back at practice and listed as limited Monday, per Pro Football Talk. (Pro Football Talk, Dec 14)
 - LAC: The Chargers placed LB Denzel Perryman on injured reserve, per Pro Football Talk. (Pro Football Talk, Dec 14)
 - IND: Colts CB Sauce Gardner's season is over because of the neck injury he suffered Sunday, per Ian Rapoport. There is nothing alarming long-term, and he is expected to make a full recovery in a few months. (Ian Rapoport, Dec 14)
-- NO: The Saints officially ruled QB Tyler Shough (shoulder) out for Week 15, so Spencer Rattler starts again vs Tampa Bay, per Pro Football Talk. (Pro Football Talk, Dec 14)
-- LAC: The Chargers claimed RB Gregory Desrosiers off waivers from the Giants, per Adam Schefter. (Adam Schefter, Dec 14)
-- DET: Lions S Chuck Clark was suspended one game without pay for returning to the field after his ejection and swinging at Titans OT JC Latham, per Adam Schefter. Clark is appealing, but if the suspension holds he misses Sunday night vs the Vikings. (Adam Schefter, Dec 14)
-- SEA: Seahawks S Ty Okada's knee MRI came back clean on the ACL and other ligaments, so he should only miss limited time, per Ian Rapoport. (Ian Rapoport, Dec 14)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
