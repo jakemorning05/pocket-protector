@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 6:18 PM ET",
+ "asof": "Mon, Dec 14, 7:21 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -49,7 +49,11 @@
   "Blake Miller",
   "Dyami Brown",
   "Davante Adams",
-  "Denzel Perryman"
+  "Denzel Perryman",
+  "Warren McClendon Jr.",
+  "Jack Sawyer",
+  "Brandin Echols",
+  "Chris Rodriguez Jr."
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -89,7 +93,7 @@
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
-  "Bhayshul Tuten": "Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders (Rapoport and Garafolo).",
+  "Bhayshul Tuten": "Active for Monday night vs Pittsburgh, per Ian Rapoport.",
   "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
   "Brenton Strange": "Concussion; missed the Bears game.",
   "Bobby Wagner": "On Lions practice squad; Dan Campbell says he does not foresee him playing Week 13 while getting back in game shape (PFT, Dec 3)",
@@ -113,7 +117,7 @@
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
-  "Rico Dowdle": "Cleared the concussion protocol but is questionable for Monday night at Jacksonville after an illness kept him out of Saturday's practice. Jaylen Warren is good to go.",
+  "Rico Dowdle": "Active for Monday night at Jacksonville, per Ian Rapoport.",
   "Tank Dell": "Shoulder; active for Sunday vs Washington, per Schefter.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
@@ -154,9 +158,41 @@
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
   "Derwin James": "Back at practice, listed as limited Monday.",
-  "Denzel Perryman": "Placed on injured reserve."
+  "Denzel Perryman": "Placed on injured reserve.",
+  "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
+  "Jack Sawyer": "Inactive for Monday night at Jacksonville.",
+  "Brandin Echols": "Inactive for Monday night at Jacksonville.",
+  "Chris Rodriguez Jr.": "Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active."
  },
  "items": [
+  {
+   "team": "JAX",
+   "tag": "Status",
+   "text": "Jaguars RB Bhayshul Tuten and Steelers RB Rico Dowdle, both questionable, are active for Monday night in Jacksonville, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 14",
+   "url": "https://x.com/RapSheet/status/2132628209162150229"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams starting RT Warren McClendon Jr. is out for the season with a ruptured triceps, so David Quessenberry takes over at right tackle, per the LA Daily News.",
+   "src": "LA Daily News, Dec 14",
+   "url": "https://x.com/ladailynews/status/2132622949135835556"
+  },
+  {
+   "team": "PIT",
+   "tag": "Status",
+   "text": "Steelers OLB Jack Sawyer and CB Brandin Echols are inactive for Monday night at Jacksonville, as expected after both were already listed out, per Mike DeFabo.",
+   "src": "Mike DeFabo, Dec 14",
+   "url": "https://x.com/MikeDeFabo/status/2132624964687745294"
+  },
+  {
+   "team": "JAX",
+   "tag": "Status",
+   "text": "Jaguars RB Chris Rodriguez Jr. is inactive for Monday night vs Pittsburgh, while J.K. Dobbins is active for his Jacksonville debut, per Fantasy Squawk.",
+   "src": "Fantasy Squawk, Dec 14",
+   "url": "https://x.com/FantasySquawk/status/2132625385007247678"
+  },
   {
    "team": "BAL",
    "tag": "QB",
@@ -3719,27 +3755,27 @@
    "team": "JAX",
    "pos": "RB",
    "game": "2026_14_PIT_JAX",
-   "status": "Likely back",
-   "note": "Foot/ankle; likely back for Monday night vs Pittsburgh, per NFL GameDay Insiders.",
-   "src": "Ian Rapoport and Mike Garafolo, Dec 13"
+   "status": "Active",
+   "note": "Active for Monday night vs Pittsburgh after being questionable.",
+   "src": "Ian Rapoport, Dec 14"
   },
   {
    "player": "J.K. Dobbins",
    "team": "JAX",
    "pos": "RB",
    "game": "2026_14_PIT_JAX",
-   "status": "Debut Monday",
-   "note": "Will make his Jaguars debut Monday night vs Pittsburgh, per Liam Coen.",
-   "src": "Adam Schefter, Dec 12"
+   "status": "Active for debut",
+   "note": "Active for his Jaguars debut Monday night vs Pittsburgh. Chris Rodriguez Jr. is inactive.",
+   "src": "Fantasy Squawk, Dec 14"
   },
   {
    "player": "Rico Dowdle",
    "team": "PIT",
    "pos": "RB",
    "game": "2026_14_PIT_JAX",
-   "status": "Questionable",
-   "note": "Concussion/illness; cleared the protocol, but illness kept him from Saturday's practice. Jaylen Warren is good to go.",
-   "src": "RotoWire via CBS Sports, Dec 12"
+   "status": "Active",
+   "note": "Active for Monday night at Jacksonville after being questionable.",
+   "src": "Ian Rapoport, Dec 14"
   },
   {
    "player": "Jeremiyah Love",
