@@ -1240,7 +1240,7 @@
   "close": 0.15,
   "clv": 3.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_LAC_LV:00-0040122:rec_yds:Over:30",
@@ -3028,7 +3028,7 @@
   "close": 0.58,
   "clv": 5.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_LA_SF:00-0037840:rush_yds:Over:25",
@@ -3370,7 +3370,7 @@
   "close": 0.36,
   "clv": -2.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:game:NYG",
@@ -3392,7 +3392,7 @@
   "close": 0.59,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_IND_TEN:game:IND",
@@ -3414,7 +3414,7 @@
   "close": 0.51,
   "clv": 6.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_JAX_HOU:game:JAX",
@@ -3436,7 +3436,7 @@
   "close": 0.58,
   "clv": 6.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_NO_TB:game:TB",
@@ -3458,7 +3458,7 @@
   "close": 0.74,
   "clv": 4.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:game:NYJ",
@@ -3480,7 +3480,7 @@
   "close": 0.64,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_ATL_CLE:00-0036407:receptions:Over:2",
@@ -3742,7 +3742,7 @@
   "close": 0.43,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_DAL_LA:game:DAL",
@@ -3764,7 +3764,7 @@
   "close": 0.36,
   "clv": 7.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_15_DEN_LV:game:DEN",
@@ -3786,7 +3786,7 @@
   "close": 0.72,
   "clv": 7.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_NYG_SEA:00-0040715:rec_yds:Over:10",
@@ -4002,7 +4002,7 @@
   "close": 0.37,
   "clv": -7.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_LA_SF:00-0036849:receptions:Over:1",
@@ -4848,10 +4848,10 @@
    "model-kalshi": 2.75,
    "model-polymarket": 3.36
   },
-  "close": 0.86,
-  "clv": 7.0,
+  "close": 0.85,
+  "clv": 6.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_LA_SF:00-0035719:rush_yds:Over:10",
@@ -4921,7 +4921,7 @@
   "close": 0.3,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-14T19:25:18-05:00"
+  "close_et": "2026-12-14T21:13:16-05:00"
  },
  {
   "id": "2026_14_PIT_JAX:00-0041489:receptions:Over:3",
@@ -5037,5 +5037,28 @@
   "clv": 0.0,
   "result": null,
   "close_et": "2026-12-14T19:25:18-05:00"
+ },
+ {
+  "id": "2026_15_SF_LAC:00-0036355:pass_yds:Under:225",
+  "type": "prop",
+  "game_id": "2026_15_SF_LAC",
+  "flagged_et": "2026-12-14T21:13:16-05:00",
+  "player": "Justin Herbert",
+  "gsis": "00-0036355",
+  "stat": "pass_yds",
+  "side": "Under",
+  "threshold": 225,
+  "price": 0.57,
+  "mid": 0.44,
+  "tier": "B",
+  "edge_pts": 8.4,
+  "hits_side": 6,
+  "n": 8,
+  "line": 216.5,
+  "line_src": "draftkings",
+  "close": 0.57,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-14T21:13:16-05:00"
  }
 ]
