@@ -2439,7 +2439,11 @@
   "p": 0.704,
   "pick": "Tulsa",
   "line": -6.5,
-  "logged": "Sat Dec 12, 4:07 PM ET"
+  "logged": "Sat Dec 12, 4:07 PM ET",
+  "as": 23,
+  "hs": 29,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874404,
@@ -2451,7 +2455,11 @@
   "p": 0.833,
   "pick": "North Texas",
   "line": -11.5,
-  "logged": "Sat Dec 12, 4:07 PM ET"
+  "logged": "Sat Dec 12, 4:07 PM ET",
+  "as": 35,
+  "hs": 44,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401932016,
@@ -2500,5 +2508,41 @@
   "pick": "Indiana",
   "line": -1.5,
   "logged": "Tue Dec 15, 8:35 AM ET"
+ },
+ {
+  "id": 401874296,
+  "wk": 21,
+  "day": "2026-12-19",
+  "a": "Iowa",
+  "h": "Tennessee",
+  "m": 4.1,
+  "p": 0.604,
+  "pick": "Tennessee",
+  "line": -4.5,
+  "logged": "Wed Dec 16, 4:27 PM ET"
+ },
+ {
+  "id": 401874297,
+  "wk": 21,
+  "day": "2026-12-19",
+  "a": "Boise State",
+  "h": "Texas",
+  "m": 17.9,
+  "p": 0.875,
+  "pick": "Texas",
+  "line": -18.5,
+  "logged": "Wed Dec 16, 4:27 PM ET"
+ },
+ {
+  "id": 401874298,
+  "wk": 21,
+  "day": "2026-12-19",
+  "a": "Texas Tech",
+  "h": "Miami",
+  "m": 9.6,
+  "p": 0.733,
+  "pick": "Miami",
+  "line": -7.5,
+  "logged": "Wed Dec 16, 4:27 PM ET"
  }
 ]
