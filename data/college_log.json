@@ -2471,7 +2471,11 @@
   "p": 0.696,
   "pick": "Fresno State",
   "line": -4.0,
-  "logged": "Sun Dec 13, 8:37 AM ET"
+  "logged": "Sun Dec 13, 8:37 AM ET",
+  "as": 7,
+  "hs": 38,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874405,

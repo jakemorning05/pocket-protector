@@ -3039,6 +3039,38 @@
    "snap": 0.96
   },
   {
+   "team": "LAC",
+   "name": "Travis Burke",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.98
+  },
+  {
+   "team": "LAC",
+   "name": "Derwin James",
+   "pos": "S",
+   "status": "Questionable",
+   "injury": "Hamstring",
+   "snap": 0.94
+  },
+  {
+   "team": "LAC",
+   "name": "Daiyan Henley",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.82
+  },
+  {
+   "team": "LAC",
+   "name": "Tre Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.64
+  },
+  {
    "team": "MIA",
    "name": "Zach Sieler",
    "pos": "DL",
@@ -3061,6 +3093,46 @@
    "status": "Out",
    "injury": "IR (late news)",
    "snap": 1.0
+  },
+  {
+   "team": "SF",
+   "name": "Deommodore Lenoir",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.91
+  },
+  {
+   "team": "SF",
+   "name": "Dominick Puni",
+   "pos": "G",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.9
+  },
+  {
+   "team": "SF",
+   "name": "Dre Greenlaw",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.83
+  },
+  {
+   "team": "SF",
+   "name": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Achilles",
+   "snap": 0.67
+  },
+  {
+   "team": "SF",
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "snap": 0.54
   },
   {
    "team": "SF",

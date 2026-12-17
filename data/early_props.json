@@ -1,6 +1,6 @@
 {
  "week": 15,
- "asof": "Wed, Dec 16, 5:28 PM ET",
+ "asof": "Thu, Dec 17, 12:58 PM ET",
  "games": [
   {
    "id": "2026_15_SF_LAC",
@@ -150,6 +150,18 @@
    "time": "13:00",
    "leans": [
     {
+     "player": "Bijan Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 76.5,
+     "proj": 39.2,
+     "p_over": 0.099,
+     "conf": 0.701,
+     "side": "Under",
+     "games": 13
+    },
+    {
      "player": "Andy Dalton",
      "team": "ATL",
      "pos": "QB",
@@ -172,32 +184,20 @@
      "conf": 0.594,
      "side": "Under",
      "games": 13
-    },
-    {
-     "player": "Bijan Robinson",
-     "team": "ATL",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 76.5,
-     "proj": 74.8,
-     "p_over": 0.39,
-     "conf": 0.555,
-     "side": "Under",
-     "games": 13
     }
    ],
    "td": [
-    {
-     "player": "Bijan Robinson",
-     "team": "ATL",
-     "pos": "RB",
-     "p": 0.489
-    },
     {
      "player": "Jacory Croskey-Merritt",
      "team": "WAS",
      "pos": "RB",
      "p": 0.482
+    },
+    {
+     "player": "Brian Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "p": 0.402
     }
    ]
   },
@@ -465,10 +465,10 @@
      "p": 0.519
     },
     {
-     "player": "Nico Collins",
-     "team": "HOU",
+     "player": "Parker Washington",
+     "team": "JAX",
      "pos": "WR",
-     "p": 0.409
+     "p": 0.453
     }
    ]
   },
@@ -586,18 +586,6 @@
    "time": "16:05",
    "leans": [
     {
-     "player": "Tyler Allgeier",
-     "team": "ARI",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 38.5,
-     "proj": 56.7,
-     "p_over": 0.689,
-     "conf": 0.594,
-     "side": "Over",
-     "games": 13
-    },
-    {
      "player": "Adonai Mitchell",
      "team": "NYJ",
      "pos": "WR",
@@ -608,6 +596,18 @@
      "conf": 0.57,
      "side": "Under",
      "games": 9
+    },
+    {
+     "player": "Jeremiyah Love",
+     "team": "ARI",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 35.5,
+     "proj": 48.2,
+     "p_over": 0.615,
+     "conf": 0.557,
+     "side": "Over",
+     "games": 6
     },
     {
      "player": "Breece Hall",
@@ -630,10 +630,10 @@
      "p": 0.351
     },
     {
-     "player": "Tyler Allgeier",
-     "team": "ARI",
-     "pos": "RB",
-     "p": 0.327
+     "player": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "pos": "WR",
+     "p": 0.308
     }
    ]
   },
