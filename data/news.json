@@ -104,7 +104,6 @@
   "Chimere Dike": "Season-ending shoulder surgery.",
   "Brandon Aiyuk": "Nearing a return, per Rapoport.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
-  "Deebo Samuel": "Monday injury estimate: limited.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
   "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
@@ -139,7 +138,6 @@
   "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
-  "Mike Evans": "Monday injury estimate: DNP.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
   "Nate Wiggins": "In concussion protocol; more expected by Wednesday.",
@@ -156,7 +154,6 @@
   "Tyler Shough": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.",
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
-  "Derwin James": "Back at practice, listed as limited Monday.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle."
  },
@@ -3015,6 +3012,30 @@
    "snap": 0.74
   },
   {
+   "team": "CHI",
+   "name": "Austin Booker",
+   "pos": "DE",
+   "status": "Questionable",
+   "injury": "Oblique",
+   "snap": 0.64
+  },
+  {
+   "team": "CHI",
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.63
+  },
+  {
+   "team": "CHI",
+   "name": "Clark Phillips III",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.56
+  },
+  {
    "team": "IND",
    "name": "Daniel Jones",
    "pos": "QB",
@@ -3079,12 +3100,68 @@
    "snap": 0.83
   },
   {
+   "team": "PHI",
+   "name": "Drew Kendall",
+   "pos": "C",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.92
+  },
+  {
+   "team": "PHI",
+   "name": "Riq Woolen",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Quadricep",
+   "snap": 0.84
+  },
+  {
+   "team": "PHI",
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.71
+  },
+  {
+   "team": "PHI",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.62
+  },
+  {
    "team": "PIT",
    "name": "Aaron Rodgers",
    "pos": "QB",
    "status": "Out",
    "injury": "Released by the Steelers (late news)",
    "snap": 1.0
+  },
+  {
+   "team": "SEA",
+   "name": "Ty Okada",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.89
+  },
+  {
+   "team": "SEA",
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.63
+  },
+  {
+   "team": "SEA",
+   "name": "Jarran Reed",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Toe",
+   "snap": 0.5
   },
   {
    "team": "SF",
@@ -3164,33 +3241,6 @@
    "src": "NFL Presser Wire, Dec 14"
   },
   {
-   "player": "Mike Evans",
-   "team": "SF",
-   "pos": "WR",
-   "game": "2026_15_SF_LAC",
-   "status": "Monday estimate: DNP",
-   "note": "Did not practice on Monday's estimate.",
-   "src": "Pro Football Talk, Dec 14"
-  },
-  {
-   "player": "Deebo Samuel",
-   "team": "SF",
-   "pos": "WR",
-   "game": "2026_15_SF_LAC",
-   "status": "Monday estimate: limited",
-   "note": "Limited on Monday's estimate.",
-   "src": "Pro Football Talk, Dec 14"
-  },
-  {
-   "player": "Derwin James",
-   "team": "LAC",
-   "pos": "S",
-   "game": "2026_15_SF_LAC",
-   "status": "Back at practice, limited",
-   "note": "Back at practice and listed as limited Monday.",
-   "src": "Pro Football Talk, Dec 14"
-  },
-  {
    "player": "Chuck Clark",
    "team": "DET",
    "pos": "S",
@@ -3243,15 +3293,6 @@
    "status": "High ankle sprain",
    "note": "Suffered a high ankle sprain Sunday night vs Buffalo.",
    "src": "Jeremy Fowler, Dec 14"
-  },
-  {
-   "player": "Deommodore Lenoir",
-   "team": "SF",
-   "pos": "CB",
-   "game": "2026_15_SF_LAC",
-   "status": "Possible MCL injury",
-   "note": "May have an MCL injury in the Week 14 win over the Rams. Shanahan says there's \"some concern,\" with more imaging in the next 24 hours.",
-   "src": "Nick Wagoner, Dec 13"
   },
   {
    "player": "Darnell Mooney",

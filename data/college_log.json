@@ -2548,5 +2548,29 @@
   "pick": "Miami",
   "line": -7.5,
   "logged": "Wed Dec 16, 4:27 PM ET"
+ },
+ {
+  "id": 401874407,
+  "wk": 21,
+  "day": "2026-12-21",
+  "a": "App State",
+  "h": "Middle Tennessee",
+  "m": -3.6,
+  "p": 0.407,
+  "pick": "App State",
+  "line": 6.5,
+  "logged": "Fri Dec 18, 12:45 PM ET"
+ },
+ {
+  "id": 401874408,
+  "wk": 21,
+  "day": "2026-12-21",
+  "a": "Western Michigan",
+  "h": "Texas State",
+  "m": 7.0,
+  "p": 0.675,
+  "pick": "Texas State",
+  "line": -13.5,
+  "logged": "Fri Dec 18, 12:45 PM ET"
  }
 ]

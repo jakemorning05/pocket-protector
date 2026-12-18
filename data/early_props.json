@@ -1,29 +1,7 @@
 {
  "week": 15,
- "asof": "Thu, Dec 17, 7:21 PM ET",
+ "asof": "Fri, Dec 18, 12:45 PM ET",
  "games": [
-  {
-   "id": "2026_15_SF_LAC",
-   "a": "SF",
-   "h": "LAC",
-   "day": "2026-12-17",
-   "time": "20:15",
-   "leans": [],
-   "td": [
-    {
-     "player": "Christian McCaffrey",
-     "team": "SF",
-     "pos": "RB",
-     "p": 0.682
-    },
-    {
-     "player": "George Kittle",
-     "team": "SF",
-     "pos": "TE",
-     "p": 0.511
-    }
-   ]
-  },
   {
    "id": "2026_15_SEA_PHI",
    "a": "SEA",
@@ -37,7 +15,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 128.5,
-     "proj": 115.9,
+     "proj": 115.8,
      "p_over": 0.275,
      "conf": 0.613,
      "side": "Under",
@@ -49,7 +27,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 155.5,
-     "proj": 153.9,
+     "proj": 154.0,
      "p_over": 0.613,
      "conf": 0.556,
      "side": "Over",
@@ -62,8 +40,8 @@
      "stat": "rec_yds",
      "line": 62.5,
      "proj": 57.1,
-     "p_over": 0.388,
-     "conf": 0.556,
+     "p_over": 0.39,
+     "conf": 0.555,
      "side": "Under",
      "games": 8
     }
@@ -108,7 +86,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 67.5,
-     "proj": 58.3,
+     "proj": 58.2,
      "p_over": 0.358,
      "conf": 0.571,
      "side": "Under",
@@ -156,8 +134,8 @@
      "stat": "rush_yds",
      "line": 76.5,
      "proj": 39.2,
-     "p_over": 0.099,
-     "conf": 0.701,
+     "p_over": 0.1,
+     "conf": 0.7,
      "side": "Under",
      "games": 13
     },
@@ -167,7 +145,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 250.5,
-     "proj": 197.0,
+     "proj": 197.1,
      "p_over": 0.278,
      "conf": 0.611,
      "side": "Under",
@@ -179,7 +157,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 88.5,
-     "proj": 81.2,
+     "proj": 81.1,
      "p_over": 0.312,
      "conf": 0.594,
      "side": "Under",
@@ -238,7 +216,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 68.5,
-     "proj": 57.2,
+     "proj": 57.3,
      "p_over": 0.349,
      "conf": 0.576,
      "side": "Under",
@@ -273,7 +251,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 281.5,
-     "proj": 260.0,
+     "proj": 259.9,
      "p_over": 0.351,
      "conf": 0.574,
      "side": "Under",
@@ -297,7 +275,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 71.5,
-     "proj": 70.2,
+     "proj": 70.1,
      "p_over": 0.39,
      "conf": 0.555,
      "side": "Under",
@@ -356,9 +334,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 238.5,
-     "proj": 211.2,
-     "p_over": 0.389,
-     "conf": 0.555,
+     "proj": 211.3,
+     "p_over": 0.391,
+     "conf": 0.554,
      "side": "Under",
      "games": 9
     }
@@ -368,7 +346,7 @@
      "player": "Isaiah Likely",
      "team": "NYG",
      "pos": "TE",
-     "p": 0.474
+     "p": 0.475
     },
     {
      "player": "Cam Skattebo",
@@ -392,8 +370,8 @@
      "stat": "rush_yds",
      "line": 92.5,
      "proj": 76.5,
-     "p_over": 0.274,
-     "conf": 0.613,
+     "p_over": 0.273,
+     "conf": 0.614,
      "side": "Under",
      "games": 13
     }
@@ -439,7 +417,7 @@
      "stat": "rec_yds",
      "line": 74.5,
      "proj": 70.8,
-     "p_over": 0.37,
+     "p_over": 0.369,
      "conf": 0.565,
      "side": "Under",
      "games": 11
@@ -521,7 +499,7 @@
      "player": "Christian Watson",
      "team": "GB",
      "pos": "WR",
-     "p": 0.501
+     "p": 0.5
     },
     {
      "player": "Josh Jacobs",
@@ -604,8 +582,8 @@
      "stat": "rush_yds",
      "line": 35.5,
      "proj": 48.2,
-     "p_over": 0.615,
-     "conf": 0.557,
+     "p_over": 0.616,
+     "conf": 0.558,
      "side": "Over",
      "games": 6
     },
@@ -615,7 +593,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 41.5,
-     "proj": 51.9,
+     "proj": 52.0,
      "p_over": 0.612,
      "conf": 0.556,
      "side": "Over",
@@ -662,23 +640,11 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 279.5,
-     "proj": 248.1,
+     "proj": 248.0,
      "p_over": 0.334,
      "conf": 0.583,
      "side": "Under",
      "games": 13
-    },
-    {
-     "player": "George Pickens",
-     "team": "DAL",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 70.5,
-     "proj": 69.8,
-     "p_over": 0.4,
-     "conf": 0.55,
-     "side": "Under",
-     "games": 12
     }
    ],
    "td": [
@@ -733,9 +699,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 174.5,
-     "proj": 187.1,
-     "p_over": 0.662,
-     "conf": 0.581,
+     "proj": 187.2,
+     "p_over": 0.661,
+     "conf": 0.58,
      "side": "Over",
      "games": 5
     }

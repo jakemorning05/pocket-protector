@@ -1,28 +1,27 @@
 # Model briefing (updated Mon, Dec 14, 7:21 PM ET)
 
-- Picking winners this season: 145-62. Betting favorites on the same games: 140-67.
+- Picking winners this season: 146-62. Betting favorites on the same games: 141-67.
 - Prop test vs. Kalshi (since Week 9): 113-126, -8.66 units at one contract each.
 
 ## Week 15 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| SF @ LAC | 2026-12-17 20:15 | Brock Purdy / Justin Herbert | 26% | 19% | -8.3 | +9.5 | 49.8 | 50.5 |
-| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 17% | -12.9 | +11.5 | 37.6 | 38.5 |
-| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 61% | 59% | +3.5 | -3.0 | 49.8 | 56.5 |
-| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 71% | 69% | +7.1 | -5.5 | 45.3 | 41.5 |
-| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 55% | 56% | +1.6 | -2.5 | 40.3 | 39.5 |
-| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 46% | 37% | -1.4 | +3.5 | 51.4 | 55.5 |
-| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 66% | 58% | +5.3 | -3.0 | 36.9 | 41.5 |
-| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 45% | 48% | -1.7 | +1.5 | 45.2 | 48.5 |
-| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 44% | 61% | -2.1 | -3.0 | 45.1 | 41.5 |
-| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 91% | 86% | +17.1 | -13.5 | 39.8 | 42.5 |
-| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 80% | 74% | +10.8 | -6.5 | 43.2 | 42.5 |
+| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 16% | -13.0 | +11.5 | 37.1 | 38.5 |
+| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 59% | +4.0 | -3.0 | 50.5 | 56.5 |
+| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 71% | 69% | +7.1 | -5.5 | 45.7 | 41.5 |
+| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 55% | 56% | +1.6 | -2.5 | 40.0 | 39.5 |
+| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 46% | 37% | -1.4 | +3.5 | 51.1 | 55.5 |
+| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 66% | 58% | +5.3 | -3.0 | 37.2 | 41.5 |
+| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 45% | 48% | -1.7 | +1.5 | 45.0 | 48.5 |
+| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 44% | 64% | -2.1 | -3.5 | 45.1 | 40.5 |
+| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 91% | 86% | +17.1 | -13.5 | 39.5 | 42.5 |
+| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 80% | 72% | +10.8 | -6.5 | 43.5 | 42.5 |
 | NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 32% | -5.6 | +5.5 | 45.3 | 43.5 |
 | DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 65% | 65% | +5.0 | -3.5 | 54.2 | 51.5 |
 | DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 25% | 28% | -8.5 | +7.0 | 44.7 | 45.5 |
-| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 53% | 66% | +0.8 | -4.5 | 48.9 | 44.5 |
-| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 37.4 | 37.5 |
+| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 53% | 65% | +0.8 | -4.5 | 48.9 | 44.5 |
+| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 37.9 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -79,7 +78,6 @@
 - Chimere Dike: Season-ending shoulder surgery.
 - Brandon Aiyuk: Nearing a return, per Rapoport.
 - Matthew Golden: Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.
-- Deebo Samuel: Monday injury estimate: limited.
 - Marcus Mariota: Finished vs Tennessee after Jayden Daniels left with an ankle injury.
 - Andy Dalton: Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).
 - Jayden Daniels: Ankle; full practices Thursday and Friday, no game designation.
@@ -114,7 +112,6 @@
 - Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
-- Mike Evans: Monday injury estimate: DNP.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
 - Nate Wiggins: In concussion protocol; more expected by Wednesday.
@@ -131,7 +128,6 @@
 - Tyler Shough: Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Davante Adams: McVay not aware of his practice window opening this week; on track to miss his 8th game.
-- Derwin James: Back at practice, listed as limited Monday.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 

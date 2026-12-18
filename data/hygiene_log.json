@@ -1951,5 +1951,68 @@
   "name": "Chris Rodriguez Jr.",
   "why": "game-status note; JAX has played since (2026_14_PIT_JAX)",
   "source": "Inactive for Monday night vs Pittsburgh; J.K. Dobbins is active."
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "watch",
+  "team": "SF",
+  "name": "Mike Evans",
+  "why": "2026_15_SF_LAC is final",
+  "source": "Pro Football Talk, Dec 14"
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "watch",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "2026_15_SF_LAC is final",
+  "source": "Pro Football Talk, Dec 14"
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "watch",
+  "team": "LAC",
+  "name": "Derwin James",
+  "why": "2026_15_SF_LAC is final",
+  "source": "Pro Football Talk, Dec 14"
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "watch",
+  "team": "SF",
+  "name": "Deommodore Lenoir",
+  "why": "2026_15_SF_LAC is final",
+  "source": "Nick Wagoner, Dec 13"
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "flag",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "game-status note; SF has played since (2026_15_SF_LAC)",
+  "source": "Monday injury estimate: limited."
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "flag",
+  "team": "SF",
+  "name": "Mike Evans",
+  "why": "game-status note; SF has played since (2026_15_SF_LAC)",
+  "source": "Monday injury estimate: DNP."
+ },
+ {
+  "date": "2026-12-18",
+  "week": 15,
+  "what": "flag",
+  "team": "LAC",
+  "name": "Derwin James",
+  "why": "game-status note; LAC has played since (2026_15_SF_LAC)",
+  "source": "Back at practice, listed as limited Monday."
  }
 ]
