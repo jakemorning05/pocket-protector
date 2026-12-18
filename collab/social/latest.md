@@ -1,33 +1,32 @@
-# Latest social pack: Thursday, Week 15 (Thu Dec 17, 7:23 PM ET)
+# Latest social pack: Friday, Week 15 (Fri Dec 18, 4:30 PM ET)
 
-**When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
+**When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week15_sf_lac
+## X card: week15_picks
 
-1 image: x/week15_sf_lac.png
-
-Caption:
-
-```
-Thursday night: 49ers at Chargers 🏈
-
-Model: 49ers 74%, projects SF 29-21 LAC
-Model this season: 145-62 · logged props 113-126
-
-Full preview: https://pocketprotector.live/
-```
-
-## TikTok: tnf
-
-1 image: tiktok-tnf/week15-sf-lac-fantasy.png
+1 image: x/week15_picks.png
 
 Caption:
 
 ```
-49ers @ Chargers fantasy preview 🏈 Our model’s top projected players for Thursday night. Who are you starting? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #tnf #week15
+Week 15 picks from the Pocket Protector model 🏈 Every game left, the side it likes and how sure it is.
+
+Last week: 11-4 · Season: 146-62
+
+Full breakdown: https://pocketprotector.live/
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-thu).
+## TikTok: rankings
+
+6 images: tiktok-rankings/00-cover.png, tiktok-rankings/01-qb.png, tiktok-rankings/02-rb.png, tiktok-rankings/03-wr.png, tiktok-rankings/04-te.png, tiktok-rankings/05-end.png · QB1 Josh Allen, RB1 Chuba Hubbard, WR1 Jaxon Smith-Njigba, TE1 Brock Bowers
+
+Caption:
+
+```
+Week 15 fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #fantasyrankings #week15
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-fri).

@@ -7,16 +7,16 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 16% | -13.0 | +11.5 | 37.1 | 38.5 |
-| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 59% | +4.0 | -3.0 | 50.5 | 56.5 |
-| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 71% | 69% | +7.1 | -5.5 | 45.7 | 41.5 |
-| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 55% | 56% | +1.6 | -2.5 | 40.0 | 39.5 |
-| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 46% | 37% | -1.4 | +3.5 | 51.1 | 55.5 |
-| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 66% | 58% | +5.3 | -3.0 | 37.2 | 41.5 |
-| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 45% | 48% | -1.7 | +1.5 | 45.0 | 48.5 |
-| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 44% | 64% | -2.1 | -3.5 | 45.1 | 40.5 |
-| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 91% | 86% | +17.1 | -13.5 | 39.5 | 42.5 |
-| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 80% | 72% | +10.8 | -6.5 | 43.5 | 42.5 |
+| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 16% | -13.0 | +11.5 | 36.4 | 38.5 |
+| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 60% | +4.0 | -3.0 | 50.4 | 56.5 |
+| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 71% | 69% | +7.1 | -5.5 | 45.6 | 41.5 |
+| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 55% | 55% | +1.6 | -2.5 | 39.8 | 39.5 |
+| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 46% | 37% | -1.4 | +3.5 | 50.9 | 55.5 |
+| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 66% | 58% | +5.3 | -3.0 | 37.5 | 41.5 |
+| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 45% | 48% | -1.7 | +1.5 | 44.8 | 48.5 |
+| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 44% | 65% | -2.1 | -3.5 | 45.1 | 40.5 |
+| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 91% | 86% | +17.1 | -13.5 | 39.6 | 42.5 |
+| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 80% | 72% | +10.8 | -6.5 | 43.6 | 42.5 |
 | NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 32% | -5.6 | +5.5 | 45.3 | 43.5 |
 | DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 65% | 65% | +5.0 | -3.5 | 54.2 | 51.5 |
 | DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 25% | 28% | -8.5 | +7.0 | 44.7 | 45.5 |
