@@ -1,4 +1,4 @@
-# Latest social pack: Thursday, Week 15 (Thu Dec 17, 4:29 PM ET)
+# Latest social pack: Thursday, Week 15 (Thu Dec 17, 7:23 PM ET)
 
 **When to post:** X card and the TikTok fantasy preview between 5 and 7 PM ET, ahead of Thursday night’s kickoff.
 
