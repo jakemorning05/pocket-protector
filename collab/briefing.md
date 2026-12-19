@@ -7,19 +7,19 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 15% | -13.0 | +11.5 | 37.8 | 39.5 |
-| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 61% | +4.0 | -3.0 | 51.6 | 55.5 |
-| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 69% | 69% | +6.3 | -5.5 | 45.8 | 41.5 |
-| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 60% | 56% | +3.4 | -2.5 | 40.8 | 39.5 |
+| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 16% | -13.0 | +11.5 | 37.6 | 39.5 |
+| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 61% | +4.0 | -3.0 | 51.8 | 56.5 |
+| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 69% | 69% | +6.3 | -5.5 | 45.9 | 41.5 |
+| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 60% | 56% | +3.4 | -2.5 | 40.6 | 39.5 |
 | CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 41% | 38% | -2.8 | +3.5 | 50.2 | 55.5 |
 | CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 64% | 58% | +4.6 | -3.0 | 37.7 | 41.5 |
 | IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 46% | 48% | -1.4 | +1.5 | 44.0 | 48.5 |
-| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 41% | 65% | -2.8 | -3.5 | 45.1 | 40.5 |
-| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 90% | 87% | +16.7 | -14.0 | 39.1 | 42.5 |
+| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 41% | 64% | -2.8 | -4.5 | 45.1 | 40.5 |
+| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 90% | 86% | +16.7 | -13.5 | 40.7 | 42.5 |
 | NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 81% | 72% | +11.4 | -6.5 | 43.8 | 42.5 |
-| NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 32% | -5.6 | +5.5 | 45.3 | 43.5 |
+| NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 32% | -5.6 | +4.5 | 45.3 | 43.5 |
 | DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 62% | 65% | +4.0 | -3.5 | 54.2 | 51.5 |
-| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 26% | 28% | -8.1 | +7.0 | 44.7 | 45.5 |
+| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 26% | 27% | -8.1 | +7.0 | 44.7 | 45.5 |
 | DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 57% | 65% | +2.4 | -4.5 | 48.9 | 44.5 |
 | NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 37.6 | 37.5 |
 
@@ -176,6 +176,7 @@
 | MIA @ GB | Josh Jacobs | 70+ rush yds | 46% | 22% | NO |
 | MIA @ GB | Savion Williams | 25+ rec yds | 46% | 52% | PASS |
 | MIA @ GB | Savion Williams | 10+ rush yds | 44% | 50% | PASS |
+| MIA @ GB | Kevin Coleman Jr. | 15+ rec yds | 49% | 52% | PASS |
 | MIA @ GB | Matthew Golden | 80+ rec yds | 52% | 49% | PASS |
 | MIA @ GB | Christian Watson | 80+ rec yds | 51% | 49% | PASS |
 | MIA @ GB | Josh Jacobs | 20+ rec yds | 48% | 46% | PASS |

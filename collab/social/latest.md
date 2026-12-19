@@ -1,4 +1,4 @@
-# Latest social pack: Saturday, Week 15 (Sat Dec 19, 8:39 AM ET)
+# Latest social pack: Saturday, Week 15 (Sat Dec 19, 2:41 PM ET)
 
 **When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
 
@@ -24,9 +24,9 @@ Caption:
 ```
 Week 15 model edge picks 📈 Biggest gaps between our model and the line:
 
-• JAX +3.5 (6.3 pts)
+• JAX +4.5 (7.3 pts)
 • TB −6.5 (4.9 pts)
-• GB −14 (2.7 pts)
+• GB −13.5 (3.2 pts)
 • DET +4.5 (2.1 pts)
 • NYG −3 (1.6 pts)
 
