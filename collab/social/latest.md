@@ -1,32 +1,36 @@
-# Latest social pack: Friday, Week 15 (Fri Dec 18, 7:08 PM ET)
+# Latest social pack: Saturday, Week 15 (Sat Dec 19, 8:39 AM ET)
 
-**When to post:** X picks card around 5 PM, TikTok rankings at 7 PM ET.
+**When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## X card: week15_picks
+## TikTok: start-sit
 
-1 image: x/week15_picks.png
-
-Caption:
-
-```
-Week 15 picks from the Pocket Protector model 🏈 Every game left, the side it likes and how sure it is.
-
-Last week: 11-4 · Season: 146-62
-
-Full breakdown: https://pocketprotector.live/
-```
-
-## TikTok: rankings
-
-6 images: tiktok-rankings/00-cover.png, tiktok-rankings/01-qb.png, tiktok-rankings/02-rb.png, tiktok-rankings/03-wr.png, tiktok-rankings/04-te.png, tiktok-rankings/05-end.png · QB1 Josh Allen, RB1 Chuba Hubbard, WR1 Jaxon Smith-Njigba, TE1 Brock Bowers
+6 images: tiktok-start-sit/00-cover.png, tiktok-start-sit/01-start-anthony-richardson.png, tiktok-start-sit/02-start-jakobi-meyers.png, tiktok-start-sit/03-sit-dak-prescott.png, tiktok-start-sit/04-sit-devonta-smith.png, tiktok-start-sit/05-end.png · Anthony Richardson, Jakobi Meyers, Dak Prescott, DeVonta Smith
 
 Caption:
 
 ```
-Week 15 fantasy rankings 🏈 Our model’s top projected players at every position for Sunday and Monday. Who’s your QB1? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #fantasyrankings #week15
+Week 15 start ’em / sit ’em 🏈 Players our model projects well above or below their usual numbers this week, and the matchups behind it. Who’s in your lineup? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #startsit #week15
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-fri).
+## X card: week15_edge_picks
+
+1 image: x/week15_edge_picks.png
+
+Caption:
+
+```
+Week 15 model edge picks 📈 Biggest gaps between our model and the line:
+
+• JAX +3.5 (6.3 pts)
+• TB −6.5 (4.9 pts)
+• GB −14 (2.7 pts)
+• DET +4.5 (2.1 pts)
+• NYG −3 (1.6 pts)
+
+For fun, not advice. Full board: https://pocketprotector.live/#betting
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sat).

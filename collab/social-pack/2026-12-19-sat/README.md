@@ -1,0 +1,37 @@
+# Social pack: Saturday, Week 15 (Sat Dec 19, 8:39 AM ET)
+
+**When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
+
+Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
+
+## TikTok: start-sit
+
+6 images: tiktok-start-sit/00-cover.png, tiktok-start-sit/01-start-anthony-richardson.png, tiktok-start-sit/02-start-jakobi-meyers.png, tiktok-start-sit/03-sit-dak-prescott.png, tiktok-start-sit/04-sit-devonta-smith.png, tiktok-start-sit/05-end.png · Anthony Richardson, Jakobi Meyers, Dak Prescott, DeVonta Smith
+
+Caption:
+
+```
+Week 15 start ’em / sit ’em 🏈 Players our model projects well above or below their usual numbers this week, and the matchups behind it. Who’s in your lineup? Full rankings: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #startsit #week15
+```
+
+## X card: week15_edge_picks
+
+1 image: x/week15_edge_picks.png
+
+Caption:
+
+```
+Week 15 model edge picks 📈 Biggest gaps between our model and the line:
+
+• JAX +3.5 (6.3 pts)
+• TB −6.5 (4.9 pts)
+• GB −14 (2.7 pts)
+• DET +4.5 (2.1 pts)
+• NYG −3 (1.6 pts)
+
+For fun, not advice. Full board: https://pocketprotector.live/#betting
+```
+
+
+Images: Actions tab → this run → Artifacts → social-pack-sat.

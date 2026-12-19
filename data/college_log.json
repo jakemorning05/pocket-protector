@@ -2487,7 +2487,11 @@
   "p": 0.556,
   "pick": "Florida Atlantic",
   "line": 2.5,
-  "logged": "Tue Dec 15, 8:35 AM ET"
+  "logged": "Tue Dec 15, 8:35 AM ET",
+  "as": 42,
+  "hs": 17,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874406,
@@ -2499,7 +2503,11 @@
   "p": 0.913,
   "pick": "Alabama",
   "line": -14.0,
-  "logged": "Tue Dec 15, 8:35 AM ET"
+  "logged": "Tue Dec 15, 8:35 AM ET",
+  "as": 27,
+  "hs": 37,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874295,
@@ -2511,7 +2519,11 @@
   "p": 0.457,
   "pick": "Indiana",
   "line": -1.5,
-  "logged": "Tue Dec 15, 8:35 AM ET"
+  "logged": "Tue Dec 15, 8:35 AM ET",
+  "as": 21,
+  "hs": 31,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874296,
@@ -2572,5 +2584,41 @@
   "pick": "Texas State",
   "line": -13.5,
   "logged": "Fri Dec 18, 12:45 PM ET"
+ },
+ {
+  "id": 401874409,
+  "wk": 21,
+  "day": "2026-12-22",
+  "a": "Delaware",
+  "h": "Miami (OH)",
+  "m": 2.7,
+  "p": 0.569,
+  "pick": "Miami (OH)",
+  "line": 3.0,
+  "logged": "Sat Dec 19, 8:37 AM ET"
+ },
+ {
+  "id": 401874410,
+  "wk": 21,
+  "day": "2026-12-22",
+  "a": "Toledo",
+  "h": "Georgia Southern",
+  "m": 4.5,
+  "p": 0.615,
+  "pick": "Georgia Southern",
+  "line": -10.5,
+  "logged": "Sat Dec 19, 8:37 AM ET"
+ },
+ {
+  "id": 401874411,
+  "wk": 21,
+  "day": "2026-12-22",
+  "a": "Arizona State",
+  "h": "Washington",
+  "m": 8.2,
+  "p": 0.702,
+  "pick": "Washington",
+  "line": -9.5,
+  "logged": "Sat Dec 19, 8:37 AM ET"
  }
 ]
