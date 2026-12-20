@@ -1,36 +1,37 @@
-# Latest social pack: Saturday, Week 15 (Sat Dec 19, 2:41 PM ET)
+# Latest social pack: Sunday, Week 15 (Sun Dec 20, 8:40 AM ET)
 
-**When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
+**When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
 
 Drafts built from the site’s numbers by social/pack.py. Every sentence is filled in from real stats, but read each piece before posting.
 
-## TikTok: start-sit
+## Substack draft: sunday-week-15
 
-6 images: tiktok-start-sit/00-cover.png, tiktok-start-sit/01-start-anthony-richardson.png, tiktok-start-sit/02-start-jakobi-meyers.png, tiktok-start-sit/03-sit-dak-prescott.png, tiktok-start-sit/04-sit-devonta-smith.png, tiktok-start-sit/05-end.png · Anthony Richardson, Jakobi Meyers, Dak Prescott, DeVonta Smith
+In collab/substack/sunday-week-15.md, ready to paste into Substack.
 
-Caption:
+## X card: week15_sunday
 
-```
-Week 15 start ’em / sit ’em 🏈 Players our model projects well above or below their usual numbers this week, and the matchups behind it. Who’s in your lineup? Full rankings: link in bio
-#fantasyfootball #fantasyfootballadvice #nfl #fantasy #startsit #week15
-```
-
-## X card: week15_edge_picks
-
-1 image: x/week15_edge_picks.png
+1 image: x/week15_sunday.png
 
 Caption:
 
 ```
-Week 15 model edge picks 📈 Biggest gaps between our model and the line:
+Lineups lock at 1 PM ET 🔒
 
-• JAX +4.5 (7.3 pts)
-• TB −6.5 (4.9 pts)
-• GB −13.5 (3.2 pts)
-• DET +4.5 (2.1 pts)
-• NYG −3 (1.6 pts)
+Ruled out: Drake Maye, Malik Willis, Deshaun Watson and more
+Survivor: the model’s safest pick is the Packers (90%)
 
-For fun, not advice. Full board: https://pocketprotector.live/#betting
+Every injury swing and projection: https://pocketprotector.live/#injuries
 ```
 
-The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sat).
+## TikTok: sunday
+
+1 image: tiktok-sunday/week15-sunday-lineup-check.png
+
+Caption:
+
+```
+Sunday lineup check 🚨 Who’s out for Week 15, who to pivot to, and who’s a game-time call. Who are you starting? Every injury: link in bio
+#fantasyfootball #fantasyfootballadvice #nfl #fantasy #injuryreport #week15
+```
+
+The images are in the GitHub Actions run (Actions tab → the "Update site" run → Artifacts → social-pack-sun).

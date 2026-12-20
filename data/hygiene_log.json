@@ -2014,5 +2014,68 @@
   "name": "Derwin James",
   "why": "game-status note; LAC has played since (2026_15_SF_LAC)",
   "source": "Back at practice, listed as limited Monday."
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "PHI",
+  "name": "Jalyx Hunt",
+  "why": "2026_15_SEA_PHI is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "BUF",
+  "name": "Dee Alford",
+  "why": "2026_15_CHI_BUF is final",
+  "source": "Jordan Schultz, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "SEA",
+  "name": "Ty Okada",
+  "why": "2026_15_SEA_PHI is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Devin Bush",
+  "why": "2026_15_CHI_BUF is final",
+  "source": "Jordan Schultz, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "CHI",
+  "name": "Cam Lewis",
+  "why": "2026_15_CHI_BUF is final",
+  "source": "Jeremy Fowler, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "SEA",
+  "name": "Irvin Charles",
+  "why": "2026_15_SEA_PHI is final",
+  "source": "Seahawks PR, Dec 13"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Ty Okada",
+  "why": "game-status note; SEA has played since (2026_15_SEA_PHI)",
+  "source": "Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport."
  }
 ]

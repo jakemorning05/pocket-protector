@@ -2535,7 +2535,11 @@
   "p": 0.604,
   "pick": "Tennessee",
   "line": -4.5,
-  "logged": "Wed Dec 16, 4:27 PM ET"
+  "logged": "Wed Dec 16, 4:27 PM ET",
+  "as": 25,
+  "hs": 24,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401874297,
@@ -2547,7 +2551,11 @@
   "p": 0.875,
   "pick": "Texas",
   "line": -18.5,
-  "logged": "Wed Dec 16, 4:27 PM ET"
+  "logged": "Wed Dec 16, 4:27 PM ET",
+  "as": 18,
+  "hs": 44,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874298,
@@ -2559,7 +2567,11 @@
   "p": 0.733,
   "pick": "Miami",
   "line": -7.5,
-  "logged": "Wed Dec 16, 4:27 PM ET"
+  "logged": "Wed Dec 16, 4:27 PM ET",
+  "as": 33,
+  "hs": 35,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874407,
@@ -2620,5 +2632,41 @@
   "pick": "Washington",
   "line": -9.5,
   "logged": "Sat Dec 19, 8:37 AM ET"
+ },
+ {
+  "id": 401874412,
+  "wk": 21,
+  "day": "2026-12-23",
+  "a": "Louisiana",
+  "h": "Jacksonville State",
+  "m": 0.5,
+  "p": 0.514,
+  "pick": "Jacksonville State",
+  "line": 3.0,
+  "logged": "Sun Dec 20, 8:38 AM ET"
+ },
+ {
+  "id": 401874413,
+  "wk": 21,
+  "day": "2026-12-23",
+  "a": "UTSA",
+  "h": "Air Force",
+  "m": -4.0,
+  "p": 0.399,
+  "pick": "UTSA",
+  "line": -9.5,
+  "logged": "Sun Dec 20, 8:38 AM ET"
+ },
+ {
+  "id": 401915245,
+  "wk": 21,
+  "day": "2026-12-23",
+  "a": "Stanford",
+  "h": "Oregon State",
+  "m": 9.3,
+  "p": 0.726,
+  "pick": "Oregon State",
+  "line": -1.5,
+  "logged": "Sun Dec 20, 8:38 AM ET"
  }
 ]

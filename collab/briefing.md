@@ -1,27 +1,25 @@
 # Model briefing (updated Mon, Dec 14, 7:21 PM ET)
 
-- Picking winners this season: 146-62. Betting favorites on the same games: 141-67.
-- Prop test vs. Kalshi (since Week 9): 113-126, -8.66 units at one contract each.
+- Picking winners this season: 148-62. Betting favorites on the same games: 143-67.
+- Prop test vs. Kalshi (since Week 9): 117-130, -8.50 units at one contract each.
 
 ## Week 15 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| SEA @ PHI | 2026-12-19 17:00 | Sam Darnold / Joe Milton III | 16% | 16% | -13.0 | +11.5 | 37.6 | 39.5 |
-| CHI @ BUF | 2026-12-19 20:20 | Caleb Williams / Josh Allen | 62% | 61% | +4.0 | -3.0 | 51.8 | 56.5 |
-| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 69% | 69% | +6.3 | -5.5 | 45.9 | 41.5 |
-| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 60% | 56% | +3.4 | -2.5 | 40.6 | 39.5 |
-| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 41% | 38% | -2.8 | +3.5 | 50.2 | 55.5 |
-| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 64% | 58% | +4.6 | -3.0 | 37.7 | 41.5 |
-| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 46% | 48% | -1.4 | +1.5 | 44.0 | 48.5 |
-| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 41% | 64% | -2.8 | -4.5 | 45.1 | 40.5 |
-| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 90% | 86% | +16.7 | -13.5 | 40.7 | 42.5 |
-| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 81% | 72% | +11.4 | -6.5 | 43.8 | 42.5 |
+| ATL @ WAS | 2026-12-20 13:00 | Andy Dalton / Jayden Daniels | 69% | 69% | +6.3 | -5.5 | 45.9 | 43.5 |
+| BAL @ PIT | 2026-12-20 13:00 | Jacoby Brissett / Mason Rudolph | 60% | 56% | +3.4 | -2.5 | 40.5 | 39.5 |
+| CIN @ CAR | 2026-12-20 13:00 | Joe Burrow / Bryce Young | 41% | 39% | -2.8 | +3.0 | 50.8 | 55.5 |
+| CLE @ NYG | 2026-12-20 13:00 | Shedeur Sanders / J.J. McCarthy | 64% | 57% | +4.6 | -3.0 | 37.2 | 41.5 |
+| IND @ TEN | 2026-12-20 13:00 | Anthony Richardson / Cam Ward | 46% | 50% | -1.4 | +1.5 | 44.9 | 46.5 |
+| JAX @ HOU | 2026-12-20 13:00 | Trevor Lawrence / C.J. Stroud | 41% | 64% | -2.8 | -3.5 | 45.1 | 40.5 |
+| MIA @ GB | 2026-12-20 13:00 | Kyle McCord / Jordan Love | 90% | 87% | +16.7 | -13.5 | 40.1 | 43.5 |
+| NO @ TB | 2026-12-20 13:00 | Spencer Rattler / Baker Mayfield | 81% | 74% | +11.4 | -6.5 | 43.3 | 43.5 |
 | NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 32% | -5.6 | +4.5 | 45.3 | 43.5 |
-| DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 62% | 65% | +4.0 | -3.5 | 54.2 | 51.5 |
-| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 26% | 27% | -8.1 | +7.0 | 44.7 | 45.5 |
-| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 57% | 65% | +2.4 | -4.5 | 48.9 | 44.5 |
-| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 37.6 | 37.5 |
+| DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 62% | 66% | +4.0 | -3.5 | 54.2 | 51.5 |
+| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 26% | 28% | -8.1 | +6.5 | 44.7 | 45.5 |
+| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 57% | 64% | +2.4 | -4.5 | 48.9 | 44.5 |
+| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 38.0 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -56,22 +54,6 @@
 | BAL @ PIT | Jaylen Warren | 15+ rec yds | 55% | 53% | PASS |
 | BAL @ PIT | Jaylen Warren | 60+ rush yds | 48% | 50% | PASS |
 | BAL @ PIT | Jacoby Brissett | 5+ rush yds | 49% | 50% | PASS |
-| CHI @ BUF | Kyle Monangai | 40+ rush yds | 52% | 73% | YES |
-| CHI @ BUF | James Cook | 10+ rec yds | 52% | 36% | NO |
-| CHI @ BUF | Keon Coleman | 20+ rec yds | 48% | 63% | YES |
-| CHI @ BUF | Josh Allen | 40+ rush yds | 52% | 37% | NO |
-| CHI @ BUF | Luther Burden III | 60+ rec yds | 50% | 37% | PASS |
-| CHI @ BUF | Rome Odunze | 70+ rec yds | 46% | 34% | PASS |
-| CHI @ BUF | DJ Moore | 60+ rec yds | 51% | 41% | PASS |
-| CHI @ BUF | Caleb Williams | 20+ rush yds | 46% | 36% | PASS |
-| CHI @ BUF | Ty Johnson | 15+ rec yds | 50% | 60% | PASS |
-| CHI @ BUF | Caleb Williams | 250+ pass yds | 54% | 46% | PASS |
-| CHI @ BUF | Josh Allen | 250+ pass yds | 54% | 47% | PASS |
-| CHI @ BUF | Kyle Monangai | 10+ rec yds | 44% | 50% | PASS |
-| CHI @ BUF | Dalton Kincaid | 40+ rec yds | 52% | 47% | PASS |
-| CHI @ BUF | Kalif Raymond | 30+ rec yds | 46% | 44% | PASS |
-| CHI @ BUF | Khalil Shakir | 50+ rec yds | 55% | 54% | PASS |
-| CHI @ BUF | James Cook | 90+ rush yds | 51% | 52% | PASS |
 | CIN @ CAR | Andrei Iosivas | 10+ rec yds | 51% | 77% | YES |
 | CIN @ CAR | Joe Burrow | 300+ pass yds | 55% | 32% | NO |
 | CIN @ CAR | Ja'Marr Chase | 100+ rec yds | 46% | 29% | NO |
@@ -226,20 +208,6 @@
 | NYJ @ ARI | Harrison Wallace III | 40+ rec yds | 54% | 51% | PASS |
 | NYJ @ ARI | Braelon Allen | 60+ rush yds | 49% | 51% | PASS |
 | NYJ @ ARI | Breece Hall | 25+ rec yds | 46% | 48% | PASS |
-| SEA @ PHI | Emanuel Wilson | 40+ rush yds | 48% | 74% | YES |
-| SEA @ PHI | Joe Milton III | 20+ rush yds | 48% | 25% | NO |
-| SEA @ PHI | Sam Darnold | 10+ rush yds | 36% | 50% | YES |
-| SEA @ PHI | DeVonta Smith | 60+ rec yds | 52% | 41% | NO |
-| SEA @ PHI | Saquon Barkley | 40+ rush yds | 57% | 47% | PASS |
-| SEA @ PHI | Jaxon Smith-Njigba | 110+ rec yds | 46% | 39% | PASS |
-| SEA @ PHI | Cooper Kupp | 15+ rec yds | 55% | 61% | PASS |
-| SEA @ PHI | Zach Ertz | 10+ rec yds | 50% | 57% | PASS |
-| SEA @ PHI | Makai Lemon | 25+ rec yds | 54% | 51% | PASS |
-| SEA @ PHI | AJ Barner | 20+ rec yds | 50% | 52% | PASS |
-| SEA @ PHI | Sam Darnold | 225+ pass yds | 44% | 45% | PASS |
-| SEA @ PHI | Rashid Shaheed | 20+ rec yds | 48% | 48% | PASS |
-| SEA @ PHI | Joe Milton III | 175+ pass yds | 44% | 44% | PASS |
-| SEA @ PHI | Saquon Barkley | 5+ rec yds | 50% | 50% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -335,7 +303,6 @@
 - Stephen Carlson: Torn ACL in Sunday's win over Miami; out, per Rapoport.
 - Dyami Brown: Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport.
 - Chuck Clark: Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.
-- Ty Okada: Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport.
 - Devin Lloyd: Out for Week 15 as well, per Pro Football Talk.
 - Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
 - Tyler Shough: Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.
