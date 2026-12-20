@@ -2668,5 +2668,17 @@
   "pick": "Oregon State",
   "line": -1.5,
   "logged": "Sun Dec 20, 8:38 AM ET"
+ },
+ {
+  "id": 401874414,
+  "wk": 21,
+  "day": "2026-12-23",
+  "a": "Liberty",
+  "h": "New Mexico",
+  "m": 4.1,
+  "p": 0.604,
+  "pick": "New Mexico",
+  "line": 3.0,
+  "logged": "Sun Dec 20, 2:42 PM ET"
  }
 ]

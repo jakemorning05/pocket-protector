@@ -1,4 +1,4 @@
-# Latest social pack: Sunday, Week 15 (Sun Dec 20, 8:40 AM ET)
+# Latest social pack: Sunday, Week 15 (Sun Dec 20, 2:44 PM ET)
 
 **When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
 
@@ -15,10 +15,10 @@ In collab/substack/sunday-week-15.md, ready to paste into Substack.
 Caption:
 
 ```
-Lineups lock at 1 PM ET 🔒
+Lineups lock at 4:05 PM ET 🔒
 
-Ruled out: Drake Maye, Malik Willis, Deshaun Watson and more
-Survivor: the model’s safest pick is the Packers (90%)
+Ruled out: Drake Maye, Josh Wallace, Devin Cochran and more
+Survivor: the model’s safest pick is the Chiefs (82%)
 
 Every injury swing and projection: https://pocketprotector.live/#injuries
 ```
