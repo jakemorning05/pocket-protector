@@ -3562,7 +3562,7 @@
   "close": 0.67,
   "clv": 4.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_14_ATL_CLE:00-0036407:receptions:Over:2",
@@ -3856,7 +3856,7 @@
   "close": 0.35,
   "clv": 6.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DEN_LV:game:DEN",
@@ -3878,7 +3878,7 @@
   "close": 0.74,
   "clv": 9.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_14_NYG_SEA:00-0040715:rec_yds:Over:10",
@@ -4100,7 +4100,7 @@
   "close": 0.36,
   "clv": -8.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_14_LA_SF:00-0036849:receptions:Over:1",
@@ -5285,7 +5285,7 @@
   "close": 0.49,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DEN_LV:00-0039066:rec_yds:Over:25",
@@ -5305,10 +5305,10 @@
   "n": 8,
   "line": 25.5,
   "line_src": "draftkings",
-  "close": 0.48,
-  "clv": -5.0,
+  "close": 0.47,
+  "clv": -6.0,
   "result": null,
-  "close_et": "2026-12-20T08:39:12-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DEN_LV:00-0040134:rec_yds:Over:40",
@@ -5354,7 +5354,7 @@
   "close": 0.5,
   "clv": -8.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:00-0040715:rush_yds:Over:50",
@@ -5469,7 +5469,7 @@
   "close": 0.52,
   "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_SEA_PHI:00-0038797:rush_yds:Over:30",
@@ -5590,7 +5590,7 @@
   "close": 0.49,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DEN_LV:00-0041496:rush_yds:Under:70",
@@ -5613,7 +5613,7 @@
   "close": 0.51,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DAL_LA:00-0040590:rec_yds:Under:50",
@@ -5636,7 +5636,7 @@
   "close": 0.48,
   "clv": -5.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DET_MIN:00-0039065:rec_yds:Under:40",
@@ -5659,7 +5659,7 @@
   "close": 0.55,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DET_MIN:00-0040509:rec_yds:Over:10",
@@ -5682,7 +5682,7 @@
   "close": 0.42,
   "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:00-0039923:pass_yds:Over:225",
@@ -5728,7 +5728,7 @@
   "close": 0.48,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CHI_BUF:00-0037248:rush_yds:Over:90",
@@ -5893,7 +5893,7 @@
   "close": 0.51,
   "clv": -3.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0037741:rec_yds:Over:30",
@@ -5963,7 +5963,7 @@
   "close": 0.24,
   "clv": -4.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NO_TB:00-0038951:rush_yds:Under:60",
@@ -6128,7 +6128,7 @@
   "close": 0.49,
   "clv": -2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0038542:rush_yds:Under:80",
@@ -6295,7 +6295,7 @@
   "close": 0.21,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0039910:pass_tds:Under:2",
@@ -6366,7 +6366,7 @@
   "close": 0.5,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CIN_CAR:00-0036555:rush_yds:Over:80",
@@ -6412,7 +6412,7 @@
   "close": 0.51,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_JAX_HOU:00-0040583:rush_yds:Over:40",
@@ -6458,7 +6458,7 @@
   "close": 0.51,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_JAX_HOU:00-0038608:receptions:Over:2",
@@ -6549,10 +6549,10 @@
   "n": 8,
   "line": 4.5,
   "line_src": "draftkings",
-  "close": 0.53,
-  "clv": 0.0,
+  "close": 0.54,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0030506:rec_yds:Over:40",
@@ -6572,10 +6572,10 @@
   "n": 8,
   "line": 42.5,
   "line_src": "draftkings",
-  "close": 0.55,
-  "clv": 1.0,
+  "close": 0.54,
+  "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_BAL_PIT:00-0036252:receptions:Over:2",
@@ -6903,7 +6903,7 @@
   "close": 0.54,
   "clv": 3.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0033873:pass_yds:Over:225",
@@ -6926,7 +6926,7 @@
   "close": 0.5,
   "clv": -4.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CHI_BUF:00-0034827:receptions:Under:5",
@@ -7039,10 +7039,10 @@
    "kalshi-books": -3.42,
    "polymarket-books": -1.92
   },
-  "close": 0.32,
-  "clv": 2.0,
+  "close": 0.31,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CIN_CAR:00-0037614:receptions:Over:1",
@@ -7108,10 +7108,10 @@
   "n": 8,
   "line": 1.5,
   "line_src": "draftkings",
-  "close": 0.44,
-  "clv": 1.0,
+  "close": 0.45,
+  "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_JAX_HOU:00-0034960:receptions:Over:4",
@@ -7180,7 +7180,7 @@
   "close": 0.65,
   "clv": 3.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CIN_CAR:00-0036555:rec_yds:Over:20",
@@ -7226,7 +7226,7 @@
   "close": 0.53,
   "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0039910:rush_yds:Under:30",
@@ -7315,10 +7315,10 @@
   "n": 8,
   "line": 2.5,
   "line_src": "draftkings",
-  "close": 0.54,
-  "clv": 0.0,
+  "close": 0.53,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CHI_BUF:00-0035689:rec_yds:Under:10",
@@ -7391,7 +7391,7 @@
   "close": 0.48,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DEN_LV:00-0036422:receptions:Over:2",
@@ -7414,7 +7414,7 @@
   "close": 0.35,
   "clv": -3.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0031588:receptions:Under:5",
@@ -7482,7 +7482,7 @@
   "close": 0.33,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0036646:receptions:Under:2",
@@ -7525,10 +7525,10 @@
   "n": 8,
   "line": 37.5,
   "line_src": "draftkings",
-  "close": 0.56,
-  "clv": 0.0,
+  "close": 0.57,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_IND_TEN:00-0032951:rec_yds:Under:30",
@@ -7571,10 +7571,10 @@
   "n": 8,
   "line": 3.5,
   "line_src": "draftkings",
-  "close": 0.54,
-  "clv": 3.0,
+  "close": 0.55,
+  "clv": 4.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:00-0040466:rush_yds:Under:50",
@@ -7708,10 +7708,10 @@
    "kalshi-books": 2.5,
    "polymarket-books": 3.0
   },
-  "close": 0.22,
-  "clv": 3.0,
+  "close": 0.21,
+  "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0033699:receptions:Under:3",
@@ -7826,7 +7826,7 @@
   "close": 0.45,
   "clv": -5.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:00-0040162:rush_yds:Under:25",
@@ -7891,10 +7891,10 @@
    "kalshi-books": 2.49,
    "polymarket-books": 1.1
   },
-  "close": 0.42,
-  "clv": 2.0,
+  "close": 0.41,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_WAS_MIN:game:WAS",
@@ -7913,10 +7913,10 @@
    "kalshi-books": -2.67,
    "polymarket-books": -0.93
   },
-  "close": 0.27,
-  "clv": 1.0,
+  "close": 0.28,
+  "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0036637:receptions:Over:2",
@@ -7939,7 +7939,7 @@
   "close": 0.45,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0039067:receptions:Over:4",
@@ -7959,10 +7959,10 @@
   "n": 8,
   "line": 3.5,
   "line_src": "draftkings",
-  "close": 0.43,
-  "clv": -1.0,
+  "close": 0.42,
+  "clv": -2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_BAL_PIT:00-0034975:receptions:Over:3",
@@ -8005,10 +8005,10 @@
   "n": 8,
   "line": 3.5,
   "line_src": "draftkings",
-  "close": 0.5,
-  "clv": 0.0,
+  "close": 0.49,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DET_MIN:00-0039139:rush_yds:Over:90",
@@ -8031,7 +8031,7 @@
   "close": 0.46,
   "clv": -5.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_BAL_PIT:00-0041489:rec_yds:Over:20",
@@ -8123,7 +8123,7 @@
   "close": 0.4,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CLE_NYG:00-0040663:receptions:Over:5",
@@ -8189,10 +8189,10 @@
   "n": 8,
   "line": 8.5,
   "line_src": "draftkings",
-  "close": 0.54,
-  "clv": -1.0,
+  "close": 0.55,
+  "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_SEA_PHI:00-0040648:receptions:Over:2",
@@ -8286,7 +8286,7 @@
   "close": 0.44,
   "clv": -2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0033873:pass_tds:Over:2",
@@ -8309,7 +8309,7 @@
   "close": 0.49,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CHI_BUF:00-0039901:receptions:Under:2",
@@ -8353,10 +8353,10 @@
    "kalshi-books": 0.9,
    "polymarket-books": 1.91
   },
-  "close": 0.42,
-  "clv": 2.0,
+  "close": 0.37,
+  "clv": -3.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_CLE_BAL:game:BAL",
@@ -8375,10 +8375,10 @@
    "kalshi-books": 3.68,
    "polymarket-books": 3.69
   },
-  "close": 0.45,
-  "clv": -6.0,
+  "close": 0.5,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_LAC_MIA:game:LAC",
@@ -8400,7 +8400,7 @@
   "close": 0.68,
   "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_TB_ATL:game:ATL",
@@ -8422,7 +8422,7 @@
   "close": 0.38,
   "clv": 2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DET_MIN:00-0033106:pass_yds:Over:250",
@@ -8445,7 +8445,7 @@
   "close": 0.43,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0041044:receptions:Under:3",
@@ -8491,7 +8491,7 @@
   "close": 0.54,
   "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_SEA_PHI:00-0038797:rec_yds:Over:10",
@@ -8585,7 +8585,7 @@
   "close": 0.6,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_CHI_BUF:00-0037248:receptions:Over:2",
@@ -8629,10 +8629,10 @@
    "kalshi-books": 4.12,
    "polymarket-books": 3.43
   },
-  "close": 0.4,
-  "clv": 0.0,
+  "close": 0.41,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_JAX_DAL:game:DAL",
@@ -8651,10 +8651,10 @@
    "kalshi-books": 1.94,
    "polymarket-books": 2.12
   },
-  "close": 0.37,
-  "clv": 0.0,
+  "close": 0.36,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_MIA_GB:00-0039874:rush_yds:Under:20",
@@ -8792,7 +8792,7 @@
   "close": 0.56,
   "clv": -2.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_IND_TEN:00-0041132:receptions:Under:2",
@@ -8835,10 +8835,10 @@
   "n": 8,
   "line": 3.5,
   "line_src": "draftkings",
-  "close": 0.5,
-  "clv": 0.0,
+  "close": 0.51,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0039041:receptions:Over:2",
@@ -8861,7 +8861,7 @@
   "close": 0.37,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_ATL_WAS:00-0037746:rush_yds:Over:15",
@@ -8930,7 +8930,7 @@
   "close": 0.52,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0038120:receptions:Over:3",
@@ -8953,7 +8953,7 @@
   "close": 0.51,
   "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_IND_TEN:00-0041132:rec_yds:Under:15",
@@ -9176,10 +9176,10 @@
    "model-kalshi": -6.99,
    "model-polymarket": -6.99
   },
-  "close": 0.48,
-  "clv": 0.0,
+  "close": 0.49,
+  "clv": 1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_16_TEN_LV:game:LV",
@@ -9198,7 +9198,7 @@
   "close": 0.5,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NE_KC:00-0041013:receptions:Over:2",
@@ -9221,7 +9221,7 @@
   "close": 0.56,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0039041:rec_yds:Over:10",
@@ -9244,7 +9244,7 @@
   "close": 0.44,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0037744:receptions:Over:7",
@@ -9267,7 +9267,7 @@
   "close": 0.46,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0039794:rec_yds:Over:10",
@@ -9287,10 +9287,10 @@
   "n": 8,
   "line": 8.5,
   "line_src": "draftkings",
-  "close": 0.47,
-  "clv": 0.0,
+  "close": 0.46,
+  "clv": -1.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_NYJ_ARI:00-0037263:receptions:Under:2",
@@ -9313,7 +9313,7 @@
   "close": 0.51,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
  },
  {
   "id": "2026_15_DAL_LA:00-0037840:receptions:Under:3",
@@ -9336,6 +9336,29 @@
   "close": 0.51,
   "clv": 0.0,
   "result": null,
-  "close_et": "2026-12-20T14:43:35-05:00"
+  "close_et": "2026-12-20T15:37:00-05:00"
+ },
+ {
+  "id": "2026_15_NYJ_ARI:00-0036646:rec_yds:Under:20",
+  "type": "prop",
+  "game_id": "2026_15_NYJ_ARI",
+  "flagged_et": "2026-12-20T15:37:00-05:00",
+  "player": "Simi Fehoko",
+  "gsis": "00-0036646",
+  "stat": "rec_yds",
+  "side": "Under",
+  "threshold": 20,
+  "price": 0.51,
+  "mid": 0.495,
+  "tier": "B",
+  "edge_pts": 10.9,
+  "hits_side": 6,
+  "n": 8,
+  "line": 20.5,
+  "line_src": "draftkings",
+  "close": 0.51,
+  "clv": 0.0,
+  "result": null,
+  "close_et": "2026-12-20T15:37:00-05:00"
  }
 ]
