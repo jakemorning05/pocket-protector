@@ -2077,5 +2077,104 @@
   "name": "Ty Okada",
   "why": "game-status note; SEA has played since (2026_15_SEA_PHI)",
   "source": "Knee MRI clean on the ACL and other ligaments; should only miss limited time, per Rapoport."
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Lamar Jackson",
+  "why": "2026_15_BAL_PIT is final",
+  "source": "Baltimore Sun, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Nate Wiggins",
+  "why": "2026_15_BAL_PIT is final",
+  "source": "NFL Presser Wire, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "CAR",
+  "name": "Jaycee Horn",
+  "why": "2026_15_CIN_CAR is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "GB",
+  "name": "Brandon Cisse",
+  "why": "2026_15_MIA_GB is final",
+  "source": "Jeremy Fowler, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Darnell Mooney",
+  "why": "2026_15_CLE_NYG is final",
+  "source": "Art Stapleton, Dec 13"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Jevon Holland",
+  "why": "2026_15_CLE_NYG is final",
+  "source": "Art Stapleton, Dec 13"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Malik Nabers",
+  "why": "2026_15_CLE_NYG is final",
+  "source": "Pat Leonard, Underdog, Dec 13"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "NO",
+  "name": "Tyler Shough",
+  "why": "2026_15_NO_TB is final",
+  "source": "Pro Football Talk, Dec 14"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "watch",
+  "team": "NO",
+  "name": "Spencer Rattler",
+  "why": "2026_15_NO_TB is final",
+  "source": "Nick Underhill, Dec 13"
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Nate Wiggins",
+  "why": "game-status note; BAL has played since (2026_15_BAL_PIT)",
+  "source": "In concussion protocol; more expected by Wednesday."
+ },
+ {
+  "date": "2026-12-20",
+  "week": 15,
+  "what": "flag",
+  "team": "NO",
+  "name": "Tyler Shough",
+  "why": "game-status note; NO has played since (2026_15_NO_TB)",
+  "source": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay."
  }
 ]

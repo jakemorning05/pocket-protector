@@ -140,7 +140,6 @@
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
-  "Nate Wiggins": "In concussion protocol; more expected by Wednesday.",
   "Blake Miller": "Kneecap issue; out about six weeks, no surgery, done for the regular season, per Rapoport.",
   "Devin Bush": "Torn ACL and torn lateral meniscus vs Miami; done for the year, per Schultz.",
   "Dee Alford": "Broken forearm and wrist Sunday night vs Green Bay; likely out for the season, surgery Monday, per Schultz.",
@@ -150,7 +149,6 @@
   "Chuck Clark": "Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.",
   "Devin Lloyd": "Out for Week 15 as well, per Pro Football Talk.",
   "Sauce Gardner": "Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.",
-  "Tyler Shough": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay.",
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
   "Denzel Perryman": "Placed on injured reserve.",
@@ -3598,24 +3596,6 @@
  "injury_week": 15,
  "watch": [
   {
-   "player": "Lamar Jackson",
-   "team": "BAL",
-   "pos": "QB",
-   "game": "2026_15_BAL_PIT",
-   "status": "Nothing ruled out for a return this season",
-   "note": "Minter says nothing is ruled out for Lamar returning from the thumb this season. He is still rehabbing.",
-   "src": "Baltimore Sun, Dec 14"
-  },
-  {
-   "player": "Nate Wiggins",
-   "team": "BAL",
-   "pos": "CB",
-   "game": "2026_15_BAL_PIT",
-   "status": "Concussion protocol",
-   "note": "In concussion protocol; more expected by Wednesday.",
-   "src": "NFL Presser Wire, Dec 14"
-  },
-  {
    "player": "Chuck Clark",
    "team": "DET",
    "pos": "S",
@@ -3625,15 +3605,6 @@
    "src": "Adam Schefter, Dec 14"
   },
   {
-   "player": "Jaycee Horn",
-   "team": "CAR",
-   "pos": "CB",
-   "game": "2026_15_CIN_CAR",
-   "status": "21-day window open; long shot for Week 15",
-   "note": "Back at practice as his 21-day window off injured reserve opens. Canales called him playing vs the Bengals a long shot.",
-   "src": "Ian Rapoport, Dec 14"
-  },
-  {
    "player": "Caleb Lomu",
    "team": "NE",
    "pos": "OT",
@@ -3641,60 +3612,6 @@
    "status": "Knee; will miss time, IR cusp",
    "note": "Will miss time with the knee injury from TNF. Recovery is on the cusp of injured reserve, and it's possible he has played his last down this season.",
    "src": "Ian Rapoport, Dec 14"
-  },
-  {
-   "player": "Brandon Cisse",
-   "team": "GB",
-   "pos": "CB",
-   "game": "2026_15_MIA_GB",
-   "status": "High ankle sprain",
-   "note": "Suffered a high ankle sprain Sunday night vs Buffalo.",
-   "src": "Jeremy Fowler, Dec 14"
-  },
-  {
-   "player": "Darnell Mooney",
-   "team": "NYG",
-   "pos": "WR",
-   "game": "2026_15_CLE_NYG",
-   "status": "Knee; questionable to return",
-   "note": "Hurt his knee vs Seattle in Week 14 and was questionable to return.",
-   "src": "Art Stapleton, Dec 13"
-  },
-  {
-   "player": "Jevon Holland",
-   "team": "NYG",
-   "pos": "S",
-   "game": "2026_15_CLE_NYG",
-   "status": "Shoulder; questionable to return",
-   "note": "Hurt his shoulder vs Seattle in Week 14 and was questionable to return.",
-   "src": "Art Stapleton, Dec 13"
-  },
-  {
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "pos": "WR",
-   "game": "2026_15_CLE_NYG",
-   "status": "Seven stitches, right ring finger",
-   "note": "Got seven stitches inside his right ring finger after being stepped on at Thursday's practice.",
-   "src": "Pat Leonard, Underdog, Dec 13"
-  },
-  {
-   "player": "Tyler Shough",
-   "team": "NO",
-   "pos": "QB",
-   "game": "2026_15_NO_TB",
-   "status": "Officially ruled out (Week 15)",
-   "note": "Officially ruled out for Week 15 vs Tampa Bay. Spencer Rattler starts again.",
-   "src": "Pro Football Talk, Dec 14"
-  },
-  {
-   "player": "Spencer Rattler",
-   "team": "NO",
-   "pos": "QB",
-   "game": "2026_15_NO_TB",
-   "status": "Projected starter",
-   "note": "Expected to start in Week 15 vs Tampa Bay with Tyler Shough (right shoulder, AC joint) not expected back.",
-   "src": "Nick Underhill, Dec 13"
   },
   {
    "player": "Sione Vaki",

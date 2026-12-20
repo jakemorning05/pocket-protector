@@ -1,21 +1,5 @@
 {
- "asof": "Sun, Dec 20, 3:37 PM ET",
+ "asof": "Sun, Dec 20, 6:49 PM ET",
  "week": 15,
- "proposals": [
-  {
-   "team": "JAX",
-   "week": 15,
-   "game": "2026_15_JAX_HOU",
-   "out": "Trevor Lawrence",
-   "qb": "Q.Ewers",
-   "name": "Quinn Ewers",
-   "through_week": 15,
-   "why": [
-    "official Week 15 injury report: Out (Concussion)"
-   ],
-   "how": "the other QB with the most pass attempts this season (3)",
-   "source": "Auto-proposal Dec 20: Trevor Lawrence — official Week 15 injury report: Out (Concussion); Quinn Ewers is the other QB with the most pass attempts this season (3)",
-   "branch": "qb/jax-wk15-quinn-ewers"
-  }
- ]
+ "proposals": []
 }
