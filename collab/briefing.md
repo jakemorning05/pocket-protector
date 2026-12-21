@@ -1,64 +1,18 @@
 # Model briefing (updated Mon, Dec 14, 7:21 PM ET)
 
-- Picking winners this season: 151-66. Betting favorites on the same games: 146-71.
-- Prop test vs. Kalshi (since Week 9): 130-137, -5.71 units at one contract each.
+- Picking winners this season: 154-67. Betting favorites on the same games: 149-72.
+- Prop test vs. Kalshi (since Week 9): 136-142, -5.28 units at one contract each.
 
 ## Week 15 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYJ @ ARI | 2026-12-20 16:05 | Geno Smith / Carson Beck | 33% | 34% | -5.6 | +4.5 | 45.3 | 43.5 |
-| DAL @ LA | 2026-12-20 16:25 | Dak Prescott / Matthew Stafford | 62% | 66% | +4.0 | -4.5 | 54.2 | 51.5 |
-| DEN @ LV | 2026-12-20 16:25 | Bo Nix / Fernando Mendoza | 26% | 29% | -8.1 | +6.5 | 44.7 | 44.5 |
-| DET @ MIN | 2026-12-20 20:20 | Jared Goff / Kirk Cousins | 57% | 62% | +2.4 | -3.5 | 48.9 | 46.5 |
-| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 82% | +11.8 | -10.5 | 38.0 | 36.5 |
+| NE @ KC | 2026-12-21 20:15 | Tommy DeVito / Patrick Mahomes | 82% | 83% | +11.8 | -10.5 | 37.9 | 37.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| DAL @ LA | Kyren Williams | 40+ rush yds | 48% | 69% | YES |
-| DAL @ LA | Konata Mumpfield | 50+ rec yds | 53% | 33% | NO |
-| DAL @ LA | Blake Corum | 100+ rush yds | 46% | 32% | NO |
-| DAL @ LA | Colby Parkinson | 25+ rec yds | 53% | 40% | NO |
-| DAL @ LA | Kyren Williams | 15+ rec yds | 53% | 62% | PASS |
-| DAL @ LA | CeeDee Lamb | 90+ rec yds | 51% | 42% | PASS |
-| DAL @ LA | Dak Prescott | 250+ pass yds | 56% | 47% | PASS |
-| DAL @ LA | Tyler Higbee | 40+ rec yds | 46% | 37% | PASS |
-| DAL @ LA | Javonte Williams | 60+ rush yds | 49% | 58% | PASS |
-| DAL @ LA | Ryan Flournoy | 30+ rec yds | 50% | 57% | PASS |
-| DAL @ LA | Tutu Atwell | 20+ rec yds | 49% | 56% | PASS |
-| DAL @ LA | Matthew Stafford | 225+ pass yds | 55% | 60% | PASS |
-| DAL @ LA | Javonte Williams | 10+ rec yds | 54% | 59% | PASS |
-| DAL @ LA | George Pickens | 65+ rec yds | 50% | 46% | PASS |
-| DAL @ LA | Dak Prescott | 10+ rush yds | 52% | 50% | PASS |
-| DAL @ LA | Blake Corum | 15+ rec yds | 46% | 46% | PASS |
-| DEN @ LV | Jonah Coleman | 10+ rec yds | 44% | 71% | YES |
-| DEN @ LV | Courtland Sutton | 20+ rec yds | 54% | 69% | YES |
-| DEN @ LV | Tre Tucker | 30+ rec yds | 48% | 62% | YES |
-| DEN @ LV | Ashton Jeanty | 30+ rec yds | 48% | 61% | YES |
-| DEN @ LV | Jonah Coleman | 70+ rush yds | 52% | 39% | PASS |
-| DEN @ LV | Michael Mayer | 25+ rec yds | 51% | 63% | PASS |
-| DEN @ LV | Fernando Mendoza | 200+ pass yds | 43% | 54% | PASS |
-| DEN @ LV | Fernando Mendoza | 20+ rush yds | 44% | 37% | PASS |
-| DEN @ LV | Ashton Jeanty | 40+ rush yds | 56% | 48% | PASS |
-| DEN @ LV | Pat Bryant | 50+ rec yds | 46% | 53% | PASS |
-| DEN @ LV | Mike Washington Jr. | 30+ rush yds | 46% | 52% | PASS |
-| DEN @ LV | Bo Nix | 225+ pass yds | 55% | 59% | PASS |
-| DEN @ LV | Bo Nix | 10+ rush yds | 46% | 50% | PASS |
-| DEN @ LV | Jaylen Waddle | 45+ rec yds | 48% | 49% | PASS |
-| DEN @ LV | Brock Bowers | 60+ rec yds | 55% | 54% | PASS |
-| DET @ MIN | Justin Jefferson | 90+ rec yds | 50% | 31% | NO |
-| DET @ MIN | Jordan Addison | 40+ rec yds | 54% | 42% | PASS |
-| DET @ MIN | Amon-Ra St. Brown | 70+ rec yds | 55% | 46% | PASS |
-| DET @ MIN | Aaron Jones | 30+ rush yds | 56% | 62% | PASS |
-| DET @ MIN | Aaron Jones | 15+ rec yds | 49% | 44% | PASS |
-| DET @ MIN | Jared Goff | 225+ pass yds | 56% | 61% | PASS |
-| DET @ MIN | Jameson Williams | 50+ rec yds | 48% | 53% | PASS |
-| DET @ MIN | Kirk Cousins | 250+ pass yds | 49% | 46% | PASS |
-| DET @ MIN | T.J. Hockenson | 45+ rec yds | 50% | 48% | PASS |
-| DET @ MIN | Jordan Mason | 40+ rush yds | 55% | 54% | PASS |
-| DET @ MIN | Sam LaPorta | 40+ rec yds | 46% | 46% | PASS |
 | NE @ KC | Emmett Johnson | 15+ rush yds | 46% | 73% | YES |
 | NE @ KC | Emmett Johnson | 15+ rec yds | 47% | 70% | YES |
 | NE @ KC | Patrick Mahomes | 225+ pass yds | 49% | 68% | YES |
@@ -75,19 +29,6 @@
 | NE @ KC | Rhamondre Stevenson | 40+ rush yds | 56% | 58% | PASS |
 | NE @ KC | Kenneth Walker III | 90+ rush yds | 46% | 44% | PASS |
 | NE @ KC | Cyrus Allen | 20+ rec yds | 50% | 50% | PASS |
-| NYJ @ ARI | Omar Cooper Jr. | 35+ rec yds | 51% | 73% | YES |
-| NYJ @ ARI | Reggie Virgil | 20+ rec yds | 53% | 66% | YES |
-| NYJ @ ARI | Trey McBride | 60+ rec yds | 55% | 44% | PASS |
-| NYJ @ ARI | Garrett Wilson | 60+ rec yds | 48% | 58% | PASS |
-| NYJ @ ARI | Breece Hall | 45+ rush yds | 51% | 59% | PASS |
-| NYJ @ ARI | Mason Taylor | 20+ rec yds | 54% | 60% | PASS |
-| NYJ @ ARI | Adonai Mitchell | 40+ rec yds | 50% | 56% | PASS |
-| NYJ @ ARI | Braelon Allen | 10+ rec yds | 44% | 47% | PASS |
-| NYJ @ ARI | Geno Smith | 5+ rush yds | 47% | 50% | PASS |
-| NYJ @ ARI | Geno Smith | 225+ pass yds | 52% | 55% | PASS |
-| NYJ @ ARI | Harrison Wallace III | 40+ rec yds | 54% | 51% | PASS |
-| NYJ @ ARI | Braelon Allen | 60+ rush yds | 49% | 51% | PASS |
-| NYJ @ ARI | Breece Hall | 25+ rec yds | 46% | 48% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -185,7 +126,6 @@
 - Devin Lloyd: Out for Week 15 as well, per Pro Football Talk.
 - Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
-- Davante Adams: McVay not aware of his practice window opening this week; on track to miss his 8th game.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 

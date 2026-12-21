@@ -2176,5 +2176,50 @@
   "name": "Tyler Shough",
   "why": "game-status note; NO has played since (2026_15_NO_TB)",
   "source": "Officially ruled out for Week 15; Spencer Rattler starts again vs Tampa Bay."
+ },
+ {
+  "date": "2026-12-21",
+  "week": 15,
+  "what": "watch",
+  "team": "DET",
+  "name": "Chuck Clark",
+  "why": "2026_15_DET_MIN is final",
+  "source": "Adam Schefter, Dec 14"
+ },
+ {
+  "date": "2026-12-21",
+  "week": 15,
+  "what": "watch",
+  "team": "DET",
+  "name": "Sione Vaki",
+  "why": "2026_15_DET_MIN is final",
+  "source": "Dave Birkett, Dec 13"
+ },
+ {
+  "date": "2026-12-21",
+  "week": 15,
+  "what": "watch",
+  "team": "DET",
+  "name": "Blake Miller",
+  "why": "2026_15_DET_MIN is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-21",
+  "week": 15,
+  "what": "watch",
+  "team": "ARI",
+  "name": "Jeremiyah Love",
+  "why": "2026_15_NYJ_ARI is final",
+  "source": "Dani Sureck, Dec 7"
+ },
+ {
+  "date": "2026-12-21",
+  "week": 15,
+  "what": "flag",
+  "team": "LA",
+  "name": "Davante Adams",
+  "why": "game-status note; LA has played since (2026_15_DAL_LA)",
+  "source": "McVay not aware of his practice window opening this week; on track to miss his 8th game."
  }
 ]

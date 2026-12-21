@@ -150,7 +150,6 @@
   "Devin Lloyd": "Out for Week 15 as well, per Pro Football Talk.",
   "Sauce Gardner": "Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.",
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
-  "Davante Adams": "McVay not aware of his practice window opening this week; on track to miss his 8th game.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle."
  },
@@ -3596,39 +3595,12 @@
  "injury_week": 15,
  "watch": [
   {
-   "player": "Chuck Clark",
-   "team": "DET",
-   "pos": "S",
-   "game": "2026_15_DET_MIN",
-   "status": "Suspended 1 game; appealing",
-   "note": "Suspended one game without pay for returning to the field after his ejection and swinging at JC Latham. Appealing; if it holds he misses Sunday night vs the Vikings.",
-   "src": "Adam Schefter, Dec 14"
-  },
-  {
    "player": "Caleb Lomu",
    "team": "NE",
    "pos": "OT",
    "game": "2026_15_NE_KC",
    "status": "Knee; will miss time, IR cusp",
    "note": "Will miss time with the knee injury from TNF. Recovery is on the cusp of injured reserve, and it's possible he has played his last down this season.",
-   "src": "Ian Rapoport, Dec 14"
-  },
-  {
-   "player": "Sione Vaki",
-   "team": "DET",
-   "pos": "RB",
-   "game": "2026_15_DET_MIN",
-   "status": "Cleared concussion protocol, ribs TBD",
-   "note": "Ruled out vs Tennessee (ribs/neck). Cleared the concussion protocol; more rib testing Monday. Possible rib cartilage injury, could miss some time.",
-   "src": "Dave Birkett, Dec 13"
-  },
-  {
-   "player": "Blake Miller",
-   "team": "DET",
-   "pos": "RT",
-   "game": "2026_15_DET_MIN",
-   "status": "Kneecap; out about six weeks",
-   "note": "Out about six weeks with a kneecap issue, no surgery needed, which ends his regular season. Detroit heads to Minnesota without its starting LT and RT.",
    "src": "Ian Rapoport, Dec 14"
   },
   {
@@ -3639,15 +3611,6 @@
    "status": "Rib injury, status in doubt",
    "note": "Ribs; status in doubt for next Monday night at Kansas City. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him.",
    "src": "Ian Rapoport, Dec 13"
-  },
-  {
-   "player": "Jeremiyah Love",
-   "team": "ARI",
-   "pos": "RB",
-   "game": "2026_15_NYJ_ARI",
-   "status": "Week 15 return looking good",
-   "note": "IR-DFR (ankle). LaFleur says it's \"all looking good\" for him to return in Week 15 vs the Jets, after the Week 14 bye.",
-   "src": "Dani Sureck, Dec 7"
   }
  ]
 }
