@@ -2680,5 +2680,29 @@
   "pick": "New Mexico",
   "line": 3.0,
   "logged": "Sun Dec 20, 2:42 PM ET"
+ },
+ {
+  "id": 401874415,
+  "wk": 21,
+  "day": "2026-12-24",
+  "a": "Wyoming",
+  "h": "Tulane",
+  "m": 2.2,
+  "p": 0.556,
+  "pick": "Tulane",
+  "line": 1.5,
+  "logged": "Mon Dec 21, 12:08 PM ET"
+ },
+ {
+  "id": 401874416,
+  "wk": 21,
+  "day": "2026-12-24",
+  "a": "San Diego State",
+  "h": "UNLV",
+  "m": 0.8,
+  "p": 0.521,
+  "pick": "UNLV",
+  "line": -2.5,
+  "logged": "Mon Dec 21, 12:08 PM ET"
  }
 ]
