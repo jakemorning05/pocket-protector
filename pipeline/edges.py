@@ -106,7 +106,9 @@ def game_edges(raw, games, site, cfg, news=None):
         row = {'game_id': gid, 'away': a, 'home': h, 'kickoff_et': g['kickoff_et'], 'p_away': {}}
         if m and m.get('p') is not None:
             row['model'] = {'p_away': r(1 - m['p']), 'p_home': r(m['p']), 'margin_home': m.get('m'), 'total': m.get('tot'),
-                            'qb_away': m.get('qa'), 'qb_home': m.get('qh')}
+                            'qb_away': m.get('qa'), 'qb_home': m.get('qh'),
+                            # the site went with the betting line here (export.py: coin flip or backup QB)
+                            **({'vegas': m['vegas'], 'p_home_raw': m.get('p_raw')} if m.get('vegas') else {})}
             row['p_away']['model'] = 1 - m['p']
             for team, qb in ((a, m.get('qa')), (h, m.get('qh'))):
                 hit = qb_news(team, qb, news or {})
@@ -159,6 +161,10 @@ def game_edges(raw, games, site, cfg, news=None):
             elif books:
                 fair = row['consensus_book_p_away'] if side == 'away' else 1 - row['consensus_book_p_away']
                 row['lean_edge_pts'], row['lean_vs'], row['lean_price'] = round(E.gap_pts(pm_side, fair), 2), 'books_novig', r(fair)
+            # a model-vs-market gap this big usually means the model is missing news (an injury, a QB change), not that it
+            # found something: show it as "check the news", don't post or log it as a lean
+            if abs(biggest['pts']) >= cfg['check_news_pts']:
+                row['check_news'] = True
         row['p_away'] = {k: r(v) for k, v in row['p_away'].items()}
         out.append(row)
     return out
@@ -384,7 +390,7 @@ def update_log(games_out, props_out, now, cfg):
     bets = {bet_key(e) for e in log}
     new = 0
     for g in games_out:
-        if g.get('lean_side') and g.get('lean_edge_pts') is not None and not g.get('model_stale'):   # a lean built on the wrong QB isn't logged
+        if g.get('lean_side') and g.get('lean_edge_pts') is not None and not g.get('model_stale') and not g.get('check_news'):   # a lean built on the wrong QB, or a gap too big to trust, isn't logged
             gid = f"{g['game_id']}:game:{g['lean_side']}"
             if gid not in have and f"{g['game_id']}:game" not in bets:
                 log.append({'id': gid, 'type': 'game', 'game_id': g['game_id'], 'flagged_et': stamp(now), 'side': g['lean_side'], 'vs': g['lean_vs'],
@@ -450,15 +456,23 @@ def grade(log, W):
     return n
 
 
-def track(log):
+def track(log, fee_rate=0.07):
     log = [e for e in log if not e.get('dup_of')]   # each bet once (see bet_key)
     done = [e for e in log if e.get('result') in ('win', 'loss')]
     def summ(es):
         w = sum(e['result'] == 'win' for e in es)
         clv = [e['clv'] for e in es if e.get('clv') is not None]
+        # return if you'd bought one contract of every pick at the flagged price: a win pays $1. After fees subtracts
+        # Kalshi's taker fee on each buy (no fee is charged when a contract settles)
+        px = [e for e in es if e.get('price')]
+        stake = sum(e['price'] for e in px)
+        pnl = sum((1 - e['price']) if e['result'] == 'win' else -e['price'] for e in px)
+        fees = sum(E.kalshi_fee(e['price'], fee_rate) for e in px)
         return {'n': len(es), 'wins': w, 'losses': len(es) - w, 'hit_pct': round(100 * w / len(es), 1) if es else None,
                 'avg_edge_pts': round(sum(e['edge_pts'] or 0 for e in es) / len(es), 1) if es else None,
-                'avg_clv_pts': round(sum(clv) / len(clv), 1) if clv else None}
+                'avg_clv_pts': round(sum(clv) / len(clv), 1) if clv else None,
+                'roi_pct': round(100 * pnl / stake, 1) if stake else None,
+                'roi_after_fees_pct': round(100 * (pnl - fees) / (stake + fees), 1) if stake else None}
     return {'all': summ(done), 'game': summ([e for e in done if e['type'] == 'game']), 'prop': summ([e for e in done if e['type'] == 'prop']),
             'A': summ([e for e in done if e.get('tier') == 'A']), 'B': summ([e for e in done if e.get('tier') == 'B']),
             'open': sum(1 for e in log if e.get('result') is None), 'void': sum(1 for e in log if e.get('result') == 'void'),
@@ -502,9 +516,9 @@ def run(dry=False):
     graded = grade(log, W)
     out = {'schema': 1, 'season': 2026, 'week': raw.get('week'), 'generated_et': stamp(now), 'prices_et': raw.get('generated_et'),
            'config': {k: cfg[k] for k in ('game_gap_pts', 'last_n', 'shrink_k', 'min_n_warn', 'min_n_hide', 'prop_edge_B', 'prop_edge_A', 'thin_spread',
-                                          'thin_volume', 'model_disagree_pts', 'polymarket', 'wilson_z')},
+                                          'thin_volume', 'model_disagree_pts', 'polymarket', 'wilson_z', 'check_news_pts', 'kalshi_fee_rate')},
            'sources': srcs, 'stale': any(v.get('stale') for v in raw['sources'].values()), 'games': games_out, 'props': props_out,
-           'skipped': skipped[:40], 'track': track(log)}
+           'skipped': skipped[:40], 'track': track(log, cfg['kalshi_fee_rate'])}
     size = len(json.dumps(out, separators=(',', ':')))
     if not dry:
         json.dump(log, open(LOG, 'w'), indent=1)

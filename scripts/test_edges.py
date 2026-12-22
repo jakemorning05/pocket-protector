@@ -197,6 +197,10 @@ check('mark_dups: a second rung and a flipped lean are repeats', EG0.mark_dups(L
 T0 = EG0.track(LOG)
 check('track: each bet once (3 bets, 2-1)', T0['all']['n'] == 3 and T0['all']['wins'] == 2 and len(T0['entries']) == 3, T0['all'])
 check('mark_dups is idempotent', EG0.mark_dups(LOG) == 2)
+check('kalshi_fee: 1.75 cents at 50 cents, 0.63 cents at 10 cents', abs(E.kalshi_fee(0.5) - 0.0175) < 1e-9 and abs(E.kalshi_fee(0.1) - 0.0063) < 1e-9)
+TR = EG0.track([{'id': 'a', 'type': 'prop', 'game_id': 'G', 'gsis': 'x', 'stat': 's', 'side': 'Over', 'price': 0.5, 'result': 'win', 'edge_pts': 6},
+                {'id': 'b', 'type': 'prop', 'game_id': 'G', 'gsis': 'y', 'stat': 's', 'side': 'Over', 'price': 0.5, 'result': 'loss', 'edge_pts': 6}])
+check('track: 1-1 at 50 cents is even before fees and down after', TR['all']['roi_pct'] == 0.0 and TR['all']['roi_after_fees_pct'] < 0, TR['all'])
 
 # ---------- the model's QB vs the news ----------
 os.environ.setdefault('PP_EDGE_FIXTURES', os.path.join(ROOT, 'tests', 'fixtures', 'edges'))

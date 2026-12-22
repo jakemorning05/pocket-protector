@@ -69,7 +69,26 @@ check('MIA is not proposed from a note that McCord starts', 'MIA' not in props, 
 check('SEA is not proposed from a note about a week that is over', 'SEA' not in props, props.get('SEA'))
 ov['qb_starters'].append({'team': 'ATL', 'qb': 'A.Dalton', 'name': 'Andy Dalton', 'through_week': 17})
 json.dump(ov, open(f'{tmp}/overrides.json', 'w'))
-check('a team already covered by qb_starters is not proposed again', 'ATL' not in {p['team'] for p in Q.main(write=False)})
+games[0]['qa'] = 'Andy Dalton'   # the site's starter once the override is in
+json.dump({'games': games}, open(f'{tmp}/site_data.json', 'w'))
+check('a team whose qb_starters entry is healthy is not proposed again', 'ATL' not in {p['team'] for p in Q.main(write=False)})
+
+# Week 16 of 2026: PIT's override starter (Rudolph) went out and nothing was proposed; his replacement had no NFL passes
+games.append({'id': '2026_14_CAR_PIT', 'wk': 14, 'a': 'CAR', 'h': 'PIT', 'hs': None, 'qa': 'Bryce Young', 'qh': 'Mason Rudolph'})
+json.dump({'games': games}, open(f'{tmp}/site_data.json', 'w'))
+ov['qb_starters'].append({'team': 'PIT', 'qb': 'M.Rudolph', 'name': 'Mason Rudolph', 'through_week': 18})
+json.dump(ov, open(f'{tmp}/overrides.json', 'w'))
+news['outs'].append('Mason Rudolph')
+news['items'].append({'team': 'PIT', 'text': 'Steelers coach Mike McCarthy said QB Mason Rudolph has a multi-week hamstring injury, so QB Will Howard will start moving forward.', 'src': 'X, Dec 21'})
+news['flags']['Shedeur Sanders'] = 'Browns starting QB with Deshaun Watson out for the season (knee).'
+json.dump(news, open(f'{tmp}/news.json', 'w'))
+pd.concat([stats, pd.DataFrame([('QB', 'PIT', 'Mason Rudolph', 'M.Rudolph', 140), ('QB', 'CLE', 'Shedeur Sanders', 'S.Sanders', 300),
+                                ('QB', 'CLE', 'Deshaun Watson', 'D.Watson', 326)], columns=stats.columns)]).to_csv(f'{tmp}/stats_player_week_{Q.SEASON}.csv', index=False)
+props = {p['team']: p for p in Q.main(write=False)}
+check('an override starter listed out is proposed', 'PIT' in props, sorted(props))
+check('the named replacement can be a QB with no passes yet', props.get('PIT', {}).get('name') == 'Will Howard' and props.get('PIT', {}).get('qb') == 'W.Howard', props.get('PIT'))
+check('"multi-week" in the news makes it long-term', props.get('PIT', {}).get('through_week') == 18, props.get('PIT'))
+check('"Browns starting QB with Watson out" is about Watson, not the starter', 'CLE' not in props, props.get('CLE'))
 
 print('ALL PASS' if not fails else f'{len(fails)} FAILED: ' + '; '.join(fails))
 sys.exit(1 if fails else 0)

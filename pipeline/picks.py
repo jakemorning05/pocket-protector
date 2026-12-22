@@ -25,14 +25,22 @@ def main(now=None):
             new += e is None; upd += e is not None
             log[g['id']] = {'wk': g['wk'], 'a': g['a'], 'h': g['h'], 'p': g['p'], 'm': g['m'], 'tot': g['tot'], 'c': g['c'],
                             'pick': g['h'] if g['p'] >= 0.5 else g['a'], 'mk_spread': g['mk_spread'], 'mk_total': g['mk_total'],
-                            'first': (e or {}).get('first', stamp), 'stamp': stamp, 'kick': kick.isoformat()}
+                            'first': (e or {}).get('first', stamp), 'stamp': stamp, 'kick': kick.isoformat(),
+                            # when the site went with the betting line (export.py vegas_rule), the model's own number, so
+                            # the record can show later whether the rule helped
+                            **({'vegas': g['vegas'], 'p_raw': g['p_raw'], 'pick_raw': g['h'] if g['p_raw'] >= 0.5 else g['a']} if g.get('vegas') else {})}
         elif e is not None and g['hs'] is not None and 'won' not in e:
             e['hs'], e['as'] = g['hs'], g['as']
             e['won'] = None if g['hs'] == g['as'] else (e['pick'] == (g['h'] if g['hs'] > g['as'] else g['a']))
+            if 'pick_raw' in e:
+                e['won_raw'] = None if g['hs'] == g['as'] else (e['pick_raw'] == (g['h'] if g['hs'] > g['as'] else g['a']))
             graded += 1
     json.dump(log, open(path, 'w'), indent=0)
     done = [e for e in log.values() if e.get('won') is not None]
     print(f'pick log: {new} new, {upd} refreshed, {graded} graded; locked record {sum(e["won"] for e in done)}-{sum(not e["won"] for e in done)}')
+    vg = [e for e in done if e.get('won_raw') is not None]
+    if vg:
+        print(f'  games where the site went with the line: line {sum(e["won"] for e in vg)}-{sum(not e["won"] for e in vg)}, model alone would have gone {sum(e["won_raw"] for e in vg)}-{sum(not e["won_raw"] for e in vg)}')
 
 
 if __name__ == '__main__':

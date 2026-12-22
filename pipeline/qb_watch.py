@@ -22,8 +22,11 @@ OUTISH = re.compile(r'\bout\b|doubtful|\bIR\b|injured reserve|indefinite|season[
 LONG = re.compile(r'season|\bIR\b|injured reserve|torn|indefinite|out for the year|surgery', re.I)
 # news notes are filed under the player and leave out the subject: "Starts at QB ..." is about him starting, even when the
 # rest of the note mentions someone else's IR stint
-STARTS = re.compile(r'^\s*(starts|will start|expected to start|named (the )?starter|remains the starter|is the starter|stays the starter)\b', re.I)
+STARTS = re.compile(r'^\s*(?:[A-Z][\w.]*\s+){0,2}(starts|starting (?:QB|quarterback)|will start|expected to start|named (the )?starter|remains the starter|is the starter|stays the starter)\b', re.I)
 RETURNING = re.compile(r'practice window|designated (for|to) return|activated|return(s|ed)? (to practice|from)|cleared', re.I)
+# items in the news feed are written out in full ("... has a multi-week hamstring injury, so QB X will start moving forward")
+LONG_ITEM = re.compile(r'multi-week|multiple weeks|several weeks|moving forward|rest of the (season|year)|season-ending|injured reserve|\bIR\b', re.I)
+NAMED_START = re.compile(r"\bQB ([A-Z][\w.'-]+(?: [A-Z][\w.'-]+){1,2}) (?:will|is set to|is expected to|gets the|to) start", re.U)
 WEEKS = re.compile(r'\bweeks?\s+(\d{1,2})(?:\s*(?:-|to|and|through)\s*(\d{1,2}))?', re.I)
 
 
@@ -64,10 +67,12 @@ def main(now=None, write=True):
         rep = inj[(inj.week == cw) & (inj.position == 'QB')]
     except FileNotFoundError:
         rep = pd.DataFrame(columns=['team', 'full_name', 'report_status', 'report_primary_injury'])
-    covered = {(q['team']) for q in ov.get('qb_starters', []) if int(q.get('through_week', 18)) >= cw}
     out = []
+    # A team already in qb_starters is still checked: the starter named there can get hurt too (PHI's and PIT's override
+    # starters were both ruled out in Week 16 of 2026 and nothing was proposed).
+    outs_n = {norm(o) for o in news.get('outs', [])}
     for team, (qb, gid) in sorted(starters.items()):
-        if not qb or team in covered: continue
+        if not qb: continue
         why, long_term = [], False
         r = rep[(rep.team == team) & (rep.full_name.map(norm) == norm(qb)) & rep.report_status.isin(['Out', 'Doubtful'])]
         if not r.empty:
@@ -85,6 +90,12 @@ def main(now=None, write=True):
         out_, long_ = note_says_out(note, cw)
         if out_:
             why.append(f'news flag: {note}'); long_term |= long_
+        team_items = [i for i in news.get('items', []) if i.get('team') == team]
+        if norm(qb) in outs_n:   # the news feed's list of players out for this week
+            last = qb.split()[-1] if qb.split()[-1].lower() not in ('jr.', 'jr', 'sr.', 'ii', 'iii', 'iv') else qb.split()[-2]
+            item = next((i for i in team_items if last in i.get('text', '')), None)
+            why.append('news: listed out' + (f" — {item['text']} ({item.get('src', '')})" if item else ''))
+            long_term |= bool(item and LONG_ITEM.search(item.get('text', '')))
         if not why: continue
         # who replaces him: a QB the team's news names as the starter, else the other QB with the most attempts
         qbs = W[(W.team == team) & (W.player_display_name.map(norm) != norm(qb))]
@@ -99,6 +110,11 @@ def main(now=None, write=True):
                    re.search(r"\b(QB1|starter|start|starting)\b[^.;]{0,25}" + re.escape(full), t, re.I):
                     named = (full, short); break
             if named: break
+        if not named:   # a starter the news names who hasn't thrown a pass yet (no stats row): rated from his draft slot
+            for i in team_items:
+                m = NAMED_START.search(i.get('text', ''))
+                if m and norm(m.group(1)) != norm(qb):
+                    full = m.group(1); named = (full, f"{full.split()[0][0]}.{full.split()[-1]}"); break
         if named:
             rep_name, rep_short, how = named[0], named[1], 'named as the starter in the team news on file'
         elif len(cands):

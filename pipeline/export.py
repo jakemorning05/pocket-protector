@@ -50,9 +50,13 @@ def ml_prob(hml, aml):
     return ph / (ph + pa)
 
 
+from vegas import vegas_rule   # the betting line in coin flips and backup-QB games (see pipeline/vegas.py)
+
+
 # ---------- 2026 games ----------
 S = F[F.season == 2026].copy()
-S['pred'] = m_new.predict(S[FULL].values)
+S['pred_raw'] = m_new.predict(S[FULL].values)
+S['pred'], S['vegas'] = vegas_rule(S, S.pred_raw.values, sigma)
 # games further out are less certain (ratings move, QBs change, late-season resting): widen sigma by weeks ahead (drift.py)
 # the current week is the earliest week with a game left (a Wednesday or Thursday final mustn't make the next week "now")
 CW = int(S[~S.played].week.min()) if (~S.played).any() else int(S.week.max()) + 1
@@ -62,6 +66,7 @@ except FileNotFoundError:
     DRIFT_C = 0.0
 S['k_ahead'] = np.where(S.played, 0, np.clip(S.week - CW, 0, None))
 S['p_home'] = norm.cdf(S.pred / (sigma * (1 + DRIFT_C * S.k_ahead)))
+S['p_raw'] = norm.cdf(S.pred_raw / (sigma * (1 + DRIFT_C * S.k_ahead)))
 S['pred_total'] = m_tot.predict(S[TC].values)
 try:   # game-time forecast (pipeline/weather.py): shown on the site; temp and wind also feed the totals model via features.py
     WX = json.load(open(f'{D}/weather.json'))['games']
@@ -70,6 +75,8 @@ except (FileNotFoundError, ValueError, KeyError):
 games = []
 for r in S.sort_values(['gameday', 'gametime', 'game_id']).itertuples():
     contrib = {g: round(float(sum(coef[c] * getattr(r, c) for c in cols)), 2) for g, cols in GROUPS.items()}
+    if r.vegas:   # the line replaced the model's number: show the difference as its own factor
+        contrib['Vegas line (' + r.vegas + ')'] = round(float(r.pred - r.pred_raw), 2)
     mp = ml_prob(r.home_ml, r.away_ml)
     games.append({
         'id': r.game_id, 'wk': int(r.week), 'day': r.gameday, 'time': r.gametime, 'a': r.away, 'h': r.home,
@@ -77,6 +84,7 @@ for r in S.sort_values(['gameday', 'gametime', 'game_id']).itertuples():
         'm': round(float(r.pred), 2), 'p': round(float(r.p_home), 4), 'tot': round(float(r.pred_total), 1),
         'mk_spread': None if pd.isna(r.spread_line) else float(r.spread_line), 'mk_total': None if pd.isna(r.total_line) else float(r.total_line),
         'mk_p': None if mp is None else round(mp, 4), 'qa': r.away_qb, 'qh': r.home_qb, 'qd': round(float(r.s_qdelta), 3), 'c': contrib,
+        **({'vegas': r.vegas, 'p_raw': round(float(r.p_raw), 4), 'm_raw': round(float(r.pred_raw), 2)} if r.vegas else {}),
         'neutral': int(r.neutral), 'div': int(r.div), 'wind': r.wind, 'temp': None if pd.isna(r.temp) else r.temp, 'dome': int(r.dome),
         **({'wx': {k: WX[r.game_id].get(k) for k in ('temp', 'wind', 'gust', 'pp', 'precip', 'snow', 'src')}} if r.game_id in WX else {}),
     })
@@ -85,17 +93,18 @@ for r in S.sort_values(['gameday', 'gametime', 'game_id']).itertuples():
 def summ(pred, sd, y):
     d = T.scores(np.asarray(pred), sd, np.asarray(y)); return {k: round(float(v), 4) for k, v in d.items()}
 
-cv_new, sd_new = T.loso(FULL, hist, ALPHA)
+cv_raw, sd_new = T.loso(FULL, hist, ALPHA)
+cv_new, _ = vegas_rule(hist, cv_raw, sd_new)   # what the site does now, held out
 cv_old, sd_old = T.loso(OLD, hist, ALPHA)
 hm = hist.spread_line.notna().values
 bt = {
-    'hist': {'new': summ(cv_new, sd_new, hist.margin), 'old': summ(cv_old, sd_old, hist.margin),
+    'hist': {'new': summ(cv_new, sd_new, hist.margin), 'raw': summ(cv_raw, sd_new, hist.margin), 'old': summ(cv_old, sd_old, hist.margin),
              'market': summ(hist.spread_line[hm], 13.5, hist.margin[hm]), 'games': int(len(hist)), 'seasons': '2017–2025'},
 }
 p26 = S[S.played]
 m_old26 = Ridge(alpha=ALPHA, fit_intercept=False).fit(hist[OLD].values, hist.margin.values)
 sd_o = float(np.std(hist.margin.values - m_old26.predict(hist[OLD].values)))
-bt['y2026'] = {'new': summ(p26.pred, sigma, p26.margin), 'old': summ(m_old26.predict(p26[OLD].values), sd_o, p26.margin),
+bt['y2026'] = {'new': summ(p26.pred, sigma, p26.margin), 'raw': summ(p26.pred_raw, sigma, p26.margin), 'vegas_games': int((p26.vegas != '').sum()), 'old': summ(m_old26.predict(p26[OLD].values), sd_o, p26.margin),
                'market': summ(p26.spread_line, 13.5, p26.margin), 'games': int(len(p26))}
 # confidence tiers (held-out seasons, large sample) and 2026
 def tiers(pred, sd, y):

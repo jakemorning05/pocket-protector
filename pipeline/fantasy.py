@@ -59,9 +59,10 @@ def pool(team, wk):
     tp = H[H.team == team]
     recent = tp[tp.week >= tp.week.max() - 1]
     pl = recent.groupby('player_id').agg(grp=('grp', 'first'), car=('carries', 'mean'), tg=('targets', 'mean')).reset_index()
-    pl = pl[~pl.player_id.isin(out_ids)]
     names = H.groupby('player_id').player_display_name.last()
-    pl = pl[~pl.player_id.map(names).isin(set(NEWS['outs']) | OUT_BY_TEAM.get(team, set()))]
+    is_out = pl.player_id.isin(out_ids) | pl.player_id.map(names).isin(set(NEWS['outs']) | OUT_BY_TEAM.get(team, set()))
+    gone_rb = pl[is_out & (pl.grp == 'RB') & (pl.car >= P.VACATE_MIN_CAR)].player_id.tolist()   # regulars whose carries go to teammates
+    pl = pl[~is_out]
     pl, back = P.add_returning(pl, H, team, wk, extra=A.returning_regulars(H, team, AV))   # back after missing recent games
     ids = []
     qname = cur['qb'][team]['qb']
@@ -69,14 +70,14 @@ def pool(team, wk):
     ids.append(qrow.player_id.iloc[0] if len(qrow) else 'new:' + qname)  # a starter with no passes yet is projected from his rating
     ids += pl[pl.grp == 'RB'].sort_values('car', ascending=False).player_id.head(3).tolist()
     ids += pl[pl.grp.isin(['WR', 'TE'])].sort_values('tg', ascending=False).player_id.head(5).tolist()
-    return ids, back
+    return ids, back, gone_rb
 
 
 games = []
 for g in unplayed:
     if g['wk'] > cw + 1: continue
     for team, o in ((g['a'], g['h']), (g['h'], g['a'])):
-        ids, back = pool(team, g['wk'])
+        ids, back, gone_rb = pool(team, g['wk'])
         recs = []
         for pid in ids:
             r = proj_line(pid, team, o, g['wk'])
@@ -86,6 +87,7 @@ for g in unplayed:
                     r['qbn'] = cur['qb'][team]['qb'] if g['wk'] <= P.QB_UNTIL.get(team, 99) else None
                 recs.append(r)
         P.share_adjust(recs, H, team, back)
+        P.vacated_adjust(recs, H, team, gone_rb)
         games += [{k: (round(float(v), 3) if isinstance(v, (float, np.floating)) else v) for k, v in r.items()} for r in recs]
 
 # rest of season: every remaining game from ros_from on, for players in the coming-week pool; each game uses that week's expected starter

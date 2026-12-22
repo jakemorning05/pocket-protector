@@ -119,6 +119,20 @@
       "name": "Andy Dalton",
       "through_week": 17,
       "source": "Falcons via Yahoo Sports / Adam Schefter, Dec 9: Michael Penix Jr. (left throwing shoulder) placed on injured reserve, out at least four weeks and likely for the season; Kevin Stefanski named Andy Dalton the Week 14 starter. Through Week 17 = the minimum IR stint; revisit then."
+    },
+    {
+      "team": "PHI",
+      "qb": "T.McKee",
+      "name": "Tanner McKee",
+      "through_week": 16,
+      "source": "NFL Network's Mike Garafolo and Adam Schefter, Dec 21-22: Joe Milton III (high ankle sprain vs Seattle) isn't expected to play Thursday vs Houston; Nick Sirianni said Tanner McKee starts. Week 16 only; revisit for Week 17."
+    },
+    {
+      "team": "PIT",
+      "qb": "W.Howard",
+      "name": "Will Howard",
+      "through_week": 18,
+      "source": "CBS Pittsburgh / AP, Dec 21: Mike McCarthy named Will Howard the starter for Week 16 vs Carolina; Mason Rudolph (Grade 3 hamstring strain) will miss multiple weeks."
     }
   ],
   "players_out": [

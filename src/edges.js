@@ -73,14 +73,15 @@
   function gameView(g) {
     const th = gapPts, gaps = g.gaps.map((z) => Object.assign({}, z, { flag: Math.abs(z.pts) >= th - 1e-9 }));
     const flagged = gaps.filter((z) => z.flag), mflag = flagged.filter((z) => z.kind === 'model');
-    let lean = null;
+    let lean = null, check = false;
     if (mflag.length && g.p_away.model != null) {
       const big = mflag.reduce((a, b) => (Math.abs(b.pts) > Math.abs(a.pts) ? b : a));
+      check = Math.abs(big.pts) >= ((C() || {}).check_news_pts || 12) - 1e-9;   // too big to trust: the model is probably missing news
       const away = g.p_away.model > g.p_away[big.b], team = away ? g.away : g.home, pm = away ? g.p_away.model : 1 - g.p_away.model;
       if (g.kalshi) { const ask = away ? g.kalshi.away_ask : g.kalshi.home_ask; lean = { team, vs: 'Kalshi ask', price: ask, edge: 100 * (pm - ask) }; }
       else if (g.consensus_book_p_away != null) { const f = away ? g.consensus_book_p_away : 1 - g.consensus_book_p_away; lean = { team, vs: 'books, no vig', price: f, edge: 100 * (pm - f) }; }
     }
-    return { gaps, flag: flagged.length > 0, lean };
+    return { gaps, flag: flagged.length > 0, lean, check };
   }
   function bar(g) {
     const marks = [['model', 'M', 'Model'], ['kalshi', 'K', 'Kalshi'], ['polymarket', 'P', 'Polymarket'], ['books', 'B', 'Books']].filter(([k]) => g.p_away[k] != null);
@@ -94,7 +95,11 @@
       .map(([k, l]) => '<span class="ednum ed-' + k + '"><b>' + l + '</b> ' + esc(g.away) + ' ' + pc(g.p_away[k]) + '</span>').join('');
     const chips = v.gaps.map((z) => '<span class="edchip' + (z.flag ? ' on' : '') + (z.kind === 'venue' ? ' venue' : '') + '">' + name[z.a] + ' vs ' + name[z.b] + ' ' + pts(z.pts) +
       (z.flag ? (z.kind === 'venue' ? ' · venue gap' : g.model_stale ? ' · model out of date' : ' · model lean') : '') + '</span>').join('');
-    const lean = v.lean ? '<p class="edlean"><b>Model lean: ' + esc(v.lean.team) + '</b> at ' + (v.lean.vs === 'Kalshi ask' ? cents(v.lean.price) + ' Kalshi ask' : pc(v.lean.price) + ' (' + v.lean.vs + ')') +
+    const vg = g.model && g.model.vegas ? '<p class="small muted">The model went with the betting line here (' + esc(g.model.vegas) + ')' +
+      (g.model.p_home_raw != null ? '; on its own it had ' + esc(g.away) + ' ' + pc(1 - g.model.p_home_raw) : '') + '.</p>' : '';
+    const lean = v.lean && v.check ? '<p class="edqbw"><b>Check the news: </b>our model and the market are ' + pts(Math.abs(v.lean.edge)) +
+      ' pts apart on ' + esc(v.lean.team) + '. A gap this big usually means the model is missing something (an injury, a QB change), so it isn’t shown as a lean.</p>'
+      : v.lean ? '<p class="edlean"><b>Model lean: ' + esc(v.lean.team) + '</b> at ' + (v.lean.vs === 'Kalshi ask' ? cents(v.lean.price) + ' Kalshi ask' : pc(v.lean.price) + ' (' + v.lean.vs + ')') +
       ' = ' + pts(v.lean.edge) + ' pts vs our model, before fees. A lean to test, not a bet.</p>' : '';
     const book = (b) => '<tr><td class="l">' + esc(b.title) + '</td><td>' + fmtOdds(b.ml_away) + ' / ' + fmtOdds(b.ml_home) + '</td><td>' + pc(b.raw[0]) + ' / ' + pc(b.raw[1]) + '</td><td>' + pc(b.overround) + '</td><td>' + pc(b.p_away_novig) + '</td><td class="l small">' + etTime(b.fetched_et) + '</td></tr>';
     const env = (g.books || [])[0];
@@ -109,9 +114,9 @@
       '</details>';
     const qbw = (g.warnings || []).filter((w) => w.k === 'model_qb').map((w) => '<p class="edqbw"><b>' + (w.status === 'out' ? 'Model is out of date: ' : 'Check QB news: ') + '</b>the model has ' +
       esc(w.qb) + ' starting for ' + esc(w.team) + ', but the news says ' + esc(w.text) + (w.src ? ' (' + esc(w.src) + ')' : '') + (w.status === 'out' ? ' Ignore the model numbers on this game until the next update.' : '') + '</p>').join('');
-    const post = v.flag && v.lean && !g.model_stale ? '<button class="btn edpost" type="button" data-post="g:' + esc(g.game_id) + '">Post this</button>' : '';
+    const post = v.flag && v.lean && !v.check && !g.model_stale ? '<button class="btn edpost" type="button" data-post="g:' + esc(g.game_id) + '">Post this</button>' : '';
     return '<article class="panel edgame' + (v.flag ? ' flagged' : '') + '"><div class="edghead"><h3>' + esc(g.away) + ' at ' + esc(g.home) + '</h3><span class="muted small">' + kickTxt(g) + '</span>' +
-      (v.flag ? '<span class="edflag">Flagged</span>' : '') + '</div>' + bar(g) + '<div class="ednums">' + num + '</div><div class="edchips">' + chips + '</div>' + qbw + (g.model_stale ? '' : lean) + post + det + '</article>';
+      (v.flag ? '<span class="edflag">Flagged</span>' : '') + '</div>' + bar(g) + '<div class="ednums">' + num + '</div><div class="edchips">' + chips + '</div>' + qbw + vg + (g.model_stale ? '' : lean) + post + det + '</article>';
   }
   const fmtOdds = (a) => (a == null ? '–' : (a > 0 ? '+' : '') + Math.round(a));
 
@@ -207,11 +212,12 @@
 
   // ---- track record ----
   function trackTab() {
-    const T = EDGES.track || {}, row = (l, s) => '<tr><td class="l">' + l + '</td><td>' + (s ? s.n : 0) + '</td><td>' + (s && s.n ? s.wins + '–' + s.losses : '–') + '</td><td>' + (s && s.hit_pct != null ? s.hit_pct + '%' : '–') + '</td><td>' + (s && s.avg_edge_pts != null ? pts(s.avg_edge_pts) : '–') + '</td><td>' + (s && s.avg_clv_pts != null ? pts(s.avg_clv_pts) : '–') + '</td></tr>';
+    const roi = (x) => (x == null ? '–' : (x > 0 ? '+' : '') + x.toFixed(1) + '%');
+    const T = EDGES.track || {}, row = (l, s) => '<tr><td class="l">' + l + '</td><td>' + (s ? s.n : 0) + '</td><td>' + (s && s.n ? s.wins + '–' + s.losses : '–') + '</td><td>' + (s && s.hit_pct != null ? s.hit_pct + '%' : '–') + '</td><td>' + (s && s.avg_edge_pts != null ? pts(s.avg_edge_pts) : '–') + '</td><td>' + (s && s.avg_clv_pts != null ? pts(s.avg_clv_pts) : '–') + '</td><td>' + roi(s && s.roi_pct) + '</td><td>' + roi(s && s.roi_after_fees_pct) + '</td></tr>';
     const es = (T.entries || []).slice().reverse().slice(0, 40);
     return '<div class="panel"><h3>Track record</h3><p class="small">' + (T.too_few !== false ? '<b>Too few graded edges to conclude anything yet</b> (' + ((T.all || {}).n || 0) + ' graded; we want at least 30). ' : '') +
-      'Each flagged edge is logged once, at the price when it was first flagged; its last price before kickoff is the close (closing-line value, positive = the price moved our way), and it’s graded after the game. No profit figure: we don’t know the prices anyone actually paid.</p>' +
-      '<div class="edwrap"><table><thead><tr><th class="l" scope="col">Type</th><th scope="col">Graded</th><th scope="col">W–L</th><th scope="col">Hit %</th><th scope="col">Avg claimed edge</th><th scope="col">Avg CLV</th></tr></thead><tbody>' +
+      'Each flagged edge is logged once, at the price when it was first flagged; its last price before kickoff is the close (closing-line value, positive = the price moved our way), and it’s graded after the game. Return = buying one contract of every pick at the price when it was flagged (a win pays $1); after fees takes off Kalshi’s taker fee (7% × price × (1 − price) per contract). Nobody’s actual fills, just the flagged prices.</p>' +
+      '<div class="edwrap"><table><thead><tr><th class="l" scope="col">Type</th><th scope="col">Graded</th><th scope="col">W–L</th><th scope="col">Hit %</th><th scope="col">Avg claimed edge</th><th scope="col">Avg CLV</th><th scope="col">Return</th><th scope="col">After fees</th></tr></thead><tbody>' +
       row('All', T.all) + row('Games', T.game) + row('Props', T.prop) + row('Tier A props', T.A) + row('Tier B props', T.B) + '</tbody></table></div>' +
       '<p class="muted small">' + (T.open || 0) + ' open · ' + (T.void || 0) + ' void (player didn’t play)</p></div>' +
       (es.length ? '<div class="panel"><h3>Logged edges</h3><div class="edwrap"><table><thead><tr><th class="l" scope="col">Flagged</th><th class="l" scope="col">Edge</th><th scope="col">Price</th><th scope="col">Close</th><th scope="col">CLV</th><th scope="col">Result</th></tr></thead><tbody>' +

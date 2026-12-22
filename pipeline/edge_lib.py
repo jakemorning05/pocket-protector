@@ -9,7 +9,12 @@ import math, re, statistics
 
 DEFAULTS = {'game_gap_pts': 3.0, 'last_n': 8, 'shrink_k': 10, 'min_n_warn': 8, 'min_n_hide': 4, 'prop_edge_B': 5.0,
             'prop_edge_A': 10.0, 'thin_spread': 0.05, 'thin_volume': 10, 'model_disagree_pts': 2.0, 'polymarket': True,
-            'wilson_z': 1.2816, 'max_lost_kalshi_share': 0.5}
+            'wilson_z': 1.2816, 'max_lost_kalshi_share': 0.5, 'check_news_pts': 12.0, 'kalshi_fee_rate': 0.07}
+
+
+def kalshi_fee(price, rate=0.07):
+    """Kalshi's general taker fee per contract: rate x P x (1 - P) (the exchange rounds each order up to the next cent)."""
+    return rate * price * (1 - price)
 
 
 # ---------- odds ----------

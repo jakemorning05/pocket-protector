@@ -202,6 +202,33 @@ def share_adjust(recs, H, team, back_ids):
             r['share_adj'] = round(f, 3)
 
 
+# When a running back with a real workload (8+ carries a game lately) is out, his teammates' projections were too low: the
+# remaining backs' projected carries add up to less than the team's recent total. Giving them 20% of that shortfall
+# (at most 1.5x a player's own number) cut the error on their rushing yards in 2026 Weeks 5-15 (91 player-games with a regular
+# out): RMSE 28.7 -> 27.8, MAE 19.2 -> 19.0, average miss -7.8 -> -4.0 yards. The same for receivers made them worse, so
+# targets are left alone.
+VACATE_FILL, VACATE_MAX, VACATE_MIN_CAR = 0.2, 1.5, 8
+
+
+def vacated_adjust(recs, H, team, gone_rb):
+    """Give the team's remaining backs part of the carries an out regular leaves (see VACATE_FILL)."""
+    if not gone_rb: return
+    tw = H[H.team == team]
+    tw = tw[tw.week.isin(sorted(tw.week.unique())[-4:])]
+    cap = tw[tw.grp == 'RB'].groupby('week').carries.sum().mean()
+    mine = [r for r in recs if r.get('pos') == 'RB']
+    rest = sum(r.get('carries') or 0 for r in mine)
+    if rest <= 0 or not cap or rest >= cap: return
+    f = min(VACATE_MAX, 1 + VACATE_FILL * (cap - rest) / rest)
+    for r in mine:
+        td_add = (r.get('rush_td') or 0) * (f - 1)
+        for k in ('carries', 'rush_yds', 'rush_td'):
+            if r.get(k) is not None: r[k] = r[k] * f
+        if r.get('td_p') is not None:
+            r['td_p'] = 1 - math.exp(-(max(0.0, -math.log(max(1e-6, 1 - r['td_p']))) + td_add))
+        r['vacated'] = round(f, 3)
+
+
 def backtest(weeks=range(4, 10), use_qb=True):
     err = {'pass_yds': [[], []], 'rush_yds': [[], []], 'rec_yds': [[], []]}
     for wk in weeks:

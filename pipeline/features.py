@@ -286,11 +286,11 @@ def build(params=None, out_path=None, write_extras=True):
     # Latest actual starter per team; data/overrides.json can name a different starter (injury news) through a given week.
     OV = json.load(open(f'{D}/overrides.json'))
     # a team can have several entries (a one-week fill-in, then the regular starter): the earliest through_week that
-    # still covers the week wins
+    # still covers the week wins, and on a tie the entry added later (the newer news) wins
     OVERRIDES = {}
-    for o in OV.get('qb_starters', []):
-        OVERRIDES.setdefault(o['team'], []).append((o['qb'], o['name'], int(o.get('through_week', 18))))
-    for t in OVERRIDES: OVERRIDES[t].sort(key=lambda x: x[2])
+    for i, o in enumerate(OV.get('qb_starters', [])):
+        OVERRIDES.setdefault(o['team'], []).append((o['qb'], o['name'], int(o.get('through_week', 18)), i))
+    for t in OVERRIDES: OVERRIDES[t] = [x[:3] for x in sorted(OVERRIDES[t], key=lambda x: (x[2], -x[3]))]
     name2id = qb.sort_values('season').groupby('name').qb_id.last().to_dict()
     for t, (short, full, _) in ((t, o) for t, lst in OVERRIDES.items() for o in lst):
         if short not in name2id:
