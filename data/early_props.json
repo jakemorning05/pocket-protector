@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Tue, Dec 22, 8:37 AM ET",
+ "asof": "Tue, Dec 22, 11:49 AM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -644,6 +644,18 @@
      "conf": 0.591,
      "side": "Over",
      "games": 6
+    },
+    {
+     "player": "Elic Ayomanor",
+     "team": "TEN",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 27.5,
+     "proj": 42.7,
+     "p_over": 0.623,
+     "conf": 0.561,
+     "side": "Over",
+     "games": 14
     }
    ],
    "td": [
