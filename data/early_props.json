@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Tue, Dec 22, 11:49 AM ET",
+ "asof": "Tue, Dec 22, 12:27 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -10,16 +10,16 @@
    "time": "20:15",
    "leans": [
     {
-     "player": "Joe Milton III",
+     "player": "Tanner McKee",
      "team": "PHI",
      "pos": "QB",
      "stat": "pass_yds",
-     "line": 162.5,
-     "proj": 193.5,
-     "p_over": 0.723,
-     "conf": 0.611,
-     "side": "Over",
-     "games": 6
+     "line": 211.5,
+     "proj": 164.8,
+     "p_over": 0.322,
+     "conf": 0.589,
+     "side": "Under",
+     "games": 5
     },
     {
      "player": "Woody Marks",
@@ -39,7 +39,7 @@
      "player": "DeVonta Smith",
      "team": "PHI",
      "pos": "WR",
-     "p": 0.441
+     "p": 0.429
     },
     {
      "player": "Saquon Barkley",
@@ -375,6 +375,18 @@
      "games": 14
     },
     {
+     "player": "Pat Freiermuth",
+     "team": "PIT",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 33.5,
+     "proj": 24.2,
+     "p_over": 0.312,
+     "conf": 0.594,
+     "side": "Under",
+     "games": 14
+    },
+    {
      "player": "Jaylen Warren",
      "team": "PIT",
      "pos": "RB",
@@ -384,18 +396,6 @@
      "p_over": 0.658,
      "conf": 0.579,
      "side": "Over",
-     "games": 14
-    },
-    {
-     "player": "Pat Freiermuth",
-     "team": "PIT",
-     "pos": "TE",
-     "stat": "rec_yds",
-     "line": 33.5,
-     "proj": 26.5,
-     "p_over": 0.345,
-     "conf": 0.577,
-     "side": "Under",
      "games": 14
     }
    ],
@@ -607,10 +607,10 @@
      "p": 0.474
     },
     {
-     "player": "Brian Robinson",
-     "team": "ATL",
+     "player": "Sean Tucker",
+     "team": "TB",
      "pos": "RB",
-     "p": 0.39
+     "p": 0.419
     }
    ]
   },
