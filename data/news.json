@@ -123,9 +123,7 @@
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
   "Zach Charbonnet": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)",
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
-  "Quinshon Judkins": "Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield.",
   "Kyle Pitts": "Foot; active for Sunday at Cleveland, per Schefter.",
-  "David Montgomery": "Out for Week 14 (foot); Woody Marks leads Houston's backfield.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
   "Brock Bowers": "Ankle; active vs the Chargers, per Garafolo.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
@@ -3593,24 +3591,5 @@
   }
  ],
  "injury_week": 15,
- "watch": [
-  {
-   "player": "Caleb Lomu",
-   "team": "NE",
-   "pos": "OT",
-   "game": "2026_15_NE_KC",
-   "status": "Knee; will miss time, IR cusp",
-   "note": "Will miss time with the knee injury from TNF. Recovery is on the cusp of injured reserve, and it's possible he has played his last down this season.",
-   "src": "Ian Rapoport, Dec 14"
-  },
-  {
-   "player": "Tommy DeVito",
-   "team": "NE",
-   "pos": "QB",
-   "game": "2026_15_NE_KC",
-   "status": "Rib injury, status in doubt",
-   "note": "Ribs; status in doubt for next Monday night at Kansas City. With Drake Maye out for weeks, Behren Morton and Brandon Allen are behind him.",
-   "src": "Ian Rapoport, Dec 13"
-  }
- ]
+ "watch": []
 }

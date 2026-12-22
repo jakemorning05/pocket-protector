@@ -2221,5 +2221,41 @@
   "name": "Davante Adams",
   "why": "game-status note; LA has played since (2026_15_DAL_LA)",
   "source": "McVay not aware of his practice window opening this week; on track to miss his 8th game."
+ },
+ {
+  "date": "2026-12-22",
+  "week": 16,
+  "what": "watch",
+  "team": "NE",
+  "name": "Caleb Lomu",
+  "why": "2026_15_NE_KC is final",
+  "source": "Ian Rapoport, Dec 14"
+ },
+ {
+  "date": "2026-12-22",
+  "week": 16,
+  "what": "watch",
+  "team": "NE",
+  "name": "Tommy DeVito",
+  "why": "2026_15_NE_KC is final",
+  "source": "Ian Rapoport, Dec 13"
+ },
+ {
+  "date": "2026-12-22",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Quinshon Judkins",
+  "why": "about Week 14",
+  "source": "Out for Week 14 (concussion); Dylan Sampson and Raheim Sanders share the backfield."
+ },
+ {
+  "date": "2026-12-22",
+  "week": 16,
+  "what": "flag",
+  "team": "HOU",
+  "name": "David Montgomery",
+  "why": "about Week 14",
+  "source": "Out for Week 14 (foot); Woody Marks leads Houston's backfield."
  }
 ]
