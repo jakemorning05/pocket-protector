@@ -2583,7 +2583,11 @@
   "p": 0.407,
   "pick": "App State",
   "line": 6.5,
-  "logged": "Fri Dec 18, 12:45 PM ET"
+  "logged": "Fri Dec 18, 12:45 PM ET",
+  "as": 45,
+  "hs": 10,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874408,
@@ -2595,7 +2599,11 @@
   "p": 0.675,
   "pick": "Texas State",
   "line": -13.5,
-  "logged": "Fri Dec 18, 12:45 PM ET"
+  "logged": "Fri Dec 18, 12:45 PM ET",
+  "as": 17,
+  "hs": 65,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874409,
