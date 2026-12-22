@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 14, 7:21 PM ET",
+ "asof": "Tue, Dec 22, 11:45 AM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -53,25 +53,30 @@
   "Warren McClendon Jr.",
   "Jack Sawyer",
   "Brandin Echols",
-  "Chris Rodriguez Jr."
+  "Chris Rodriguez Jr.",
+  "Joe Milton III",
+  "Mason Rudolph",
+  "CJ Allen",
+  "Grover Stewart",
+  "Cole Van Lanen"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
-  "Joe Milton III": "Starting the rest of the way with Jalen Hurts out for the season.",
+  "Joe Milton III": "High ankle sprain that puts the rest of his season in jeopardy; Tanner McKee starts Thursday vs Houston.",
   "Josh Downs": "Traded from Indianapolis to Kansas City on Nov 10.",
   "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
   "Travis Etienne": "Activated from IR; first game since Week 3",
-  "Mason Rudolph": "Starts for Pittsburgh after the Steelers released Aaron Rodgers",
+  "Mason Rudolph": "Multi-week hamstring injury; Will Howard starts moving forward.",
   "Shedeur Sanders": "Browns starting QB with Deshaun Watson out for the season (knee).",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Mac Jones": "Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.",
   "Malik Washington": "Torn ACL; out for the season",
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
   "Tee Higgins": "Hamstring; no game designation for Kansas City.",
-  "Carson Beck": "Back; LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye. He didn't commit to which QB starts (Dani Sureck, Dec 7)",
+  "Carson Beck": "Starts Sunday at New Orleans.",
   "David Bailey": "Knee MRI encouraging; not expected to miss time",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
   "Jaycee Horn": "Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.",
@@ -84,7 +89,7 @@
   "Isiah Pacheco": "Leads the Lions backfield vs Tennessee with Jahmyr Gibbs out and Sione Vaki (ribs/neck) downgraded to out.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
-  "Kedon Slovis": "Started vs the Eagles with Carson Beck (back) sidelined.",
+  "Kedon Slovis": "Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.",
   "Jeremiyah Love": "IR-DFR (ankle); LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
@@ -149,9 +154,138 @@
   "Sauce Gardner": "Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.",
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Denzel Perryman": "Placed on injured reserve.",
-  "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle."
+  "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
+  "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
+  "Chase Brown": "Ankle sprain puts his availability for Saturday at Indianapolis in real doubt; not long-term. Samaje Perine next up.",
+  "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
+  "Amon-Ra St. Brown": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
+  "Grover Stewart": "Placed on injured reserve.",
+  "CJ Allen": "Placed on injured reserve.",
+  "Saquon Barkley": "Stinger; estimated non-participant Monday.",
+  "Davante Adams": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
+  "Bijan Robinson": "Good test results on the knee, but stiff; day to day.",
+  "Drake London": "In the concussion protocol.",
+  "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
+  "Kyler Gordon": "Hamstring strain; week to week, expected to miss Friday vs Green Bay.",
+  "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
+  "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
+  "Quinshon Judkins": "Concussion; expected to practice this week.",
+  "Carnell Tate": "Low-grade ankle sprain; week to week.",
+  "Trevor Lawrence": "Remains in the concussion protocol."
  },
  "items": [
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "The Falcons are planning to start QB Daniel Jones on Sunday vs Tampa Bay, with Andy Dalton returning to the bench, so Atlanta will be on its fourth different starting QB this season, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 22",
+   "url": "https://x.com/AdamSchefter/status/2135409950054887786"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for Saturday at Indianapolis in real doubt, though it is not a long-term injury, per Ian Rapoport. Samaje Perine would be next up for Cincinnati.",
+   "src": "Ian Rapoport, Dec 22",
+   "url": "https://x.com/RapSheet/status/2135394886572720165"
+  },
+  {
+   "team": "PHI",
+   "tag": "QB",
+   "text": "Eagles coach Nick Sirianni said QB Tanner McKee will start Thursday night vs Houston, per Adam Schefter. QB Joe Milton III sustained a high ankle sprain Saturday vs Seattle that puts the rest of his season in jeopardy.",
+   "src": "Adam Schefter, Dec 22",
+   "url": "https://x.com/AdamSchefter/status/2135375929488941360"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown got good news on the tests for his rib injury, and there is even a chance he plays Monday night vs the Giants, per Ian Rapoport. The decision may go to game time.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135146201666170898"
+  },
+  {
+   "team": "IND",
+   "tag": "Roster",
+   "text": "The Colts placed DT Grover Stewart and LB CJ Allen on injured reserve, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 22",
+   "url": "https://x.com/AdamSchefter/status/2135407529697923560"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles RB Saquon Barkley (stinger) was estimated as a non-participant Monday, along with QB Joe Milton III (ankle), per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 21",
+   "url": "https://x.com/ProFootballTalk/status/2135169855024177249"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "The Rams will open WR Davante Adams' 21-day practice window this week, with hope that he plays Friday at Seattle, coach Sean McVay told reporters, per Ian Rapoport. Adams has been on injured reserve since hamstring surgery.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135050929565212870"
+  },
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons RB Bijan Robinson got good results from tests on his knee, but the knee is stiff and he is considered day to day, while WR Drake London is in the concussion protocol, per coach Kevin Stefanski via Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135075296709898708"
+  },
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Cardinals coach Mike LaFleur made it official that QB Carson Beck will start Sunday at New Orleans, and QB Kedon Slovis (abdomen) will not practice Wednesday or Thursday, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135127731314524218"
+  },
+  {
+   "team": "PIT",
+   "tag": "QB",
+   "text": "Steelers coach Mike McCarthy said QB Mason Rudolph has a multi-week hamstring injury, so QB Will Howard will start moving forward, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135105978634993815"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears CB Kyler Gordon, who hurt his hamstring in warmups Saturday, is considered week to week and is expected to miss Friday's game vs Green Bay, though the injury is not major, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135049316305637494"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars OT Cole Van Lanen suffered a fractured ankle in Sunday's win over Houston and is having surgery, with hopes of returning at some point in the playoffs, per Ian Rapoport and Mike Garafolo.",
+   "src": "Ian Rapoport, Dec 21",
+   "url": "https://x.com/RapSheet/status/2135074076758528370"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "Saints QB Tyler Shough (shoulder) will not play in Week 16 vs Arizona, coach Kellen Moore said, per NFL.com. Shough has not played since Week 12.",
+   "src": "NFL.com news roundup, Dec 21",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns RB Quinshon Judkins (concussion) is expected to practice this week, coach Todd Monken said, per NFL.com.",
+   "src": "NFL.com news roundup, Dec 21",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans WR Carnell Tate is considered week to week with a low-grade ankle sprain suffered in Sunday's win over Indianapolis, per Adam Schefter via NFL.com.",
+   "src": "NFL.com news roundup, Dec 21",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+  },
+  {
+   "team": "JAX",
+   "tag": "QB",
+   "text": "Jaguars QB Trevor Lawrence remains in the concussion protocol, coach Liam Coen said Monday, per NFL.com.",
+   "src": "NFL.com news roundup, Dec 21",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+  },
   {
    "team": "JAX",
    "tag": "Status",
@@ -3591,5 +3725,87 @@
   }
  ],
  "injury_week": 15,
- "watch": []
+ "watch": [
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "pos": "RB",
+   "game": "2026_16_CIN_IND",
+   "status": "Ankle sprain, Week 16 in real doubt",
+   "note": "Ankle sprain puts his availability for Saturday at Indianapolis in real doubt; not long-term. Samaje Perine next up.",
+   "src": "Ian Rapoport, Dec 22"
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "pos": "WR",
+   "game": "2026_16_NYG_DET",
+   "status": "Good news on ribs, chance to play",
+   "note": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
+   "src": "Ian Rapoport, Dec 21"
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "pos": "RB",
+   "game": "2026_16_HOU_PHI",
+   "status": "Stinger, Monday DNP",
+   "note": "Estimated non-participant Monday with a stinger ahead of Thursday night vs Houston.",
+   "src": "Pro Football Talk, Dec 21"
+  },
+  {
+   "player": "Davante Adams",
+   "team": "LA",
+   "pos": "WR",
+   "game": "2026_16_LA_SEA",
+   "status": "Practice window opening",
+   "note": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
+   "src": "Ian Rapoport, Dec 21"
+  },
+  {
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "pos": "RB",
+   "game": "2026_16_TB_ATL",
+   "status": "Day to day, knee stiff",
+   "note": "Good test results on the knee, but stiff; day to day ahead of Sunday vs Tampa Bay.",
+   "src": "Ian Rapoport, Dec 21"
+  },
+  {
+   "player": "Drake London",
+   "team": "ATL",
+   "pos": "WR",
+   "game": "2026_16_TB_ATL",
+   "status": "Concussion protocol",
+   "note": "In the concussion protocol ahead of Sunday vs Tampa Bay.",
+   "src": "Ian Rapoport, Dec 21"
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "pos": "RB",
+   "game": "2026_16_CLE_BAL",
+   "status": "Concussion, expected to practice",
+   "note": "Expected to practice this week after missing time with a concussion.",
+   "src": "NFL.com news roundup, Dec 21"
+  },
+  {
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "pos": "WR",
+   "game": "2026_16_TEN_LV",
+   "status": "Week to week, ankle",
+   "note": "Week to week with a low-grade ankle sprain.",
+   "src": "NFL.com news roundup, Dec 21"
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "pos": "QB",
+   "game": "2026_16_JAX_DAL",
+   "status": "Concussion protocol",
+   "note": "Remains in the concussion protocol as of Monday.",
+   "src": "NFL.com news roundup, Dec 21"
+  }
+ ]
 }
