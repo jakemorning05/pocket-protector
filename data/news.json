@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 12:19 PM ET",
+ "asof": "Wed, Dec 23, 1:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -61,7 +61,8 @@
   "Cole Van Lanen",
   "Vita Vea",
   "Tristan Wirfs",
-  "Brandon Cisse"
+  "Brandon Cisse",
+  "DaRon Bland"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -166,13 +167,13 @@
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Stinger; estimated non-participant Monday.",
   "Davante Adams": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
-  "Bijan Robinson": "Good test results on the knee, but stiff; day to day.",
-  "Drake London": "In the concussion protocol.",
+  "Bijan Robinson": "Knee; not at Wednesday practice.",
+  "Drake London": "Concussion protocol; at practice Wednesday.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Kyler Gordon": "Hamstring strain; week to week, expected to miss Friday vs Green Bay.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
-  "Quinshon Judkins": "Concussion; slated to practice Wednesday, team hopeful he plays Sunday vs Baltimore.",
+  "Quinshon Judkins": "Concussion; returned to practice Wednesday after missing two games.",
   "Carnell Tate": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
   "Trevor Lawrence": "Still in the concussion protocol, but practicing Wednesday.",
   "Vita Vea": "Placed on injured reserve; season over.",
@@ -180,14 +181,111 @@
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
   "Bucky Irving": "Absent from Wednesday practice; not placed on injured reserve.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
-  "Colston Loveland": "Knee; back at practice and looked normal.",
+  "Colston Loveland": "Knee; back at practice, likely limited snap count if he plays Friday.",
   "Brandon Cisse": "Ankle; out Friday, not going on IR.",
   "Antoine Winfield Jr.": "Ankle; returned to practice for the first time in five weeks.",
   "Alex Anzalone": "Did not practice Wednesday.",
   "Shavon Revel": "Finger surgery Tuesday; still has a chance to play Sunday.",
-  "John Franklin-Myers": "Remains in the concussion protocol."
+  "John Franklin-Myers": "Remains in the concussion protocol.",
+  "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
+  "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
+  "Creed Humphrey": "Knee bone bruise; DNP Wednesday, Andy Reid says he should be OK Sunday.",
+  "Christian Watson": "Quad; practicing Wednesday.",
+  "Roger Rosengarten": "Out of the concussion protocol and at practice.",
+  "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets."
  },
  "items": [
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons RB Bijan Robinson (knee) was not at Wednesday practice, while WR Drake London (concussion) was at practice, per Marc Raimondi.",
+   "src": "Marc Raimondi, Dec 23",
+   "url": "https://x.com/marcraimondi/status/2135795520639750485"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys CB DaRon Bland's season is over because RB Tyler Goodson takes Dallas' final injured-reserve return spot, and coach Brian Schottenheimer said Goodson was ahead of Bland in his recovery, per Tommy Yarrish.",
+   "src": "Tommy Yarrish, Dec 23",
+   "url": "https://x.com/tommy_yarrish/status/2135801148540162160"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans WR Wan'Dale Robinson rode through the locker room on a scooter with his right ankle in a boot, per Turron Davenport.",
+   "src": "Turron Davenport, Dec 23",
+   "url": "https://x.com/TDavenport_NFL/status/2135788152669282597"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns RB Quinshon Judkins (concussion) returned to practice Wednesday after missing two games, per Scott Petrak. CB Tyson Campbell, DT Maliek Collins, DT Mike Hall Jr., RT Tytus Howard, S Emmanuel McNeil-Warren, LB Quincy Williams and C Elgton Jenkins did not practice.",
+   "src": "Scott Petrak, Dec 23",
+   "url": "https://x.com/ScottPetrak/status/2135798362662195326"
+  },
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs C Creed Humphrey has a bone bruise and will not practice Wednesday, but coach Andy Reid said he should be OK for Sunday's game, per Pete Sweeney. DE Felix Anudike-Uzomah (dislocated elbow) and DT Omarr Norman-Lott (illness) also did not practice.",
+   "src": "Pete Sweeney, Dec 23",
+   "url": "https://x.com/pgsween/status/2135797966313259411"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers WR Christian Watson is dealing with a quad injury but practiced Wednesday before Green Bay flies to Chicago, per Matt Schneidman.",
+   "src": "Matt Schneidman, Dec 23",
+   "url": "https://x.com/mattschneidman/status/2135793221632688389"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears coach Ben Johnson indicated TE Colston Loveland would likely be on a limited snap count if he plays Friday vs the Packers, per Kalshi Chicago.",
+   "src": "Kalshi Chicago, Dec 23",
+   "url": "https://x.com/KalshiChicago/status/2135800920260907206"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens RT Roger Rosengarten is at practice and out of the concussion protocol, while CB Nate Wiggins (concussion), S Kyle Hamilton, OLB Mike Green, CB Marlon Humphrey and DL Calais Campbell were not seen at practice, per Brian Wacker.",
+   "src": "Brian Wacker, Dec 23",
+   "url": "https://x.com/brianwacker1/status/2135796205078581279"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins RB Jaylen Wright (shoulder) wore a red non-contact jersey at Wednesday practice and RB Ollie Gordon II (ankle) was rehabbing, while WR Jalen Reagor, RG Jonah Savaiinaea, CB JuJu Brents and S Zayne Anderson did not practice, per David Furones and C. Isaiah Smalls II.",
+   "src": "David Furones, Dec 23",
+   "url": "https://x.com/DavidFurones_/status/2135798343398011103"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys CB Shavon Revel had surgery on his fractured finger and will take part in a mock game, with a potential chance to play Sunday, and CB Cobie Durant is still in the concussion protocol, coach Brian Schottenheimer said, per Tommy Yarrish.",
+   "src": "Tommy Yarrish, Dec 23",
+   "url": "https://x.com/tommy_yarrish/status/2135801148540162160"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots FB Reggie Gilliam (wrist) will not practice Wednesday and is not expected to play against the Jets, coach Mike Vrabel said, per Mike Reiss.",
+   "src": "Mike Reiss, Dec 23",
+   "url": "https://x.com/MikeReiss/status/2135791471043191164"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills OLB Greg Rousseau was on the practice field Wednesday, per Joe Buscaglia.",
+   "src": "Joe Buscaglia, Dec 23",
+   "url": "https://x.com/JoeBuscaglia/status/2135790219643515051"
+  },
+  {
+   "team": "TB",
+   "tag": "Roster",
+   "text": "The Buccaneers signed G Trevor Keegan and RB Craig Reynolds to the active roster from the practice squad, alongside placing WR Kameron Johnson, NT Vita Vea and OT Tristan Wirfs on injured reserve.",
+   "src": "Buccaneers communications, Dec 23",
+   "url": "https://x.com/SleeperTBBUCS/status/2135791494393118772"
+  },
   {
    "team": "TB",
    "tag": "Injury",
@@ -3304,6 +3402,24 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "pos": "WR",
+   "game": "2026_16_TEN_LV",
+   "status": "Ankle in a boot, scooter",
+   "note": "Right ankle in a boot; rode a scooter through the locker room Wednesday.",
+   "src": "Turron Davenport, Dec 23"
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "pos": "WR",
+   "game": "2026_16_GB_CHI",
+   "status": "Quad, practicing",
+   "note": "Dealing with a quad injury but practiced Wednesday.",
+   "src": "Matt Schneidman, Dec 23"
+  },
+  {
    "player": "Bucky Irving",
    "team": "TB",
    "pos": "RB",
@@ -3326,9 +3442,9 @@
    "team": "CHI",
    "pos": "TE",
    "game": "2026_16_GB_CHI",
-   "status": "Knee, back at practice",
-   "note": "Back at practice Wednesday; coach said he looked normal.",
-   "src": "Patrick Finley, Dec 23"
+   "status": "Knee, likely limited snaps",
+   "note": "Back at practice; coach indicated a likely limited snap count if he plays Friday vs Green Bay.",
+   "src": "Kalshi Chicago, Dec 23"
   },
   {
    "player": "Chase Brown",
@@ -3371,27 +3487,27 @@
    "team": "ATL",
    "pos": "RB",
    "game": "2026_16_TB_ATL",
-   "status": "Day to day, knee stiff",
-   "note": "Good test results on the knee, but stiff; day to day ahead of Sunday vs Tampa Bay.",
-   "src": "Ian Rapoport, Dec 21"
+   "status": "Knee, DNP Wednesday",
+   "note": "Not at Wednesday practice with the knee ahead of Sunday vs Tampa Bay.",
+   "src": "Marc Raimondi, Dec 23"
   },
   {
    "player": "Drake London",
    "team": "ATL",
    "pos": "WR",
    "game": "2026_16_TB_ATL",
-   "status": "Concussion protocol",
-   "note": "In the concussion protocol ahead of Sunday vs Tampa Bay.",
-   "src": "Ian Rapoport, Dec 21"
+   "status": "Concussion protocol, practicing",
+   "note": "In the concussion protocol but at practice Wednesday.",
+   "src": "Marc Raimondi, Dec 23"
   },
   {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "pos": "RB",
    "game": "2026_16_CLE_BAL",
-   "status": "Concussion, hopeful for Sunday",
-   "note": "Slated to practice Wednesday; team hopeful he returns Sunday vs Baltimore.",
-   "src": "Cleveland.com, Dec 23"
+   "status": "Concussion, returned to practice",
+   "note": "Returned to practice Wednesday after missing two games.",
+   "src": "Scott Petrak, Dec 23"
   },
   {
    "player": "Carnell Tate",
