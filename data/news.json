@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 4:17 PM ET",
+ "asof": "Wed, Dec 23, 5:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -68,7 +68,11 @@
   "L.J. Collier",
   "Jayden Williams",
   "Saquon Barkley",
-  "Byron Young"
+  "Byron Young",
+  "Henry To'oTo'o",
+  "Ed Ingram",
+  "Tommy Togiai",
+  "Marlin Klein"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -123,7 +127,7 @@
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
   "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
   "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
-  "Penei Sewell": "MCL sprain, no surgery; rest and rehab, second opinion coming. Timeline still about six weeks. Basically done for the regular season, IR likely, possible playoff return. That's a coach timeline, not an official IR designation, per Rapoport and Fowler.",
+  "Penei Sewell": "MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.",
   "Jahmyr Gibbs": "Ankle; officially out vs Tennessee. Sione Vaki and Isiah Pacheco (active) carry the backfield, per Schefter.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)",
@@ -131,12 +135,12 @@
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
   "Rico Dowdle": "Active for Monday night at Jacksonville, per Ian Rapoport.",
-  "Tank Dell": "Shoulder; active for Sunday vs Washington, per Schefter.",
+  "Tank Dell": "Abdomen; questionable for Thursday at Philadelphia, but expected to play.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
-  "Zach Charbonnet": "Clear lead RB in Seattle with Jadarian Price out for the season (torn ACL); Emanuel Wilson is RB2 (Brady Henderson, Dec 7)",
+  "Zach Charbonnet": "Still in the concussion protocol; Joe Mixon's debut Friday vs the Rams is becoming more likely.",
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
   "Kyle Pitts": "Foot; limited Wednesday.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
@@ -166,7 +170,7 @@
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-  "Chase Brown": "Ankle; says he has a good shot at playing Saturday vs the Colts.",
+  "Chase Brown": "Ankle; limited at Wednesday practice, but says he has a good shot at playing Saturday.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
   "Amon-Ra St. Brown": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
   "Grover Stewart": "Placed on injured reserve.",
@@ -199,7 +203,7 @@
   "Christian Watson": "Quad; limited again Wednesday.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
-  "Joe Burrow": "At Wednesday practice throwing, but not in team stretch.",
+  "Joe Burrow": "Ribs; limited at Wednesday practice.",
   "Maxx Crosby": "Shoulder; will not practice Wednesday, per PFT.",
   "Darnell Mooney": "Knee; returned to practice Wednesday.",
   "Deonte Banks": "Concussion; did not practice Wednesday.",
@@ -210,9 +214,106 @@
   "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
   "Travis Hunter": "Thumb; did not practice Wednesday.",
   "Josh Jacobs": "Finger, illness; limited again Wednesday.",
-  "Jalen Carter": "Neck; questionable for Thursday vs Houston."
+  "Jalen Carter": "Neck; questionable for Thursday vs Houston.",
+  "Kyle Hamilton": "Groin; did not practice Wednesday.",
+  "Marlon Humphrey": "Concussion; did not practice Wednesday.",
+  "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
+  "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
+  "Stefon Diggs": "Knee, foot; limited Wednesday.",
+  "L'Jarius Sneed": "Limited in practice Wednesday."
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks RB Zach Charbonnet remains in the concussion protocol, per coach Mike Macdonald, and Joe Mixon's Seahawks debut Friday night vs the Rams is becoming more likely, per Gregg Bell.",
+   "src": "Adam Schefter and Gregg Bell, Dec 23",
+   "url": "https://x.com/gbellseattle/status/2135851200188952949"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans WR Tank Dell (abdomen) was limited all three days and is questionable for Thursday night at Philadelphia, but he is expected to play, per Aaron Wilson and the team.",
+   "src": "Aaron Wilson, Dec 23",
+   "url": "https://x.com/AaronWilson_NFL/status/2135860239979212839"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "The Texans ruled out LB Henry To'oTo'o (hand/shoulder), G Ed Ingram (ankle), DT Tommy Togiai (hip) and TE Marlin Klein (concussion) for Thursday night at Philadelphia, per Aaron Wilson and the team.",
+   "src": "Aaron Wilson, Dec 23",
+   "url": "https://x.com/AaronWilson_NFL/status/2135860036480245893"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens S Kyle Hamilton (groin), CB Marlon Humphrey (concussion), CB Nate Wiggins (concussion), OLB Mike Green (foot) and DL Calais Campbell (ribs/rest) did not practice Wednesday, per Jeff Zrebiec.",
+   "src": "Jeff Zrebiec, Dec 23",
+   "url": "https://x.com/jeffzrebiec/status/2135850712697348460"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions coach Dan Campbell said the team does not expect C Cade Mays (ankle, IR) to play again this season, and that LT Penei Sewell (MCL) is improving, though his timeline is not set in stone and he will have surgery in January if he has not progressed enough to have a realistic chance of playing again, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 23",
+   "url": "https://x.com/ProFootballTalk/status/2135859089246982173"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots QB Drake Maye (fibula), RB TreVeyon Henderson (illness) and FB Reggie Gilliam (wrist) did not practice Wednesday, while QB Tommy DeVito (chest), WR DeMario Douglas (ankle/hip), OT Morgan Moses (knee) and RB Rhamondre Stevenson (knee) were limited, per Mike Reiss.",
+   "src": "Mike Reiss, Dec 23",
+   "url": "https://x.com/MikeReiss/status/2135850610121458145"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "Vikings TE T.J. Hockenson (chest) was upgraded to a full participant on Wednesday's practice report, per the team, while RB Aaron Jones (knee) was limited again, per Underdog NFL.",
+   "src": "RotoWire and Underdog NFL, Dec 23",
+   "url": "https://x.com/RotoWireNFL/status/2135860661892620334"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders WR Stefon Diggs (knee, foot) was limited in practice Wednesday, per Underdog NFL, and DE Charles Omenihu remains sidelined, while WR Treylon Burks and S Quan Martin are considered long shots to face the Vikings, per Ben Standig.",
+   "src": "Underdog NFL and Ben Standig, Dec 23",
+   "url": "https://x.com/UnderdogNFL/status/2135850575778775207"
+  },
+  {
+   "team": "NYG",
+   "tag": "Roster",
+   "text": "The Giants activated CB Korie Black from injured reserve, a necessary move with the team short on corners this week, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 23",
+   "url": "https://x.com/JordanRaanan/status/2135853538555351094"
+  },
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs CB L'Jarius Sneed was limited in practice Wednesday, while C Creed Humphrey, DE Felix Anudike-Uzomah and DL Omarr Norman-Lott did not practice, per the team.",
+   "src": "Kansas City Chiefs, Dec 23",
+   "url": "https://x.com/Chiefs/status/2135850193102987285"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals QB Joe Burrow (ribs) and RB Chase Brown (ankle) were both limited at Wednesday practice, and DE Boye Mafe was limited with a heel issue, per Ben Baby.",
+   "src": "Ben Baby, Dec 23",
+   "url": "https://x.com/Ben_Baby/status/2135847078807097429"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars RB Bhayshul Tuten (ankle/foot) and QB Quinn Ewers (hip) were limited Wednesday, and RB LeQuint Allen (shoulder) did not practice, per 1010XL.",
+   "src": "1010XL, Dec 23",
+   "url": "https://x.com/1010XL/status/2135848792411029785"
+  },
+  {
+   "team": "TB",
+   "tag": "Roster",
+   "text": "The Buccaneers signed Jack Pyburn to the 53-man roster from the Chiefs' practice squad, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 23",
+   "url": "https://x.com/AaronWilson_NFL/status/2135853098832740412"
+  },
   {
    "team": "PHI",
    "tag": "Injury",
@@ -3765,9 +3866,9 @@
    "team": "CIN",
    "pos": "RB",
    "game": "2026_16_CIN_IND",
-   "status": "Ankle, good shot to play",
-   "note": "Said he has a good shot at playing Saturday at Indianapolis and feels confident about it.",
-   "src": "Paul Dehner Jr., Dec 23"
+   "status": "Ankle, limited Wednesday",
+   "note": "Limited at Wednesday practice; earlier said he has a good shot at playing Saturday at Indianapolis.",
+   "src": "Ben Baby, Dec 23"
   },
   {
    "player": "Amon-Ra St. Brown",
