@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 5:18 PM ET",
+ "asof": "Wed, Dec 23, 6:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -144,7 +144,7 @@
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
   "Kyle Pitts": "Foot; limited Wednesday.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
-  "Brock Bowers": "Ankle; active vs the Chargers, per Garafolo.",
+  "Brock Bowers": "Ankle; limited at Wednesday practice.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
   "D'Andre Swift": "Knee; out for Sunday at Miami, per Schefter.",
@@ -176,14 +176,14 @@
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
-  "Davante Adams": "Limited practice Wednesday; Rams will see how he handles it before deciding on Friday.",
+  "Davante Adams": "Ruled out for Friday night at Seattle.",
   "Bijan Robinson": "Knee; not at Wednesday practice.",
   "Drake London": "Concussion; limited Wednesday.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Kyler Gordon": "Hamstring strain; week to week, expected to miss Friday vs Green Bay.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
-  "Quinshon Judkins": "Concussion; returned to practice Wednesday after missing two games.",
+  "Quinshon Judkins": "Concussion; full participant Wednesday vs the Ravens.",
   "Carnell Tate": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
   "Trevor Lawrence": "Full participant Wednesday; on track to play Sunday night vs the Cowboys.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
@@ -204,7 +204,7 @@
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
   "Joe Burrow": "Ribs; limited at Wednesday practice.",
-  "Maxx Crosby": "Shoulder; will not practice Wednesday, per PFT.",
+  "Maxx Crosby": "Shoulder; did not practice Wednesday.",
   "Darnell Mooney": "Knee; returned to practice Wednesday.",
   "Deonte Banks": "Concussion; did not practice Wednesday.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
@@ -220,9 +220,93 @@
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Stefon Diggs": "Knee, foot; limited Wednesday.",
-  "L'Jarius Sneed": "Limited in practice Wednesday."
+  "L'Jarius Sneed": "Limited in practice Wednesday.",
+  "Pat Freiermuth": "Knee; did not practice Wednesday.",
+  "Nick Herbig": "Ribs; did not practice Wednesday.",
+  "Alex Singleton": "Ankle; out of practice a second straight day.",
+  "Quenton Nelson": "Knee; returned to limited practice Wednesday.",
+  "Josh Jobe": "Knee; out of practice a second day, seems likely to miss Friday vs the Rams.",
+  "Justin Walley": "Concussion; missed practice again, looks almost certain to be ruled out Saturday.",
+  "Josh Oliver": "Biceps; limited in his first practice back."
  },
  "items": [
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "The Rams have ruled out WR Davante Adams for Friday night's game at Seattle, with Ian Rapoport noting the turnaround was just too quick.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 23",
+   "url": "https://x.com/AdamSchefter/status/2135865336406708306"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders TE Brock Bowers (ankle) was limited at Wednesday practice, while TE Michael Mayer (knee), S Jeremy Chinn (back), DE Maxx Crosby (shoulder) and DT Folorunso Fatukasi (knee/elbow) did not practice ahead of Sunday vs the Titans, per the team.",
+   "src": "Las Vegas Raiders, Dec 23",
+   "url": "https://x.com/Raiders/status/2135868526896517254"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers TE Pat Freiermuth (knee), LB Nick Herbig (ribs) and CB Sean Murphy-Bunting (quad) did not practice Wednesday, and K Chris Boswell (back) was limited, while QB Mason Rudolph (hamstring) sat out and T.J. Watt, Cameron Heyward, Jalen Ramsey, Michael Pittman Jr. and Darnell Washington got rest days ahead of the Panthers, per the team.",
+   "src": "Steelers Depot, Dec 23",
+   "url": "https://x.com/Steelersdepot/status/2135865057137287658"
+  },
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Broncos LBs Alex Singleton and Jonathon Cooper (both ankle) were out of practice for the second straight day Wednesday, and DLs D.J. Jones, Tyler Onyedim and Malcolm Roach were out as an illness went around the locker room, while RT Mike McGlinchey (ankle) was limited again, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 23",
+   "url": "https://x.com/ProFootballTalk/status/2135869474930561419"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks OG Quenton Nelson (knee) returned to practice Wednesday as a limited participant, while CB Josh Jobe (knee) remained out a second day and seems likely to miss Friday vs the Rams, and WR Irvin Charles was added to the report with a rib injury that limited him, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 23",
+   "url": "https://x.com/ProFootballTalk/status/2135871902577258690"
+  },
+  {
+   "team": "NO",
+   "tag": "Injury",
+   "text": "Saints QB Tyler Shough (shoulder, already ruled out), Barion Brown, Martin Emerson Jr. and Anfernee Jennings did not practice Wednesday, while WR Jordyn Tyson (knee), Kaden Elliss, Pete Werner and Jonas Sanker were limited ahead of Sunday vs the Cardinals, per Crescent City Sports.",
+   "src": "Ken Trahan and Rotoworld, Dec 23",
+   "url": "https://x.com/kentrahan/status/2135874863529066801"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "Vikings TE Josh Oliver was limited in his first day back on the practice field as he looks to return from a biceps injury, and LB Kyle Van Noy (hamstring) was the only non-participant Wednesday, per Ben Goessling.",
+   "src": "Ben Goessling, Dec 23",
+   "url": "https://x.com/BenGoessling/status/2135871999549563387"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers WR Tre' Harris (back) did not practice Wednesday, and RB Kimani Vidal (knee) was limited, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 23",
+   "url": "https://x.com/UnderdogNFL/status/2135863897806753869"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns RB Quinshon Judkins (concussion) was a full participant Wednesday for Week 16 against the Ravens, while WRs KC Concepcion (knee) and Denzel Boston (quad) were limited on Wednesday's report.",
+   "src": "Rotoworld, Dec 23",
+   "url": "https://x.com/rotoworld_fb/status/2135864526989881349"
+  },
+  {
+   "team": "IND",
+   "tag": "Injury",
+   "text": "Colts CB Justin Walley (concussion) missed practice again Wednesday, remains in the concussion protocol and looks almost certain to be ruled out Saturday vs the Bengals, while DEs Michael Clemons (elbow) and Arden Key (ankle) were full participants, per Stampede Blue.",
+   "src": "Stampede Blue, Dec 23",
+   "url": "https://x.com/StampedeBlue/status/2135871828753301977"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans DE Truman Jones (hamstring) did not practice Wednesday, while P Tommy Townsend (knee/Achilles) was limited and LB James Williams Sr. (groin) was a full participant in their practice windows, per the Raiders' injury report.",
+   "src": "Las Vegas Raiders, Dec 23",
+   "url": "https://x.com/Raiders/status/2135868526896517254"
+  },
   {
    "team": "SEA",
    "tag": "Injury",
@@ -3893,9 +3977,9 @@
    "team": "LA",
    "pos": "WR",
    "game": "2026_16_LA_SEA",
-   "status": "Limited Wednesday",
-   "note": "Another limited practice Wednesday; Rams will see how he handles it before deciding on Friday at Seattle.",
-   "src": "Nate Atkins, Dec 23"
+   "status": "Ruled out Friday",
+   "note": "Ruled out for Friday night at Seattle; Rapoport said the turnaround was just too quick.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 23"
   },
   {
    "player": "Bijan Robinson",
@@ -3920,9 +4004,9 @@
    "team": "CLE",
    "pos": "RB",
    "game": "2026_16_CLE_BAL",
-   "status": "Concussion, returned to practice",
-   "note": "Returned to practice Wednesday after missing two games.",
-   "src": "Scott Petrak, Dec 23"
+   "status": "Concussion, full Wednesday",
+   "note": "Full participant Wednesday after returning to practice; on track to return vs the Ravens.",
+   "src": "Rotoworld, Dec 23"
   },
   {
    "player": "Carnell Tate",
