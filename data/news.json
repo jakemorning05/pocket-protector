@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 1:18 PM ET",
+ "asof": "Wed, Dec 23, 2:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -94,7 +94,7 @@
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Kedon Slovis": "Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.",
-  "Jeremiyah Love": "IR-DFR (ankle); LaFleur says it's \"all looking good\" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)",
+  "Jeremiyah Love": "Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
@@ -160,7 +160,7 @@
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-  "Chase Brown": "Ankle sprain puts his availability for Saturday at Indianapolis in real doubt; not long-term. Samaje Perine next up.",
+  "Chase Brown": "Ankle; in uniform and went through warmups at Wednesday practice.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
   "Amon-Ra St. Brown": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
   "Grover Stewart": "Placed on injured reserve.",
@@ -179,7 +179,7 @@
   "Vita Vea": "Placed on injured reserve; season over.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
-  "Bucky Irving": "Absent from Wednesday practice; not placed on injured reserve.",
+  "Bucky Irving": "Absent Wednesday; Bowles optimistic he is getting better, but \"join us\" means around the facility.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
   "Colston Loveland": "Knee; back at practice, likely limited snap count if he plays Friday.",
   "Brandon Cisse": "Ankle; out Friday, not going on IR.",
@@ -192,9 +192,91 @@
   "Creed Humphrey": "Knee bone bruise; DNP Wednesday, Andy Reid says he should be OK Sunday.",
   "Christian Watson": "Quad; practicing Wednesday.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
-  "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets."
+  "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
+  "Joe Burrow": "At Wednesday practice throwing, but not in team stretch.",
+  "Maxx Crosby": "Will not practice Wednesday; day-to-day throughout the week, per Klint Kubiak.",
+  "Darnell Mooney": "Knee; returned to practice Wednesday.",
+  "Deonte Banks": "Concussion; did not practice Wednesday.",
+  "Jaxson Dart": "Doing band work on the side with a black sleeve on his left leg Wednesday."
  },
  "items": [
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals RB Jeremiyah Love will be limited at Wednesday practice, and coach Mike LaFleur said he is confident Love will be activated to the 53-man roster Thursday, per Josh Weinfuss.",
+   "src": "Josh Weinfuss, Dec 23",
+   "url": "https://x.com/joshweinfuss/status/2135812180448776361"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals RB Chase Brown was in uniform for Wednesday practice and went through warmups, a positive sign after his ankle sprain put his Saturday availability at Indianapolis in doubt, per Charlie Goldsmith and Kelsey Conway.",
+   "src": "Charlie Goldsmith, Dec 23",
+   "url": "https://x.com/CharlieG__/status/2135804410064413015"
+  },
+  {
+   "team": "CIN",
+   "tag": "QB",
+   "text": "Bengals QB Joe Burrow was at Wednesday practice throwing passes, though he did not take part in team stretch, per Ben Baby and Kelsey Conway.",
+   "src": "Ben Baby, Dec 23",
+   "url": "https://x.com/Ben_Baby/status/2135813634806927863"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders DE Maxx Crosby will not practice Wednesday, and coach Klint Kubiak said he is getting better and the team will take him day-to-day throughout the week, per Sam Gordon.",
+   "src": "Sam Gordon, Dec 23",
+   "url": "https://x.com/BySamGordon/status/2135811212114030807"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers coach Todd Bowles said there is optimism RB Bucky Irving is getting better and \"hopefully he can join us,\" clarifying that meant seeing Irving around the facility, not necessarily playing football, per River Wells.",
+   "src": "River Wells, Dec 23",
+   "url": "https://x.com/riverhwells/status/2135804528368754862"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants WR Darnell Mooney (knee) and G Francis Mauigoa (shoulder) returned to practice Wednesday after missing Sunday's game, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 23",
+   "url": "https://x.com/JordanRaanan/status/2135810126267179415"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants CBs Deonte Banks (concussion) and Paulson Adebo (shoulder) and G Jon Runyan Jr. (ankle) did not practice Wednesday, and CB Greg Newsome was not in uniform, so his practice window has not been opened yet, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 23",
+   "url": "https://x.com/JordanRaanan/status/2135805792188055913"
+  },
+  {
+   "team": "NYG",
+   "tag": "QB",
+   "text": "Giants QB Jaxson Dart was on the grass behind Wednesday's practice doing band work with a football in his hands and a black sleeve over his left leg, per Pat Leonard.",
+   "src": "Pat Leonard, Dec 23",
+   "url": "https://x.com/PLeonardNYDN/status/2135805832281420124"
+  },
+  {
+   "team": "ARI",
+   "tag": "Roster",
+   "text": "The Cardinals are opening the practice window for S Dewey Wingard to return from injured reserve, per Darren Urban.",
+   "src": "Darren Urban, Dec 23",
+   "url": "https://x.com/Cardschatter/status/2135812978901733742"
+  },
+  {
+   "team": "NE",
+   "tag": "Roster",
+   "text": "The Patriots signed FB Jack Westover from the Commanders' practice squad to their 53-man roster, with Reggie Gilliam injured, per Doug Kyed and Mark Daniels.",
+   "src": "Doug Kyed, Dec 23",
+   "url": "https://x.com/DougKyed/status/2135812922882531520"
+  },
+  {
+   "team": "SF",
+   "tag": "Roster",
+   "text": "The 49ers have not signed a kicker after working out three veterans Tuesday, and they re-signed LB Milo Eifler to the practice squad, per Matt Maiocco.",
+   "src": "Matt Maiocco, Dec 23",
+   "url": "https://x.com/MaioccoNBCS/status/2135816139972452535"
+  },
   {
    "team": "ATL",
    "tag": "Injury",
@@ -3402,6 +3484,15 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "pos": "RB",
+   "game": "2026_16_ARI_NO",
+   "status": "Limited Wednesday, activation expected",
+   "note": "Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.",
+   "src": "Josh Weinfuss, Dec 23"
+  },
+  {
    "player": "Wan'Dale Robinson",
    "team": "TEN",
    "pos": "WR",
@@ -3424,9 +3515,9 @@
    "team": "TB",
    "pos": "RB",
    "game": "2026_16_TB_ATL",
-   "status": "DNP Wednesday, not on IR",
-   "note": "Absent from Wednesday practice, but not placed on injured reserve.",
-   "src": "Greg Auman, Dec 23"
+   "status": "DNP Wednesday, Bowles optimistic",
+   "note": "Bowles optimistic he is getting better, but said \"join us\" means around the facility, not necessarily playing.",
+   "src": "River Wells, Dec 23"
   },
   {
    "player": "Malik Willis",
@@ -3451,9 +3542,9 @@
    "team": "CIN",
    "pos": "RB",
    "game": "2026_16_CIN_IND",
-   "status": "Ankle sprain, Week 16 in real doubt",
-   "note": "Ankle sprain puts his availability for Saturday at Indianapolis in real doubt; not long-term. Samaje Perine next up.",
-   "src": "Ian Rapoport, Dec 22"
+   "status": "Ankle, in uniform Wednesday",
+   "note": "In uniform and went through warmups at Wednesday practice after earlier doubts about Saturday at Indianapolis.",
+   "src": "Charlie Goldsmith, Dec 23"
   },
   {
    "player": "Amon-Ra St. Brown",
