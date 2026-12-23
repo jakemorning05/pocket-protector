@@ -146,6 +146,11 @@ def game_edges(raw, games, site, cfg, news=None):
             pa, ph, ov = E.devig(x.away_moneyline, x.home_moneyline)
             row['nflverse'] = {'ml_away': int(x.away_moneyline), 'ml_home': int(x.home_moneyline), 'p_away_novig': r(pa), 'spread_line': x.spread_line, 'total_line': x.total_line}
         row['gaps'] = E.game_gaps(row['p_away'], cfg['game_gap_pts'])
+        if (row.get('model') or {}).get('vegas'):
+            # the model went with the betting line here, so it has no view of its own: a model-vs-market gap is
+            # just the schedule's line against today's price, not an edge
+            for z in row['gaps']:
+                if z['kind'] == 'model': z['flag'] = False
         row['flag'] = any(z['flag'] for z in row['gaps'])
         flagged_model = [z for z in row['gaps'] if z['flag'] and z['kind'] == 'model']
         if flagged_model and 'model' in row['p_away']:
