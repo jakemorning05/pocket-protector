@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 23, 1:18 PM ET)
+# Model briefing (updated Wed, Dec 23, 2:19 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,16 +7,16 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 24% | -6.8 | +7.0 | 36.5 | 36.5 |
+| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 25% | -6.8 | +7.0 | 36.5 | 35.5 |
 | GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 46.1 | 48.5 |
 | BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 50.1 | 52.5 |
 | LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 63% | +5.0 | -3.5 | 41.3 | 40.5 |
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 26% | -6.4 | +7.0 | 52.3 | 53.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 27% | -6.4 | +7.0 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 73% | +5.6 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 68% | 70% | +6.0 | -6.0 | 44.4 | 44.5 |
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 43% | -3.0 | +3.0 | 41.2 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 58% | +6.0 | -3.0 | 38.4 | 40.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 36% | -9.2 | +4.5 | 40.6 | 41.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 59% | +6.0 | -3.0 | 38.4 | 40.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 35% | -9.2 | +4.5 | 40.6 | 41.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.8 | -1.5 | 42.1 | 40.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 42% | 42% | -2.4 | +3.0 | 47.6 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
@@ -60,7 +60,7 @@
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - Kedon Slovis: Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.
-- Jeremiyah Love: IR-DFR (ankle); LaFleur says it's "all looking good" for a Week 15 return vs the Jets, after the Week 14 bye (Dani Sureck, Dec 7)
+- Jeremiyah Love: Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -126,7 +126,7 @@
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 - Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
-- Chase Brown: Ankle sprain puts his availability for Saturday at Indianapolis in real doubt; not long-term. Samaje Perine next up.
+- Chase Brown: Ankle; in uniform and went through warmups at Wednesday practice.
 - Tanner McKee: Starts Thursday night vs Houston, per Sirianni.
 - Amon-Ra St. Brown: Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.
 - Grover Stewart: Placed on injured reserve.
@@ -145,7 +145,7 @@
 - Vita Vea: Placed on injured reserve; season over.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Bucky Irving: Absent from Wednesday practice; not placed on injured reserve.
+- Bucky Irving: Absent Wednesday; Bowles optimistic he is getting better, but "join us" means around the facility.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; back at practice, likely limited snap count if he plays Friday.
 - Brandon Cisse: Ankle; out Friday, not going on IR.
@@ -159,21 +159,26 @@
 - Christian Watson: Quad; practicing Wednesday.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
 - Reggie Gilliam: Wrist; DNP Wednesday, not expected to play vs the Jets.
+- Joe Burrow: At Wednesday practice throwing, but not in team stretch.
+- Maxx Crosby: Will not practice Wednesday; day-to-day throughout the week, per Klint Kubiak.
+- Darnell Mooney: Knee; returned to practice Wednesday.
+- Deonte Banks: Concussion; did not practice Wednesday.
+- Jaxson Dart: Doing band work on the side with a black sleeve on his left leg Wednesday.
 
 ## Recent headlines
 
+- ARI: Cardinals RB Jeremiyah Love will be limited at Wednesday practice, and coach Mike LaFleur said he is confident Love will be activated to the 53-man roster Thursday, per Josh Weinfuss. (Josh Weinfuss, Dec 23)
+- CIN: Bengals RB Chase Brown was in uniform for Wednesday practice and went through warmups, a positive sign after his ankle sprain put his Saturday availability at Indianapolis in doubt, per Charlie Goldsmith and Kelsey Conway. (Charlie Goldsmith, Dec 23)
+- CIN: Bengals QB Joe Burrow was at Wednesday practice throwing passes, though he did not take part in team stretch, per Ben Baby and Kelsey Conway. (Ben Baby, Dec 23)
+- LV: Raiders DE Maxx Crosby will not practice Wednesday, and coach Klint Kubiak said he is getting better and the team will take him day-to-day throughout the week, per Sam Gordon. (Sam Gordon, Dec 23)
+- TB: Buccaneers coach Todd Bowles said there is optimism RB Bucky Irving is getting better and "hopefully he can join us," clarifying that meant seeing Irving around the facility, not necessarily playing football, per River Wells. (River Wells, Dec 23)
+- NYG: Giants WR Darnell Mooney (knee) and G Francis Mauigoa (shoulder) returned to practice Wednesday after missing Sunday's game, per Jordan Raanan. (Jordan Raanan, Dec 23)
+- NYG: Giants CBs Deonte Banks (concussion) and Paulson Adebo (shoulder) and G Jon Runyan Jr. (ankle) did not practice Wednesday, and CB Greg Newsome was not in uniform, so his practice window has not been opened yet, per Jordan Raanan. (Jordan Raanan, Dec 23)
+- NYG: Giants QB Jaxson Dart was on the grass behind Wednesday's practice doing band work with a football in his hands and a black sleeve over his left leg, per Pat Leonard. (Pat Leonard, Dec 23)
+- ARI: The Cardinals are opening the practice window for S Dewey Wingard to return from injured reserve, per Darren Urban. (Darren Urban, Dec 23)
+- NE: The Patriots signed FB Jack Westover from the Commanders' practice squad to their 53-man roster, with Reggie Gilliam injured, per Doug Kyed and Mark Daniels. (Doug Kyed, Dec 23)
+- SF: The 49ers have not signed a kicker after working out three veterans Tuesday, and they re-signed LB Milo Eifler to the practice squad, per Matt Maiocco. (Matt Maiocco, Dec 23)
 - ATL: Falcons RB Bijan Robinson (knee) was not at Wednesday practice, while WR Drake London (concussion) was at practice, per Marc Raimondi. (Marc Raimondi, Dec 23)
-- DAL: Cowboys CB DaRon Bland's season is over because RB Tyler Goodson takes Dallas' final injured-reserve return spot, and coach Brian Schottenheimer said Goodson was ahead of Bland in his recovery, per Tommy Yarrish. (Tommy Yarrish, Dec 23)
-- TEN: Titans WR Wan'Dale Robinson rode through the locker room on a scooter with his right ankle in a boot, per Turron Davenport. (Turron Davenport, Dec 23)
-- CLE: Browns RB Quinshon Judkins (concussion) returned to practice Wednesday after missing two games, per Scott Petrak. CB Tyson Campbell, DT Maliek Collins, DT Mike Hall Jr., RT Tytus Howard, S Emmanuel McNeil-Warren, LB Quincy Williams and C Elgton Jenkins did not practice. (Scott Petrak, Dec 23)
-- KC: Chiefs C Creed Humphrey has a bone bruise and will not practice Wednesday, but coach Andy Reid said he should be OK for Sunday's game, per Pete Sweeney. DE Felix Anudike-Uzomah (dislocated elbow) and DT Omarr Norman-Lott (illness) also did not practice. (Pete Sweeney, Dec 23)
-- GB: Packers WR Christian Watson is dealing with a quad injury but practiced Wednesday before Green Bay flies to Chicago, per Matt Schneidman. (Matt Schneidman, Dec 23)
-- CHI: Bears coach Ben Johnson indicated TE Colston Loveland would likely be on a limited snap count if he plays Friday vs the Packers, per Kalshi Chicago. (Kalshi Chicago, Dec 23)
-- BAL: Ravens RT Roger Rosengarten is at practice and out of the concussion protocol, while CB Nate Wiggins (concussion), S Kyle Hamilton, OLB Mike Green, CB Marlon Humphrey and DL Calais Campbell were not seen at practice, per Brian Wacker. (Brian Wacker, Dec 23)
-- MIA: Dolphins RB Jaylen Wright (shoulder) wore a red non-contact jersey at Wednesday practice and RB Ollie Gordon II (ankle) was rehabbing, while WR Jalen Reagor, RG Jonah Savaiinaea, CB JuJu Brents and S Zayne Anderson did not practice, per David Furones and C. Isaiah Smalls II. (David Furones, Dec 23)
-- DAL: Cowboys CB Shavon Revel had surgery on his fractured finger and will take part in a mock game, with a potential chance to play Sunday, and CB Cobie Durant is still in the concussion protocol, coach Brian Schottenheimer said, per Tommy Yarrish. (Tommy Yarrish, Dec 23)
-- NE: Patriots FB Reggie Gilliam (wrist) will not practice Wednesday and is not expected to play against the Jets, coach Mike Vrabel said, per Mike Reiss. (Mike Reiss, Dec 23)
-- BUF: Bills OLB Greg Rousseau was on the practice field Wednesday, per Joe Buscaglia. (Joe Buscaglia, Dec 23)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
