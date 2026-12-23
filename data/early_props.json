@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Wed, Dec 23, 3:17 PM ET",
+ "asof": "Wed, Dec 23, 4:20 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -42,10 +42,10 @@
      "p": 0.429
     },
     {
-     "player": "Saquon Barkley",
-     "team": "PHI",
-     "pos": "RB",
-     "p": 0.392
+     "player": "Nico Collins",
+     "team": "HOU",
+     "pos": "WR",
+     "p": 0.379
     }
    ]
   },

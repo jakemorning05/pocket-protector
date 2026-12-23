@@ -13,7 +13,7 @@
    "seen": "2026-12-01"
   },
   "Joe Milton III": {
-   "note": "High ankle sprain; officially out for the rest of 2026. Tanner McKee starts the rest of the way.",
+   "note": "Ankle; placed on season-ending IR.",
    "seen": "2026-12-23"
   },
   "Josh Downs": {
@@ -33,8 +33,8 @@
    "seen": "2026-12-01"
   },
   "Mason Rudolph": {
-   "note": "Multi-week hamstring injury; Will Howard starts moving forward.",
-   "seen": "2026-12-22"
+   "note": "Severe hamstring; expected to miss the rest of the regular season, could return for the postseason.",
+   "seen": "2026-12-23"
   },
   "Shedeur Sanders": {
    "note": "Browns starting QB with Deshaun Watson out for the season (knee).",
@@ -381,7 +381,7 @@
    "seen": "2026-12-22"
   },
   "Chase Brown": {
-   "note": "Ankle; in uniform and went through warmups at Wednesday practice.",
+   "note": "Ankle; says he has a good shot at playing Saturday vs the Colts.",
    "seen": "2026-12-23"
   },
   "Tanner McKee": {
@@ -401,12 +401,12 @@
    "seen": "2026-12-22"
   },
   "Saquon Barkley": {
-   "note": "Stinger; estimated non-participant Monday.",
-   "seen": "2026-12-22"
+   "note": "Neck; placed on season-ending IR, out Thursday vs Houston.",
+   "seen": "2026-12-23"
   },
   "Davante Adams": {
-   "note": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
-   "seen": "2026-12-22"
+   "note": "Limited practice Wednesday; Rams will see how he handles it before deciding on Friday.",
+   "seen": "2026-12-23"
   },
   "Bijan Robinson": {
    "note": "Knee; not at Wednesday practice.",
@@ -441,7 +441,7 @@
    "seen": "2026-12-23"
   },
   "Trevor Lawrence": {
-   "note": "Still in the concussion protocol, but practicing Wednesday.",
+   "note": "Full participant Wednesday; on track to play Sunday night vs the Cowboys.",
    "seen": "2026-12-23"
   },
   "Vita Vea": {
@@ -501,7 +501,7 @@
    "seen": "2026-12-23"
   },
   "Christian Watson": {
-   "note": "Quad; practicing Wednesday.",
+   "note": "Quad; limited again Wednesday.",
    "seen": "2026-12-23"
   },
   "Roger Rosengarten": {
@@ -546,6 +546,18 @@
   },
   "Mason McCormick": {
    "note": "Returned to practice Wednesday but remains on IR.",
+   "seen": "2026-12-23"
+  },
+  "Travis Hunter": {
+   "note": "Thumb; did not practice Wednesday.",
+   "seen": "2026-12-23"
+  },
+  "Josh Jacobs": {
+   "note": "Finger, illness; limited again Wednesday.",
+   "seen": "2026-12-23"
+  },
+  "Jalen Carter": {
+   "note": "Neck; questionable for Thursday vs Houston.",
    "seen": "2026-12-23"
   }
  }
