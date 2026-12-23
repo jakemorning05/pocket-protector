@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 3:14 PM ET",
+ "asof": "Wed, Dec 23, 4:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -66,18 +66,20 @@
   "Keeanu Benton",
   "Hjalte Froholdt",
   "L.J. Collier",
-  "Jayden Williams"
+  "Jayden Williams",
+  "Saquon Barkley",
+  "Byron Young"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
-  "Joe Milton III": "High ankle sprain; officially out for the rest of 2026. Tanner McKee starts the rest of the way.",
+  "Joe Milton III": "Ankle; placed on season-ending IR.",
   "Josh Downs": "Traded from Indianapolis to Kansas City on Nov 10.",
   "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
   "Travis Etienne": "Activated from IR; first game since Week 3",
-  "Mason Rudolph": "Multi-week hamstring injury; Will Howard starts moving forward.",
+  "Mason Rudolph": "Severe hamstring; expected to miss the rest of the regular season, could return for the postseason.",
   "Shedeur Sanders": "Browns starting QB with Deshaun Watson out for the season (knee).",
   "Deshaun Watson": "Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero",
   "Mac Jones": "Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.",
@@ -164,13 +166,13 @@
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-  "Chase Brown": "Ankle; in uniform and went through warmups at Wednesday practice.",
+  "Chase Brown": "Ankle; says he has a good shot at playing Saturday vs the Colts.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
   "Amon-Ra St. Brown": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
-  "Saquon Barkley": "Stinger; estimated non-participant Monday.",
-  "Davante Adams": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
+  "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
+  "Davante Adams": "Limited practice Wednesday; Rams will see how he handles it before deciding on Friday.",
   "Bijan Robinson": "Knee; not at Wednesday practice.",
   "Drake London": "Concussion; limited Wednesday.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
@@ -179,7 +181,7 @@
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
   "Quinshon Judkins": "Concussion; returned to practice Wednesday after missing two games.",
   "Carnell Tate": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
-  "Trevor Lawrence": "Still in the concussion protocol, but practicing Wednesday.",
+  "Trevor Lawrence": "Full participant Wednesday; on track to play Sunday night vs the Cowboys.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
@@ -194,7 +196,7 @@
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Creed Humphrey": "Knee bone bruise; DNP Wednesday, Andy Reid says he should be OK Sunday.",
-  "Christian Watson": "Quad; practicing Wednesday.",
+  "Christian Watson": "Quad; limited again Wednesday.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
   "Joe Burrow": "At Wednesday practice throwing, but not in team stretch.",
@@ -205,9 +207,89 @@
   "Mike Evans": "Achilles; did not practice Wednesday.",
   "Deebo Samuel": "Shoulder; did not practice Wednesday.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
-  "Mason McCormick": "Returned to practice Wednesday but remains on IR."
+  "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
+  "Travis Hunter": "Thumb; did not practice Wednesday.",
+  "Josh Jacobs": "Finger, illness; limited again Wednesday.",
+  "Jalen Carter": "Neck; questionable for Thursday vs Houston."
  },
  "items": [
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "The Eagles placed RB Saquon Barkley, QB Joe Milton and DT Byron Young on injured reserve, ending their seasons, and signed RB A.J. Dillon, OLB Keyshawn James-Newby and DT Zion Wilson to the active roster, per the team and Adam Schefter.",
+   "src": "Philadelphia Eagles and Adam Schefter, Dec 23",
+   "url": "https://x.com/Eagles/status/2135845513241260136"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles game statuses for Thursday vs Houston: RB Saquon Barkley (neck), WR Darius Cooper (knee), QB Joe Milton (ankle), RB Will Shipley (abdomen), DT Byron Young (pectoral) and CB Riq Woolen (quad) are out, and DT Jalen Carter (neck), CB Jonathan Jones (ankle) and CB Kelee Ringo (hamstring) are questionable, per Dave Zangaro.",
+   "src": "Dave Zangaro, Dec 23",
+   "url": "https://x.com/DZangaroNBCS/status/2135842427608948856"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles WR DeVonta Smith (glute) and TE Dallas Goedert (shoulder) are not listed on the injury report for Week 16, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 23",
+   "url": "https://x.com/UnderdogNFL/status/2135842007767486555"
+  },
+  {
+   "team": "JAX",
+   "tag": "QB",
+   "text": "The Jaguars listed QB Trevor Lawrence as a full participant in Wednesday practice, putting him on track to play Sunday night against the Cowboys, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 23",
+   "url": "https://x.com/AdamSchefter/status/2135846398138671243"
+  },
+  {
+   "team": "PIT",
+   "tag": "QB",
+   "text": "Steelers QB Mason Rudolph is expected to miss the rest of the regular season with a severe hamstring injury, but could return for the postseason if there is one, per Gerry Dulac.",
+   "src": "Gerry Dulac, Dec 23",
+   "url": "https://x.com/gerrydulac/status/2135836190150668490"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars two-way star Travis Hunter (thumb) did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 23",
+   "url": "https://x.com/UnderdogNFL/status/2135846116994527242"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams WR Davante Adams was set for another limited practice Wednesday, the one real practice of the week, and the Rams will see how he makes it through to determine whether he can play Friday, per Nate Atkins.",
+   "src": "Nate Atkins, Dec 23",
+   "url": "https://x.com/NateAtkins_/status/2135833892921962695"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "The Rams are not expecting to have LB Omar Speights on Friday against the Seahawks, with his knee injury a giant uphill battle on the short week, per Nate Atkins.",
+   "src": "Nate Atkins, Dec 23",
+   "url": "https://x.com/NateAtkins_/status/2135834525100110086"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs (finger, illness) and WR Christian Watson (quad) were limited in practice again Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 23",
+   "url": "https://x.com/UnderdogNFL/status/2135837312819028267"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals RB Chase Brown (ankle) gave a positive report on his chances to play Saturday against the Colts, saying he has a good shot at playing, is progressing pretty well and feels confident about it, per Paul Dehner Jr.",
+   "src": "Paul Dehner Jr., Dec 23",
+   "url": "https://x.com/pauldehnerjr/status/2135835572740436049"
+  },
+  {
+   "team": "MIN",
+   "tag": "Roster",
+   "text": "Vikings TE Josh Oliver has been designated for return to practice, per the team.",
+   "src": "Minnesota Vikings, Dec 23",
+   "url": "https://x.com/Vikings/status/2135827795746172966"
+  },
   {
    "team": "SF",
    "tag": "Injury",
@@ -3647,9 +3729,9 @@
    "team": "GB",
    "pos": "WR",
    "game": "2026_16_GB_CHI",
-   "status": "Quad, practicing",
-   "note": "Dealing with a quad injury but practiced Wednesday.",
-   "src": "Matt Schneidman, Dec 23"
+   "status": "Quad, limited Wednesday",
+   "note": "Limited in practice again Wednesday ahead of Friday vs the Bears.",
+   "src": "Underdog NFL, Dec 23"
   },
   {
    "player": "Bucky Irving",
@@ -3683,9 +3765,9 @@
    "team": "CIN",
    "pos": "RB",
    "game": "2026_16_CIN_IND",
-   "status": "Ankle, in uniform Wednesday",
-   "note": "In uniform and went through warmups at Wednesday practice after earlier doubts about Saturday at Indianapolis.",
-   "src": "Charlie Goldsmith, Dec 23"
+   "status": "Ankle, good shot to play",
+   "note": "Said he has a good shot at playing Saturday at Indianapolis and feels confident about it.",
+   "src": "Paul Dehner Jr., Dec 23"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -3701,18 +3783,18 @@
    "team": "PHI",
    "pos": "RB",
    "game": "2026_16_HOU_PHI",
-   "status": "Stinger, Monday DNP",
-   "note": "Estimated non-participant Monday with a stinger ahead of Thursday night vs Houston.",
-   "src": "Pro Football Talk, Dec 21"
+   "status": "Season-ending IR",
+   "note": "Placed on injured reserve with a neck injury; season over.",
+   "src": "Eagles and Adam Schefter, Dec 23"
   },
   {
    "player": "Davante Adams",
    "team": "LA",
    "pos": "WR",
    "game": "2026_16_LA_SEA",
-   "status": "Practice window opening",
-   "note": "21-day practice window opening this week, with hope he plays Friday at Seattle.",
-   "src": "Ian Rapoport, Dec 21"
+   "status": "Limited Wednesday",
+   "note": "Another limited practice Wednesday; Rams will see how he handles it before deciding on Friday at Seattle.",
+   "src": "Nate Atkins, Dec 23"
   },
   {
    "player": "Bijan Robinson",
@@ -3755,9 +3837,9 @@
    "team": "JAX",
    "pos": "QB",
    "game": "2026_16_JAX_DAL",
-   "status": "Concussion protocol, practicing",
-   "note": "Still in the concussion protocol but practicing Wednesday as part of the progression.",
-   "src": "Mike Garafolo, Dec 23"
+   "status": "Full participant Wednesday",
+   "note": "Listed as a full participant Wednesday; on track to play Sunday night vs Dallas.",
+   "src": "Adam Schefter, Dec 23"
   }
  ]
 }
