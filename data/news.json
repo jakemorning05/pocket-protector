@@ -1,5 +1,5 @@
 {
- "asof": "Tue, Dec 22, 11:45 AM ET",
+ "asof": "Wed, Dec 23, 12:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -58,13 +58,16 @@
   "Mason Rudolph",
   "CJ Allen",
   "Grover Stewart",
-  "Cole Van Lanen"
+  "Cole Van Lanen",
+  "Vita Vea",
+  "Tristan Wirfs",
+  "Brandon Cisse"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
-  "Joe Milton III": "High ankle sprain that puts the rest of his season in jeopardy; Tanner McKee starts Thursday vs Houston.",
+  "Joe Milton III": "High ankle sprain; officially out for the rest of 2026. Tanner McKee starts the rest of the way.",
   "Josh Downs": "Traded from Indianapolis to Kansas City on Nov 10.",
   "Devin Singletary": "Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.",
   "Alvin Kamara": "Fewer carries with Travis Etienne back",
@@ -169,11 +172,113 @@
   "Kyler Gordon": "Hamstring strain; week to week, expected to miss Friday vs Green Bay.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
-  "Quinshon Judkins": "Concussion; expected to practice this week.",
-  "Carnell Tate": "Low-grade ankle sprain; week to week.",
-  "Trevor Lawrence": "Remains in the concussion protocol."
+  "Quinshon Judkins": "Concussion; slated to practice Wednesday, team hopeful he plays Sunday vs Baltimore.",
+  "Carnell Tate": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
+  "Trevor Lawrence": "Still in the concussion protocol, but practicing Wednesday.",
+  "Vita Vea": "Placed on injured reserve; season over.",
+  "Tristan Wirfs": "Placed on injured reserve; season over.",
+  "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
+  "Bucky Irving": "Absent from Wednesday practice; not placed on injured reserve.",
+  "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
+  "Colston Loveland": "Knee; back at practice and looked normal.",
+  "Brandon Cisse": "Ankle; out Friday, not going on IR.",
+  "Antoine Winfield Jr.": "Ankle; returned to practice for the first time in five weeks.",
+  "Alex Anzalone": "Did not practice Wednesday.",
+  "Shavon Revel": "Finger surgery Tuesday; still has a chance to play Sunday.",
+  "John Franklin-Myers": "Remains in the concussion protocol."
  },
  "items": [
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "The Buccaneers placed NT Vita Vea and OT Tristan Wirfs on injured reserve, ending both players' seasons, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 23",
+   "url": "https://x.com/AdamSchefter/status/2135775278232383604"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys TE Jake Ferguson underwent cleanup surgery on his left knee Wednesday, ending his season, per Todd Archer. Dallas is eliminated, so the team shut him down rather than push him back from the MCL/PCL injury he suffered Nov. 8.",
+   "src": "Todd Archer, Dec 23",
+   "url": "https://x.com/toddarcher/status/2135778356851360146"
+  },
+  {
+   "team": "PHI",
+   "tag": "QB",
+   "text": "Eagles QB Joe Milton III's season is over because of a high ankle sprain, per Ian Rapoport. He does not need surgery and is expected to recover quickly, but there is not enough time left in the season, so Tanner McKee starts the rest of the way.",
+   "src": "Ian Rapoport, Dec 23",
+   "url": "https://x.com/RapSheet/status/2135772874783023137"
+  },
+  {
+   "team": "JAX",
+   "tag": "QB",
+   "text": "Jaguars QB Trevor Lawrence is still in the concussion protocol but is practicing Wednesday as part of the progression, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 23",
+   "url": "https://x.com/MikeGarafolo/status/2135768277662261303"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers RB Bucky Irving was absent from Wednesday practice, but Tampa Bay did not place him on injured reserve when Vita Vea and Tristan Wirfs went on it, per Greg Auman.",
+   "src": "Greg Auman, Dec 23",
+   "url": "https://x.com/gregauman/status/2135783269996368160"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns coach Todd Monken said the team is hopeful RB Quinshon Judkins (concussion) returns Sunday vs Baltimore, and Judkins is slated to practice Wednesday, per Cleveland.com.",
+   "src": "Cleveland.com, Dec 23",
+   "url": "https://x.com/ceasterlingABJ/status/2135784248145813748"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Dolphins QB Malik Willis is dealing with a core injury affecting his groin, but coach Jeff Hafley said Willis will start Sunday vs the Chargers.",
+   "src": "Omar Kelly, Dec 23",
+   "url": "https://x.com/OmarKelly/status/2135773468591611909"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans WR Carnell Tate (low ankle sprain) did not practice Wednesday, and coach Robert Saleh called him iffy for Sunday vs the Raiders, per Jim Wyatt.",
+   "src": "Jim Wyatt, Dec 23",
+   "url": "https://x.com/jwyattsports/status/2135775998943912032"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears TE Colston Loveland (knee) is back at practice, and coach Ben Johnson said he looked normal, per the Chicago Sun-Times.",
+   "src": "Patrick Finley, Dec 23",
+   "url": "https://x.com/patrickfinley/status/2135780310386176292"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers CB Brandon Cisse (ankle) is out for Friday's game, though coach Matt LaFleur said he is not going on injured reserve and could return later in the regular season, per Rob Demovsky.",
+   "src": "Rob Demovsky, Dec 23",
+   "url": "https://x.com/RobDemovsky/status/2135779293443846366"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers S Antoine Winfield Jr. returned to practice for the first time in five weeks since his ankle injury, while LB Alex Anzalone did not practice Wednesday, per Pewter Report.",
+   "src": "Pewter Report, Dec 23",
+   "url": "https://x.com/PewterReport/status/2135783789779640679"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys CB Shavon Revel had finger surgery Tuesday but still has a chance to play Sunday, per Todd Archer.",
+   "src": "Todd Archer, Dec 23",
+   "url": "https://x.com/toddarcher/status/2135778356851360146"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans DT John Franklin-Myers remains in the concussion protocol, per Turron Davenport.",
+   "src": "Turron Davenport, Dec 23",
+   "url": "https://x.com/TDavenport_NFL/status/2135775653412606456"
+  },
   {
    "team": "ATL",
    "tag": "QB",
@@ -3727,6 +3832,33 @@
  "injury_week": 15,
  "watch": [
   {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "pos": "RB",
+   "game": "2026_16_TB_ATL",
+   "status": "DNP Wednesday, not on IR",
+   "note": "Absent from Wednesday practice, but not placed on injured reserve.",
+   "src": "Greg Auman, Dec 23"
+  },
+  {
+   "player": "Malik Willis",
+   "team": "MIA",
+   "pos": "QB",
+   "game": "2026_16_LAC_MIA",
+   "status": "Core/groin, starting Sunday",
+   "note": "Core injury affecting the groin, but set to start Sunday vs the Chargers.",
+   "src": "Omar Kelly, Dec 23"
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "pos": "TE",
+   "game": "2026_16_GB_CHI",
+   "status": "Knee, back at practice",
+   "note": "Back at practice Wednesday; coach said he looked normal.",
+   "src": "Patrick Finley, Dec 23"
+  },
+  {
    "player": "Chase Brown",
    "team": "CIN",
    "pos": "RB",
@@ -3785,27 +3917,27 @@
    "team": "CLE",
    "pos": "RB",
    "game": "2026_16_CLE_BAL",
-   "status": "Concussion, expected to practice",
-   "note": "Expected to practice this week after missing time with a concussion.",
-   "src": "NFL.com news roundup, Dec 21"
+   "status": "Concussion, hopeful for Sunday",
+   "note": "Slated to practice Wednesday; team hopeful he returns Sunday vs Baltimore.",
+   "src": "Cleveland.com, Dec 23"
   },
   {
    "player": "Carnell Tate",
    "team": "TEN",
    "pos": "WR",
    "game": "2026_16_TEN_LV",
-   "status": "Week to week, ankle",
-   "note": "Week to week with a low-grade ankle sprain.",
-   "src": "NFL.com news roundup, Dec 21"
+   "status": "Ankle, DNP, iffy for Sunday",
+   "note": "Low ankle sprain; did not practice Wednesday and is iffy for Sunday vs the Raiders.",
+   "src": "Jim Wyatt, Dec 23"
   },
   {
    "player": "Trevor Lawrence",
    "team": "JAX",
    "pos": "QB",
    "game": "2026_16_JAX_DAL",
-   "status": "Concussion protocol",
-   "note": "Remains in the concussion protocol as of Monday.",
-   "src": "NFL.com news roundup, Dec 21"
+   "status": "Concussion protocol, practicing",
+   "note": "Still in the concussion protocol but practicing Wednesday as part of the progression.",
+   "src": "Mike Garafolo, Dec 23"
   }
  ]
 }
