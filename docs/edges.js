@@ -72,7 +72,8 @@
 
   // ---- games ----
   function gameView(g) {
-    const th = gapPts, gaps = g.gaps.map((z) => Object.assign({}, z, { flag: Math.abs(z.pts) >= th - 1e-9 }));
+    const line = !!(g.model && g.model.vegas);   // the model went with the betting line: no view of its own, so no model lean
+    const th = gapPts, gaps = g.gaps.map((z) => Object.assign({}, z, { flag: Math.abs(z.pts) >= th - 1e-9 && !(line && z.kind === 'model') }));
     const flagged = gaps.filter((z) => z.flag), mflag = flagged.filter((z) => z.kind === 'model');
     let lean = null, check = false;
     if (mflag.length && g.p_away.model != null) {
@@ -97,7 +98,7 @@
     const chips = v.gaps.map((z) => '<span class="edchip' + (z.flag ? ' on' : '') + (z.kind === 'venue' ? ' venue' : '') + '">' + name[z.a] + ' vs ' + name[z.b] + ' ' + pts(z.pts) +
       (z.flag ? (z.kind === 'venue' ? ' · venue gap' : g.model_stale ? ' · model out of date' : ' · model lean') : '') + '</span>').join('');
     const vg = g.model && g.model.vegas ? '<p class="small muted">The model went with the betting line here (' + esc(g.model.vegas) + ')' +
-      (g.model.p_home_raw != null ? '; on its own it had ' + esc(g.away) + ' ' + pc(1 - g.model.p_home_raw) : '') + '.</p>' : '';
+      (g.model.p_home_raw != null ? '; on its own it had ' + esc(g.away) + ' ' + pc(1 - g.model.p_home_raw) : '') + '. So there’s no model lean on this game.</p>' : '';
     const lean = v.lean && v.check ? '<p class="edqbw"><b>Check the news: </b>our model and the market are ' + pts(Math.abs(v.lean.edge)) +
       ' pts apart on ' + esc(v.lean.team) + '. A gap this big usually means the model is missing something (an injury, a QB change), so it isn’t shown as a lean.</p>'
       : v.lean ? '<p class="edlean"><b>Model lean: ' + esc(v.lean.team) + '</b> at ' + (v.lean.vs === 'Kalshi ask' ? cents(v.lean.price) + ' Kalshi ask' : pc(v.lean.price) + ' (' + v.lean.vs + ')') +
