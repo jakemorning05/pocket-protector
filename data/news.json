@@ -3230,107 +3230,11 @@
  "injuries": [
   {
    "team": "ARI",
-   "name": "Carson Beck",
-   "pos": "QB",
-   "status": "Questionable",
-   "injury": "Back",
-   "snap": 1.0
-  },
-  {
-   "team": "ARI",
-   "name": "Wydett Williams Jr.",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.97
-  },
-  {
-   "team": "ARI",
    "name": "Michael Wilson",
    "pos": "WR",
    "status": "Out",
    "injury": "Fractured vertebra (late news)",
    "snap": 0.9
-  },
-  {
-   "team": "ATL",
-   "name": "DeMarcco Hellams",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Foot",
-   "snap": 0.81
-  },
-  {
-   "team": "ATL",
-   "name": "LaCale London",
-   "pos": "DT",
-   "status": "Questionable",
-   "injury": "Hip",
-   "snap": 0.54
-  },
-  {
-   "team": "BAL",
-   "name": "Nate Wiggins",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Concussion",
-   "snap": 0.84
-  },
-  {
-   "team": "BAL",
-   "name": "Mike Green",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Foot",
-   "snap": 0.75
-  },
-  {
-   "team": "BAL",
-   "name": "Trey Hendrickson",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Elbow",
-   "snap": 0.7
-  },
-  {
-   "team": "CAR",
-   "name": "Damien Lewis",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 1.0
-  },
-  {
-   "team": "CAR",
-   "name": "Jaycee Horn",
-   "pos": "CB",
-   "status": "Questionable",
-   "injury": "Quadricep",
-   "snap": 0.87
-  },
-  {
-   "team": "CAR",
-   "name": "Devin Lloyd",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Groin",
-   "snap": 0.75
-  },
-  {
-   "team": "CAR",
-   "name": "Patrick Jones II",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.65
-  },
-  {
-   "team": "CAR",
-   "name": "Darren Waller",
-   "pos": "TE",
-   "status": "Doubtful",
-   "injury": "Knee",
-   "snap": 0.52
   },
   {
    "team": "CHI",
@@ -3341,124 +3245,12 @@
    "snap": 0.74
   },
   {
-   "team": "CHI",
-   "name": "Austin Booker",
-   "pos": "DE",
-   "status": "Questionable",
-   "injury": "Oblique",
-   "snap": 0.64
-  },
-  {
-   "team": "CHI",
-   "name": "Colston Loveland",
-   "pos": "TE",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.63
-  },
-  {
-   "team": "CHI",
-   "name": "Clark Phillips III",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.56
-  },
-  {
-   "team": "CLE",
-   "name": "Quinshon Judkins",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Concussion",
-   "snap": 0.51
-  },
-  {
-   "team": "CLE",
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Concussion",
-   "snap": 0.51
-  },
-  {
-   "team": "DET",
-   "name": "Blake Miller",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.69
-  },
-  {
-   "team": "DET",
-   "name": "Thomas Harper",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.53
-  },
-  {
-   "team": "GB",
-   "name": "Brandon Cisse",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.67
-  },
-  {
-   "team": "HOU",
-   "name": "Henry To'oTo'o",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Hand",
-   "snap": 1.0
-  },
-  {
-   "team": "HOU",
-   "name": "Aireontae Ersery",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Groin",
-   "snap": 0.92
-  },
-  {
-   "team": "HOU",
-   "name": "Ed Ingram",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.68
-  },
-  {
-   "team": "HOU",
-   "name": "Jake Hansen",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Back",
-   "snap": 0.63
-  },
-  {
    "team": "IND",
    "name": "Daniel Jones",
    "pos": "QB",
    "status": "Out",
    "injury": "Released by the Colts (late news)",
    "snap": 1.0
-  },
-  {
-   "team": "JAX",
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Concussion",
-   "snap": 1.0
-  },
-  {
-   "team": "KC",
-   "name": "Jaylon Moore",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.88
   },
   {
    "team": "KC",
@@ -3477,78 +3269,6 @@
    "snap": 0.96
   },
   {
-   "team": "LA",
-   "name": "Josh Wallace",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.91
-  },
-  {
-   "team": "LA",
-   "name": "Myles Garrett",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.64
-  },
-  {
-   "team": "LAC",
-   "name": "Travis Burke",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "snap": 0.98
-  },
-  {
-   "team": "LAC",
-   "name": "Derwin James",
-   "pos": "S",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.94
-  },
-  {
-   "team": "LAC",
-   "name": "Daiyan Henley",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.82
-  },
-  {
-   "team": "LAC",
-   "name": "Tre Harris",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Back",
-   "snap": 0.64
-  },
-  {
-   "team": "LV",
-   "name": "Trey Zuhn III",
-   "pos": "C",
-   "status": "Questionable",
-   "injury": "Illness",
-   "snap": 1.0
-  },
-  {
-   "team": "LV",
-   "name": "Jack Bech",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Concussion",
-   "snap": 0.54
-  },
-  {
-   "team": "MIA",
-   "name": "Malik Willis",
-   "pos": "QB",
-   "status": "Questionable",
-   "injury": "Groin",
-   "snap": 1.0
-  },
-  {
    "team": "MIA",
    "name": "Zach Sieler",
    "pos": "DL",
@@ -3557,164 +3277,12 @@
    "snap": 0.83
   },
   {
-   "team": "MIA",
-   "name": "Dante Trader Jr.",
-   "pos": "S",
-   "status": "Doubtful",
-   "injury": "Groin",
-   "snap": 0.64
-  },
-  {
-   "team": "MIA",
-   "name": "Ollie Gordon II",
-   "pos": "RB",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.63
-  },
-  {
-   "team": "MIN",
-   "name": "T.J. Hockenson",
-   "pos": "TE",
-   "status": "Questionable",
-   "injury": "Chest",
-   "snap": 0.72
-  },
-  {
-   "team": "NE",
-   "name": "Tommy DeVito",
-   "pos": "QB",
-   "status": "Questionable",
-   "injury": "Chest",
-   "snap": 0.98
-  },
-  {
-   "team": "NE",
-   "name": "Drake Maye",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Fibula",
-   "snap": 0.66
-  },
-  {
-   "team": "NE",
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.51
-  },
-  {
-   "team": "NO",
-   "name": "Kaden Elliss",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 1.0
-  },
-  {
-   "team": "NO",
-   "name": "Tyler Shough",
-   "pos": "QB",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.97
-  },
-  {
-   "team": "NO",
-   "name": "Martin Emerson",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Shin",
-   "snap": 0.79
-  },
-  {
-   "team": "NO",
-   "name": "Pete Werner",
-   "pos": "LB",
-   "status": "Out",
-   "injury": "Hamstring",
-   "snap": 0.52
-  },
-  {
-   "team": "NYG",
-   "name": "Francis Mauigoa",
-   "pos": "T",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.98
-  },
-  {
-   "team": "NYG",
-   "name": "Darnell Mooney",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.52
-  },
-  {
-   "team": "PHI",
-   "name": "Drew Kendall",
-   "pos": "C",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.92
-  },
-  {
-   "team": "PHI",
-   "name": "Riq Woolen",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Quadricep",
-   "snap": 0.84
-  },
-  {
-   "team": "PHI",
-   "name": "Darius Cooper",
-   "pos": "WR",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.71
-  },
-  {
-   "team": "PHI",
-   "name": "Dallas Goedert",
-   "pos": "TE",
-   "status": "Out",
-   "injury": "Shoulder",
-   "snap": 0.62
-  },
-  {
    "team": "PIT",
    "name": "Aaron Rodgers",
    "pos": "QB",
    "status": "Out",
    "injury": "Released by the Steelers (late news)",
    "snap": 1.0
-  },
-  {
-   "team": "SEA",
-   "name": "Ty Okada",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.89
-  },
-  {
-   "team": "SEA",
-   "name": "Zach Charbonnet",
-   "pos": "RB",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.63
-  },
-  {
-   "team": "SEA",
-   "name": "Jarran Reed",
-   "pos": "DT",
-   "status": "Questionable",
-   "injury": "Toe",
-   "snap": 0.5
   },
   {
    "team": "SF",
@@ -3726,110 +3294,14 @@
   },
   {
    "team": "SF",
-   "name": "Deommodore Lenoir",
-   "pos": "CB",
-   "status": "Out",
-   "injury": "Knee",
-   "snap": 0.91
-  },
-  {
-   "team": "SF",
-   "name": "Dominick Puni",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.9
-  },
-  {
-   "team": "SF",
-   "name": "Dre Greenlaw",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Neck",
-   "snap": 0.83
-  },
-  {
-   "team": "SF",
-   "name": "Mike Evans",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Achilles",
-   "snap": 0.67
-  },
-  {
-   "team": "SF",
-   "name": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "snap": 0.54
-  },
-  {
-   "team": "SF",
    "name": "Gracen Halton",
    "pos": "DL",
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
-  },
-  {
-   "team": "TB",
-   "name": "Alex Anzalone",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Ankle",
-   "snap": 0.99
-  },
-  {
-   "team": "TB",
-   "name": "Antoine Winfield Jr.",
-   "pos": "S",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.79
-  },
-  {
-   "team": "TB",
-   "name": "Bucky Irving",
-   "pos": "RB",
-   "status": "Out",
-   "injury": "Ankle",
-   "snap": 0.75
-  },
-  {
-   "team": "TEN",
-   "name": "Peter Skoronski",
-   "pos": "G",
-   "status": "Questionable",
-   "injury": "Hamstring",
-   "snap": 0.93
-  },
-  {
-   "team": "TEN",
-   "name": "JC Latham",
-   "pos": "T",
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "snap": 0.88
-  },
-  {
-   "team": "WAS",
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "status": "Questionable",
-   "injury": "Knee",
-   "snap": 0.8
-  },
-  {
-   "team": "WAS",
-   "name": "Charles Omenihu",
-   "pos": "DE",
-   "status": "Out",
-   "injury": "Calf",
-   "snap": 0.65
   }
  ],
- "injury_week": 15,
+ "injury_week": 16,
  "watch": [
   {
    "player": "Bucky Irving",

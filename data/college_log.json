@@ -2615,7 +2615,11 @@
   "p": 0.569,
   "pick": "Miami (OH)",
   "line": 3.0,
-  "logged": "Sat Dec 19, 8:37 AM ET"
+  "logged": "Sat Dec 19, 8:37 AM ET",
+  "as": 9,
+  "hs": 28,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874410,
@@ -2627,7 +2631,11 @@
   "p": 0.615,
   "pick": "Georgia Southern",
   "line": -10.5,
-  "logged": "Sat Dec 19, 8:37 AM ET"
+  "logged": "Sat Dec 19, 8:37 AM ET",
+  "as": 13,
+  "hs": 21,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874411,
@@ -2639,7 +2647,11 @@
   "p": 0.702,
   "pick": "Washington",
   "line": -9.5,
-  "logged": "Sat Dec 19, 8:37 AM ET"
+  "logged": "Sat Dec 19, 8:37 AM ET",
+  "as": 23,
+  "hs": 41,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874412,
@@ -2712,5 +2724,65 @@
   "pick": "UNLV",
   "line": -2.5,
   "logged": "Mon Dec 21, 12:08 PM ET"
+ },
+ {
+  "id": 401874417,
+  "wk": 21,
+  "day": "2026-12-26",
+  "a": "Virginia",
+  "h": "Northwestern",
+  "m": 5.0,
+  "p": 0.627,
+  "pick": "Northwestern",
+  "line": -2.5,
+  "logged": "Wed Dec 23, 12:22 PM ET"
+ },
+ {
+  "id": 401874418,
+  "wk": 21,
+  "day": "2026-12-26",
+  "a": "James Madison",
+  "h": "Pittsburgh",
+  "m": -6.7,
+  "p": 0.332,
+  "pick": "James Madison",
+  "line": 4.5,
+  "logged": "Wed Dec 23, 12:22 PM ET"
+ },
+ {
+  "id": 401874419,
+  "wk": 21,
+  "day": "2026-12-26",
+  "a": "Illinois",
+  "h": "North Carolina",
+  "m": -1.7,
+  "p": 0.456,
+  "pick": "Illinois",
+  "line": -6.5,
+  "logged": "Wed Dec 23, 12:22 PM ET"
+ },
+ {
+  "id": 401874420,
+  "wk": 21,
+  "day": "2026-12-26",
+  "a": "Marshall",
+  "h": "Central Michigan",
+  "m": 1.8,
+  "p": 0.547,
+  "pick": "Central Michigan",
+  "line": 3.5,
+  "logged": "Wed Dec 23, 12:22 PM ET"
+ },
+ {
+  "id": 401874422,
+  "wk": 21,
+  "day": "2026-12-26",
+  "a": "Minnesota",
+  "h": "UCF",
+  "m": 2.2,
+  "p": 0.556,
+  "pick": "UCF",
+  "line": -3.0,
+  "logged": "Wed Dec 23, 12:22 PM ET"
  }
 ]

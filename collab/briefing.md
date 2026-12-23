@@ -1,4 +1,4 @@
-# Model briefing (updated Tue, Dec 22, 11:45 AM ET)
+# Model briefing (updated Wed, Dec 23, 12:19 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,22 +7,22 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 29% | 25% | -7.1 | +7.0 | 36.3 | 36.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 64% | 63% | +4.6 | -3.5 | 46.3 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 43% | 38% | -2.2 | +3.0 | 48.7 | 52.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 64% | 63% | +4.7 | -3.5 | 43.6 | 40.5 |
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 30% | 26% | -6.6 | +7.0 | 52.3 | 53.5 |
-| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 69% | 73% | +6.4 | -7.0 | 44.2 | 42.5 |
-| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 41.7 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 57% | +6.0 | -3.0 | 38.6 | 40.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 34% | -9.2 | +4.5 | 40.3 | 41.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 62% | 55% | +3.8 | -1.5 | 42.8 | 40.5 |
+| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 28% | 25% | -7.4 | +7.0 | 36.5 | 36.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.3 | -3.5 | 46.1 | 48.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 48.9 | 52.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 63% | +5.1 | -3.5 | 42.4 | 40.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 27% | -6.4 | +7.0 | 52.3 | 53.5 |
+| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 68% | 73% | +6.1 | -7.0 | 44.2 | 42.5 |
+| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 68% | 70% | +6.0 | -6.0 | 44.4 | 44.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 43% | -3.0 | +3.0 | 41.8 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 57% | +6.0 | -3.0 | 39.1 | 40.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 36% | -9.2 | +4.5 | 39.8 | 41.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.8 | -1.5 | 42.9 | 40.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 42% | 42% | -2.4 | +3.0 | 47.6 | 42.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 63% | 58% | +4.2 | -2.5 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 46.9 | 46.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 38% | -3.0 | +3.0 | 46.6 | 46.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.0 | +3.5 | 52.9 | 54.5 |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 78% | 69% | +9.8 | -5.5 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 78% | 69% | +9.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -34,7 +34,7 @@
 - Carson Wentz: Now Minnesota’s backup after the Kirk Cousins trade
 - Keenan Allen: Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now
 - Fernando Mendoza: Rookie takes over in Las Vegas after the Cousins trade
-- Joe Milton III: High ankle sprain that puts the rest of his season in jeopardy; Tanner McKee starts Thursday vs Houston.
+- Joe Milton III: High ankle sprain; officially out for the rest of 2026. Tanner McKee starts the rest of the way.
 - Josh Downs: Traded from Indianapolis to Kansas City on Nov 10.
 - Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
@@ -139,24 +139,35 @@
 - Kyler Gordon: Hamstring strain; week to week, expected to miss Friday vs Green Bay.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
 - Tyler Shough: Shoulder; will not play Week 16 vs Arizona.
-- Quinshon Judkins: Concussion; expected to practice this week.
-- Carnell Tate: Low-grade ankle sprain; week to week.
-- Trevor Lawrence: Remains in the concussion protocol.
+- Quinshon Judkins: Concussion; slated to practice Wednesday, team hopeful he plays Sunday vs Baltimore.
+- Carnell Tate: Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.
+- Trevor Lawrence: Still in the concussion protocol, but practicing Wednesday.
+- Vita Vea: Placed on injured reserve; season over.
+- Tristan Wirfs: Placed on injured reserve; season over.
+- Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
+- Bucky Irving: Absent from Wednesday practice; not placed on injured reserve.
+- Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
+- Colston Loveland: Knee; back at practice and looked normal.
+- Brandon Cisse: Ankle; out Friday, not going on IR.
+- Antoine Winfield Jr.: Ankle; returned to practice for the first time in five weeks.
+- Alex Anzalone: Did not practice Wednesday.
+- Shavon Revel: Finger surgery Tuesday; still has a chance to play Sunday.
+- John Franklin-Myers: Remains in the concussion protocol.
 
 ## Recent headlines
 
-- ATL: The Falcons are planning to start QB Daniel Jones on Sunday vs Tampa Bay, with Andy Dalton returning to the bench, so Atlanta will be on its fourth different starting QB this season, per Adam Schefter. (Adam Schefter, Dec 22)
-- CIN: Bengals RB Chase Brown suffered an ankle sprain that puts his availability for Saturday at Indianapolis in real doubt, though it is not a long-term injury, per Ian Rapoport. Samaje Perine would be next up for Cincinnati. (Ian Rapoport, Dec 22)
-- PHI: Eagles coach Nick Sirianni said QB Tanner McKee will start Thursday night vs Houston, per Adam Schefter. QB Joe Milton III sustained a high ankle sprain Saturday vs Seattle that puts the rest of his season in jeopardy. (Adam Schefter, Dec 22)
-- DET: Lions WR Amon-Ra St. Brown got good news on the tests for his rib injury, and there is even a chance he plays Monday night vs the Giants, per Ian Rapoport. The decision may go to game time. (Ian Rapoport, Dec 21)
-- IND: The Colts placed DT Grover Stewart and LB CJ Allen on injured reserve, per Adam Schefter. (Adam Schefter, Dec 22)
-- PHI: Eagles RB Saquon Barkley (stinger) was estimated as a non-participant Monday, along with QB Joe Milton III (ankle), per Pro Football Talk. (Pro Football Talk, Dec 21)
-- LA: The Rams will open WR Davante Adams' 21-day practice window this week, with hope that he plays Friday at Seattle, coach Sean McVay told reporters, per Ian Rapoport. Adams has been on injured reserve since hamstring surgery. (Ian Rapoport, Dec 21)
-- ATL: Falcons RB Bijan Robinson got good results from tests on his knee, but the knee is stiff and he is considered day to day, while WR Drake London is in the concussion protocol, per coach Kevin Stefanski via Ian Rapoport. (Ian Rapoport, Dec 21)
-- ARI: Cardinals coach Mike LaFleur made it official that QB Carson Beck will start Sunday at New Orleans, and QB Kedon Slovis (abdomen) will not practice Wednesday or Thursday, per Ian Rapoport. (Ian Rapoport, Dec 21)
-- PIT: Steelers coach Mike McCarthy said QB Mason Rudolph has a multi-week hamstring injury, so QB Will Howard will start moving forward, per Ian Rapoport. (Ian Rapoport, Dec 21)
-- CHI: Bears CB Kyler Gordon, who hurt his hamstring in warmups Saturday, is considered week to week and is expected to miss Friday's game vs Green Bay, though the injury is not major, per Ian Rapoport. (Ian Rapoport, Dec 21)
-- JAX: Jaguars OT Cole Van Lanen suffered a fractured ankle in Sunday's win over Houston and is having surgery, with hopes of returning at some point in the playoffs, per Ian Rapoport and Mike Garafolo. (Ian Rapoport, Dec 21)
+- TB: The Buccaneers placed NT Vita Vea and OT Tristan Wirfs on injured reserve, ending both players' seasons, per Adam Schefter. (Adam Schefter, Dec 23)
+- DAL: Cowboys TE Jake Ferguson underwent cleanup surgery on his left knee Wednesday, ending his season, per Todd Archer. Dallas is eliminated, so the team shut him down rather than push him back from the MCL/PCL injury he suffered Nov. 8. (Todd Archer, Dec 23)
+- PHI: Eagles QB Joe Milton III's season is over because of a high ankle sprain, per Ian Rapoport. He does not need surgery and is expected to recover quickly, but there is not enough time left in the season, so Tanner McKee starts the rest of the way. (Ian Rapoport, Dec 23)
+- JAX: Jaguars QB Trevor Lawrence is still in the concussion protocol but is practicing Wednesday as part of the progression, per Mike Garafolo. (Mike Garafolo, Dec 23)
+- TB: Buccaneers RB Bucky Irving was absent from Wednesday practice, but Tampa Bay did not place him on injured reserve when Vita Vea and Tristan Wirfs went on it, per Greg Auman. (Greg Auman, Dec 23)
+- CLE: Browns coach Todd Monken said the team is hopeful RB Quinshon Judkins (concussion) returns Sunday vs Baltimore, and Judkins is slated to practice Wednesday, per Cleveland.com. (Cleveland.com, Dec 23)
+- MIA: Dolphins QB Malik Willis is dealing with a core injury affecting his groin, but coach Jeff Hafley said Willis will start Sunday vs the Chargers. (Omar Kelly, Dec 23)
+- TEN: Titans WR Carnell Tate (low ankle sprain) did not practice Wednesday, and coach Robert Saleh called him iffy for Sunday vs the Raiders, per Jim Wyatt. (Jim Wyatt, Dec 23)
+- CHI: Bears TE Colston Loveland (knee) is back at practice, and coach Ben Johnson said he looked normal, per the Chicago Sun-Times. (Patrick Finley, Dec 23)
+- GB: Packers CB Brandon Cisse (ankle) is out for Friday's game, though coach Matt LaFleur said he is not going on injured reserve and could return later in the regular season, per Rob Demovsky. (Rob Demovsky, Dec 23)
+- TB: Buccaneers S Antoine Winfield Jr. returned to practice for the first time in five weeks since his ankle injury, while LB Alex Anzalone did not practice Wednesday, per Pewter Report. (Pewter Report, Dec 23)
+- DAL: Cowboys CB Shavon Revel had finger surgery Tuesday but still has a chance to play Sunday, per Todd Archer. (Todd Archer, Dec 23)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
