@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 23, 12:19 PM ET)
+# Model briefing (updated Wed, Dec 23, 1:18 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -133,13 +133,13 @@
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Stinger; estimated non-participant Monday.
 - Davante Adams: 21-day practice window opening this week, with hope he plays Friday at Seattle.
-- Bijan Robinson: Good test results on the knee, but stiff; day to day.
-- Drake London: In the concussion protocol.
+- Bijan Robinson: Knee; not at Wednesday practice.
+- Drake London: Concussion protocol; at practice Wednesday.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
 - Kyler Gordon: Hamstring strain; week to week, expected to miss Friday vs Green Bay.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
 - Tyler Shough: Shoulder; will not play Week 16 vs Arizona.
-- Quinshon Judkins: Concussion; slated to practice Wednesday, team hopeful he plays Sunday vs Baltimore.
+- Quinshon Judkins: Concussion; returned to practice Wednesday after missing two games.
 - Carnell Tate: Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.
 - Trevor Lawrence: Still in the concussion protocol, but practicing Wednesday.
 - Vita Vea: Placed on injured reserve; season over.
@@ -147,27 +147,33 @@
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
 - Bucky Irving: Absent from Wednesday practice; not placed on injured reserve.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
-- Colston Loveland: Knee; back at practice and looked normal.
+- Colston Loveland: Knee; back at practice, likely limited snap count if he plays Friday.
 - Brandon Cisse: Ankle; out Friday, not going on IR.
 - Antoine Winfield Jr.: Ankle; returned to practice for the first time in five weeks.
 - Alex Anzalone: Did not practice Wednesday.
 - Shavon Revel: Finger surgery Tuesday; still has a chance to play Sunday.
 - John Franklin-Myers: Remains in the concussion protocol.
+- DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
+- Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
+- Creed Humphrey: Knee bone bruise; DNP Wednesday, Andy Reid says he should be OK Sunday.
+- Christian Watson: Quad; practicing Wednesday.
+- Roger Rosengarten: Out of the concussion protocol and at practice.
+- Reggie Gilliam: Wrist; DNP Wednesday, not expected to play vs the Jets.
 
 ## Recent headlines
 
-- TB: The Buccaneers placed NT Vita Vea and OT Tristan Wirfs on injured reserve, ending both players' seasons, per Adam Schefter. (Adam Schefter, Dec 23)
-- DAL: Cowboys TE Jake Ferguson underwent cleanup surgery on his left knee Wednesday, ending his season, per Todd Archer. Dallas is eliminated, so the team shut him down rather than push him back from the MCL/PCL injury he suffered Nov. 8. (Todd Archer, Dec 23)
-- PHI: Eagles QB Joe Milton III's season is over because of a high ankle sprain, per Ian Rapoport. He does not need surgery and is expected to recover quickly, but there is not enough time left in the season, so Tanner McKee starts the rest of the way. (Ian Rapoport, Dec 23)
-- JAX: Jaguars QB Trevor Lawrence is still in the concussion protocol but is practicing Wednesday as part of the progression, per Mike Garafolo. (Mike Garafolo, Dec 23)
-- TB: Buccaneers RB Bucky Irving was absent from Wednesday practice, but Tampa Bay did not place him on injured reserve when Vita Vea and Tristan Wirfs went on it, per Greg Auman. (Greg Auman, Dec 23)
-- CLE: Browns coach Todd Monken said the team is hopeful RB Quinshon Judkins (concussion) returns Sunday vs Baltimore, and Judkins is slated to practice Wednesday, per Cleveland.com. (Cleveland.com, Dec 23)
-- MIA: Dolphins QB Malik Willis is dealing with a core injury affecting his groin, but coach Jeff Hafley said Willis will start Sunday vs the Chargers. (Omar Kelly, Dec 23)
-- TEN: Titans WR Carnell Tate (low ankle sprain) did not practice Wednesday, and coach Robert Saleh called him iffy for Sunday vs the Raiders, per Jim Wyatt. (Jim Wyatt, Dec 23)
-- CHI: Bears TE Colston Loveland (knee) is back at practice, and coach Ben Johnson said he looked normal, per the Chicago Sun-Times. (Patrick Finley, Dec 23)
-- GB: Packers CB Brandon Cisse (ankle) is out for Friday's game, though coach Matt LaFleur said he is not going on injured reserve and could return later in the regular season, per Rob Demovsky. (Rob Demovsky, Dec 23)
-- TB: Buccaneers S Antoine Winfield Jr. returned to practice for the first time in five weeks since his ankle injury, while LB Alex Anzalone did not practice Wednesday, per Pewter Report. (Pewter Report, Dec 23)
-- DAL: Cowboys CB Shavon Revel had finger surgery Tuesday but still has a chance to play Sunday, per Todd Archer. (Todd Archer, Dec 23)
+- ATL: Falcons RB Bijan Robinson (knee) was not at Wednesday practice, while WR Drake London (concussion) was at practice, per Marc Raimondi. (Marc Raimondi, Dec 23)
+- DAL: Cowboys CB DaRon Bland's season is over because RB Tyler Goodson takes Dallas' final injured-reserve return spot, and coach Brian Schottenheimer said Goodson was ahead of Bland in his recovery, per Tommy Yarrish. (Tommy Yarrish, Dec 23)
+- TEN: Titans WR Wan'Dale Robinson rode through the locker room on a scooter with his right ankle in a boot, per Turron Davenport. (Turron Davenport, Dec 23)
+- CLE: Browns RB Quinshon Judkins (concussion) returned to practice Wednesday after missing two games, per Scott Petrak. CB Tyson Campbell, DT Maliek Collins, DT Mike Hall Jr., RT Tytus Howard, S Emmanuel McNeil-Warren, LB Quincy Williams and C Elgton Jenkins did not practice. (Scott Petrak, Dec 23)
+- KC: Chiefs C Creed Humphrey has a bone bruise and will not practice Wednesday, but coach Andy Reid said he should be OK for Sunday's game, per Pete Sweeney. DE Felix Anudike-Uzomah (dislocated elbow) and DT Omarr Norman-Lott (illness) also did not practice. (Pete Sweeney, Dec 23)
+- GB: Packers WR Christian Watson is dealing with a quad injury but practiced Wednesday before Green Bay flies to Chicago, per Matt Schneidman. (Matt Schneidman, Dec 23)
+- CHI: Bears coach Ben Johnson indicated TE Colston Loveland would likely be on a limited snap count if he plays Friday vs the Packers, per Kalshi Chicago. (Kalshi Chicago, Dec 23)
+- BAL: Ravens RT Roger Rosengarten is at practice and out of the concussion protocol, while CB Nate Wiggins (concussion), S Kyle Hamilton, OLB Mike Green, CB Marlon Humphrey and DL Calais Campbell were not seen at practice, per Brian Wacker. (Brian Wacker, Dec 23)
+- MIA: Dolphins RB Jaylen Wright (shoulder) wore a red non-contact jersey at Wednesday practice and RB Ollie Gordon II (ankle) was rehabbing, while WR Jalen Reagor, RG Jonah Savaiinaea, CB JuJu Brents and S Zayne Anderson did not practice, per David Furones and C. Isaiah Smalls II. (David Furones, Dec 23)
+- DAL: Cowboys CB Shavon Revel had surgery on his fractured finger and will take part in a mock game, with a potential chance to play Sunday, and CB Cobie Durant is still in the concussion protocol, coach Brian Schottenheimer said, per Tommy Yarrish. (Tommy Yarrish, Dec 23)
+- NE: Patriots FB Reggie Gilliam (wrist) will not practice Wednesday and is not expected to play against the Jets, coach Mike Vrabel said, per Mike Reiss. (Mike Reiss, Dec 23)
+- BUF: Bills OLB Greg Rousseau was on the practice field Wednesday, per Joe Buscaglia. (Joe Buscaglia, Dec 23)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
