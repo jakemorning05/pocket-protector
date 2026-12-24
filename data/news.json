@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 7:19 PM ET",
+ "asof": "Wed, Dec 23, 8:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -206,7 +206,7 @@
   "Joe Burrow": "Ribs; limited at Wednesday practice.",
   "Maxx Crosby": "Shoulder; did not practice Wednesday.",
   "Darnell Mooney": "Knee; returned to practice Wednesday.",
-  "Deonte Banks": "Concussion; did not practice Wednesday.",
+  "Deonte Banks": "Concussion; not on the field Wednesday, Harbaugh says none of the sidelined guys is long term.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
   "Mike Evans": "Achilles; did not practice Wednesday.",
   "Deebo Samuel": "Shoulder; did not practice Wednesday.",
@@ -230,9 +230,32 @@
   "Josh Oliver": "Biceps; limited in his first practice back.",
   "Myles Garrett": "Knee; remained out of practice Wednesday ahead of Friday vs Seattle.",
   "Omar Speights": "Knee; out of practice again Wednesday, Rams not expecting him Friday.",
-  "Treylon Burks": "Quad; did not practice Wednesday, long shot for Saturday."
+  "Treylon Burks": "Quad; did not practice Wednesday, long shot for Saturday.",
+  "Greg Newsome II": "Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said \"we shall see Monday\" vs the Lions.",
+  "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day."
  },
  "items": [
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants CB Greg Newsome II (ankle) worked on the side with trainers Wednesday, the first day he was eligible to come off injured reserve after missing four games, and said \"as long as I keep checking boxes, as I've been doing this week, we shall see Monday\" about playing vs the Lions, per Ryan Dunleavy of the NY Post.",
+   "src": "Ryan Dunleavy, NY Post, Dec 23",
+   "url": "https://x.com/rydunleavy/status/2135903899387416972"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants LG Jon Runyan Jr. (ankle) worked on the side with trainers Wednesday and said he feels \"pretty decent\" compared to Monday and Tuesday and is \"taking it day by day\" ahead of Monday night vs the Lions. If Mauigoa plays and Runyan does not, Josh Sills could slide from right guard to left guard, per Ryan Dunleavy of the NY Post.",
+   "src": "Ryan Dunleavy, NY Post, Dec 23",
+   "url": "https://x.com/rydunleavy/status/2135903899387416972"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants CBs Deonte Banks (concussion) and Paulson Adebo (shoulder) were not on the field Wednesday, and coach John Harbaugh said the sidelined players \"could make it back for this week, or they might not,\" adding that \"none of [them] is long term\" and nothing will extend past the next week or so, per Ryan Dunleavy of the NY Post. TE Chris Manhertz also worked on the side with trainers.",
+   "src": "Ryan Dunleavy, NY Post, Dec 23",
+   "url": "https://x.com/rydunleavy/status/2135903899387416972"
+  },
   {
    "team": "DET",
    "tag": "Injury",
