@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Wed, Dec 23, 9:16 PM ET",
+ "asof": "Thu, Dec 24, 12:20 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -328,16 +328,16 @@
      "games": 14
     },
     {
-     "player": "Tyler Allgeier",
+     "player": "Reggie Virgil",
      "team": "ARI",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 40.5,
-     "proj": 57.0,
-     "p_over": 0.666,
-     "conf": 0.583,
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 29.5,
+     "proj": 47.4,
+     "p_over": 0.643,
+     "conf": 0.572,
      "side": "Over",
-     "games": 14
+     "games": 5
     }
    ],
    "td": [
@@ -454,10 +454,10 @@
      "p": 0.589
     },
     {
-     "player": "Zay Flowers",
-     "team": "BAL",
-     "pos": "WR",
-     "p": 0.333
+     "player": "Quinshon Judkins",
+     "team": "CLE",
+     "pos": "RB",
+     "p": 0.337
     }
    ]
   },
@@ -491,6 +491,18 @@
      "conf": 0.567,
      "side": "Over",
      "games": 11
+    },
+    {
+     "player": "Ollie Gordon II",
+     "team": "MIA",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 69.5,
+     "proj": 59.5,
+     "p_over": 0.369,
+     "conf": 0.566,
+     "side": "Under",
+     "games": 11
     }
    ],
    "td": [
@@ -501,10 +513,10 @@
      "p": 0.382
     },
     {
-     "player": "Ladd McConkey",
-     "team": "LAC",
-     "pos": "WR",
-     "p": 0.291
+     "player": "Ollie Gordon II",
+     "team": "MIA",
+     "pos": "RB",
+     "p": 0.353
     }
    ]
   },
@@ -601,16 +613,16 @@
    ],
    "td": [
     {
+     "player": "Bucky Irving",
+     "team": "TB",
+     "pos": "RB",
+     "p": 0.603
+    },
+    {
      "player": "Bijan Robinson",
      "team": "ATL",
      "pos": "RB",
      "p": 0.474
-    },
-    {
-     "player": "Sean Tucker",
-     "team": "TB",
-     "pos": "RB",
-     "p": 0.419
     }
    ]
   },

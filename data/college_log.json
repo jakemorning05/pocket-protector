@@ -2663,7 +2663,11 @@
   "p": 0.514,
   "pick": "Jacksonville State",
   "line": 3.0,
-  "logged": "Sun Dec 20, 8:38 AM ET"
+  "logged": "Sun Dec 20, 8:38 AM ET",
+  "as": 31,
+  "hs": 25,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874413,
@@ -2675,7 +2679,11 @@
   "p": 0.399,
   "pick": "UTSA",
   "line": -9.5,
-  "logged": "Sun Dec 20, 8:38 AM ET"
+  "logged": "Sun Dec 20, 8:38 AM ET",
+  "as": 7,
+  "hs": 31,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401915245,
@@ -2687,7 +2695,11 @@
   "p": 0.726,
   "pick": "Oregon State",
   "line": -1.5,
-  "logged": "Sun Dec 20, 8:38 AM ET"
+  "logged": "Sun Dec 20, 8:38 AM ET",
+  "as": 50,
+  "hs": 35,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874414,
@@ -2699,7 +2711,11 @@
   "p": 0.604,
   "pick": "New Mexico",
   "line": 3.0,
-  "logged": "Sun Dec 20, 2:42 PM ET"
+  "logged": "Sun Dec 20, 2:42 PM ET",
+  "as": 20,
+  "hs": 34,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874415,

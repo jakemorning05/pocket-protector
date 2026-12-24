@@ -3958,6 +3958,30 @@
    "snap": 0.74
   },
   {
+   "team": "HOU",
+   "name": "Henry To'oTo'o",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Hand",
+   "snap": 0.92
+  },
+  {
+   "team": "HOU",
+   "name": "Tommy Togiai",
+   "pos": "DT",
+   "status": "Out",
+   "injury": "Hip",
+   "snap": 0.73
+  },
+  {
+   "team": "HOU",
+   "name": "Ed Ingram",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.68
+  },
+  {
    "team": "IND",
    "name": "Daniel Jones",
    "pos": "QB",
@@ -3988,6 +4012,46 @@
    "status": "Out",
    "injury": "Season-ending biceps surgery (late news)",
    "snap": 0.83
+  },
+  {
+   "team": "PHI",
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.88
+  },
+  {
+   "team": "PHI",
+   "name": "Riq Woolen",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Quadricep",
+   "snap": 0.84
+  },
+  {
+   "team": "PHI",
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.71
+  },
+  {
+   "team": "PHI",
+   "name": "Jalen Carter",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Neck",
+   "snap": 0.56
+  },
+  {
+   "team": "PHI",
+   "name": "Byron Young",
+   "pos": "DT",
+   "status": "Out",
+   "injury": "Pectoral",
+   "snap": 0.52
   },
   {
    "team": "PIT",

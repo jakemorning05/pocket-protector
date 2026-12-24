@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 23, 8:17 PM ET)
+# Model briefing (updated Thu, Dec 24, 12:17 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,22 +7,22 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 29% | 25% | -7.1 | +7.0 | 35.8 | 35.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 44.4 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 49.3 | 52.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 41.7 | 40.5 |
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 26% | -6.4 | +7.0 | 52.3 | 53.5 |
+| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 38.3 | 35.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.0 | 48.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 48.5 | 52.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 43.0 | 38.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 24% | -6.4 | +7.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 41% | -3.0 | +3.0 | 41.7 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 58% | +6.0 | -3.0 | 39.5 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 35% | -9.2 | +4.5 | 40.2 | 41.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 56% | +3.8 | -2.5 | 41.8 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 42% | 42% | -2.4 | +3.0 | 47.6 | 42.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 41% | -3.0 | +3.0 | 41.5 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 58% | +6.7 | -3.0 | 37.8 | 41.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 25% | 35% | -8.7 | +4.5 | 39.8 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 41.7 | 41.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 41% | 42% | -3.0 | +3.0 | 47.6 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 38% | -3.0 | +3.0 | 45.7 | 47.5 |
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 36% | -3.0 | +3.5 | 52.9 | 54.5 |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 78% | 70% | +9.8 | -6.0 | 52.0 | 50.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 38% | -3.0 | +3.0 | 46.0 | 47.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 54.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 78% | 71% | +9.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -47,7 +47,7 @@
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; no game designation for Kansas City.
 - Carson Beck: Starts Sunday at New Orleans.
-- David Bailey: Knee MRI encouraging; not expected to miss time
+- David Bailey: Hamstring; limited again Thursday, Glenn feels good about Sunday.
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Jaycee Horn: Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.
 - Derrick Harmon: Placed on IR (foot)
@@ -108,7 +108,7 @@
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
-- Ollie Gordon II: Ankle; out for Sunday vs Chicago, per Schefter.
+- Ollie Gordon II: Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
 - Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
@@ -133,8 +133,8 @@
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
 - Davante Adams: Ruled out for Friday night at Seattle.
-- Bijan Robinson: Knee; not at Wednesday practice.
-- Drake London: Concussion; limited Wednesday.
+- Bijan Robinson: Knee; not at Thursday practice, a day after missing Wednesday.
+- Drake London: Concussion; at practice again Thursday.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
 - Kyler Gordon: Hamstring strain; week to week, expected to miss Friday vs Green Bay.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
@@ -145,12 +145,12 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Bucky Irving: Personal, ankle; DNP Wednesday.
+- Bucky Irving: Personal, ankle; removed retirement post from Instagram, but not at Thursday practice.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; full participant Wednesday, on track to play Friday vs the Packers.
 - Brandon Cisse: Ankle; ruled out, did not practice Wednesday.
-- Antoine Winfield Jr.: Ankle; returned to practice for the first time in five weeks.
-- Alex Anzalone: Did not practice Wednesday.
+- Antoine Winfield Jr.: Ankle; continued to practice Thursday.
+- Alex Anzalone: Working on the side Thursday, still in play for Sunday.
 - Shavon Revel: Finger surgery Tuesday; still has a chance to play Sunday.
 - John Franklin-Myers: Remains in the concussion protocol.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -177,7 +177,7 @@
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Stefon Diggs: Knee, foot; limited Wednesday.
 - L'Jarius Sneed: Limited in practice Wednesday.
-- Pat Freiermuth: Knee; did not practice Wednesday.
+- Pat Freiermuth: Knee; returning to practice in some capacity Thursday, McCarthy not too concerned.
 - Nick Herbig: Ribs; did not practice Wednesday.
 - Alex Singleton: Ankle; out of practice a second straight day.
 - Quenton Nelson: Knee; returned to limited practice Wednesday.
@@ -189,21 +189,22 @@
 - Treylon Burks: Quad; did not practice Wednesday, long shot for Saturday.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
 - Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
+- Jaylen Wright: Shoulder; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
 
 ## Recent headlines
 
+- ATL: Falcons WR Drake London (concussion) was at practice again Thursday, while RB Bijan Robinson (knee) was not, per Daniel Flick. Marc Raimondi also said he had not spotted Bijan during the media viewing period of practice, a day after Bijan was not at Wednesday practice. (Daniel Flick and Marc Raimondi, Dec 24)
+- TB: Buccaneers RB Bucky Irving removed his retirement post from Instagram, changed his profile picture to a photo of himself in a Bucs uniform, refollowed his teammates and posted "Rainy days don't last forever" on his story, per Ari Meirov. He was still not at Thursday practice, per Pewter Report. (Ari Meirov and Pewter Report, Dec 24)
+- PIT: Steelers coach Mike McCarthy said he is not too concerned about TE Pat Freiermuth's knee injury that forced him to miss practice Wednesday, saying "He doesn't seem concerned about it, so I'm not concerned about it," and Freiermuth will return to practice in some capacity Thursday, per Nick Farabaugh. (Nick Farabaugh, Dec 24)
+- MIA: Dolphins RBs Ollie Gordon II (ankle) and Jaylen Wright (shoulder) will both be limited at practice Thursday and are "hopeful" to play Sunday vs the Chargers, per coach Jeff Hafley. CB Juju Brents will be limited, but S Zayne Anderson will not be able to practice, per Marcel Louis-Jacques. (Marcel Louis-Jacques, Dec 24)
+- MIA: Dolphins rookie Trey Moore, who broke his ankle in the preseason, is expected to make his debut Sunday vs the Chargers, per Omar Kelly. (Omar Kelly, Dec 24)
+- NYJ: Jets rookie EDGE David Bailey (hamstring) will be limited again in practice Thursday, per coach Aaron Glenn, who added that he feels good about Bailey's availability for Sunday, per Rich Cimini. (Rich Cimini, Dec 24)
+- TB: Buccaneers S Antoine Winfield Jr. continued to practice Thursday, while LB Alex Anzalone was only working on the side but is still in play for Sunday, per Greg Auman. Pewter Report said Anzalone ran individually on a separate field. (Greg Auman and Pewter Report, Dec 24)
+- DEN: Five Broncos have been hit with illness ahead of their Christmas Day game against the Bills, per Jeff Legwold: DL Eyioma Uwazurike, S JL Skinner, DL D.J. Jones, DL Tyler Onyedim and DL Malcolm Roach, per Sleeper NFL. (Jeff Legwold via Adam Schefter and Sleeper NFL, Dec 24)
 - NYG: Giants CB Greg Newsome II (ankle) worked on the side with trainers Wednesday, the first day he was eligible to come off injured reserve after missing four games, and said "as long as I keep checking boxes, as I've been doing this week, we shall see Monday" about playing vs the Lions, per Ryan Dunleavy of the NY Post. (Ryan Dunleavy, NY Post, Dec 23)
 - NYG: Giants LG Jon Runyan Jr. (ankle) worked on the side with trainers Wednesday and said he feels "pretty decent" compared to Monday and Tuesday and is "taking it day by day" ahead of Monday night vs the Lions. If Mauigoa plays and Runyan does not, Josh Sills could slide from right guard to left guard, per Ryan Dunleavy of the NY Post. (Ryan Dunleavy, NY Post, Dec 23)
 - NYG: Giants CBs Deonte Banks (concussion) and Paulson Adebo (shoulder) were not on the field Wednesday, and coach John Harbaugh said the sidelined players "could make it back for this week, or they might not," adding that "none of [them] is long term" and nothing will extend past the next week or so, per Ryan Dunleavy of the NY Post. TE Chris Manhertz also worked on the side with trainers. (Ryan Dunleavy, NY Post, Dec 23)
 - DET: Lions WR Amon-Ra St. Brown said he feels a lot better now than he did initially after hurting his ribs Sunday against Minnesota, his second rib injury this season, and he wants to play Monday night vs the Giants, but said it is too early in the week to know for sure, per Colton Pouncy of The Athletic. (Around The NFL / The Athletic, Dec 23)
-- LA: Rams OLB Myles Garrett (knee) remained out of practice Wednesday ahead of Friday vs Seattle, and he has had just one full practice this season, back in Week 1. LB Omar Speights (knee) was out again, while CB Josh Wallace (hamstring), OLB Byron Young (thigh) and TE Tyler Higbee (rest) returned to full participation, per Pro Football Talk. (Pro Football Talk, Dec 23)
-- JAX: Jaguars WR Parker Washington (shoulder) is practicing in full for Week 16 against the Cowboys and appears to have made it through his first game back without a setback, per Rotoworld. (Rotoworld, Dec 23)
-- WAS: Commanders Wednesday injury report for Saturday vs the Vikings: WR Treylon Burks (quad), S Quan Martin (groin) and DE Charles Omenihu (calf) did not practice, down from seven DNPs Tuesday. WR Stefon Diggs (knee/foot), G Sam Cosmi (ankle/knee), LB Frankie Luvu (ankle/hand) and CB Amik Robertson (ankle) moved up to limited, WR Antonio Williams (knee) was limited, and QB Jayden Daniels (left elbow/right finger) practiced in full, per Sleeper Commanders. (Sleeper Commanders, Dec 23)
-- ARI: Cardinals rookie LB Karson Sharar (concussion) did not practice Wednesday, while LB Cody Simon (shoulder), WR Ke'Shawn Williams (knee) and S Wydett Williams Jr. (knee) were limited ahead of Sunday vs the Saints, per the team. (Arizona Cardinals, Dec 23)
-- MIA: The Dolphins signed inside linebacker Liam Anderson to the practice squad, per Aaron Wilson. (Aaron Wilson, Dec 23)
-- LA: The Rams have ruled out WR Davante Adams for Friday night's game at Seattle, with Ian Rapoport noting the turnaround was just too quick. (Adam Schefter and Ian Rapoport, Dec 23)
-- LV: Raiders TE Brock Bowers (ankle) was limited at Wednesday practice, while TE Michael Mayer (knee), S Jeremy Chinn (back), DE Maxx Crosby (shoulder) and DT Folorunso Fatukasi (knee/elbow) did not practice ahead of Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 23)
-- PIT: Steelers TE Pat Freiermuth (knee), LB Nick Herbig (ribs) and CB Sean Murphy-Bunting (quad) did not practice Wednesday, and K Chris Boswell (back) was limited, while QB Mason Rudolph (hamstring) sat out and T.J. Watt, Cameron Heyward, Jalen Ramsey, Michael Pittman Jr. and Darnell Washington got rest days ahead of the Panthers, per the team. (Steelers Depot, Dec 23)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
