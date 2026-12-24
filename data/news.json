@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 24, 2:21 PM ET",
+ "asof": "Thu, Dec 24, 3:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -83,7 +83,10 @@
   "Buddy Johnson",
   "Clark Phillips III",
   "Kamal Hadden",
-  "Collin Oliver"
+  "Collin Oliver",
+  "Swayze Bozeman",
+  "Cedric Johnson",
+  "Justin Walley"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -115,7 +118,7 @@
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Kedon Slovis": "Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.",
-  "Jeremiyah Love": "Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.",
+  "Jeremiyah Love": "Activated from injured reserve to the 53-man roster; out at practice Thursday.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
@@ -181,9 +184,9 @@
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-  "Chase Brown": "Left ankle; questionable vs the Colts, but Zac Taylor feels good about him playing.",
+  "Chase Brown": "Left ankle; full participant Thursday, questionable at the Colts.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
-  "Amon-Ra St. Brown": "Ribs; feels a lot better, but too early in the week to know if he plays Monday night vs the Giants.",
+  "Amon-Ra St. Brown": "Ribs; not seen during the open portion of Thursday's practice.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -196,7 +199,7 @@
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
   "Quinshon Judkins": "Concussion; gearing up to face the Ravens after missing two games.",
   "Carnell Tate": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
-  "Trevor Lawrence": "Practiced a second straight day Thursday; no word yet on clearing the concussion protocol.",
+  "Trevor Lawrence": "Cleared the concussion protocol; will start Sunday night at Dallas.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
@@ -214,7 +217,7 @@
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
-  "Joe Burrow": "Ribs; good to go vs the Colts.",
+  "Joe Burrow": "Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.",
   "Maxx Crosby": "Shoulder; did not practice Wednesday.",
   "Darnell Mooney": "Knee; returned to practice Wednesday.",
   "Deonte Banks": "Concussion; not on the field Wednesday, Harbaugh says none of the sidelined guys is long term.",
@@ -231,13 +234,13 @@
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Stefon Diggs": "Knee, foot; limited Wednesday.",
-  "L'Jarius Sneed": "Limited in practice Wednesday.",
-  "Pat Freiermuth": "Knee; not in jersey Thursday, worked off to the side.",
-  "Nick Herbig": "Ribs; did not practice Wednesday.",
+  "L'Jarius Sneed": "Limited in practice Thursday.",
+  "Pat Freiermuth": "Knee and hamstring; officially did not practice Thursday, worked off to the side.",
+  "Nick Herbig": "Ribs; did not practice Thursday.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
   "Quenton Nelson": "Knee; returned to limited practice Wednesday.",
   "Josh Jobe": "Knee; out of practice a second day, seems likely to miss Friday vs the Rams.",
-  "Justin Walley": "Concussion; missed practice again, looks almost certain to be ruled out Saturday.",
+  "Justin Walley": "Concussion; ruled out Saturday vs the Bengals.",
   "Josh Oliver": "Biceps; limited in his first practice back.",
   "Myles Garrett": "Knee; remained out of practice Wednesday ahead of Friday vs Seattle.",
   "Omar Speights": "Knee; out of practice again Wednesday, Rams not expecting him Friday.",
@@ -255,9 +258,86 @@
   "Rhamondre Stevenson": "Knee; did not practice Thursday.",
   "TreVeyon Henderson": "Illness; not spotted at practice Thursday, second straight day.",
   "Darren Waller": "Knee; not in uniform during the stretching period Thursday.",
-  "Damien Lewis": "Ankle; not in uniform during the stretching period Thursday."
+  "Damien Lewis": "Ankle; not in uniform during the stretching period Thursday.",
+  "Jalen Coker": "Quad; added to Thursday's injury report as a did not practice.",
+  "Jonathan Allen": "Rest; questionable Saturday at the Colts.",
+  "Swayze Bozeman": "Neck; ruled out Saturday at the Colts.",
+  "Cedric Johnson": "Shoulder; ruled out Saturday at the Colts.",
+  "Akeem Davis-Gaither": "Knee; questionable Saturday vs the Bengals after a full Thursday practice.",
+  "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
+  "Jordyn Tyson": "Knee; upgraded to a full participant Thursday."
  },
  "items": [
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars QB Trevor Lawrence has cleared the concussion protocol and will start Sunday night in Dallas against the Cowboys, the team announced.",
+   "src": "Jacksonville Jaguars and Mike Garafolo, Dec 24",
+   "url": "https://x.com/Jaguars/status/2136184220963737706"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals RB Jeremiyah Love was out at practice Thursday, and the Cardinals have activated him to the 53-man roster from injured reserve, per Darren Urban and PHNX Cardinals, ahead of Sunday at New Orleans.",
+   "src": "Darren Urban and PHNX Cardinals, Dec 24",
+   "url": "https://x.com/Cardschatter/status/2136190152318075339"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers WR Jalen Coker (quad) was added to Thursday's injury report as a did not practice, per Mike Kaye. On the full Thursday report, Coker, LG Damien Lewis (ankle), TE Darren Waller (knee) and OLB Pat Jones (ankle) did not practice, while LB Devin Lloyd (groin), CB Jaycee Horn (quad) and T Ikem Ekwonu (knee) were limited, per Joe Person and the team report.",
+   "src": "Mike Kaye and Joe Person, Dec 24",
+   "url": "https://x.com/mike_e_kaye/status/2136189689866715201"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers TE Pat Freiermuth added a hamstring injury to the injury report alongside his knee injury and officially did not practice Thursday, though he worked off to the side, per Nick Farabaugh. OLB Nick Herbig (ribs) also did not practice, while K Chris Boswell (back) and OLB Jack Sawyer (knee) were full participants, per Alan Saunders.",
+   "src": "Nick Farabaugh and Alan Saunders, Dec 24",
+   "url": "https://x.com/FarabaughFB/status/2136192494387810443"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals final injury report for Saturday at the Colts: QB Joe Burrow (ribs) was limited all week, the first time all year he was not a full participant in any midweek practice, but carries no game status and told Ben Baby he feels he will be good for Saturday. RB Chase Brown (ankle) was a full participant Thursday and is questionable. DT Jonathan Allen (rest), LB Oren Burks (groin) and WR Colbie Young (ribs) are questionable, and LB Swayze Bozeman (neck), S Kyle Dugger (ankle) and DE Cedric Johnson (shoulder) are out.",
+   "src": "Ben Baby and Cincinnati Bengals, Dec 24",
+   "url": "https://x.com/Bengals/status/2136190194713805008"
+  },
+  {
+   "team": "IND",
+   "tag": "Injury",
+   "text": "Colts final injury report for Saturday vs the Bengals: CB Justin Walley (concussion) is ruled out, per coach Shane Steichen. LB Akeem Davis-Gaither (knee) is questionable after a full practice Thursday, and DEs Arden Key (ankle) and Micheal Clemons (elbow), OT Bernhard Raimann (elbow) and WR Anthony Gould (knee) carry no game status, per the Colts' official report.",
+   "src": "Indianapolis Colts, Dec 24",
+   "url": "https://x.com/Colts/status/2136163213339201975"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown and OT Blake Miller were not seen during the open portion of Thursday's practice, while everyone else was accounted for, including Tyler Lacy, Pacheco, Vaki and Cochran, per Justin Rogers. Detroit plays the Giants on Monday night.",
+   "src": "Justin Rogers, Dec 24",
+   "url": "https://x.com/Justin_Rogers/status/2136182312064696558"
+  },
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs CB L'Jarius Sneed was limited in practice Thursday, while C Creed Humphrey, DE Felix Anudike-Uzomah and DT Omarr Norman-Lott did not practice, per the team.",
+   "src": "Kansas City Chiefs, Dec 24",
+   "url": "https://x.com/Chiefs/status/2136192408157143143"
+  },
+  {
+   "team": "HOU",
+   "tag": "Roster",
+   "text": "Texans elevated DE Sabastian Harsh and RB Joshua Pitsenberger for Thursday night at Philadelphia, with RB Jawhar Jordan not elevated because he has already reached the limit of three practice-squad elevations, per Aaron Wilson. WR Xavier Hutchinson (hip) is not on the Texans' final injury report and will play, per Rotoworld.",
+   "src": "Aaron Wilson and Rotoworld, Dec 24",
+   "url": "https://x.com/AaronWilson_NFL/status/2136190667080810581"
+  },
+  {
+   "team": "NO",
+   "tag": "Injury",
+   "text": "Saints WR Jordyn Tyson (knee) was upgraded to a full participant in Thursday's practice ahead of Sunday vs the Cardinals, per Rotoworld.",
+   "src": "Rotoworld, Dec 24",
+   "url": "https://x.com/rotoworld_fb/status/2136181546914824686"
+  },
   {
    "team": "CHI",
    "tag": "Injury",
@@ -4215,13 +4295,31 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "pos": "WR",
+   "game": "2026_16_CAR_PIT",
+   "status": "Quad, DNP Thursday",
+   "note": "Added to Thursday's injury report as a did not practice ahead of Sunday at Pittsburgh.",
+   "src": "Mike Kaye, Dec 24"
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "pos": "TE",
+   "game": "2026_16_CAR_PIT",
+   "status": "Knee and hamstring, DNP Thursday",
+   "note": "Added a hamstring injury alongside his knee and officially did not practice Thursday.",
+   "src": "Nick Farabaugh, Dec 24"
+  },
+  {
    "player": "Jeremiyah Love",
    "team": "ARI",
    "pos": "RB",
    "game": "2026_16_ARI_NO",
-   "status": "Limited Wednesday, activation expected",
-   "note": "Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.",
-   "src": "Josh Weinfuss, Dec 23"
+   "status": "Activated from IR",
+   "note": "Activated to the 53-man roster from injured reserve and out at practice Thursday ahead of Sunday at New Orleans.",
+   "src": "Darren Urban and PHNX Cardinals, Dec 24"
   },
   {
    "player": "Wan'Dale Robinson",
@@ -4273,18 +4371,18 @@
    "team": "CIN",
    "pos": "RB",
    "game": "2026_16_CIN_IND",
-   "status": "Ankle, questionable, Taylor feels good",
-   "note": "Questionable vs the Colts, but Zac Taylor feels good about him playing and about his workload.",
-   "src": "Charlie Clifford and Ben Baby, Dec 24"
+   "status": "Ankle, full Thursday, questionable",
+   "note": "Full participant Thursday and questionable for Saturday at the Colts.",
+   "src": "Cincinnati Bengals, Dec 24"
   },
   {
    "player": "Amon-Ra St. Brown",
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Ribs, feels better, too early to tell",
-   "note": "Said he feels a lot better and wants to play Monday night vs the Giants, but it is too early in the week to know.",
-   "src": "The Athletic, Dec 23"
+   "status": "Ribs, not seen in open portion Thursday",
+   "note": "Not seen during the open portion of Thursday's practice ahead of Monday night vs the Giants.",
+   "src": "Justin Rogers, Dec 24"
   },
   {
    "player": "Saquon Barkley",
@@ -4345,9 +4443,9 @@
    "team": "JAX",
    "pos": "QB",
    "game": "2026_16_JAX_DAL",
-   "status": "Practiced second straight day",
-   "note": "Practiced again Thursday; no word yet on clearing the concussion protocol, but trending well to start Sunday night vs Dallas.",
-   "src": "Rachel Phillips and Juston Lewis, Dec 24"
+   "status": "Cleared concussion protocol, starting",
+   "note": "Cleared the concussion protocol and will start Sunday night at Dallas.",
+   "src": "Jacksonville Jaguars and Mike Garafolo, Dec 24"
   }
  ]
 }
