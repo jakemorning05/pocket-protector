@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 6:12 PM ET",
+ "asof": "Wed, Dec 23, 7:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -113,7 +113,7 @@
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
   "Abdul Carter": "Neck stinger; missed the 49ers game. Harbaugh says it isn't a long-term concern.",
   "Bhayshul Tuten": "Active for Monday night vs Pittsburgh, per Ian Rapoport.",
-  "Parker Washington": "Shoulder; out for Monday night vs Pittsburgh after returning to practice, per Schefter.",
+  "Parker Washington": "Shoulder; practicing in full for Week 16 vs the Cowboys.",
   "Brenton Strange": "Concussion; missed the Bears game.",
   "Tyrone Tracy Jr.": "Hamstring; questionable at Seattle and Harbaugh expects him to play, but he must be activated from IR by 4 PM ET Saturday.",
   "Von Miller": "Claimed off waivers by the Giants; New York owes the remaining $433,333 in prorated minimum salary plus $70,588.24 per game active, per Pelissero.",
@@ -125,7 +125,7 @@
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
-  "Jayden Daniels": "Ankle; full practices Thursday and Friday, no game designation.",
+  "Jayden Daniels": "Left elbow/right finger; full participant Wednesday.",
   "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
   "Penei Sewell": "MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.",
   "Jahmyr Gibbs": "Ankle; officially out vs Tennessee. Sione Vaki and Isiah Pacheco (active) carry the backfield, per Schefter.",
@@ -172,7 +172,7 @@
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
   "Chase Brown": "Ankle; limited at Wednesday practice, but says he has a good shot at playing Saturday.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
-  "Amon-Ra St. Brown": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
+  "Amon-Ra St. Brown": "Ribs; feels a lot better, but too early in the week to know if he plays Monday night vs the Giants.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -227,9 +227,54 @@
   "Quenton Nelson": "Knee; returned to limited practice Wednesday.",
   "Josh Jobe": "Knee; out of practice a second day, seems likely to miss Friday vs the Rams.",
   "Justin Walley": "Concussion; missed practice again, looks almost certain to be ruled out Saturday.",
-  "Josh Oliver": "Biceps; limited in his first practice back."
+  "Josh Oliver": "Biceps; limited in his first practice back.",
+  "Myles Garrett": "Knee; remained out of practice Wednesday ahead of Friday vs Seattle.",
+  "Omar Speights": "Knee; out of practice again Wednesday, Rams not expecting him Friday.",
+  "Treylon Burks": "Quad; did not practice Wednesday, long shot for Saturday."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown said he feels a lot better now than he did initially after hurting his ribs Sunday against Minnesota, his second rib injury this season, and he wants to play Monday night vs the Giants, but said it is too early in the week to know for sure, per Colton Pouncy of The Athletic.",
+   "src": "Around The NFL / The Athletic, Dec 23",
+   "url": "https://x.com/AroundTheNFL/status/2135885540398628964"
+  },
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams OLB Myles Garrett (knee) remained out of practice Wednesday ahead of Friday vs Seattle, and he has had just one full practice this season, back in Week 1. LB Omar Speights (knee) was out again, while CB Josh Wallace (hamstring), OLB Byron Young (thigh) and TE Tyler Higbee (rest) returned to full participation, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 23",
+   "url": "https://x.com/ProFootballTalk/status/2135877293382013315"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars WR Parker Washington (shoulder) is practicing in full for Week 16 against the Cowboys and appears to have made it through his first game back without a setback, per Rotoworld.",
+   "src": "Rotoworld, Dec 23",
+   "url": "https://x.com/rotoworld_fb/status/2135877706021749122"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders Wednesday injury report for Saturday vs the Vikings: WR Treylon Burks (quad), S Quan Martin (groin) and DE Charles Omenihu (calf) did not practice, down from seven DNPs Tuesday. WR Stefon Diggs (knee/foot), G Sam Cosmi (ankle/knee), LB Frankie Luvu (ankle/hand) and CB Amik Robertson (ankle) moved up to limited, WR Antonio Williams (knee) was limited, and QB Jayden Daniels (left elbow/right finger) practiced in full, per Sleeper Commanders.",
+   "src": "Sleeper Commanders, Dec 23",
+   "url": "https://x.com/SleeperWSH/status/2135878554139107713"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals rookie LB Karson Sharar (concussion) did not practice Wednesday, while LB Cody Simon (shoulder), WR Ke'Shawn Williams (knee) and S Wydett Williams Jr. (knee) were limited ahead of Sunday vs the Saints, per the team.",
+   "src": "Arizona Cardinals, Dec 23",
+   "url": "https://x.com/AZCardinals/status/2135884618658435412"
+  },
+  {
+   "team": "MIA",
+   "tag": "Roster",
+   "text": "The Dolphins signed inside linebacker Liam Anderson to the practice squad, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 23",
+   "url": "https://x.com/AaronWilson_NFL/status/2135881738241114507"
+  },
   {
    "team": "LA",
    "tag": "Injury",
@@ -3959,9 +4004,9 @@
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Good news on ribs, chance to play",
-   "note": "Good news on rib tests; even a chance he plays Monday night vs the Giants, possibly a game-time call.",
-   "src": "Ian Rapoport, Dec 21"
+   "status": "Ribs, feels better, too early to tell",
+   "note": "Said he feels a lot better and wants to play Monday night vs the Giants, but it is too early in the week to know.",
+   "src": "The Athletic, Dec 23"
   },
   {
    "player": "Saquon Barkley",
