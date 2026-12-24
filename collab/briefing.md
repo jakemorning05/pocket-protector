@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 23, 7:19 PM ET)
+# Model briefing (updated Wed, Dec 23, 8:17 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -8,12 +8,12 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 29% | 25% | -7.1 | +7.0 | 37.3 | 35.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.5 | 47.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.5 | 48.5 |
 | BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 49.3 | 52.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 64% | +5.0 | -3.5 | 41.7 | 40.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 41.7 | 40.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 26% | -6.4 | +7.0 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 73% | +5.6 | -7.0 | 44.2 | 42.5 |
-| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 68% | 70% | +6.0 | -6.0 | 44.4 | 44.5 |
+| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 41% | -3.0 | +3.0 | 41.7 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 68% | 58% | +6.0 | -3.0 | 39.5 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 24% | 35% | -9.2 | +4.5 | 40.2 | 41.5 |
@@ -162,7 +162,7 @@
 - Joe Burrow: Ribs; limited at Wednesday practice.
 - Maxx Crosby: Shoulder; did not practice Wednesday.
 - Darnell Mooney: Knee; returned to practice Wednesday.
-- Deonte Banks: Concussion; did not practice Wednesday.
+- Deonte Banks: Concussion; not on the field Wednesday, Harbaugh says none of the sidelined guys is long term.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
 - Mike Evans: Achilles; did not practice Wednesday.
 - Deebo Samuel: Shoulder; did not practice Wednesday.
@@ -187,9 +187,14 @@
 - Myles Garrett: Knee; remained out of practice Wednesday ahead of Friday vs Seattle.
 - Omar Speights: Knee; out of practice again Wednesday, Rams not expecting him Friday.
 - Treylon Burks: Quad; did not practice Wednesday, long shot for Saturday.
+- Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
+- Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
 
 ## Recent headlines
 
+- NYG: Giants CB Greg Newsome II (ankle) worked on the side with trainers Wednesday, the first day he was eligible to come off injured reserve after missing four games, and said "as long as I keep checking boxes, as I've been doing this week, we shall see Monday" about playing vs the Lions, per Ryan Dunleavy of the NY Post. (Ryan Dunleavy, NY Post, Dec 23)
+- NYG: Giants LG Jon Runyan Jr. (ankle) worked on the side with trainers Wednesday and said he feels "pretty decent" compared to Monday and Tuesday and is "taking it day by day" ahead of Monday night vs the Lions. If Mauigoa plays and Runyan does not, Josh Sills could slide from right guard to left guard, per Ryan Dunleavy of the NY Post. (Ryan Dunleavy, NY Post, Dec 23)
+- NYG: Giants CBs Deonte Banks (concussion) and Paulson Adebo (shoulder) were not on the field Wednesday, and coach John Harbaugh said the sidelined players "could make it back for this week, or they might not," adding that "none of [them] is long term" and nothing will extend past the next week or so, per Ryan Dunleavy of the NY Post. TE Chris Manhertz also worked on the side with trainers. (Ryan Dunleavy, NY Post, Dec 23)
 - DET: Lions WR Amon-Ra St. Brown said he feels a lot better now than he did initially after hurting his ribs Sunday against Minnesota, his second rib injury this season, and he wants to play Monday night vs the Giants, but said it is too early in the week to know for sure, per Colton Pouncy of The Athletic. (Around The NFL / The Athletic, Dec 23)
 - LA: Rams OLB Myles Garrett (knee) remained out of practice Wednesday ahead of Friday vs Seattle, and he has had just one full practice this season, back in Week 1. LB Omar Speights (knee) was out again, while CB Josh Wallace (hamstring), OLB Byron Young (thigh) and TE Tyler Higbee (rest) returned to full participation, per Pro Football Talk. (Pro Football Talk, Dec 23)
 - JAX: Jaguars WR Parker Washington (shoulder) is practicing in full for Week 16 against the Cowboys and appears to have made it through his first game back without a setback, per Rotoworld. (Rotoworld, Dec 23)
@@ -199,9 +204,6 @@
 - LA: The Rams have ruled out WR Davante Adams for Friday night's game at Seattle, with Ian Rapoport noting the turnaround was just too quick. (Adam Schefter and Ian Rapoport, Dec 23)
 - LV: Raiders TE Brock Bowers (ankle) was limited at Wednesday practice, while TE Michael Mayer (knee), S Jeremy Chinn (back), DE Maxx Crosby (shoulder) and DT Folorunso Fatukasi (knee/elbow) did not practice ahead of Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 23)
 - PIT: Steelers TE Pat Freiermuth (knee), LB Nick Herbig (ribs) and CB Sean Murphy-Bunting (quad) did not practice Wednesday, and K Chris Boswell (back) was limited, while QB Mason Rudolph (hamstring) sat out and T.J. Watt, Cameron Heyward, Jalen Ramsey, Michael Pittman Jr. and Darnell Washington got rest days ahead of the Panthers, per the team. (Steelers Depot, Dec 23)
-- DEN: Broncos LBs Alex Singleton and Jonathon Cooper (both ankle) were out of practice for the second straight day Wednesday, and DLs D.J. Jones, Tyler Onyedim and Malcolm Roach were out as an illness went around the locker room, while RT Mike McGlinchey (ankle) was limited again, per Pro Football Talk. (Pro Football Talk, Dec 23)
-- SEA: Seahawks OG Quenton Nelson (knee) returned to practice Wednesday as a limited participant, while CB Josh Jobe (knee) remained out a second day and seems likely to miss Friday vs the Rams, and WR Irvin Charles was added to the report with a rib injury that limited him, per Pro Football Talk. (Pro Football Talk, Dec 23)
-- NO: Saints QB Tyler Shough (shoulder, already ruled out), Barion Brown, Martin Emerson Jr. and Anfernee Jennings did not practice Wednesday, while WR Jordyn Tyson (knee), Kaden Elliss, Pete Werner and Jonas Sanker were limited ahead of Sunday vs the Cardinals, per Crescent City Sports. (Ken Trahan and Rotoworld, Dec 23)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
