@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 24, 2:21 PM ET)
+# Model briefing (updated Thu, Dec 24, 3:14 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,10 +7,10 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 37.6 | 35.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.0 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 48.5 | 52.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 43.0 | 38.5 |
+| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 37.8 | 35.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.2 | 48.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 49.6 | 52.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 42.1 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 24% | -6.4 | +7.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
@@ -60,7 +60,7 @@
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - Kedon Slovis: Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.
-- Jeremiyah Love: Limited at Wednesday practice; LaFleur confident he is activated to the 53 Thursday.
+- Jeremiyah Love: Activated from injured reserve to the 53-man roster; out at practice Thursday.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -126,9 +126,9 @@
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 - Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
-- Chase Brown: Left ankle; questionable vs the Colts, but Zac Taylor feels good about him playing.
+- Chase Brown: Left ankle; full participant Thursday, questionable at the Colts.
 - Tanner McKee: Starts Thursday night vs Houston, per Sirianni.
-- Amon-Ra St. Brown: Ribs; feels a lot better, but too early in the week to know if he plays Monday night vs the Giants.
+- Amon-Ra St. Brown: Ribs; not seen during the open portion of Thursday's practice.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -141,7 +141,7 @@
 - Tyler Shough: Shoulder; will not play Week 16 vs Arizona.
 - Quinshon Judkins: Concussion; gearing up to face the Ravens after missing two games.
 - Carnell Tate: Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.
-- Trevor Lawrence: Practiced a second straight day Thursday; no word yet on clearing the concussion protocol.
+- Trevor Lawrence: Cleared the concussion protocol; will start Sunday night at Dallas.
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
@@ -159,7 +159,7 @@
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
 - Reggie Gilliam: Wrist; DNP Wednesday, not expected to play vs the Jets.
-- Joe Burrow: Ribs; good to go vs the Colts.
+- Joe Burrow: Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.
 - Maxx Crosby: Shoulder; did not practice Wednesday.
 - Darnell Mooney: Knee; returned to practice Wednesday.
 - Deonte Banks: Concussion; not on the field Wednesday, Harbaugh says none of the sidelined guys is long term.
@@ -176,13 +176,13 @@
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Stefon Diggs: Knee, foot; limited Wednesday.
-- L'Jarius Sneed: Limited in practice Wednesday.
-- Pat Freiermuth: Knee; not in jersey Thursday, worked off to the side.
-- Nick Herbig: Ribs; did not practice Wednesday.
+- L'Jarius Sneed: Limited in practice Thursday.
+- Pat Freiermuth: Knee and hamstring; officially did not practice Thursday, worked off to the side.
+- Nick Herbig: Ribs; did not practice Thursday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
 - Quenton Nelson: Knee; returned to limited practice Wednesday.
 - Josh Jobe: Knee; out of practice a second day, seems likely to miss Friday vs the Rams.
-- Justin Walley: Concussion; missed practice again, looks almost certain to be ruled out Saturday.
+- Justin Walley: Concussion; ruled out Saturday vs the Bengals.
 - Josh Oliver: Biceps; limited in his first practice back.
 - Myles Garrett: Knee; remained out of practice Wednesday ahead of Friday vs Seattle.
 - Omar Speights: Knee; out of practice again Wednesday, Rams not expecting him Friday.
@@ -201,21 +201,28 @@
 - TreVeyon Henderson: Illness; not spotted at practice Thursday, second straight day.
 - Darren Waller: Knee; not in uniform during the stretching period Thursday.
 - Damien Lewis: Ankle; not in uniform during the stretching period Thursday.
+- Jalen Coker: Quad; added to Thursday's injury report as a did not practice.
+- Jonathan Allen: Rest; questionable Saturday at the Colts.
+- Swayze Bozeman: Neck; ruled out Saturday at the Colts.
+- Cedric Johnson: Shoulder; ruled out Saturday at the Colts.
+- Akeem Davis-Gaither: Knee; questionable Saturday vs the Bengals after a full Thursday practice.
+- Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
+- Jordyn Tyson: Knee; upgraded to a full participant Thursday.
 
 ## Recent headlines
 
+- JAX: Jaguars QB Trevor Lawrence has cleared the concussion protocol and will start Sunday night in Dallas against the Cowboys, the team announced. (Jacksonville Jaguars and Mike Garafolo, Dec 24)
+- ARI: Cardinals RB Jeremiyah Love was out at practice Thursday, and the Cardinals have activated him to the 53-man roster from injured reserve, per Darren Urban and PHNX Cardinals, ahead of Sunday at New Orleans. (Darren Urban and PHNX Cardinals, Dec 24)
+- CAR: Panthers WR Jalen Coker (quad) was added to Thursday's injury report as a did not practice, per Mike Kaye. On the full Thursday report, Coker, LG Damien Lewis (ankle), TE Darren Waller (knee) and OLB Pat Jones (ankle) did not practice, while LB Devin Lloyd (groin), CB Jaycee Horn (quad) and T Ikem Ekwonu (knee) were limited, per Joe Person and the team report. (Mike Kaye and Joe Person, Dec 24)
+- PIT: Steelers TE Pat Freiermuth added a hamstring injury to the injury report alongside his knee injury and officially did not practice Thursday, though he worked off to the side, per Nick Farabaugh. OLB Nick Herbig (ribs) also did not practice, while K Chris Boswell (back) and OLB Jack Sawyer (knee) were full participants, per Alan Saunders. (Nick Farabaugh and Alan Saunders, Dec 24)
+- CIN: Bengals final injury report for Saturday at the Colts: QB Joe Burrow (ribs) was limited all week, the first time all year he was not a full participant in any midweek practice, but carries no game status and told Ben Baby he feels he will be good for Saturday. RB Chase Brown (ankle) was a full participant Thursday and is questionable. DT Jonathan Allen (rest), LB Oren Burks (groin) and WR Colbie Young (ribs) are questionable, and LB Swayze Bozeman (neck), S Kyle Dugger (ankle) and DE Cedric Johnson (shoulder) are out. (Ben Baby and Cincinnati Bengals, Dec 24)
+- IND: Colts final injury report for Saturday vs the Bengals: CB Justin Walley (concussion) is ruled out, per coach Shane Steichen. LB Akeem Davis-Gaither (knee) is questionable after a full practice Thursday, and DEs Arden Key (ankle) and Micheal Clemons (elbow), OT Bernhard Raimann (elbow) and WR Anthony Gould (knee) carry no game status, per the Colts' official report. (Indianapolis Colts, Dec 24)
+- DET: Lions WR Amon-Ra St. Brown and OT Blake Miller were not seen during the open portion of Thursday's practice, while everyone else was accounted for, including Tyler Lacy, Pacheco, Vaki and Cochran, per Justin Rogers. Detroit plays the Giants on Monday night. (Justin Rogers, Dec 24)
+- KC: Chiefs CB L'Jarius Sneed was limited in practice Thursday, while C Creed Humphrey, DE Felix Anudike-Uzomah and DT Omarr Norman-Lott did not practice, per the team. (Kansas City Chiefs, Dec 24)
+- HOU: Texans elevated DE Sabastian Harsh and RB Joshua Pitsenberger for Thursday night at Philadelphia, with RB Jawhar Jordan not elevated because he has already reached the limit of three practice-squad elevations, per Aaron Wilson. WR Xavier Hutchinson (hip) is not on the Texans' final injury report and will play, per Rotoworld. (Aaron Wilson and Rotoworld, Dec 24)
+- NO: Saints WR Jordyn Tyson (knee) was upgraded to a full participant in Thursday's practice ahead of Sunday vs the Cardinals, per Rotoworld. (Rotoworld, Dec 24)
 - CHI: Bears final injury report for Friday vs the Packers: TE Colston Loveland (knee) was a full participant in Thursday's walk-through (participation is an estimation) and carries no injury designation, and he will return to the lineup, per Courtney Cronin and Adam Schefter. DL Austin Booker (oblique), OL Jonah Jackson (ankle/knee) and DB Cam Lewis (ankle) also have no designation. DB Coby Bryant (knee) and RB Zavier Scott (thumb), both designated to return from injured reserve, and DB Dillon Thieneman (concussion) are questionable. DB Kyler Gordon (hamstring), DB Elijah Hicks (toe), LB Buddy Johnson (hamstring) and DB Clark Phillips III (knee) are out, per Cronin and Brad Biggs. (Courtney Cronin, Adam Schefter and Brad Biggs, Dec 24)
 - GB: Packers final injury report for Friday vs the Bears: WR Christian Watson (quad) and RB Josh Jacobs (finger, illness) have no injury designation and are good to go, per Adam Schefter. DT Warren Brinson (groin) is questionable, and CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring) and edge Collin Oliver (calf) are out, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 24)
-- NE: Patriots RBs Rhamondre Stevenson (knee) and TreVeyon Henderson (illness) did not practice Thursday, per Brian Hines and Evan Lazar, and Henderson was not spotted at practice for the second day in a row, per Mike Reiss. QB Drake Maye (fibula) and FB Reggie Gilliam (wrist) were still absent, per Hines. (Mike Reiss, Brian Hines and Evan Lazar, Dec 24)
-- CAR: Panthers WR Tetairoa McMillan, EDGE Pat Jones (ankle), TE Darren Waller (knee) and LG Damien Lewis (ankle) were not in uniform during the stretching period of Thursday practice, per Mike Kaye. CB Jaycee Horn (groin, injured reserve) was in uniform for his "big day" Thursday, as coach Dave Canales called it, and LT Ickey Ekwonu (knee, PUP) was in uniform with the offensive line during individual drills. Joe Person noted Lewis missed most of last week and still played the entire game against the Bengals. (Mike Kaye and Joe Person, Dec 24)
-- HOU: Texans WR Tank Dell is questionable with an abdomen injury, but traveled with the team and is expected to play Thursday night at Philadelphia, per Aaron Wilson. (Aaron Wilson, Dec 24)
-- TB: There were no changes to the Buccaneers' injury report on Thursday, with LB Alex Anzalone and RB Bucky Irving still out, per the team. (Scott Smith, Dec 24)
-- ATL: Falcons RB Bijan Robinson (knee) did not practice Thursday for the second straight day, but the Falcons are still holding out hope he could play Sunday. "He is improving," coach Kevin Stefanski said. "He's working around the clock with rehab," per Josh Kendall. (Josh Kendall, Dec 24)
-- NYG: The Giants re-signed S/ST Tavierre Thomas to the practice squad, per Jordan Raanan. (Jordan Raanan, Dec 24)
-- DEN: Broncos LB Alex Singleton, the NFL's tackles leader, had an ankle clean-up procedure earlier this week after the ankle injury he sustained against Las Vegas. He is likely out for the rest of the regular season, including Christmas Day vs the Bills, but could return for the playoffs, per Mike Klis and Parker Gabriel. (Mike Klis and Parker Gabriel, Dec 24)
-- CIN: Bengals injury update for Saturday vs the Colts: QB Joe Burrow (ribs) and DE Boye Mafe (ankle) are good to go, while RB Chase Brown (left ankle) is questionable, though coach Zac Taylor "feels good" about him playing and reiterated that when asked if the ankle will limit his workload, per Charlie Clifford and Ben Baby. S Kyle Dugger is out, and WR Colbie Young (ribs) and LB Oren Burks (groin) are questionable. (Charlie Clifford and Ben Baby, Dec 24)
-- JAX: Jaguars CB/WR Travis Hunter (thumb) was not present during the open media portion of Thursday practice after not practicing Wednesday, per Michael DiRocco. QB Trevor Lawrence practiced for a second straight day, which is a good sign, though there is no word yet on whether he has cleared the concussion protocol, per Rachel Phillips and Juston Lewis. (Michael DiRocco, Rachel Phillips and Juston Lewis, Dec 24)
-- WAS: Commanders coach Dan Quinn ruled out DE Charles Omenihu, WR Treylon Burks and S Quan Martin for Saturday's game in Minnesota, and there was no update on WR Brandon Aiyuk, per Nicki Jhabvala and Ben Standig. (Nicki Jhabvala and Ben Standig, Dec 24)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
