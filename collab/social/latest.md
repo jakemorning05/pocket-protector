@@ -1,4 +1,4 @@
-# Latest social pack: Wednesday, Week 16 (Wed Dec 23, 4:30 PM ET)
+# Latest social pack: Wednesday, Week 16 (Wed Dec 23, 9:18 PM ET)
 
 **When to post:** X card around 6 PM, TikTok at 7 PM ET. Post one spotlight (the lead is marked) or both.
 
