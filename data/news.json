@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 23, 8:17 PM ET",
+ "asof": "Thu, Dec 24, 12:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -91,7 +91,7 @@
   "Antonio Williams": "Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.",
   "Tee Higgins": "Hamstring; no game designation for Kansas City.",
   "Carson Beck": "Starts Sunday at New Orleans.",
-  "David Bailey": "Knee MRI encouraging; not expected to miss time",
+  "David Bailey": "Hamstring; limited again Thursday, Glenn feels good about Sunday.",
   "Jonathon Brooks": "Back vs Minnesota after nine games on IR.",
   "Jaycee Horn": "Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.",
   "Derrick Harmon": "Placed on IR (foot)",
@@ -152,7 +152,7 @@
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
-  "Ollie Gordon II": "Ankle; out for Sunday vs Chicago, per Schefter.",
+  "Ollie Gordon II": "Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.",
   "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
@@ -177,8 +177,8 @@
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
   "Davante Adams": "Ruled out for Friday night at Seattle.",
-  "Bijan Robinson": "Knee; not at Wednesday practice.",
-  "Drake London": "Concussion; limited Wednesday.",
+  "Bijan Robinson": "Knee; not at Thursday practice, a day after missing Wednesday.",
+  "Drake London": "Concussion; at practice again Thursday.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Kyler Gordon": "Hamstring strain; week to week, expected to miss Friday vs Green Bay.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
@@ -189,12 +189,12 @@
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
-  "Bucky Irving": "Personal, ankle; DNP Wednesday.",
+  "Bucky Irving": "Personal, ankle; removed retirement post from Instagram, but not at Thursday practice.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
   "Colston Loveland": "Knee; full participant Wednesday, on track to play Friday vs the Packers.",
   "Brandon Cisse": "Ankle; ruled out, did not practice Wednesday.",
-  "Antoine Winfield Jr.": "Ankle; returned to practice for the first time in five weeks.",
-  "Alex Anzalone": "Did not practice Wednesday.",
+  "Antoine Winfield Jr.": "Ankle; continued to practice Thursday.",
+  "Alex Anzalone": "Working on the side Thursday, still in play for Sunday.",
   "Shavon Revel": "Finger surgery Tuesday; still has a chance to play Sunday.",
   "John Franklin-Myers": "Remains in the concussion protocol.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
@@ -221,7 +221,7 @@
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Stefon Diggs": "Knee, foot; limited Wednesday.",
   "L'Jarius Sneed": "Limited in practice Wednesday.",
-  "Pat Freiermuth": "Knee; did not practice Wednesday.",
+  "Pat Freiermuth": "Knee; returning to practice in some capacity Thursday, McCarthy not too concerned.",
   "Nick Herbig": "Ribs; did not practice Wednesday.",
   "Alex Singleton": "Ankle; out of practice a second straight day.",
   "Quenton Nelson": "Knee; returned to limited practice Wednesday.",
@@ -232,9 +232,66 @@
   "Omar Speights": "Knee; out of practice again Wednesday, Rams not expecting him Friday.",
   "Treylon Burks": "Quad; did not practice Wednesday, long shot for Saturday.",
   "Greg Newsome II": "Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said \"we shall see Monday\" vs the Lions.",
-  "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day."
+  "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day.",
+  "Jaylen Wright": "Shoulder; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers."
  },
  "items": [
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons WR Drake London (concussion) was at practice again Thursday, while RB Bijan Robinson (knee) was not, per Daniel Flick. Marc Raimondi also said he had not spotted Bijan during the media viewing period of practice, a day after Bijan was not at Wednesday practice.",
+   "src": "Daniel Flick and Marc Raimondi, Dec 24",
+   "url": "https://x.com/ByDanielFlick/status/2136148020060467662"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers RB Bucky Irving removed his retirement post from Instagram, changed his profile picture to a photo of himself in a Bucs uniform, refollowed his teammates and posted \"Rainy days don't last forever\" on his story, per Ari Meirov. He was still not at Thursday practice, per Pewter Report.",
+   "src": "Ari Meirov and Pewter Report, Dec 24",
+   "url": "https://x.com/MySportsUpdate/status/2136114735271833980"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers coach Mike McCarthy said he is not too concerned about TE Pat Freiermuth's knee injury that forced him to miss practice Wednesday, saying \"He doesn't seem concerned about it, so I'm not concerned about it,\" and Freiermuth will return to practice in some capacity Thursday, per Nick Farabaugh.",
+   "src": "Nick Farabaugh, Dec 24",
+   "url": "https://x.com/FarabaughFB/status/2136140661078565024"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins RBs Ollie Gordon II (ankle) and Jaylen Wright (shoulder) will both be limited at practice Thursday and are \"hopeful\" to play Sunday vs the Chargers, per coach Jeff Hafley. CB Juju Brents will be limited, but S Zayne Anderson will not be able to practice, per Marcel Louis-Jacques.",
+   "src": "Marcel Louis-Jacques, Dec 24",
+   "url": "https://x.com/Marcel_LJ/status/2136124328345292993"
+  },
+  {
+   "team": "MIA",
+   "tag": "Roster",
+   "text": "Dolphins rookie Trey Moore, who broke his ankle in the preseason, is expected to make his debut Sunday vs the Chargers, per Omar Kelly.",
+   "src": "Omar Kelly, Dec 24",
+   "url": "https://x.com/OmarKelly/status/2136128357225869687"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets rookie EDGE David Bailey (hamstring) will be limited again in practice Thursday, per coach Aaron Glenn, who added that he feels good about Bailey's availability for Sunday, per Rich Cimini.",
+   "src": "Rich Cimini, Dec 24",
+   "url": "https://x.com/RichCimini/status/2136126453230256143"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers S Antoine Winfield Jr. continued to practice Thursday, while LB Alex Anzalone was only working on the side but is still in play for Sunday, per Greg Auman. Pewter Report said Anzalone ran individually on a separate field.",
+   "src": "Greg Auman and Pewter Report, Dec 24",
+   "url": "https://x.com/gregauman/status/2136143455000653975"
+  },
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Five Broncos have been hit with illness ahead of their Christmas Day game against the Bills, per Jeff Legwold: DL Eyioma Uwazurike, S JL Skinner, DL D.J. Jones, DL Tyler Onyedim and DL Malcolm Roach, per Sleeper NFL.",
+   "src": "Jeff Legwold via Adam Schefter and Sleeper NFL, Dec 24",
+   "url": "https://x.com/AdamSchefter/status/2136100669320765597"
+  },
   {
    "team": "NYG",
    "tag": "Injury",
@@ -3991,9 +4048,9 @@
    "team": "TB",
    "pos": "RB",
    "game": "2026_16_TB_ATL",
-   "status": "Personal/ankle, DNP Wednesday",
-   "note": "Listed as a non-participant Wednesday; Bowles earlier said he was optimistic Irving is getting better.",
-   "src": "Adam Schefter, Dec 23"
+   "status": "Removed retirement post, not at practice Thursday",
+   "note": "Removed his retirement post from Instagram and posted \"Rainy days don't last forever,\" but was not at Thursday practice.",
+   "src": "Ari Meirov and Pewter Report, Dec 24"
   },
   {
    "player": "Malik Willis",
@@ -4054,18 +4111,18 @@
    "team": "ATL",
    "pos": "RB",
    "game": "2026_16_TB_ATL",
-   "status": "Knee, DNP Wednesday",
-   "note": "Not at Wednesday practice with the knee ahead of Sunday vs Tampa Bay.",
-   "src": "Marc Raimondi, Dec 23"
+   "status": "Knee, not at Thursday practice",
+   "note": "Not at Thursday practice, a day after missing Wednesday, ahead of Sunday vs Tampa Bay.",
+   "src": "Daniel Flick, Dec 24"
   },
   {
    "player": "Drake London",
    "team": "ATL",
    "pos": "WR",
    "game": "2026_16_TB_ATL",
-   "status": "Concussion, limited Wednesday",
-   "note": "Limited at Wednesday practice with the concussion.",
-   "src": "Adam Schefter, Dec 23"
+   "status": "Concussion, at practice Thursday",
+   "note": "At practice again Thursday with the concussion.",
+   "src": "Daniel Flick, Dec 24"
   },
   {
    "player": "Quinshon Judkins",
