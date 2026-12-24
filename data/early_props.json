@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Thu, Dec 24, 3:17 PM ET",
+ "asof": "Thu, Dec 24, 4:20 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -187,6 +187,18 @@
      "games": 14
     },
     {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 66.5,
+     "proj": 58.5,
+     "p_over": 0.387,
+     "conf": 0.557,
+     "side": "Under",
+     "games": 10
+    },
+    {
      "player": "Blake Corum",
      "team": "LA",
      "pos": "RB",
@@ -195,18 +207,6 @@
      "proj": 74.1,
      "p_over": 0.391,
      "conf": 0.555,
-     "side": "Under",
-     "games": 14
-    },
-    {
-     "player": "Matthew Stafford",
-     "team": "LA",
-     "pos": "QB",
-     "stat": "pass_yds",
-     "line": 225.5,
-     "proj": 194.3,
-     "p_over": 0.394,
-     "conf": 0.553,
      "side": "Under",
      "games": 14
     }

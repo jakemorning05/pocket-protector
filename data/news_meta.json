@@ -261,8 +261,8 @@
    "seen": "2026-12-07"
   },
   "Zach Charbonnet": {
-   "note": "Still in the concussion protocol; Joe Mixon's debut Friday vs the Rams is becoming more likely.",
-   "seen": "2026-12-23"
+   "note": "Concussion; ruled out for Christmas night vs the Rams.",
+   "seen": "2026-12-24"
   },
   "Puka Nacua": {
    "note": "Suspension lifted, but still out with the knee injury.",
@@ -293,8 +293,8 @@
    "seen": "2026-12-13"
   },
   "Greg Rousseau": {
-   "note": "Knee; out for Sunday night at Green Bay.",
-   "seen": "2026-12-12"
+   "note": "Knee; limited all week, questionable Christmas Day at Denver.",
+   "seen": "2026-12-24"
   },
   "Trey Hendrickson": {
    "note": "Elbow; out for Sunday vs Tampa Bay.",
@@ -405,8 +405,8 @@
    "seen": "2026-12-23"
   },
   "Davante Adams": {
-   "note": "Ruled out for Friday night at Seattle.",
-   "seen": "2026-12-23"
+   "note": "Hamstring; ruled out for Friday night at Seattle.",
+   "seen": "2026-12-24"
   },
   "Bijan Robinson": {
    "note": "Knee; did not practice Thursday for the second straight day, but Stefanski says he is improving and the team holds out hope for Sunday.",
@@ -433,12 +433,12 @@
    "seen": "2026-12-22"
   },
   "Quinshon Judkins": {
-   "note": "Concussion; gearing up to face the Ravens after missing two games.",
+   "note": "Concussion; full participant again Thursday ahead of Sunday vs the Ravens.",
    "seen": "2026-12-24"
   },
   "Carnell Tate": {
-   "note": "Low ankle sprain; DNP Wednesday, iffy for Sunday vs the Raiders.",
-   "seen": "2026-12-23"
+   "note": "Did not practice again Thursday ahead of Sunday at the Raiders.",
+   "seen": "2026-12-24"
   },
   "Trevor Lawrence": {
    "note": "Cleared the concussion protocol; will start Sunday night at Dallas.",
@@ -521,24 +521,24 @@
    "seen": "2026-12-23"
   },
   "Darnell Mooney": {
-   "note": "Knee; returned to practice Wednesday.",
-   "seen": "2026-12-23"
+   "note": "Knee; did not practice Thursday.",
+   "seen": "2026-12-24"
   },
   "Deonte Banks": {
-   "note": "Concussion; not on the field Wednesday, Harbaugh says none of the sidelined guys is long term.",
-   "seen": "2026-12-23"
+   "note": "Concussion; did not practice Thursday.",
+   "seen": "2026-12-24"
   },
   "Jaxson Dart": {
    "note": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
    "seen": "2026-12-23"
   },
   "Mike Evans": {
-   "note": "Achilles; did not practice Wednesday.",
-   "seen": "2026-12-23"
+   "note": "Achilles; did not practice Thursday.",
+   "seen": "2026-12-24"
   },
   "Deebo Samuel": {
-   "note": "Shoulder; did not practice Wednesday.",
-   "seen": "2026-12-23"
+   "note": "Shoulder; did not practice Thursday.",
+   "seen": "2026-12-24"
   },
   "Keeanu Benton": {
    "note": "Placed on IR; out until at least the second round of the playoffs.",
@@ -577,8 +577,8 @@
    "seen": "2026-12-23"
   },
   "Stefon Diggs": {
-   "note": "Knee, foot; limited Wednesday.",
-   "seen": "2026-12-23"
+   "note": "Knee/foot; limited Thursday, no game status Saturday at Minnesota.",
+   "seen": "2026-12-24"
   },
   "L'Jarius Sneed": {
    "note": "Limited in practice Thursday.",
@@ -601,24 +601,24 @@
    "seen": "2026-12-23"
   },
   "Josh Jobe": {
-   "note": "Knee; out of practice a second day, seems likely to miss Friday vs the Rams.",
-   "seen": "2026-12-23"
+   "note": "Knee; ruled out for Christmas night vs the Rams.",
+   "seen": "2026-12-24"
   },
   "Justin Walley": {
    "note": "Concussion; ruled out Saturday vs the Bengals.",
    "seen": "2026-12-24"
   },
   "Josh Oliver": {
-   "note": "Biceps; limited in his first practice back.",
-   "seen": "2026-12-23"
+   "note": "Biceps; in his 21-day return window, ruled out Saturday vs the Commanders.",
+   "seen": "2026-12-24"
   },
   "Myles Garrett": {
-   "note": "Knee; remained out of practice Wednesday ahead of Friday vs Seattle.",
-   "seen": "2026-12-23"
+   "note": "Knee; limited Thursday, questionable but expected to play Friday at Seattle.",
+   "seen": "2026-12-24"
   },
   "Omar Speights": {
-   "note": "Knee; out of practice again Wednesday, Rams not expecting him Friday.",
-   "seen": "2026-12-23"
+   "note": "Knee; ruled out for Friday night at Seattle.",
+   "seen": "2026-12-24"
   },
   "Treylon Burks": {
    "note": "Quad; ruled out for Saturday at Minnesota.",
@@ -661,15 +661,15 @@
    "seen": "2026-12-24"
   },
   "Warren Brinson": {
-   "note": "Groin; questionable Friday vs the Bears.",
+   "note": "Groin; activated from injured reserve, was questionable Friday vs the Bears.",
    "seen": "2026-12-24"
   },
   "Rhamondre Stevenson": {
-   "note": "Knee; did not practice Thursday.",
+   "note": "Knee; listed as limited Thursday on the official report.",
    "seen": "2026-12-24"
   },
   "TreVeyon Henderson": {
-   "note": "Illness; not spotted at practice Thursday, second straight day.",
+   "note": "Illness; did not practice Thursday again.",
    "seen": "2026-12-24"
   },
   "Darren Waller": {
@@ -706,6 +706,82 @@
   },
   "Jordyn Tyson": {
    "note": "Knee; upgraded to a full participant Thursday.",
+   "seen": "2026-12-24"
+  },
+  "Julian Neal": {
+   "note": "Hamstring; ruled out for Christmas night vs the Rams despite full practices all week.",
+   "seen": "2026-12-24"
+  },
+  "Irvin Charles": {
+   "note": "Ribs; questionable Friday vs the Rams.",
+   "seen": "2026-12-24"
+  },
+  "Elijah Hicks": {
+   "note": "Placed on injured reserve ahead of Friday vs the Packers.",
+   "seen": "2026-12-24"
+  },
+  "Coby Bryant": {
+   "note": "Knee; downgraded to out Friday vs the Packers.",
+   "seen": "2026-12-24"
+  },
+  "Zavier Scott": {
+   "note": "Thumb; downgraded to out Friday vs the Packers.",
+   "seen": "2026-12-24"
+  },
+  "Greg Gaines": {
+   "note": "Ankle; placed on injured reserve and ruled out Christmas Day at Denver.",
+   "seen": "2026-12-24"
+  },
+  "Landon Jackson": {
+   "note": "Concussion; ruled out Christmas Day at Denver.",
+   "seen": "2026-12-24"
+  },
+  "Zane Durant": {
+   "note": "Neck; on injured reserve, ruled out and not activated yet for Christmas Day at Denver.",
+   "seen": "2026-12-24"
+  },
+  "Keleki Latu": {
+   "note": "Thumb; ruled out Christmas Day at Denver.",
+   "seen": "2026-12-24"
+  },
+  "Jonathon Cooper": {
+   "note": "Ankle; ruled out Christmas Day vs Buffalo.",
+   "seen": "2026-12-24"
+  },
+  "Mike McGlinchey": {
+   "note": "Ankle; questionable Christmas Day vs Buffalo.",
+   "seen": "2026-12-24"
+  },
+  "Kyle Van Noy": {
+   "note": "Hamstring; ruled out Saturday vs the Commanders.",
+   "seen": "2026-12-24"
+  },
+  "James Pierre": {
+   "note": "Concussion; full Thursday, questionable Saturday vs the Commanders.",
+   "seen": "2026-12-24"
+  },
+  "Aaron Jones": {
+   "note": "Knee; full Thursday, no game status Saturday vs the Commanders.",
+   "seen": "2026-12-24"
+  },
+  "Frankie Luvu": {
+   "note": "Ankle/hand; questionable Saturday at Minnesota.",
+   "seen": "2026-12-24"
+  },
+  "Fred Warner": {
+   "note": "Ankle; back at practice Thursday.",
+   "seen": "2026-12-24"
+  },
+  "Dre Greenlaw": {
+   "note": "Neck; back at practice Thursday.",
+   "seen": "2026-12-24"
+  },
+  "DeMario Douglas": {
+   "note": "Ankle/hip; full participant Thursday.",
+   "seen": "2026-12-24"
+  },
+  "KC Concepcion": {
+   "note": "Knee; limited again Thursday.",
    "seen": "2026-12-24"
   }
  }
