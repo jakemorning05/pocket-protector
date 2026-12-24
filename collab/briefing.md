@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 24, 1:16 PM ET)
+# Model briefing (updated Thu, Dec 24, 2:21 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 37.6 | 35.5 |
 | GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.5 | 45.0 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 48.5 | 52.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 48.5 | 52.5 |
 | LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 65% | 65% | +5.0 | -3.5 | 43.0 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 24% | -6.4 | +7.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
@@ -18,7 +18,7 @@
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 57% | +6.7 | -3.0 | 38.2 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 25% | 35% | -8.7 | +4.5 | 40.0 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 41.4 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 39% | 42% | -3.5 | +3.0 | 47.6 | 42.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 41% | 42% | -3.0 | +3.0 | 47.6 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 38% | -3.0 | +3.0 | 46.3 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 54.5 |
@@ -91,7 +91,7 @@
 - Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
 - Rico Dowdle: Active for Monday night at Jacksonville, per Ian Rapoport.
-- Tank Dell: Abdomen; questionable for Thursday at Philadelphia, but expected to play.
+- Tank Dell: Abdomen; questionable Thursday at Philadelphia, traveled and expected to play.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
@@ -133,10 +133,10 @@
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
 - Davante Adams: Ruled out for Friday night at Seattle.
-- Bijan Robinson: Knee; not at Thursday practice, but Stefanski not ready to rule him out.
+- Bijan Robinson: Knee; did not practice Thursday for the second straight day, but Stefanski says he is improving and the team holds out hope for Sunday.
 - Drake London: Concussion; limited again Thursday and still in the concussion protocol.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
-- Kyler Gordon: Hamstring strain; week to week, expected to miss Friday vs Green Bay.
+- Kyler Gordon: Hamstring; ruled out for Friday vs the Packers.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
 - Tyler Shough: Shoulder; will not play Week 16 vs Arizona.
 - Quinshon Judkins: Concussion; gearing up to face the Ravens after missing two games.
@@ -145,18 +145,18 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Bucky Irving: Personal, ankle; removed retirement post from Instagram, but not at Thursday practice.
+- Bucky Irving: Personal, ankle; still out on Thursday's injury report.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
-- Colston Loveland: Knee; full participant Wednesday, on track to play Friday vs the Packers.
+- Colston Loveland: Knee; no injury designation on the final report, will return Friday vs the Packers.
 - Brandon Cisse: Ankle; ruled out, did not practice Wednesday.
 - Antoine Winfield Jr.: Ankle; continued to practice Thursday.
-- Alex Anzalone: Working on the side Thursday, still in play for Sunday.
+- Alex Anzalone: Still out on Thursday's injury report.
 - Shavon Revel: Finger surgery Tuesday; still has a chance to play Sunday.
 - John Franklin-Myers: Remains in the concussion protocol.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
 - Creed Humphrey: Knee bone bruise; did not practice Thursday, second straight day.
-- Christian Watson: Quad; limited again Wednesday.
+- Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
 - Reggie Gilliam: Wrist; DNP Wednesday, not expected to play vs the Jets.
 - Joe Burrow: Ribs; good to go vs the Colts.
@@ -169,7 +169,7 @@
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Returned to practice Wednesday but remains on IR.
 - Travis Hunter: Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.
-- Josh Jacobs: Finger, illness; limited again Wednesday.
+- Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
 - Jalen Carter: Neck; questionable for Thursday vs Houston.
 - Kyle Hamilton: Groin; did not practice Wednesday.
 - Marlon Humphrey: Concussion; did not practice Wednesday.
@@ -196,21 +196,26 @@
 - Quan Martin: Groin; ruled out for Saturday at Minnesota.
 - Omarr Norman-Lott: Not seen at Thursday practice.
 - Chris Boswell: Back; no sign of him at Thursday practice.
+- Warren Brinson: Groin; questionable Friday vs the Bears.
+- Rhamondre Stevenson: Knee; did not practice Thursday.
+- TreVeyon Henderson: Illness; not spotted at practice Thursday, second straight day.
+- Darren Waller: Knee; not in uniform during the stretching period Thursday.
+- Damien Lewis: Ankle; not in uniform during the stretching period Thursday.
 
 ## Recent headlines
 
+- CHI: Bears final injury report for Friday vs the Packers: TE Colston Loveland (knee) was a full participant in Thursday's walk-through (participation is an estimation) and carries no injury designation, and he will return to the lineup, per Courtney Cronin and Adam Schefter. DL Austin Booker (oblique), OL Jonah Jackson (ankle/knee) and DB Cam Lewis (ankle) also have no designation. DB Coby Bryant (knee) and RB Zavier Scott (thumb), both designated to return from injured reserve, and DB Dillon Thieneman (concussion) are questionable. DB Kyler Gordon (hamstring), DB Elijah Hicks (toe), LB Buddy Johnson (hamstring) and DB Clark Phillips III (knee) are out, per Cronin and Brad Biggs. (Courtney Cronin, Adam Schefter and Brad Biggs, Dec 24)
+- GB: Packers final injury report for Friday vs the Bears: WR Christian Watson (quad) and RB Josh Jacobs (finger, illness) have no injury designation and are good to go, per Adam Schefter. DT Warren Brinson (groin) is questionable, and CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring) and edge Collin Oliver (calf) are out, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 24)
+- NE: Patriots RBs Rhamondre Stevenson (knee) and TreVeyon Henderson (illness) did not practice Thursday, per Brian Hines and Evan Lazar, and Henderson was not spotted at practice for the second day in a row, per Mike Reiss. QB Drake Maye (fibula) and FB Reggie Gilliam (wrist) were still absent, per Hines. (Mike Reiss, Brian Hines and Evan Lazar, Dec 24)
+- CAR: Panthers WR Tetairoa McMillan, EDGE Pat Jones (ankle), TE Darren Waller (knee) and LG Damien Lewis (ankle) were not in uniform during the stretching period of Thursday practice, per Mike Kaye. CB Jaycee Horn (groin, injured reserve) was in uniform for his "big day" Thursday, as coach Dave Canales called it, and LT Ickey Ekwonu (knee, PUP) was in uniform with the offensive line during individual drills. Joe Person noted Lewis missed most of last week and still played the entire game against the Bengals. (Mike Kaye and Joe Person, Dec 24)
+- HOU: Texans WR Tank Dell is questionable with an abdomen injury, but traveled with the team and is expected to play Thursday night at Philadelphia, per Aaron Wilson. (Aaron Wilson, Dec 24)
+- TB: There were no changes to the Buccaneers' injury report on Thursday, with LB Alex Anzalone and RB Bucky Irving still out, per the team. (Scott Smith, Dec 24)
+- ATL: Falcons RB Bijan Robinson (knee) did not practice Thursday for the second straight day, but the Falcons are still holding out hope he could play Sunday. "He is improving," coach Kevin Stefanski said. "He's working around the clock with rehab," per Josh Kendall. (Josh Kendall, Dec 24)
+- NYG: The Giants re-signed S/ST Tavierre Thomas to the practice squad, per Jordan Raanan. (Jordan Raanan, Dec 24)
 - DEN: Broncos LB Alex Singleton, the NFL's tackles leader, had an ankle clean-up procedure earlier this week after the ankle injury he sustained against Las Vegas. He is likely out for the rest of the regular season, including Christmas Day vs the Bills, but could return for the playoffs, per Mike Klis and Parker Gabriel. (Mike Klis and Parker Gabriel, Dec 24)
 - CIN: Bengals injury update for Saturday vs the Colts: QB Joe Burrow (ribs) and DE Boye Mafe (ankle) are good to go, while RB Chase Brown (left ankle) is questionable, though coach Zac Taylor "feels good" about him playing and reiterated that when asked if the ankle will limit his workload, per Charlie Clifford and Ben Baby. S Kyle Dugger is out, and WR Colbie Young (ribs) and LB Oren Burks (groin) are questionable. (Charlie Clifford and Ben Baby, Dec 24)
 - JAX: Jaguars CB/WR Travis Hunter (thumb) was not present during the open media portion of Thursday practice after not practicing Wednesday, per Michael DiRocco. QB Trevor Lawrence practiced for a second straight day, which is a good sign, though there is no word yet on whether he has cleared the concussion protocol, per Rachel Phillips and Juston Lewis. (Michael DiRocco, Rachel Phillips and Juston Lewis, Dec 24)
 - WAS: Commanders coach Dan Quinn ruled out DE Charles Omenihu, WR Treylon Burks and S Quan Martin for Saturday's game in Minnesota, and there was no update on WR Brandon Aiyuk, per Nicki Jhabvala and Ben Standig. (Nicki Jhabvala and Ben Standig, Dec 24)
-- KC: Chiefs C Creed Humphrey (knee bone bruise) was watching Thursday practice without a helmet, his second straight day not practicing, and DT Omarr Norman-Lott was not seen, while OT Jaylon Moore and everyone else on the injury report were working in some capacity, per Pete Sweeney and SleeperChiefs. (Pete Sweeney and SleeperChiefs, Dec 24)
-- CLE: Browns RB Quinshon Judkins was gearing up to face the Ravens after missing two games with a concussion, per Mary Kay Cabot. C Elgton Jenkins (knee), LB Quincy Williams (concussion), S Emmanuel McNeil-Warren (hip) and DT Maliek Collins (neck) were back at practice Thursday, while CB Tyson Campbell (knee), RT Tytus Howard (knee) and DT Mike Hall Jr. (concussion) were still not practicing, per Cabot and Scott Petrak. (Mary Kay Cabot and Scott Petrak, Dec 24)
-- ATL: Falcons coach Kevin Stefanski said he is not ready to rule out RB Bijan Robinson (knee) or CB C.J. Henderson (ankle), and that WR Drake London is still in the concussion protocol, per Daniel Flick and Marc Raimondi. London and TE Kyle Pitts (foot) were limited in practice again Thursday, per Underdog NFL. (Daniel Flick, Marc Raimondi and Underdog NFL, Dec 24)
-- PIT: Steelers notes from the period open to the media Thursday: TE Pat Freiermuth (knee) and LB Nick Herbig (ribs) were not in jersey, with Freiermuth working off to the side and Herbig not appearing to, and there was no sign of K Chris Boswell (back). LB Jack Sawyer (knee) continued to work back and seems to have a real shot to play this week, and G Mason McCormick (ankle) continued his work back and looked good, per Nick Farabaugh. (Nick Farabaugh, Dec 24)
-- ATL: Falcons WR Drake London (concussion) was at practice again Thursday, while RB Bijan Robinson (knee) was not, per Daniel Flick. Marc Raimondi also said he had not spotted Bijan during the media viewing period of practice, a day after Bijan was not at Wednesday practice. (Daniel Flick and Marc Raimondi, Dec 24)
-- TB: Buccaneers RB Bucky Irving removed his retirement post from Instagram, changed his profile picture to a photo of himself in a Bucs uniform, refollowed his teammates and posted "Rainy days don't last forever" on his story, per Ari Meirov. He was still not at Thursday practice, per Pewter Report. (Ari Meirov and Pewter Report, Dec 24)
-- PIT: Steelers coach Mike McCarthy said he is not too concerned about TE Pat Freiermuth's knee injury that forced him to miss practice Wednesday, saying "He doesn't seem concerned about it, so I'm not concerned about it," and Freiermuth will return to practice in some capacity Thursday, per Nick Farabaugh. (Nick Farabaugh, Dec 24)
-- MIA: Dolphins RBs Ollie Gordon II (ankle) and Jaylen Wright (shoulder) will both be limited at practice Thursday and are "hopeful" to play Sunday vs the Chargers, per coach Jeff Hafley. CB Juju Brents will be limited, but S Zayne Anderson will not be able to practice, per Marcel Louis-Jacques. (Marcel Louis-Jacques, Dec 24)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

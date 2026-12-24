@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Thu, Dec 24, 1:49 PM ET",
+ "asof": "Thu, Dec 24, 2:24 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -625,16 +625,16 @@
    ],
    "td": [
     {
-     "player": "Bucky Irving",
-     "team": "TB",
-     "pos": "RB",
-     "p": 0.603
-    },
-    {
      "player": "Brian Robinson",
      "team": "ATL",
      "pos": "RB",
      "p": 0.458
+    },
+    {
+     "player": "Sean Tucker",
+     "team": "TB",
+     "pos": "RB",
+     "p": 0.419
     }
    ]
   },
