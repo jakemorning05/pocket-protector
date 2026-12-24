@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 24, 4:16 PM ET",
+ "asof": "Thu, Dec 24, 5:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -127,7 +127,7 @@
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
-  "Isiah Pacheco": "Leads the Lions backfield vs Tennessee with Jahmyr Gibbs out and Sione Vaki (ribs/neck) downgraded to out.",
+  "Isiah Pacheco": "Ankle; limited in practice Thursday.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "Kedon Slovis": "Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.",
@@ -171,7 +171,7 @@
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
   "Kyle Pitts": "Foot; limited in practice again Thursday.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
-  "Brock Bowers": "Ankle; limited at Wednesday practice.",
+  "Brock Bowers": "Ankle; upgraded to a full participant Thursday for the first time since Nov. 15.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
   "D'Andre Swift": "Knee; out for Sunday at Miami, per Schefter.",
@@ -199,7 +199,7 @@
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
   "Chase Brown": "Left ankle; full participant Thursday, questionable at the Colts.",
   "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
-  "Amon-Ra St. Brown": "Ribs; not seen during the open portion of Thursday's practice.",
+  "Amon-Ra St. Brown": "Broken rib; did not practice Thursday, Monday night vs the Giants comes down to pain tolerance.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -231,7 +231,7 @@
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; DNP Wednesday, not expected to play vs the Jets.",
   "Joe Burrow": "Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.",
-  "Maxx Crosby": "Shoulder; did not practice Wednesday.",
+  "Maxx Crosby": "Shoulder; did not practice Thursday, second straight day.",
   "Darnell Mooney": "Knee; did not practice Thursday.",
   "Deonte Banks": "Concussion; did not practice Thursday.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
@@ -242,8 +242,8 @@
   "Travis Hunter": "Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
   "Jalen Carter": "Neck; questionable for Thursday vs Houston.",
-  "Kyle Hamilton": "Groin; did not practice Wednesday.",
-  "Marlon Humphrey": "Concussion; did not practice Wednesday.",
+  "Kyle Hamilton": "Groin; did not practice Thursday, second straight day.",
+  "Marlon Humphrey": "Concussion; returned to practice Thursday as a limited participant.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Stefon Diggs": "Knee/foot; limited Thursday, no game status Saturday at Minnesota.",
@@ -297,9 +297,87 @@
   "Fred Warner": "Ankle; back at practice Thursday.",
   "Dre Greenlaw": "Neck; back at practice Thursday.",
   "DeMario Douglas": "Ankle/hip; full participant Thursday.",
-  "KC Concepcion": "Knee; limited again Thursday."
+  "KC Concepcion": "Knee; limited again Thursday.",
+  "Michael Mayer": "Knee; did not practice Thursday.",
+  "Jeremy Chinn": "Back; did not practice Thursday.",
+  "Adam Butler": "Illness; added to Thursday's report as a did not practice.",
+  "Nate Wiggins": "Concussion; did not practice Thursday, second straight day.",
+  "Mike Green": "Foot; did not practice Thursday, second straight day.",
+  "Keondre Jackson": "Foot; downgraded from limited to did not practice Thursday.",
+  "Jaylinn Hawkins": "Back; downgraded from full to limited Thursday.",
+  "Sione Vaki": "Concussion; full participant in practice Thursday.",
+  "Devin Cochran": "Knee (partial meniscus tear); limited in practice Thursday.",
+  "Tre' Harris": "Back; did not practice again Thursday.",
+  "David Njoku": "Foot; upgraded to a full participant Thursday.",
+  "RJ Mickens": "Shin; upgraded to limited Thursday.",
+  "Aaron Brewer": "Illness; added to Thursday's report as a full participant.",
+  "JuJu Brents": "Knee; returned to practice Thursday as a limited participant.",
+  "Andy Borregales": "Personal (not injury related); added to Thursday's official report as limited."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown told reporters he broke a rib and did not practice Thursday, and whether he plays Monday night vs the Giants comes down to pain tolerance, per Adam Schefter, Ian Rapoport and the team report. St. Brown told reporters he will do everything he can to be out there, per Nolan Bianchi.",
+   "src": "Adam Schefter, Ian Rapoport and Nolan Bianchi, Dec 24",
+   "url": "https://x.com/AdamSchefter/status/2136214671015182747"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders Thursday injury report vs the Titans: TE Brock Bowers (ankle) was a full participant for the first time since his Nov. 15 ankle injury. DE Maxx Crosby (shoulder), TE Michael Mayer (knee) and S Jeremy Chinn (back) remained out of practice, DT Adam Butler (illness) was added as a did not practice, and DT Folorunso Fatukasi (knee/elbow) upgraded to limited, per Paul Gutierrez, Sam Warren and the team report.",
+   "src": "Paul Gutierrez and Sam Warren, Dec 24",
+   "url": "https://x.com/PaulHGutierrez/status/2136217306397348045"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens Thursday injury report vs the Browns: S Kyle Hamilton (groin), CB Nate Wiggins (concussion) and LB Mike Green (foot) did not practice for a second straight day, and DB Keondre Jackson (foot) downgraded from limited to did not practice. CB Marlon Humphrey (concussion) returned as a limited participant, and DB Jaylinn Hawkins (back) downgraded from full to limited, per Ravens Wire and the official report.",
+   "src": "Ravens Wire, Dec 24",
+   "url": "https://x.com/TheRavensWire/status/2136211632170664061"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Rest of the Lions Thursday injury report vs the Giants: RB Isiah Pacheco (ankle), DL Tyler Lacy (shoulder) and OL Devin Cochran (knee, whose meniscus tear turned out to be only partial after surgery) were limited. OL Blake Miller (knee) did not practice, while RB Sione Vaki (concussion), CB Ennis Rakestraw Jr. (shoulder), DB Thomas Harper (ankle, IR) and OL Giovanni Manu (Achilles, NFI) were full participants, per the Lions, Nolan Bianchi and Underdog NFL.",
+   "src": "Detroit Lions and Nolan Bianchi, Dec 24",
+   "url": "https://x.com/Lions/status/2136217549473784298"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers Thursday injury report at Miami: WR Tre' Harris (back) and LB Daiyan Henley (knee) did not practice again, TE David Njoku (foot) and OLB Khalil Mack (rest) upgraded to full participants, S RJ Mickens (shin) upgraded to limited, and RB Kimani Vidal (knee) remained limited, per Underdog NFL, Alanis Thames and the team report.",
+   "src": "Alanis Thames and Underdog NFL, Dec 24",
+   "url": "https://x.com/alanisthames/status/2136217394322583883"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins Thursday injury report vs the Chargers: CB JuJu Brents (knee) returned to practice as a limited participant, and C Aaron Brewer (illness) was added to the report as a full participant. QB Malik Willis (groin) was full, while S Zayne Anderson (neck), WR Jalen Reagor (groin) and G Jonah Savaiinaea (ankle) remained did not practice, per David Furones and the team report.",
+   "src": "David Furones, Dec 24",
+   "url": "https://x.com/DavidFurones_/status/2136216815969988955"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots K Andy Borregales (not injury related, personal) was added to Thursday's official injury report as a limited participant ahead of Sunday at the Jets, per Alex Barth and Mike Kadlick.",
+   "src": "Alex Barth and Mike Kadlick, Dec 24",
+   "url": "https://x.com/RealAlexBarth/status/2136209024143995029"
+  },
+  {
+   "team": "DET",
+   "tag": "Roster",
+   "text": "Lions reached an injury settlement with Mason Miller, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 24",
+   "url": "https://x.com/AaronWilson_NFL/status/2136220574229909812"
+  },
+  {
+   "team": "DEN",
+   "tag": "Roster",
+   "text": "Broncos elevated Red Murdock and Johnny Walker, per Aaron Wilson.",
+   "src": "Aaron Wilson, Dec 24",
+   "url": "https://x.com/AaronWilson_NFL/status/2136220273431249375"
+  },
   {
    "team": "SEA",
    "tag": "Injury",
@@ -4425,6 +4503,42 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "pos": "TE",
+   "game": "2026_16_TEN_LV",
+   "status": "Ankle, full Thursday",
+   "note": "Upgraded to a full participant Thursday for the first time since his Nov. 15 ankle injury.",
+   "src": "Paul Gutierrez and Sam Warren, Dec 24"
+  },
+  {
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "pos": "DE",
+   "game": "2026_16_TEN_LV",
+   "status": "Shoulder, DNP Thursday",
+   "note": "Did not practice Thursday for a second straight day ahead of Sunday vs the Titans.",
+   "src": "Paul Gutierrez, Dec 24"
+  },
+  {
+   "player": "Kyle Hamilton",
+   "team": "BAL",
+   "pos": "S",
+   "game": "2026_16_CLE_BAL",
+   "status": "Groin, DNP Thursday",
+   "note": "Did not practice Thursday for a second straight day ahead of Sunday vs the Browns.",
+   "src": "Ravens Wire, Dec 24"
+  },
+  {
+   "player": "Tre' Harris",
+   "team": "LAC",
+   "pos": "WR",
+   "game": "2026_16_LAC_MIA",
+   "status": "Back, DNP Thursday",
+   "note": "Did not practice again Thursday ahead of Sunday at Miami.",
+   "src": "Underdog NFL and Alanis Thames, Dec 24"
+  },
+  {
    "player": "Zach Charbonnet",
    "team": "SEA",
    "pos": "RB",
@@ -4564,9 +4678,9 @@
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Ribs, not seen in open portion Thursday",
-   "note": "Not seen during the open portion of Thursday's practice ahead of Monday night vs the Giants.",
-   "src": "Justin Rogers, Dec 24"
+   "status": "Broken rib, DNP Thursday, pain tolerance",
+   "note": "Broke a rib and did not practice Thursday; Monday night vs the Giants comes down to pain tolerance.",
+   "src": "Adam Schefter and Detroit Lions, Dec 24"
   },
   {
    "player": "Saquon Barkley",
