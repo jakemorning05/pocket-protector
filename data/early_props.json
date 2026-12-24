@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Thu, Dec 24, 12:20 PM ET",
+ "asof": "Thu, Dec 24, 1:19 PM ET",
  "games": [
   {
    "id": "2026_16_HOU_PHI",
@@ -599,6 +599,18 @@
      "games": 4
     },
     {
+     "player": "Brian Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "stat": "rush_yds",
+     "line": 36.5,
+     "proj": 34.2,
+     "p_over": 0.397,
+     "conf": 0.552,
+     "side": "Under",
+     "games": 7
+    },
+    {
      "player": "Kyle Pitts",
      "team": "ATL",
      "pos": "TE",
@@ -619,10 +631,10 @@
      "p": 0.603
     },
     {
-     "player": "Bijan Robinson",
+     "player": "Brian Robinson",
      "team": "ATL",
      "pos": "RB",
-     "p": 0.474
+     "p": 0.458
     }
    ]
   },
