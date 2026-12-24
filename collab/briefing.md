@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 24, 5:12 PM ET)
+# Model briefing (updated Thu, Dec 24, 6:13 PM ET)
 
 - Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,17 +7,17 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 37.5 | 35.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 60% | +4.4 | -3.0 | 45.2 | 47.5 |
+| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 30% | 28% | -6.8 | +6.5 | 37.3 | 35.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.0 | 45.2 | 48.5 |
 | BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 49.6 | 52.5 |
 | LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 64% | 65% | +4.6 | -3.5 | 42.1 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.4 | +7.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 41.8 | 42.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 43% | -3.0 | +3.0 | 41.8 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.2 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 25% | 35% | -8.7 | +4.5 | 40.0 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 58% | +3.7 | -3.0 | 41.4 | 41.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 41.4 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 41% | 42% | -3.0 | +3.0 | 47.6 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 46.3 | 47.5 |
@@ -59,8 +59,8 @@
 - Isiah Pacheco: Ankle; limited in practice Thursday.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
-- Kedon Slovis: Abdomen; will not practice Wednesday or Thursday. Carson Beck starts.
-- Jeremiyah Love: Activated from injured reserve to the 53-man roster; out at practice Thursday.
+- Kedon Slovis: Chest; did not practice Thursday and listed out.
+- Jeremiyah Love: Ankle; activated from injured reserve and limited in practice Thursday.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -151,7 +151,7 @@
 - Brandon Cisse: Ankle; ruled out, did not practice Wednesday.
 - Antoine Winfield Jr.: Ankle; continued to practice Thursday.
 - Alex Anzalone: Still out on Thursday's injury report.
-- Shavon Revel: Finger surgery Tuesday; still has a chance to play Sunday.
+- Shavon Revel: Finger/ribs; upgraded from did not practice Wednesday to limited Thursday.
 - John Franklin-Myers: Remains in the concussion protocol.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
@@ -242,21 +242,26 @@
 - Aaron Brewer: Illness; added to Thursday's report as a full participant.
 - JuJu Brents: Knee; returned to practice Thursday as a limited participant.
 - Andy Borregales: Personal (not injury related); added to Thursday's official report as limited.
+- Dillon Thieneman: Concussion; cleared protocol and has no injury designation for Friday vs the Packers, good to go.
+- Cobie Durant: Concussion; upgraded from did not practice Wednesday to limited Thursday.
+- Camden Brown: Collarbone; downgraded from limited Wednesday to did not practice Thursday.
+- Chris Rodriguez Jr.: Neck; upgraded from limited Wednesday to a full participant Thursday.
+- Harrison Phillips: Ankle; upgraded from limited Wednesday to a full participant Thursday.
 
 ## Recent headlines
 
+- CHI: Bears S Dillon Thieneman has cleared the concussion protocol and does not carry an injury designation for Friday vs the Packers, and he is good to go, per Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs. He had been listed questionable on the final injury report. (Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs, Dec 24)
+- DAL: Cowboys Thursday injury report vs the Jaguars: CBs Cobie Durant (concussion) and Shavon Revel Jr. (finger/ribs) upgraded from did not practice to limited, and WR Camden Brown (collarbone) downgraded from limited to did not practice. DT Otito Ogbonnia (ankle) remained limited, while DB Caleb Downs (hamstring) and DT Quinnen Williams (ribs) were full participants, per Todd Archer and the official report. (Todd Archer and official Cowboys report, Dec 24)
+- JAX: Jaguars Thursday injury report at Dallas: RB Chris Rodriguez Jr. (neck) and LB Jalen McLeod (concussion) upgraded from limited to full participants. RB Bhayshul Tuten (ankle/foot), QB Quinn Ewers (hip), OL Daniel Faalele (ankle) and S Antonio Johnson (shoulder) remained limited, RB LeQuint Allen Jr. (shoulder) and WR/CB Travis Hunter (thumb) remained did not practice, and QB Trevor Lawrence (concussion) and WR Parker Washington (shoulder) were full, per the official report. (Official Jaguars report, Dec 24)
+- PHI: Eagles elevated WR Erik Ezukanma and RB Carson Steele from the practice squad for Thursday night vs the Texans, the team announced. (Philadelphia Eagles, Dec 24)
+- NYJ: Jets Thursday injury report vs the Patriots: EDGE David Bailey (hamstring), OL Dylan Parham (knee) and TE Jeremy Ruckert (elbow) remained limited, and DL Harrison Phillips (ankle) upgraded from limited to full. EDGE Tyler Baron (knee, PUP) and OL Anez Cooper (shoulder, IR designated to return) were full participants, and no Jets were listed as did not practice, per Dennis Waszak Jr., Christopher Price and the official report. (Dennis Waszak Jr. and Christopher Price, Dec 24)
+- SF: Rest of the 49ers Thursday injury report at Kansas City: RB Isaac Guerendo (pectoral), S Siran Neal (knee, foot) and CB Upton Stout (shoulder) were limited along with LBs Dre Greenlaw (neck, rest) and Fred Warner (ankle, rest), while WR Keenan Allen (rest), RB Christian McCaffrey (rest) and T Trent Williams (rest) were full participants, per 49ers Webzone. (49ers Webzone, Dec 24)
+- ARI: Cardinals Thursday injury report at New Orleans: QB Kedon Slovis (chest) remained did not practice and is listed out, and LB Karson Sharar (concussion) remained did not practice. S Budda Baker (rest, groin), OL Isaac Seumalo (rest, shoulder) and LB Josh Sweat (rest, shoulder) upgraded from did not practice Wednesday to full, while RB Jeremiyah Love (ankle), WR Ke'Shawn Williams (knee), LB Cody Simon (shoulder) and DB Wydett Williams Jr. (knee) were limited, per the official report. (Official Cardinals report, Dec 24)
 - DET: Lions WR Amon-Ra St. Brown told reporters he broke a rib and did not practice Thursday, and whether he plays Monday night vs the Giants comes down to pain tolerance, per Adam Schefter, Ian Rapoport and the team report. St. Brown told reporters he will do everything he can to be out there, per Nolan Bianchi. (Adam Schefter, Ian Rapoport and Nolan Bianchi, Dec 24)
 - LV: Raiders Thursday injury report vs the Titans: TE Brock Bowers (ankle) was a full participant for the first time since his Nov. 15 ankle injury. DE Maxx Crosby (shoulder), TE Michael Mayer (knee) and S Jeremy Chinn (back) remained out of practice, DT Adam Butler (illness) was added as a did not practice, and DT Folorunso Fatukasi (knee/elbow) upgraded to limited, per Paul Gutierrez, Sam Warren and the team report. (Paul Gutierrez and Sam Warren, Dec 24)
 - BAL: Ravens Thursday injury report vs the Browns: S Kyle Hamilton (groin), CB Nate Wiggins (concussion) and LB Mike Green (foot) did not practice for a second straight day, and DB Keondre Jackson (foot) downgraded from limited to did not practice. CB Marlon Humphrey (concussion) returned as a limited participant, and DB Jaylinn Hawkins (back) downgraded from full to limited, per Ravens Wire and the official report. (Ravens Wire, Dec 24)
 - DET: Rest of the Lions Thursday injury report vs the Giants: RB Isiah Pacheco (ankle), DL Tyler Lacy (shoulder) and OL Devin Cochran (knee, whose meniscus tear turned out to be only partial after surgery) were limited. OL Blake Miller (knee) did not practice, while RB Sione Vaki (concussion), CB Ennis Rakestraw Jr. (shoulder), DB Thomas Harper (ankle, IR) and OL Giovanni Manu (Achilles, NFI) were full participants, per the Lions, Nolan Bianchi and Underdog NFL. (Detroit Lions and Nolan Bianchi, Dec 24)
 - LAC: Chargers Thursday injury report at Miami: WR Tre' Harris (back) and LB Daiyan Henley (knee) did not practice again, TE David Njoku (foot) and OLB Khalil Mack (rest) upgraded to full participants, S RJ Mickens (shin) upgraded to limited, and RB Kimani Vidal (knee) remained limited, per Underdog NFL, Alanis Thames and the team report. (Alanis Thames and Underdog NFL, Dec 24)
-- MIA: Dolphins Thursday injury report vs the Chargers: CB JuJu Brents (knee) returned to practice as a limited participant, and C Aaron Brewer (illness) was added to the report as a full participant. QB Malik Willis (groin) was full, while S Zayne Anderson (neck), WR Jalen Reagor (groin) and G Jonah Savaiinaea (ankle) remained did not practice, per David Furones and the team report. (David Furones, Dec 24)
-- NE: Patriots K Andy Borregales (not injury related, personal) was added to Thursday's official injury report as a limited participant ahead of Sunday at the Jets, per Alex Barth and Mike Kadlick. (Alex Barth and Mike Kadlick, Dec 24)
-- DET: Lions reached an injury settlement with Mason Miller, per Aaron Wilson. (Aaron Wilson, Dec 24)
-- DEN: Broncos elevated Red Murdock and Johnny Walker, per Aaron Wilson. (Aaron Wilson, Dec 24)
-- SEA: Seahawks final injury report for Christmas night vs the Rams: RB Zach Charbonnet (concussion) is ruled out, as are CBs Josh Jobe (knee) and Julian Neal (hamstring), while WR Irvin Charles (ribs) is questionable, per Adam Schefter and Brady Henderson. Beat writer Gregg Bell says that increases the likelihood Seattle elevates RB Joe Mixon from the practice squad for his Seattle debut. (Adam Schefter, Brady Henderson and Gregg Bell, Dec 24)
-- LA: Rams final injury report for Friday night at Seattle: EDGE Myles Garrett (knee) was limited Thursday and is questionable, but is expected to play. WR Davante Adams (hamstring) and LB Omar Speights (knee) are ruled out, and CB Josh Wallace (hamstring) has no designation, per Greg Beacham, Nate Atkins and the team report. (Greg Beacham and Nate Atkins, Dec 24)
-- CHI: Bears roster moves ahead of Friday vs the Packers: DB Elijah Hicks placed on injured reserve, DBs C.J. Gardner-Johnson and Elijah Jones elevated from the practice squad, and DB Coby Bryant (knee) and RB Zavier Scott (thumb) downgraded to out, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 24)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
