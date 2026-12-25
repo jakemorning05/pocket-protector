@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 1:17 PM ET",
+ "asof": "Fri, Dec 25, 2:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -115,7 +115,9 @@
   "Kaleb Johnson",
   "Jager Burton",
   "Donovan Jennings",
-  "Travis Glover"
+  "Travis Glover",
+  "Kedon Slovis",
+  "Karson Sharar"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -146,8 +148,8 @@
   "Isiah Pacheco": "Ankle; limited in practice Thursday.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
-  "Kedon Slovis": "Chest; did not practice Thursday and listed out.",
-  "Jeremiyah Love": "Ankle; activated from injured reserve and limited in practice Thursday.",
+  "Kedon Slovis": "Abdomen (Thursday's report listed chest); ruled out Sunday at New Orleans.",
+  "Jeremiyah Love": "Ankle; will play Sunday at New Orleans on a snap count, and the Cardinals will not overuse him, per Mike LaFleur.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
   "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
@@ -253,7 +255,7 @@
   "Deebo Samuel": "Shoulder; did not practice Thursday.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
-  "Travis Hunter": "Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.",
+  "Travis Hunter": "Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
   "Kyle Hamilton": "Groin; did not practice Thursday, second straight day.",
   "Marlon Humphrey": "Concussion; returned to practice Thursday as a limited participant.",
@@ -344,9 +346,31 @@
   "Case Keenum": "Inactive Friday vs the Packers.",
   "Logan Jones": "Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.",
   "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
-  "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz."
+  "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
+  "Karson Sharar": "Concussion; ruled out Sunday at New Orleans."
  },
  "items": [
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals coach Mike LaFleur said RB Jeremiyah Love (ankle) will play Sunday at New Orleans after coming off injured reserve, but he will be on a snap count and the team will not overuse him, per Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck.",
+   "src": "Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck, Dec 25",
+   "url": "https://x.com/AdamSchefter/status/2136539051393990851"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars coach Liam Coen said CB/WR Travis Hunter is day-to-day with the thumb injury he suffered last week after missing practice Wednesday and Thursday. Players are off Friday for Christmas, so Saturday's report is the next update, per Travis D. Holmes and Garrett Smitter.",
+   "src": "Liam Coen via Travis D. Holmes and Garrett Smitter, Dec 25",
+   "url": "https://x.com/TravisDHolmes/status/2136540668910792895"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals QB Kedon Slovis (abdomen) and rookie LB Karson Sharar (concussion) will both be out Sunday at New Orleans, per Dani Sureck. Thursday's official report listed Slovis with a chest injury.",
+   "src": "Dani Sureck, Dec 25",
+   "url": "https://x.com/DaniSureck/status/2136541528189505735"
+  },
   {
    "team": "CHI",
    "tag": "Lineup",
@@ -4829,6 +4853,15 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "pos": "CB/WR",
+   "game": "2026_16_JAX_DAL",
+   "status": "Day-to-day, thumb",
+   "note": "Day-to-day with a thumb injury after missing practice Wednesday and Thursday, per Liam Coen.",
+   "src": "Travis D. Holmes and Garrett Smitter, Dec 25"
+  },
+  {
    "player": "Tommy DeVito",
    "team": "NE",
    "pos": "QB",
@@ -4977,9 +5010,9 @@
    "team": "ARI",
    "pos": "RB",
    "game": "2026_16_ARI_NO",
-   "status": "Activated from IR, limited Thursday",
-   "note": "Activated to the 53-man roster from injured reserve and limited in practice Thursday ahead of Sunday at New Orleans.",
-   "src": "Official Cardinals report, Dec 24"
+   "status": "Playing Sunday on a snap count",
+   "note": "Will play Sunday at New Orleans on a snap count, and the Cardinals will not overuse him, per Mike LaFleur.",
+   "src": "Adam Schefter, Ian Rapoport and Josh Weinfuss, Dec 25"
   },
   {
    "player": "Wan'Dale Robinson",
