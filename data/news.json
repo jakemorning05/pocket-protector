@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 24, 6:13 PM ET",
+ "asof": "Thu, Dec 24, 7:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -99,7 +99,16 @@
   "Keleki Latu",
   "Jonathon Cooper",
   "Kyle Van Noy",
-  "Josh Oliver"
+  "Josh Oliver",
+  "Tank Dell",
+  "Wyatt Teller",
+  "Jaden Crumedy",
+  "Riq Woolen",
+  "Will Shipley",
+  "Jonathan Jones",
+  "Ajani Cornelius",
+  "Darius Cooper",
+  "Grant Calcaterra"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -162,7 +171,7 @@
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
   "Rico Dowdle": "Active for Monday night at Jacksonville, per Ian Rapoport.",
-  "Tank Dell": "Abdomen; questionable Thursday at Philadelphia, traveled and expected to play.",
+  "Tank Dell": "Abdomen; inactive Thursday night at Philadelphia after practicing limited and traveling.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
@@ -241,7 +250,7 @@
   "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
   "Travis Hunter": "Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
-  "Jalen Carter": "Neck; questionable for Thursday vs Houston.",
+  "Jalen Carter": "Neck; active Thursday night vs Houston after being questionable.",
   "Kyle Hamilton": "Groin; did not practice Thursday, second straight day.",
   "Marlon Humphrey": "Concussion; returned to practice Thursday as a limited participant.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
@@ -317,9 +326,44 @@
   "Cobie Durant": "Concussion; upgraded from did not practice Wednesday to limited Thursday.",
   "Camden Brown": "Collarbone; downgraded from limited Wednesday to did not practice Thursday.",
   "Chris Rodriguez Jr.": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
-  "Harrison Phillips": "Ankle; upgraded from limited Wednesday to a full participant Thursday."
+  "Harrison Phillips": "Ankle; upgraded from limited Wednesday to a full participant Thursday.",
+  "Kelee Ringo": "Hamstring; active Thursday night vs Houston after being questionable.",
+  "Jonathan Jones": "Ankle; inactive Thursday night vs Houston after being questionable.",
+  "Kayshon Boutte": "Active Thursday night at Philadelphia.",
+  "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
+  "Jaden Crumedy": "Inactive Thursday night at Philadelphia.",
+  "Grant Calcaterra": "Inactive Thursday night vs Houston.",
+  "Ajani Cornelius": "Inactive Thursday night vs Houston."
  },
  "items": [
+  {
+   "team": "HOU",
+   "tag": "Inactive",
+   "text": "Texans WR Tank Dell (abdomen) is inactive Thursday night at Philadelphia after practicing on a limited basis and making the trip, per Aaron Wilson, Adam Schefter and the team. The Texans' active receivers tonight are Nico Collins, Marvin Harrison Jr., Xavier Hutchinson and Kayshon Boutte, plus returner Nikko Remigio, per Wilson.",
+   "src": "Aaron Wilson, Adam Schefter and Houston Texans, Dec 24",
+   "url": "https://x.com/AaronWilson_NFL/status/2136247451409666286"
+  },
+  {
+   "team": "HOU",
+   "tag": "Inactive",
+   "text": "Rest of the Texans inactives Thursday night at Philadelphia: LB Henry To'oTo'o, G Ed Ingram (ankle), DT Tommy Togiai (hip), G Wyatt Teller, TE Marlin Klein (concussion) and DT Jaden Crumedy. WR Kayshon Boutte is active, per the team, Aaron Wilson and NFL.com.",
+   "src": "Houston Texans, Aaron Wilson and NFL.com, Dec 24",
+   "url": "https://x.com/HoustonTexans/status/2136246805155533012"
+  },
+  {
+   "team": "PHI",
+   "tag": "Inactive",
+   "text": "Eagles inactives Thursday night vs Houston: CB Riq Woolen (quad), RB Will Shipley (abdomen), CB Jonathan Jones (ankle), T Ajani Cornelius, WR Darius Cooper (knee) and TE Grant Calcaterra. DT Jalen Carter (neck) and CB Kelee Ringo (hamstring), who were both questionable, are active, per the team, Jeff McLane and Dave Zangaro.",
+   "src": "Philadelphia Eagles, Jeff McLane and Dave Zangaro, Dec 24",
+   "url": "https://x.com/Eagles/status/2136246820019880379"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Rest of the Browns Thursday injury report ahead of Sunday vs the Ravens: DL Jared Verse (knee), DL Sam Williams (knee), WR Malachi Corley (quad) and DB Myles Harden (hamstring) were limited, and DL Mason Graham (shin) upgraded from limited to a full participant, per the official report.",
+   "src": "Official Browns report, Dec 24",
+   "url": "https://thesportswire.net/nfl/injuries/cleveland-browns/w16/1224/"
+  },
   {
    "team": "CHI",
    "tag": "Injury",
@@ -4556,6 +4600,24 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "pos": "WR",
+   "game": "2026_16_HOU_PHI",
+   "status": "Inactive Thursday night",
+   "note": "Inactive Thursday night at Philadelphia after practicing limited and traveling; had been expected to play.",
+   "src": "Aaron Wilson and Houston Texans, Dec 24"
+  },
+  {
+   "player": "Jalen Carter",
+   "team": "PHI",
+   "pos": "DT",
+   "game": "2026_16_HOU_PHI",
+   "status": "Active Thursday night",
+   "note": "Active Thursday night vs Houston after being questionable with a neck injury.",
+   "src": "Jeff McLane and Dave Zangaro, Dec 24"
+  },
   {
    "player": "Dillon Thieneman",
    "team": "CHI",
