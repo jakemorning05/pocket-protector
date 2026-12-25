@@ -5114,15 +5114,6 @@
  "injury_week": 16,
  "watch": [
   {
-   "player": "Kyle Monangai",
-   "team": "CHI",
-   "pos": "RB",
-   "game": "2026_16_GB_CHI",
-   "status": "Knee, ACL believed intact",
-   "note": "Preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.",
-   "src": "Ian Rapoport, Dec 25"
-  },
-  {
    "player": "Riley Moss",
    "team": "DEN",
    "pos": "CB",

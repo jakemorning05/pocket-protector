@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Dec 25, 5:17 PM ET)
+# Model briefing (updated Fri, Dec 25, 6:13 PM ET)
 
 - Picking winners this season: 155-69. Betting favorites on the same games: 151-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -7,8 +7,8 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 39% | -2.5 | +3.0 | 49.0 | 53.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 65% | +4.2 | -4.5 | 42.8 | 38.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 39% | -2.5 | +3.0 | 48.7 | 53.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 64% | +4.2 | -3.5 | 43.1 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 22% | -6.3 | +8.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 44.5 |
@@ -16,7 +16,7 @@
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.7 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 39% | 35% | -3.6 | +4.5 | 43.2 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 58% | +3.7 | -3.0 | 42.4 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 40% | -3.3 | +3.0 | 47.7 | 41.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 41.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 63% | 58% | +4.2 | -3.0 | 47.5 | 51.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 40% | -3.0 | +3.0 | 47.3 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
@@ -284,9 +284,15 @@
 - Wydett Williams Jr.: Knee; questionable Sunday at New Orleans.
 - Andrew Wingard: Elbow; questionable Sunday at New Orleans.
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
+- Kyle Monangai: Knee; preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.
+- Riley Moss: Migraine; questionable to return Christmas Day vs Buffalo. Kris Abrams-Draine stepped in at cornerback.
+- Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 
 ## Recent headlines
 
+- CHI: Preliminary tests indicate Bears RB Kyle Monangai's ACL is intact after his Christmas Day knee injury vs Green Bay, though there is concern about his meniscus and MCL. He is scheduled for an MRI Saturday morning, with three weeks until the first round of the playoffs, per Ian Rapoport. (Ian Rapoport, Dec 25)
+- DEN: Broncos CB Riley Moss went through the medical tent and headed to the locker room Christmas Day vs Buffalo and is questionable to return with a migraine. Kris Abrams-Draine stepped in at cornerback, per Parker Gabriel, Susie Wargin and Zac Stevens. (Parker Gabriel, Susie Wargin and Zac Stevens, Dec 25)
+- DEN: Broncos LB Justin Strnad went to the sideline favoring his right shoulder after a sack of Josh Allen late in the first half Christmas Day vs Buffalo, with Denver already missing LB Alex Singleton. No official game status yet, per Troy Renck. (Troy Renck, Dec 25)
 - KC: Chiefs final Week 16 report vs the 49ers: C Creed Humphrey (knee) is questionable after returning to practice Friday as a limited participant, and Andy Reid sounded optimistic about his chances to play. DE Felix Anudike-Uzomah (elbow) and DT Omarr Norman-Lott (knee, illness) are out, per the team and Matt Derrick. (Kansas City Chiefs and Matt Derrick, Dec 25)
 - SF: 49ers final Week 16 report at Kansas City: LB Dre Greenlaw (neck, rest) and RB Isaac Guerendo (pectoral) are questionable. WR Mike Evans (Achilles), CB Deommodore Lenoir (knee), G Dominick Puni (knee) and WR Deebo Samuel (shoulder) remain out, per the official report. (Official Chiefs-49ers injury report, Dec 25)
 - PIT: Steelers final Week 16 report vs the Panthers: TE Pat Freiermuth (knee, hamstring), K Chris Boswell (back) and OLB Nick Herbig (ribs) are questionable. G Mason McCormick (ankle, injured reserve), CB Sean Murphy-Bunting (quad), QB Mason Rudolph (hamstring) and CB Donte Kent (knee, injured reserve) are out, and Mason McCormick will not return this week, per Steelers Depot and Ray Fittipaldo. (Steelers Depot and Ray Fittipaldo, Dec 25)
@@ -296,9 +302,6 @@
 - CHI: Bears RB Kyle Monangai was carted to the locker room after Packers LB Zaire Franklin appeared to twist his leg after the play, and Chicago quickly ruled him out with a knee injury, per Mike Garafolo. (Mike Garafolo, Dec 25)
 - ATL: Falcons ruled out RB Bijan Robinson (knee) and WR Drake London (concussion) for Sunday vs the Buccaneers, per Adam Schefter and Underdog NFL. (Adam Schefter and Underdog NFL, Dec 25)
 - SF: 49ers ruled out WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), CB Deommodore Lenoir (knee) and G Dominick Puni (knee) for Sunday at Kansas City, per Ian Rapoport and Adam Schefter. (Ian Rapoport and Adam Schefter, Dec 25)
-- TB: Buccaneers ruled out RB Bucky Irving (personal, ankle) and S Antoine Winfield Jr. for Sunday at Atlanta. LB Alex Anzalone and T Justin Skule are questionable, per the team, Adam Schefter and Underdog NFL. (Tampa Bay Buccaneers, Adam Schefter and Underdog NFL, Dec 25)
-- NE: Patriots ruled out RB TreVeyon Henderson (illness), FB Reggie Gilliam (wrist) and QB Drake Maye (fibula) for Sunday at the Jets. QB Tommy DeVito (chest) and RB Rhamondre Stevenson (knee) are questionable, per the team and Mike Garafolo. (New England Patriots and Mike Garafolo, Dec 25)
-- DET: Lions WR Amon-Ra St. Brown (rib) was a limited participant Friday, per Underdog NFL, ahead of Monday night vs the Giants. Friday's participation is an estimate. (Underdog NFL, Dec 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
