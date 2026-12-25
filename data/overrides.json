@@ -117,15 +117,15 @@
       "team": "ATL",
       "qb": "A.Dalton",
       "name": "Andy Dalton",
-      "through_week": 17,
-      "source": "Falcons via Yahoo Sports / Adam Schefter, Dec 9: Michael Penix Jr. (left throwing shoulder) placed on injured reserve, out at least four weeks and likely for the season; Kevin Stefanski named Andy Dalton the Week 14 starter. Through Week 17 = the minimum IR stint; revisit then."
+      "through_week": 15,
+      "source": "Falcons via Yahoo Sports / Adam Schefter, Dec 9: Michael Penix Jr. (left throwing shoulder) placed on injured reserve, out at least four weeks and likely for the season; Kevin Stefanski named Andy Dalton the Week 14 starter. Through Week 17 = the minimum IR stint; revisit then. | Dec 22: Stefanski named Daniel Jones the starter from Week 16, so Dalton's entry now ends at Week 15."
     },
     {
       "team": "PHI",
       "qb": "T.McKee",
       "name": "Tanner McKee",
-      "through_week": 16,
-      "source": "NFL Network's Mike Garafolo and Adam Schefter, Dec 21-22: Joe Milton III (high ankle sprain vs Seattle) isn't expected to play Thursday vs Houston; Nick Sirianni said Tanner McKee starts. Week 16 only; revisit for Week 17."
+      "through_week": 18,
+      "source": "NFL Network's Mike Garafolo and Adam Schefter, Dec 21-22: Joe Milton III (high ankle sprain vs Seattle) isn't expected to play Thursday vs Houston; Nick Sirianni said Tanner McKee starts. Week 16 only; revisit for Week 17. | Dec 23: Milton's season is over (high ankle sprain, no surgery, not enough time left), per Ian Rapoport; McKee starts the rest of the way. Extended through Week 18."
     },
     {
       "team": "PIT",
@@ -133,6 +133,20 @@
       "name": "Will Howard",
       "through_week": 18,
       "source": "CBS Pittsburgh / AP, Dec 21: Mike McCarthy named Will Howard the starter for Week 16 vs Carolina; Mason Rudolph (Grade 3 hamstring strain) will miss multiple weeks."
+    },
+    {
+      "team": "ATL",
+      "qb": "D.Jones",
+      "name": "Daniel Jones",
+      "through_week": 18,
+      "source": "AP / Adam Schefter, Dec 22: Kevin Stefanski said Daniel Jones will start Sunday vs Tampa Bay, benching Andy Dalton; reported as the starter for the rest of the season."
+    },
+    {
+      "team": "MIA",
+      "qb": "M.Willis",
+      "name": "Malik Willis",
+      "through_week": 18,
+      "source": "Omar Kelly / Dolphins site, Dec 23: Jeff Hafley said Malik Willis (groin/core) will start Sunday vs the Chargers; he was a full participant Thursday. He also started Week 15 at Green Bay, which the nflverse schedule lists as Kyle McCord."
     }
   ],
   "players_out": [
@@ -456,6 +470,12 @@
       "away": 20,
       "home": 22,
       "source": "Sportradar final, Nov 23"
+    },
+    {
+      "game": "2026_16_HOU_PHI",
+      "away": 17,
+      "home": 13,
+      "source": "AP via Sky Sports / Yahoo, Dec 24: Texans 17, Eagles 13"
     }
   ]
 }
