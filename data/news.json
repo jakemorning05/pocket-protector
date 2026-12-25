@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 24, 7:17 PM ET",
+ "asof": "Fri, Dec 25, 12:22 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -108,7 +108,14 @@
   "Jonathan Jones",
   "Ajani Cornelius",
   "Darius Cooper",
-  "Grant Calcaterra"
+  "Grant Calcaterra",
+  "Jordan van den Berg",
+  "Case Keenum",
+  "Salvon Ahmed",
+  "Kaleb Johnson",
+  "Jager Burton",
+  "Donovan Jennings",
+  "Travis Glover"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -225,7 +232,7 @@
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
   "Bucky Irving": "Personal, ankle; still out on Thursday's injury report.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
-  "Colston Loveland": "Knee; no injury designation on the final report, will return Friday vs the Packers.",
+  "Colston Loveland": "Knee; officially active Friday vs the Packers.",
   "Brandon Cisse": "Ankle; ruled out, did not practice Wednesday.",
   "Antoine Winfield Jr.": "Ankle; continued to practice Thursday.",
   "Alex Anzalone": "Still out on Thursday's injury report.",
@@ -273,7 +280,7 @@
   "Quan Martin": "Groin; ruled out for Saturday at Minnesota.",
   "Omarr Norman-Lott": "Not seen at Thursday practice.",
   "Chris Boswell": "Back; no sign of him at Thursday practice.",
-  "Warren Brinson": "Groin; activated from injured reserve, was questionable Friday vs the Bears.",
+  "Warren Brinson": "Groin; officially active Friday at Chicago for his 2026 season debut.",
   "Rhamondre Stevenson": "Knee; listed as limited Thursday on the official report.",
   "TreVeyon Henderson": "Illness; did not practice Thursday again.",
   "Darren Waller": "Knee; not in uniform during the stretching period Thursday.",
@@ -319,16 +326,52 @@
   "Aaron Brewer": "Illness; added to Thursday's report as a full participant.",
   "JuJu Brents": "Knee; returned to practice Thursday as a limited participant.",
   "Andy Borregales": "Personal (not injury related); added to Thursday's official report as limited.",
-  "Dillon Thieneman": "Concussion; cleared protocol and has no injury designation for Friday vs the Packers, good to go.",
+  "Dillon Thieneman": "Concussion; officially active Friday vs the Packers.",
   "Cobie Durant": "Concussion; upgraded from did not practice Wednesday to limited Thursday.",
   "Camden Brown": "Collarbone; downgraded from limited Wednesday to did not practice Thursday.",
   "Chris Rodriguez Jr.": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
   "Harrison Phillips": "Ankle; upgraded from limited Wednesday to a full participant Thursday.",
   "Kayshon Boutte": "Active Thursday night at Philadelphia.",
   "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
-  "Ajani Cornelius": "Inactive Thursday night vs Houston."
+  "Ajani Cornelius": "Inactive Thursday night vs Houston.",
+  "Joe Mixon": "Seahawks plan to elevate him from the practice squad tonight vs the Rams; PFT reports he could start, while Rapoport and Corbin Smith expect Emanuel Wilson to lead.",
+  "Emanuel Wilson": "Expected to handle lead-back duties tonight vs the Rams with Zach Charbonnet and Jadarian Price out, even with Joe Mixon elevated.",
+  "Cam Lewis": "Ankle; officially active Friday vs the Packers.",
+  "Drake Maye": "Fibula; could return to practice as soon as next week, per Tom Pelissero.",
+  "Kaleb Johnson": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
+  "Jordan van den Berg": "Inactive Friday vs the Packers.",
+  "Salvon Ahmed": "Inactive Friday vs the Packers.",
+  "Case Keenum": "Inactive Friday vs the Packers."
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "Roster",
+   "text": "Seahawks plan to elevate RB Joe Mixon from the practice squad for Friday night vs the Rams (his first game since the 2024 playoffs) with Zach Charbonnet (concussion) and Jadarian Price (ACL) out, per Ian Rapoport and ProFootballTalk. ProFootballTalk reports Seattle currently plans to start Mixon, though Rapoport and Corbin Smith still expect Emanuel Wilson to handle lead-back duties.",
+   "src": "ProFootballTalk, Ian Rapoport and Corbin Smith, Dec 25",
+   "url": "https://x.com/ProFootballTalk/status/2136466923630346439"
+  },
+  {
+   "team": "CHI",
+   "tag": "Inactive",
+   "text": "Bears inactives for Friday vs the Packers: CB Kyler Gordon (hamstring), CB Clark Phillips III (knee), LB Buddy Johnson (hamstring), DT Jordan van den Berg, QB Case Keenum and RB Salvon Ahmed. TE Colston Loveland (knee), S Dillon Thieneman (concussion) and DB Cam Lewis (ankle) are all officially active, per the team, Courtney Cronin and Dan Wiederer.",
+   "src": "Chicago Bears, Courtney Cronin and Dan Wiederer, Dec 25",
+   "url": "https://x.com/ChicagoBears/status/2136500230338048246"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots QB Drake Maye (fibula) could return to practice as soon as next week, per Tom Pelissero via Underdog NFL and RotoWire.",
+   "src": "Tom Pelissero via Underdog NFL, Dec 25",
+   "url": "https://x.com/UnderdogNFL/status/2136507142794305949"
+  },
+  {
+   "team": "GB",
+   "tag": "Inactive",
+   "text": "Packers actives and inactives for Friday at Chicago: DT Warren Brinson (activated from injured reserve) is active for his 2026 season debut, and RB MarShawn Lloyd is active over healthy scratch RB Kaleb Johnson after Johnson's drops last week. Packers inactives: CB Brandon Cisse, RB Kaleb Johnson, CB Kamal Hadden, OL Jager Burton, OL Donovan Jennings and OL Travis Glover, per Rob Demovsky and ProFootballTalk.",
+   "src": "Rob Demovsky and ProFootballTalk, Dec 25",
+   "url": "https://x.com/RobDemovsky/status/2136500012758581282"
+  },
   {
    "team": "HOU",
    "tag": "Inactive",
@@ -4762,13 +4805,31 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Joe Mixon",
+   "team": "SEA",
+   "pos": "RB",
+   "game": "2026_16_LA_SEA",
+   "status": "Planned PS elevation Friday night",
+   "note": "Seahawks plan to elevate him from the practice squad vs the Rams; PFT reports he could start, though Rapoport and Corbin Smith expect Emanuel Wilson to lead.",
+   "src": "ProFootballTalk, Ian Rapoport and Corbin Smith, Dec 25"
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "pos": "QB",
+   "game": "2026_16_NE_NYJ",
+   "status": "Fibula, could practice next week",
+   "note": "Could return to practice as soon as next week, per Tom Pelissero.",
+   "src": "Tom Pelissero via Underdog NFL, Dec 25"
+  },
+  {
    "player": "Dillon Thieneman",
    "team": "CHI",
    "pos": "S",
    "game": "2026_16_GB_CHI",
-   "status": "Cleared concussion protocol, no designation",
-   "note": "Cleared the concussion protocol and has no injury designation for Friday vs the Packers; good to go.",
-   "src": "Adam Schefter and Ian Rapoport, Dec 24"
+   "status": "Active Friday vs Packers",
+   "note": "Officially active Friday vs the Packers after clearing concussion protocol.",
+   "src": "Dan Wiederer and Chicago Bears, Dec 25"
   },
   {
    "player": "Brock Bowers",
@@ -4928,9 +4989,9 @@
    "team": "CHI",
    "pos": "TE",
    "game": "2026_16_GB_CHI",
-   "status": "Knee, no designation, returning",
-   "note": "No injury designation on the final report; will return to the lineup Friday vs Green Bay.",
-   "src": "Courtney Cronin and Adam Schefter, Dec 24"
+   "status": "Active Friday vs Packers",
+   "note": "Officially active Friday vs the Packers after returning from a knee injury.",
+   "src": "Dan Wiederer and Chicago Bears, Dec 25"
   },
   {
    "player": "Chase Brown",
