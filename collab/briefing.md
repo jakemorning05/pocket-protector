@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Dec 25, 1:17 PM ET)
+# Model briefing (updated Fri, Dec 25, 2:19 PM ET)
 
 - Picking winners this season: 154-69. Betting favorites on the same games: 150-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -16,7 +16,7 @@
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.2 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.6 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 38% | 35% | -4.0 | +4.5 | 42.9 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.5 | 41.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 59% | +3.7 | -3.0 | 42.5 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 42% | 42% | -2.8 | +3.0 | 47.7 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.3 | 47.5 |
@@ -58,8 +58,8 @@
 - Isiah Pacheco: Ankle; limited in practice Thursday.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
-- Kedon Slovis: Chest; did not practice Thursday and listed out.
-- Jeremiyah Love: Ankle; activated from injured reserve and limited in practice Thursday.
+- Kedon Slovis: Abdomen (Thursday's report listed chest); ruled out Sunday at New Orleans.
+- Jeremiyah Love: Ankle; will play Sunday at New Orleans on a snap count, and the Cardinals will not overuse him, per Mike LaFleur.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -165,7 +165,7 @@
 - Deebo Samuel: Shoulder; did not practice Thursday.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Returned to practice Wednesday but remains on IR.
-- Travis Hunter: Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.
+- Travis Hunter: Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
 - Kyle Hamilton: Groin; did not practice Thursday, second straight day.
 - Marlon Humphrey: Concussion; returned to practice Thursday as a limited participant.
@@ -257,9 +257,13 @@
 - Logan Jones: Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.
 - Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
 - Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
+- Karson Sharar: Concussion; ruled out Sunday at New Orleans.
 
 ## Recent headlines
 
+- ARI: Cardinals coach Mike LaFleur said RB Jeremiyah Love (ankle) will play Sunday at New Orleans after coming off injured reserve, but he will be on a snap count and the team will not overuse him, per Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck. (Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck, Dec 25)
+- JAX: Jaguars coach Liam Coen said CB/WR Travis Hunter is day-to-day with the thumb injury he suffered last week after missing practice Wednesday and Thursday. Players are off Friday for Christmas, so Saturday's report is the next update, per Travis D. Holmes and Garrett Smitter. (Liam Coen via Travis D. Holmes and Garrett Smitter, Dec 25)
+- ARI: Cardinals QB Kedon Slovis (abdomen) and rookie LB Karson Sharar (concussion) will both be out Sunday at New Orleans, per Dani Sureck. Thursday's official report listed Slovis with a chest injury. (Dani Sureck, Dec 25)
 - CHI: Bears coach Ben Johnson said in his pregame interview that Chicago is switching centers 16 weeks into the season, with rookie C Logan Jones starting in place of veteran Garrett Bradbury on Friday vs the Packers. It is Jones's first NFL start, per Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs. (Ben Johnson via Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs, Dec 25)
 - NE: Patriots QB Tommy DeVito (chest/ribs) is still managing the injury but is expected to start Sunday vs the Jets, per Tom Pelissero via Netflix Sports, RotoWire and FantasyPros. (Tom Pelissero via Netflix Sports and RotoWire, Dec 25)
 - GB: Packers DT Mazi Smith, signed to the 53-man roster Thursday, is getting his first NFL start since the 2024 season on Friday at Chicago, per Wes Hodkiewicz. (Wes Hodkiewicz, Dec 25)
@@ -269,9 +273,6 @@
 - GB: Packers actives and inactives for Friday at Chicago: DT Warren Brinson (activated from injured reserve) is active for his 2026 season debut, and RB MarShawn Lloyd is active over healthy scratch RB Kaleb Johnson after Johnson's drops last week. Packers inactives: CB Brandon Cisse, RB Kaleb Johnson, CB Kamal Hadden, OL Jager Burton, OL Donovan Jennings and OL Travis Glover, per Rob Demovsky and ProFootballTalk. (Rob Demovsky and ProFootballTalk, Dec 25)
 - HOU: Texans WR Tank Dell (abdomen) is inactive Thursday night at Philadelphia after practicing on a limited basis and making the trip, per Aaron Wilson, Adam Schefter and the team. The Texans' active receivers tonight are Nico Collins, Marvin Harrison Jr., Xavier Hutchinson and Kayshon Boutte, plus returner Nikko Remigio, per Wilson. (Aaron Wilson, Adam Schefter and Houston Texans, Dec 24)
 - HOU: Rest of the Texans inactives Thursday night at Philadelphia: LB Henry To'oTo'o, G Ed Ingram (ankle), DT Tommy Togiai (hip), G Wyatt Teller, TE Marlin Klein (concussion) and DT Jaden Crumedy. WR Kayshon Boutte is active, per the team, Aaron Wilson and NFL.com. (Houston Texans, Aaron Wilson and NFL.com, Dec 24)
-- PHI: Eagles inactives Thursday night vs Houston: CB Riq Woolen (quad), RB Will Shipley (abdomen), CB Jonathan Jones (ankle), T Ajani Cornelius, WR Darius Cooper (knee) and TE Grant Calcaterra. DT Jalen Carter (neck) and CB Kelee Ringo (hamstring), who were both questionable, are active, per the team, Jeff McLane and Dave Zangaro. (Philadelphia Eagles, Jeff McLane and Dave Zangaro, Dec 24)
-- CLE: Rest of the Browns Thursday injury report ahead of Sunday vs the Ravens: DL Jared Verse (knee), DL Sam Williams (knee), WR Malachi Corley (quad) and DB Myles Harden (hamstring) were limited, and DL Mason Graham (shin) upgraded from limited to a full participant, per the official report. (Official Browns report, Dec 24)
-- CHI: Bears S Dillon Thieneman has cleared the concussion protocol and does not carry an injury designation for Friday vs the Packers, and he is good to go, per Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs. He had been listed questionable on the final injury report. (Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs, Dec 24)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
