@@ -1,28 +1,27 @@
 # Model briefing (updated Thu, Dec 24, 7:17 PM ET)
 
-- Picking winners this season: 153-69. Betting favorites on the same games: 149-73.
+- Picking winners this season: 154-69. Betting favorites on the same games: 150-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 31% | 29% | -6.5 | +6.5 | 37.1 | 35.5 |
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.0 | 45.2 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 49.6 | 52.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 64% | 65% | +4.6 | -3.5 | 42.1 | 38.5 |
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.4 | +7.5 | 52.3 | 53.5 |
-| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
+| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 62% | 62% | +3.8 | -3.5 | 45.5 | 47.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 39% | -2.5 | +3.0 | 48.4 | 52.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 64% | +4.2 | -3.5 | 43.0 | 38.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.3 | +7.5 | 52.3 | 53.5 |
+| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.2 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 37.7 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 25% | 35% | -8.7 | +4.5 | 39.9 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.5 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Andy Dalton | 41% | 42% | -3.0 | +3.0 | 47.6 | 42.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.4 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.8 | 41.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 38% | 35% | -4.0 | +4.5 | 43.4 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.3 | 41.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 42% | 42% | -2.8 | +3.0 | 47.7 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.3 | 47.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.4 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 54.5 |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 78% | 70% | +9.8 | -6.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -91,7 +90,6 @@
 - Justin Herbert: Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.
 - Ameer Abdullah: Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.
 - Rico Dowdle: Active for Monday night at Jacksonville, per Ian Rapoport.
-- Tank Dell: Abdomen; inactive Thursday night at Philadelphia after practicing limited and traveling.
 - Shane Day: Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
@@ -127,7 +125,6 @@
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 - Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
 - Chase Brown: Left ankle; full participant Thursday, questionable at the Colts.
-- Tanner McKee: Starts Thursday night vs Houston, per Sirianni.
 - Amon-Ra St. Brown: Broken rib; did not practice Thursday, Monday night vs the Giants comes down to pain tolerance.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
@@ -170,7 +167,6 @@
 - Mason McCormick: Returned to practice Wednesday but remains on IR.
 - Travis Hunter: Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
-- Jalen Carter: Neck; active Thursday night vs Houston after being questionable.
 - Kyle Hamilton: Groin; did not practice Thursday, second straight day.
 - Marlon Humphrey: Concussion; returned to practice Thursday as a limited participant.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
@@ -247,12 +243,8 @@
 - Camden Brown: Collarbone; downgraded from limited Wednesday to did not practice Thursday.
 - Chris Rodriguez Jr.: Neck; upgraded from limited Wednesday to a full participant Thursday.
 - Harrison Phillips: Ankle; upgraded from limited Wednesday to a full participant Thursday.
-- Kelee Ringo: Hamstring; active Thursday night vs Houston after being questionable.
-- Jonathan Jones: Ankle; inactive Thursday night vs Houston after being questionable.
 - Kayshon Boutte: Active Thursday night at Philadelphia.
 - Wyatt Teller: Inactive Thursday night at Philadelphia.
-- Jaden Crumedy: Inactive Thursday night at Philadelphia.
-- Grant Calcaterra: Inactive Thursday night vs Houston.
 - Ajani Cornelius: Inactive Thursday night vs Houston.
 
 ## Recent headlines

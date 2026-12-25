@@ -2257,5 +2257,95 @@
   "name": "David Montgomery",
   "why": "about Week 14",
   "source": "Out for Week 14 (foot); Woody Marks leads Houston's backfield."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "watch",
+  "team": "HOU",
+  "name": "Tank Dell",
+  "why": "2026_16_HOU_PHI is final",
+  "source": "Aaron Wilson and Houston Texans, Dec 24"
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "watch",
+  "team": "PHI",
+  "name": "Jalen Carter",
+  "why": "2026_16_HOU_PHI is final",
+  "source": "Jeff McLane and Dave Zangaro, Dec 24"
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "watch",
+  "team": "PHI",
+  "name": "Saquon Barkley",
+  "why": "2026_16_HOU_PHI is final",
+  "source": "Eagles and Adam Schefter, Dec 23"
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "HOU",
+  "name": "Tank Dell",
+  "why": "game-status note; HOU has played since (2026_16_HOU_PHI)",
+  "source": "Abdomen; inactive Thursday night at Philadelphia after practicing limited and traveling."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Tanner McKee",
+  "why": "game-status note; PHI has played since (2026_16_HOU_PHI)",
+  "source": "Starts Thursday night vs Houston, per Sirianni."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Jalen Carter",
+  "why": "game-status note; PHI has played since (2026_16_HOU_PHI)",
+  "source": "Neck; active Thursday night vs Houston after being questionable."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Kelee Ringo",
+  "why": "game-status note; PHI has played since (2026_16_HOU_PHI)",
+  "source": "Hamstring; active Thursday night vs Houston after being questionable."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Jonathan Jones",
+  "why": "game-status note; PHI has played since (2026_16_HOU_PHI)",
+  "source": "Ankle; inactive Thursday night vs Houston after being questionable."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "HOU",
+  "name": "Jaden Crumedy",
+  "why": "game-status note; HOU has played since (2026_16_HOU_PHI)",
+  "source": "Inactive Thursday night at Philadelphia."
+ },
+ {
+  "date": "2026-12-25",
+  "week": 16,
+  "what": "flag",
+  "team": "PHI",
+  "name": "Grant Calcaterra",
+  "why": "game-status note; PHI has played since (2026_16_HOU_PHI)",
+  "source": "Inactive Thursday night vs Houston."
  }
 ]

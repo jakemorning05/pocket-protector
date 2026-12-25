@@ -171,7 +171,6 @@
   "Justin Herbert": "Chargers fired OC Mike McDaniel after 12 games and named Shane Day interim OC. Day was McDaniel's pass-game coordinator and quarterbacks coach. The team is 1-11, and the offense around Herbert never got going.",
   "Ameer Abdullah": "Led the Jaguars backfield Sunday. J.K. Dobbins is signing a one-year deal and could play as soon as next week at home, per Rapoport.",
   "Rico Dowdle": "Active for Monday night at Jacksonville, per Ian Rapoport.",
-  "Tank Dell": "Abdomen; inactive Thursday night at Philadelphia after practicing limited and traveling.",
   "Shane Day": "Interim Chargers OC after Mike McDaniel was fired. Previously McDaniel's pass-game coordinator and quarterbacks coach, per Fowler.",
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
@@ -207,7 +206,6 @@
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
   "Chase Brown": "Left ankle; full participant Thursday, questionable at the Colts.",
-  "Tanner McKee": "Starts Thursday night vs Houston, per Sirianni.",
   "Amon-Ra St. Brown": "Broken rib; did not practice Thursday, Monday night vs the Giants comes down to pain tolerance.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
@@ -250,7 +248,6 @@
   "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
   "Travis Hunter": "Thumb; not at the open media portion of Thursday practice after not practicing Wednesday.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
-  "Jalen Carter": "Neck; active Thursday night vs Houston after being questionable.",
   "Kyle Hamilton": "Groin; did not practice Thursday, second straight day.",
   "Marlon Humphrey": "Concussion; returned to practice Thursday as a limited participant.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
@@ -327,12 +324,8 @@
   "Camden Brown": "Collarbone; downgraded from limited Wednesday to did not practice Thursday.",
   "Chris Rodriguez Jr.": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
   "Harrison Phillips": "Ankle; upgraded from limited Wednesday to a full participant Thursday.",
-  "Kelee Ringo": "Hamstring; active Thursday night vs Houston after being questionable.",
-  "Jonathan Jones": "Ankle; inactive Thursday night vs Houston after being questionable.",
   "Kayshon Boutte": "Active Thursday night at Philadelphia.",
   "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
-  "Jaden Crumedy": "Inactive Thursday night at Philadelphia.",
-  "Grant Calcaterra": "Inactive Thursday night vs Houston.",
   "Ajani Cornelius": "Inactive Thursday night vs Houston."
  },
  "items": [
@@ -4471,11 +4464,83 @@
   },
   {
    "team": "CHI",
+   "name": "Dillon Thieneman",
+   "pos": "S",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.79
+  },
+  {
+   "team": "CHI",
    "name": "Cole Kmet",
    "pos": "TE",
    "status": "Out",
    "injury": "Knee (late news)",
    "snap": 0.74
+  },
+  {
+   "team": "CHI",
+   "name": "Kyler Gordon",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.57
+  },
+  {
+   "team": "CHI",
+   "name": "Clark Phillips III",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.56
+  },
+  {
+   "team": "CIN",
+   "name": "Chase Brown",
+   "pos": "RB",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.72
+  },
+  {
+   "team": "CIN",
+   "name": "Jonathan Allen",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Not injury related - resting player",
+   "snap": 0.6
+  },
+  {
+   "team": "DEN",
+   "name": "Mike McGlinchey",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.72
+  },
+  {
+   "team": "DEN",
+   "name": "Alex Singleton",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.71
+  },
+  {
+   "team": "DEN",
+   "name": "Malcolm Roach",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Illness",
+   "snap": 0.54
+  },
+  {
+   "team": "GB",
+   "name": "Brandon Cisse",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.67
   },
   {
    "team": "HOU",
@@ -4510,6 +4575,22 @@
    "snap": 1.0
   },
   {
+   "team": "IND",
+   "name": "Akeem Davis-Gaither",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.87
+  },
+  {
+   "team": "IND",
+   "name": "Justin Walley",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.74
+  },
+  {
    "team": "KC",
    "name": "Tyquan Thornton",
    "pos": "WR",
@@ -4526,12 +4607,52 @@
    "snap": 0.96
   },
   {
+   "team": "LA",
+   "name": "Davante Adams",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.81
+  },
+  {
+   "team": "LA",
+   "name": "Myles Garrett",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.6
+  },
+  {
    "team": "MIA",
    "name": "Zach Sieler",
    "pos": "DL",
    "status": "Out",
    "injury": "Season-ending biceps surgery (late news)",
    "snap": 0.83
+  },
+  {
+   "team": "MIN",
+   "name": "James Pierre",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.82
+  },
+  {
+   "team": "MIN",
+   "name": "Josh Oliver",
+   "pos": "TE",
+   "status": "Out",
+   "injury": "Biceps",
+   "snap": 0.55
+  },
+  {
+   "team": "MIN",
+   "name": "Kyle Van Noy",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.53
   },
   {
    "team": "PHI",
@@ -4582,6 +4703,22 @@
    "snap": 1.0
   },
   {
+   "team": "SEA",
+   "name": "Josh Jobe",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.81
+  },
+  {
+   "team": "SEA",
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.58
+  },
+  {
    "team": "SF",
    "name": "Colton McKivitz",
    "pos": "OL",
@@ -4596,28 +4733,34 @@
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
+  },
+  {
+   "team": "WAS",
+   "name": "Frankie Luvu",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Ankle",
+   "snap": 0.99
+  },
+  {
+   "team": "WAS",
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Quadricep",
+   "snap": 0.8
+  },
+  {
+   "team": "WAS",
+   "name": "Charles Omenihu",
+   "pos": "DE",
+   "status": "Out",
+   "injury": "Calf",
+   "snap": 0.65
   }
  ],
  "injury_week": 16,
  "watch": [
-  {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "pos": "WR",
-   "game": "2026_16_HOU_PHI",
-   "status": "Inactive Thursday night",
-   "note": "Inactive Thursday night at Philadelphia after practicing limited and traveling; had been expected to play.",
-   "src": "Aaron Wilson and Houston Texans, Dec 24"
-  },
-  {
-   "player": "Jalen Carter",
-   "team": "PHI",
-   "pos": "DT",
-   "game": "2026_16_HOU_PHI",
-   "status": "Active Thursday night",
-   "note": "Active Thursday night vs Houston after being questionable with a neck injury.",
-   "src": "Jeff McLane and Dave Zangaro, Dec 24"
-  },
   {
    "player": "Dillon Thieneman",
    "team": "CHI",
@@ -4806,15 +4949,6 @@
    "status": "Broken rib, DNP Thursday, pain tolerance",
    "note": "Broke a rib and did not practice Thursday; Monday night vs the Giants comes down to pain tolerance.",
    "src": "Adam Schefter and Detroit Lions, Dec 24"
-  },
-  {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "pos": "RB",
-   "game": "2026_16_HOU_PHI",
-   "status": "Season-ending IR",
-   "note": "Placed on injured reserve with a neck injury; season over.",
-   "src": "Eagles and Adam Schefter, Dec 23"
   },
   {
    "player": "Davante Adams",
