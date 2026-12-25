@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Dec 25, 12:22 PM ET)
+# Model briefing (updated Fri, Dec 25, 1:17 PM ET)
 
 - Picking winners this season: 154-69. Betting favorites on the same games: 150-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
@@ -8,18 +8,18 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 62% | 62% | +3.8 | -3.5 | 45.2 | 47.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 40% | -2.5 | +3.0 | 48.9 | 53.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 64% | +4.2 | -3.5 | 43.1 | 38.5 |
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.3 | +7.5 | 52.3 | 53.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 40% | -2.5 | +3.0 | 49.5 | 53.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 64% | +4.2 | -3.5 | 42.9 | 38.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.3 | +8.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.4 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.8 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 38% | 35% | -4.0 | +4.5 | 43.4 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.3 | 41.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.2 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.6 | 41.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 38% | 35% | -4.0 | +4.5 | 42.9 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.5 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 42% | 42% | -2.8 | +3.0 | 47.7 | 42.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 61% | 58% | +3.7 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.4 | 47.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.3 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
 
@@ -107,7 +107,7 @@
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
-- Tommy DeVito: Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.
+- Tommy DeVito: Chest/ribs; still managing the injury but expected to start Sunday vs the Jets, per Tom Pelissero.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
@@ -254,9 +254,15 @@
 - Jordan van den Berg: Inactive Friday vs the Packers.
 - Salvon Ahmed: Inactive Friday vs the Packers.
 - Case Keenum: Inactive Friday vs the Packers.
+- Logan Jones: Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.
+- Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
+- Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
 
 ## Recent headlines
 
+- CHI: Bears coach Ben Johnson said in his pregame interview that Chicago is switching centers 16 weeks into the season, with rookie C Logan Jones starting in place of veteran Garrett Bradbury on Friday vs the Packers. It is Jones's first NFL start, per Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs. (Ben Johnson via Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs, Dec 25)
+- NE: Patriots QB Tommy DeVito (chest/ribs) is still managing the injury but is expected to start Sunday vs the Jets, per Tom Pelissero via Netflix Sports, RotoWire and FantasyPros. (Tom Pelissero via Netflix Sports and RotoWire, Dec 25)
+- GB: Packers DT Mazi Smith, signed to the 53-man roster Thursday, is getting his first NFL start since the 2024 season on Friday at Chicago, per Wes Hodkiewicz. (Wes Hodkiewicz, Dec 25)
 - SEA: Seahawks plan to elevate RB Joe Mixon from the practice squad for Friday night vs the Rams (his first game since the 2024 playoffs) with Zach Charbonnet (concussion) and Jadarian Price (ACL) out, per Ian Rapoport and ProFootballTalk. ProFootballTalk reports Seattle currently plans to start Mixon, though Rapoport and Corbin Smith still expect Emanuel Wilson to handle lead-back duties. (ProFootballTalk, Ian Rapoport and Corbin Smith, Dec 25)
 - CHI: Bears inactives for Friday vs the Packers: CB Kyler Gordon (hamstring), CB Clark Phillips III (knee), LB Buddy Johnson (hamstring), DT Jordan van den Berg, QB Case Keenum and RB Salvon Ahmed. TE Colston Loveland (knee), S Dillon Thieneman (concussion) and DB Cam Lewis (ankle) are all officially active, per the team, Courtney Cronin and Dan Wiederer. (Chicago Bears, Courtney Cronin and Dan Wiederer, Dec 25)
 - NE: Patriots QB Drake Maye (fibula) could return to practice as soon as next week, per Tom Pelissero via Underdog NFL and RotoWire. (Tom Pelissero via Underdog NFL, Dec 25)
@@ -266,9 +272,6 @@
 - PHI: Eagles inactives Thursday night vs Houston: CB Riq Woolen (quad), RB Will Shipley (abdomen), CB Jonathan Jones (ankle), T Ajani Cornelius, WR Darius Cooper (knee) and TE Grant Calcaterra. DT Jalen Carter (neck) and CB Kelee Ringo (hamstring), who were both questionable, are active, per the team, Jeff McLane and Dave Zangaro. (Philadelphia Eagles, Jeff McLane and Dave Zangaro, Dec 24)
 - CLE: Rest of the Browns Thursday injury report ahead of Sunday vs the Ravens: DL Jared Verse (knee), DL Sam Williams (knee), WR Malachi Corley (quad) and DB Myles Harden (hamstring) were limited, and DL Mason Graham (shin) upgraded from limited to a full participant, per the official report. (Official Browns report, Dec 24)
 - CHI: Bears S Dillon Thieneman has cleared the concussion protocol and does not carry an injury designation for Friday vs the Packers, and he is good to go, per Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs. He had been listed questionable on the final injury report. (Adam Schefter, Ian Rapoport, Courtney Cronin and Brad Biggs, Dec 24)
-- DAL: Cowboys Thursday injury report vs the Jaguars: CBs Cobie Durant (concussion) and Shavon Revel Jr. (finger/ribs) upgraded from did not practice to limited, and WR Camden Brown (collarbone) downgraded from limited to did not practice. DT Otito Ogbonnia (ankle) remained limited, while DB Caleb Downs (hamstring) and DT Quinnen Williams (ribs) were full participants, per Todd Archer and the official report. (Todd Archer and official Cowboys report, Dec 24)
-- JAX: Jaguars Thursday injury report at Dallas: RB Chris Rodriguez Jr. (neck) and LB Jalen McLeod (concussion) upgraded from limited to full participants. RB Bhayshul Tuten (ankle/foot), QB Quinn Ewers (hip), OL Daniel Faalele (ankle) and S Antonio Johnson (shoulder) remained limited, RB LeQuint Allen Jr. (shoulder) and WR/CB Travis Hunter (thumb) remained did not practice, and QB Trevor Lawrence (concussion) and WR Parker Washington (shoulder) were full, per the official report. (Official Jaguars report, Dec 24)
-- PHI: Eagles elevated WR Erik Ezukanma and RB Carson Steele from the practice squad for Thursday night vs the Texans, the team announced. (Philadelphia Eagles, Dec 24)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
