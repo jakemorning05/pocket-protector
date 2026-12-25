@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 5:17 PM ET",
+ "asof": "Fri, Dec 25, 6:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -416,9 +416,33 @@
   "Ke'Shawn Williams": "Knee; questionable Sunday at New Orleans.",
   "Wydett Williams Jr.": "Knee; questionable Sunday at New Orleans.",
   "Andrew Wingard": "Elbow; questionable Sunday at New Orleans.",
-  "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation."
+  "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
+  "Kyle Monangai": "Knee; preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.",
+  "Riley Moss": "Migraine; questionable to return Christmas Day vs Buffalo. Kris Abrams-Draine stepped in at cornerback.",
+  "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet."
  },
  "items": [
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Preliminary tests indicate Bears RB Kyle Monangai's ACL is intact after his Christmas Day knee injury vs Green Bay, though there is concern about his meniscus and MCL. He is scheduled for an MRI Saturday morning, with three weeks until the first round of the playoffs, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 25",
+   "url": "https://x.com/RapSheet/status/2136592997282463840"
+  },
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Broncos CB Riley Moss went through the medical tent and headed to the locker room Christmas Day vs Buffalo and is questionable to return with a migraine. Kris Abrams-Draine stepped in at cornerback, per Parker Gabriel, Susie Wargin and Zac Stevens.",
+   "src": "Parker Gabriel, Susie Wargin and Zac Stevens, Dec 25",
+   "url": "https://x.com/ParkerJGabriel/status/2136599019266920936"
+  },
+  {
+   "team": "DEN",
+   "tag": "Injury",
+   "text": "Broncos LB Justin Strnad went to the sideline favoring his right shoulder after a sack of Josh Allen late in the first half Christmas Day vs Buffalo, with Denver already missing LB Alex Singleton. No official game status yet, per Troy Renck.",
+   "src": "Troy Renck, Dec 25",
+   "url": "https://x.com/TroyRenck/status/2136598809849537018"
+  },
   {
    "team": "KC",
    "tag": "Injury",
@@ -5089,6 +5113,33 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "pos": "RB",
+   "game": "2026_16_GB_CHI",
+   "status": "Knee, ACL believed intact",
+   "note": "Preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.",
+   "src": "Ian Rapoport, Dec 25"
+  },
+  {
+   "player": "Riley Moss",
+   "team": "DEN",
+   "pos": "CB",
+   "game": "2026_16_BUF_DEN",
+   "status": "Migraine, questionable to return",
+   "note": "Questionable to return Christmas Day vs Buffalo with a migraine. Kris Abrams-Draine stepped in at cornerback.",
+   "src": "Parker Gabriel and Susie Wargin, Dec 25"
+  },
+  {
+   "player": "Justin Strnad",
+   "team": "DEN",
+   "pos": "LB",
+   "game": "2026_16_BUF_DEN",
+   "status": "Right shoulder, sideline",
+   "note": "Went to the sideline favoring his right shoulder after a sack of Josh Allen. No official game status yet.",
+   "src": "Troy Renck, Dec 25"
+  },
   {
    "player": "Creed Humphrey",
    "team": "KC",
