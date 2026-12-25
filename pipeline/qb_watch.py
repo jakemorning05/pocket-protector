@@ -28,6 +28,53 @@ RETURNING = re.compile(r'practice window|designated (for|to) return|activated|re
 LONG_ITEM = re.compile(r'multi-week|multiple weeks|several weeks|moving forward|rest of the (season|year)|season-ending|injured reserve|\bIR\b', re.I)
 NAMED_START = re.compile(r"\bQB ([A-Z][\w.'-]+(?: [A-Z][\w.'-]+){1,2}) (?:will|is set to|is expected to|gets the|to) start", re.U)
 WEEKS = re.compile(r'\bweeks?\s+(\d{1,2})(?:\s*(?:-|to|and|through)\s*(\d{1,2}))?', re.I)
+# A starter can change without anyone getting hurt: a benching (ATL started Daniel Jones over a healthy Andy Dalton in
+# Week 16 of 2026) or a starter back from injury (MIA's Malik Willis over Kyle McCord). These read a news item for the
+# quarterback it says will start; the name has to be one of the team's quarterbacks, or follow "QB" in the item.
+_NM = r"((?:QB |quarterback )?[A-Z][\w.'-]+(?: [A-Z][\w.'-]+){0,2})"
+START_SAYS = [re.compile(p) for p in (
+    r"\b(?:planning|plans?|set|expected|going|decided|opted|chose)\s+to\s+start\s+" + _NM,
+    r"\bturn(?:s|ing)?\s+to\s+" + _NM,
+    _NM + r"\s+(?:will|is set to|is expected to|is going to|is slated to|gets the (?:call|nod) to|to)\s+start\b",
+    _NM + r"\s+(?:has been\s+|was\s+|is\s+)?named\s+(?:the\s+)?(?:starter|starting (?:quarterback|QB)|QB1)",
+    r"\bnamed\s+" + _NM + r"\s+(?:the|their|as)\s+(?:starter|starting|QB1)",
+    r"\bwill start\s+" + _NM,
+    _NM + r"\s+(?:starts\b|is the starter|is (?:the new )?QB1|takes over as (?:the )?(?:starter|QB1))",
+)]
+IFFY = re.compile(r"\b(if|unless|would|could|might|may|whether)\b", re.I)
+TAIL = {'sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'week', 'tonight', 'today', 'against', 'vs'}
+MON = {m: i + 1 for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])}
+
+
+def item_date(src, now):
+    """The date in a news item's source line ("Adam Schefter, Dec 22"), or None."""
+    ms = re.findall(r'\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})\b', src or '')
+    if not ms: return None
+    mon, day = MON[ms[-1][0].lower()], int(ms[-1][1])
+    try: d = datetime.date(now.year, mon, day)
+    except ValueError: return None
+    return d.replace(year=now.year - 1) if d > now.date() + datetime.timedelta(days=1) else d
+
+
+def named_starter(text, known):
+    """The quarterback a news item says will start, as (full name, how it was found), or None.
+
+    `known` is the team's quarterbacks' full names. A name not in it counts only when it is a full name written right
+    after "QB" ("planning to start QB Daniel Jones"), the way a newly signed or never-used quarterback shows up."""
+    for sent in re.split(r'(?<=[.;])\s+', text or ''):
+        if IFFY.search(sent): continue   # "Dalton starts if Penix can't go" is not a decision
+        for pat in START_SAYS:
+            for m in pat.finditer(sent):
+                raw = m.group(1)
+                tagged = bool(re.match(r'(QB|quarterback) ', raw))
+                cand = norm(re.sub(r'^(QB|quarterback) ', '', raw)).split()
+                while cand and cand[-1] in TAIL: cand.pop()   # "QB Daniel Jones Sunday"
+                if not cand: continue
+                hits = [k for k in known if (lambda kn: cand[-len(kn):] == kn or (len(cand) == 1 and cand[0] == kn[-1]))(norm(k).split())]
+                if len(hits) == 1: return hits[0], sent
+                if not hits and tagged and len(cand) >= 2:
+                    return ' '.join(re.sub(r'^(QB|quarterback) ', '', raw).split()[:len(cand)]), sent
+    return None
 
 
 def note_says_out(note, cw):
@@ -67,6 +114,19 @@ def main(now=None, write=True):
         rep = inj[(inj.week == cw) & (inj.position == 'QB')]
     except FileNotFoundError:
         rep = pd.DataFrame(columns=['team', 'full_name', 'report_status', 'report_primary_injury'])
+    # the day of each team's latest finished game: a news item from before it is about an earlier week
+    last_game = {}
+    try:
+        gm = pd.read_csv(f'{D}/games.csv', usecols=['season', 'gameday', 'away_team', 'home_team', 'away_score'])
+        gm = gm[(gm.season == SEASON) & gm.away_score.notna()]
+        for t in set(gm.away_team) | set(gm.home_team):
+            last_game[FIX.get(t, t)] = datetime.date.fromisoformat(gm[(gm.away_team == t) | (gm.home_team == t)].gameday.max())
+    except (FileNotFoundError, ValueError):
+        pass
+    for g in site['games']:   # finals the site already has (overrides.json results) but nflverse may not yet
+        if g.get('hs') is not None and g.get('date'):
+            for t in (g['a'], g['h']): last_game[t] = max(last_game.get(t, datetime.date.min), datetime.date.fromisoformat(g['date'][:10]))
+    names_all = W.groupby('player_display_name').player_name.last().to_dict()
     out = []
     # A team already in qb_starters is still checked: the starter named there can get hurt too (PHI's and PIT's override
     # starters were both ruled out in Week 16 of 2026 and nothing was proposed).
@@ -96,7 +156,25 @@ def main(now=None, write=True):
             item = next((i for i in team_items if last in i.get('text', '')), None)
             why.append('news: listed out' + (f" — {item['text']} ({item.get('src', '')})" if item else ''))
             long_term |= bool(item and LONG_ITEM.search(item.get('text', '')))
-        if not why: continue
+        if not why:
+            # nobody is hurt, but the newest news since the team's last game may name a different starter
+            since = last_game.get(team, (now - datetime.timedelta(days=6)).date())
+            known = list(W[W.team == team].player_display_name.unique()) + [qb]
+            fresh = [(d, i) for i in team_items for d in [item_date(i.get('src'), now)] if d and since < d <= now.date()]
+            for d, i in sorted(fresh, key=lambda x: x[0], reverse=True):   # newest first; the feed's order breaks ties
+                hit = named_starter(i.get('text', ''), known)
+                if not hit: continue
+                name, sent = hit
+                if norm(name) != norm(qb):
+                    short = names_all.get(name) or f"{name.split()[0][0]}.{name.split()[-1]}"
+                    lt = bool(LONG_ITEM.search(i.get('text', '')))
+                    out.append({'team': team, 'week': cw, 'game': gid, 'out': qb, 'qb': short, 'name': name, 'through_week': 18 if lt else cw,
+                                'why': [f"news names {name} as the starter: {i.get('text', '')} ({i.get('src', '')})"],
+                                'how': 'named as the starter in the team news on file',
+                                'source': f"Auto-proposal {now:%b %-d}: news names {name} as {team}'s Week {cw} starter over {qb} ({i.get('src', '')})" + (' (long-term)' if lt else ''),
+                                'branch': f"qb/{team.lower()}-wk{cw}-{re.sub(r'[^a-z0-9]+', '-', norm(name))}"})
+                break   # the newest item that names a starter decides, even when it names the model's own
+            continue
         # who replaces him: a QB the team's news names as the starter, else the other QB with the most attempts
         qbs = W[(W.team == team) & (W.player_display_name.map(norm) != norm(qb))]
         cands = qbs.groupby(['player_display_name', 'player_name']).attempts.sum().sort_values(ascending=False)

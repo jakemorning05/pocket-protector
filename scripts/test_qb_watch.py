@@ -90,5 +90,46 @@ check('the named replacement can be a QB with no passes yet', props.get('PIT', {
 check('"multi-week" in the news makes it long-term', props.get('PIT', {}).get('through_week') == 18, props.get('PIT'))
 check('"Browns starting QB with Watson out" is about Watson, not the starter', 'CLE' not in props, props.get('CLE'))
 
+# Week 16 of 2026: two changes with nobody hurt were missed. ATL benched a healthy Andy Dalton for Daniel Jones (no ATL
+# passes yet), and MIA's Malik Willis took the job back from Kyle McCord ("Hafley said Willis will start").
+import datetime
+from zoneinfo import ZoneInfo
+tmp2 = tempfile.mkdtemp()
+now = datetime.datetime(2026, 12, 25, 11, 0, tzinfo=ZoneInfo('America/New_York'))
+games2 = [
+    {'id': '2026_16_TB_ATL', 'wk': 16, 'a': 'TB', 'h': 'ATL', 'hs': None, 'qa': 'Baker Mayfield', 'qh': 'Andy Dalton'},
+    {'id': '2026_16_LAC_MIA', 'wk': 16, 'a': 'LAC', 'h': 'MIA', 'hs': None, 'qa': 'Justin Herbert', 'qh': 'Kyle McCord'},
+    {'id': '2026_16_ARI_NO', 'wk': 16, 'a': 'ARI', 'h': 'NO', 'hs': None, 'qa': 'Carson Beck', 'qh': 'Spencer Rattler'},
+]
+news2 = {'outs': [], 'watch': [], 'flags': {}, 'items': [
+    {'team': 'ATL', 'text': 'The Falcons are planning to start QB Daniel Jones on Sunday vs Tampa Bay, with Andy Dalton returning to the bench, per Adam Schefter.', 'src': 'Adam Schefter, Dec 22'},
+    {'team': 'MIA', 'text': 'Dolphins QB Malik Willis is dealing with a core injury affecting his groin, but coach Jeff Hafley said Willis will start Sunday vs the Chargers.', 'src': 'Omar Kelly, Dec 23'},
+    {'team': 'MIA', 'text': 'The Dolphins will start Kyle McCord at QB against Chicago, per Ian Rapoport.', 'src': 'Ian Rapoport, Dec 12'},
+    {'team': 'ARI', 'text': 'Cardinals coach Mike LaFleur made it official that QB Carson Beck will start Sunday at New Orleans.', 'src': 'Ian Rapoport, Dec 23'},
+    {'team': 'NO', 'text': 'Saints QB Tyler Shough could return this week; Spencer Rattler starts if Shough is not cleared.', 'src': 'Nick Underhill, Dec 23'},
+]}
+stats2 = pd.DataFrame([
+    ('QB', 'ATL', 'Andy Dalton', 'A.Dalton', 60), ('QB', 'ATL', 'Michael Penix Jr.', 'M.Penix', 300), ('QB', 'IND', 'Daniel Jones', 'D.Jones', 280),
+    ('QB', 'MIA', 'Malik Willis', 'M.Willis', 200), ('QB', 'MIA', 'Kyle McCord', 'K.McCord', 150),
+    ('QB', 'ARI', 'Carson Beck', 'C.Beck', 120), ('QB', 'NO', 'Spencer Rattler', 'S.Rattler', 100), ('QB', 'NO', 'Tyler Shough', 'T.Shough', 250)],
+    columns=['position', 'team', 'player_display_name', 'player_name', 'attempts'])
+json.dump({'games': games2}, open(f'{tmp2}/site_data.json', 'w'))
+json.dump(news2, open(f'{tmp2}/news.json', 'w'))
+json.dump({'qb_starters': [{'team': 'ATL', 'qb': 'A.Dalton', 'name': 'Andy Dalton', 'through_week': 17}]}, open(f'{tmp2}/overrides.json', 'w'))
+stats2.to_csv(f'{tmp2}/stats_player_week_{Q.SEASON}.csv', index=False)
+Q.D = tmp2
+props = {p['team']: p for p in Q.main(now=now, write=False)}
+check('a benching is proposed from the news (healthy starter, new QB named after "QB")', props.get('ATL', {}).get('name') == 'Daniel Jones' and props.get('ATL', {}).get('qb') == 'D.Jones', props.get('ATL'))
+check('a starter named by last name only is found among the team\'s QBs', props.get('MIA', {}).get('name') == 'Malik Willis' and props.get('MIA', {}).get('qb') == 'M.Willis', props.get('MIA'))
+check('a one-week news start is proposed for this week only', props.get('MIA', {}).get('through_week') == 16, props.get('MIA'))
+check('news naming the model\'s own starter proposes nothing', 'ARI' not in props, props.get('ARI'))
+check('"starts if ..." is not a decision', 'NO' not in props, props.get('NO'))
+news2['items'] = news2['items'][2:]   # only the stale McCord item is left for MIA
+games2[1]['qh'] = 'Malik Willis'
+json.dump(news2, open(f'{tmp2}/news.json', 'w')); json.dump({'games': games2}, open(f'{tmp2}/site_data.json', 'w'))
+check('an item from before the team\'s last game is ignored', 'MIA' not in {p['team'] for p in Q.main(now=now, write=False)})
+check('named_starter: trailing day words are dropped', Q.named_starter('The team is set to start QB Brandon Allen Sunday.', []) is not None and
+      Q.named_starter('The team is set to start QB Brandon Allen Sunday.', [])[0] == 'Brandon Allen')
+
 print('ALL PASS' if not fails else f'{len(fails)} FAILED: ' + '; '.join(fails))
 sys.exit(1 if fails else 0)
