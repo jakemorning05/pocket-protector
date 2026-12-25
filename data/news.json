@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 2:19 PM ET",
+ "asof": "Fri, Dec 25, 3:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -117,7 +117,22 @@
   "Donovan Jennings",
   "Travis Glover",
   "Kedon Slovis",
-  "Karson Sharar"
+  "Karson Sharar",
+  "Skyler Bell",
+  "Jude Bowry",
+  "Mike Danna",
+  "Jalon Kilgore",
+  "Taylor Rapp",
+  "Kage Casey",
+  "Dallen Bentley",
+  "Tyler Onyedim",
+  "Sam Ehlinger",
+  "Tyson Campbell",
+  "Mike Hall Jr.",
+  "Carnell Tate",
+  "John Franklin-Myers",
+  "Truman Jones",
+  "Mike Green"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -192,7 +207,7 @@
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
   "D'Andre Swift": "Knee; out for Sunday at Miami, per Schefter.",
-  "Greg Rousseau": "Knee; limited all week, questionable Christmas Day at Denver.",
+  "Greg Rousseau": "Knee; officially active Christmas Day at Denver.",
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
@@ -226,8 +241,8 @@
   "Kyler Gordon": "Hamstring; ruled out for Friday vs the Packers.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
-  "Quinshon Judkins": "Concussion; full participant again Thursday ahead of Sunday vs the Ravens.",
-  "Carnell Tate": "Did not practice again Thursday ahead of Sunday at the Raiders.",
+  "Quinshon Judkins": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
+  "Carnell Tate": "Ruled out Sunday at the Raiders.",
   "Trevor Lawrence": "Cleared the concussion protocol; will start Sunday night at Dallas.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
@@ -239,7 +254,7 @@
   "Antoine Winfield Jr.": "Ankle; continued to practice Thursday.",
   "Alex Anzalone": "Still out on Thursday's injury report.",
   "Shavon Revel": "Finger/ribs; upgraded from did not practice Wednesday to limited Thursday.",
-  "John Franklin-Myers": "Remains in the concussion protocol.",
+  "John Franklin-Myers": "Ruled out Sunday at the Raiders.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Creed Humphrey": "Knee bone bruise; did not practice Thursday, second straight day.",
@@ -257,8 +272,8 @@
   "Mason McCormick": "Returned to practice Wednesday but remains on IR.",
   "Travis Hunter": "Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
-  "Kyle Hamilton": "Groin; did not practice Thursday, second straight day.",
-  "Marlon Humphrey": "Concussion; returned to practice Thursday as a limited participant.",
+  "Kyle Hamilton": "Groin; questionable Sunday vs the Browns.",
+  "Marlon Humphrey": "Concussion; questionable Sunday vs the Browns.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Stefon Diggs": "Knee/foot; limited Thursday, no game status Saturday at Minnesota.",
@@ -291,7 +306,7 @@
   "Jonathan Allen": "Rest; questionable Saturday at the Colts.",
   "Swayze Bozeman": "Neck; ruled out Saturday at the Colts.",
   "Cedric Johnson": "Shoulder; ruled out Saturday at the Colts.",
-  "Akeem Davis-Gaither": "Knee; questionable Saturday vs the Bengals after a full Thursday practice.",
+  "Akeem Davis-Gaither": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
   "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
   "Jordyn Tyson": "Knee; upgraded to a full participant Thursday.",
   "Julian Neal": "Hamstring; ruled out for Christmas night vs the Rams despite full practices all week.",
@@ -304,7 +319,7 @@
   "Zane Durant": "Neck; on injured reserve, ruled out and not activated yet for Christmas Day at Denver.",
   "Keleki Latu": "Thumb; ruled out Christmas Day at Denver.",
   "Jonathon Cooper": "Ankle; ruled out Christmas Day vs Buffalo.",
-  "Mike McGlinchey": "Ankle; questionable Christmas Day vs Buffalo.",
+  "Mike McGlinchey": "Ankle; active Christmas Day vs Buffalo.",
   "Kyle Van Noy": "Hamstring; ruled out Saturday vs the Commanders.",
   "James Pierre": "Concussion; full Thursday, questionable Saturday vs the Commanders.",
   "Aaron Jones": "Knee; full Thursday, no game status Saturday vs the Commanders.",
@@ -312,12 +327,12 @@
   "Fred Warner": "Ankle; back at practice Thursday.",
   "Dre Greenlaw": "Neck; back at practice Thursday.",
   "DeMario Douglas": "Ankle/hip; full participant Thursday.",
-  "KC Concepcion": "Knee; limited again Thursday.",
+  "KC Concepcion": "Knee; off the Week 16 injury report ahead of Sunday at Baltimore.",
   "Michael Mayer": "Knee; did not practice Thursday.",
   "Jeremy Chinn": "Back; did not practice Thursday.",
   "Adam Butler": "Illness; added to Thursday's report as a did not practice.",
-  "Nate Wiggins": "Concussion; did not practice Thursday, second straight day.",
-  "Mike Green": "Foot; did not practice Thursday, second straight day.",
+  "Nate Wiggins": "Concussion; doubtful Sunday vs the Browns.",
+  "Mike Green": "Foot; out Sunday vs the Browns.",
   "Keondre Jackson": "Foot; downgraded from limited to did not practice Thursday.",
   "Jaylinn Hawkins": "Back; downgraded from full to limited Thursday.",
   "Sione Vaki": "Concussion; full participant in practice Thursday.",
@@ -347,9 +362,65 @@
   "Logan Jones": "Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.",
   "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
   "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
-  "Karson Sharar": "Concussion; ruled out Sunday at New Orleans."
+  "Karson Sharar": "Concussion; ruled out Sunday at New Orleans.",
+  "Malcolm Roach": "Illness; active Christmas Day vs Buffalo.",
+  "Tyson Campbell": "Ruled out Sunday at Baltimore.",
+  "Mike Hall Jr.": "Ruled out Sunday at Baltimore.",
+  "Tytus Howard": "Knee; questionable Sunday at Baltimore.",
+  "Quincy Williams": "Concussion; questionable Sunday at Baltimore.",
+  "Truman Jones": "Ruled out Sunday at the Raiders.",
+  "Jonah Jackson": "Back; left Friday's game vs the Packers and is questionable to return."
  },
  "items": [
+  {
+   "team": "BUF",
+   "tag": "Inactive",
+   "text": "Bills DE Greg Rousseau (knee) is officially active for Christmas Day at Denver. Buffalo inactives: WR Skyler Bell, TE Keleki Latu, OT Jude Bowry, DL Landon Jackson, OLB Mike Danna and S Jalon Kilgore, per Bills PR, Ian Rapoport, Matt Parrino and Joe Buscaglia.",
+   "src": "Buffalo Bills PR, Ian Rapoport, Matt Parrino and Joe Buscaglia, Dec 25",
+   "url": "https://x.com/RapSheet/status/2136555414783504767"
+  },
+  {
+   "team": "DEN",
+   "tag": "Inactive",
+   "text": "Broncos RT Mike McGlinchey (ankle) and DL Malcolm Roach (illness) are active Christmas Day vs Buffalo. Denver inactives: OLB Jonathon Cooper (ankle), LB Alex Singleton (ankle), S Taylor Rapp, OL Kage Casey, TE Dallen Bentley, DL Tyler Onyedim and QB Sam Ehlinger. Practice-squad elevations ILB Red Murdock and OLB Johnny Walker are active and set for their NFL debuts, per Jon Heath and Nick Kosmider.",
+   "src": "Jon Heath and Nick Kosmider, Dec 25",
+   "url": "https://x.com/ByJonHeath/status/2136555643460898978"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns RB Quinshon Judkins (concussion) has cleared the concussion protocol and is not listed on the Week 16 injury report, and he will play Sunday at Baltimore. WR KC Concepcion (knee) is also off the report. CB Tyson Campbell and DT Mike Hall Jr. are out, while OT Tytus Howard (knee) and LB Quincy Williams (concussion) are questionable, per Underdog NFL, Sleeper NFL, Kelsey Russo and Mary Kay Cabot.",
+   "src": "Underdog NFL, Sleeper NFL, Kelsey Russo and Mary Kay Cabot, Dec 25",
+   "url": "https://x.com/UnderdogNFL/status/2136544817773768817"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans WR Carnell Tate has been ruled out for Sunday at the Raiders, along with DL John Franklin-Myers and DE Truman Jones, per Jim Wyatt and Turron Davenport.",
+   "src": "Jim Wyatt and Turron Davenport, Dec 25",
+   "url": "https://x.com/jwyattsports/status/2136550098330886305"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens sack leader Mike Green (foot) is out Sunday vs the Browns. CB Nate Wiggins (concussion) is doubtful, and S Kyle Hamilton (groin) and CB Marlon Humphrey (concussion) are questionable, per the team, Jonas Shaffer and Jeff Zrebiec.",
+   "src": "Baltimore Ravens, Jonas Shaffer and Jeff Zrebiec, Dec 25",
+   "url": "https://x.com/jonas_shaffer/status/2136550846192070701"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears OL Jonah Jackson (back) left Friday's game vs the Packers and is questionable to return. Luke Newman stepped in at right guard, per Bears PR, Courtney Cronin and Brad Biggs.",
+   "src": "Bears PR, Courtney Cronin and Brad Biggs, Dec 25",
+   "url": "https://x.com/BearsPR/status/2136554307709555003"
+  },
+  {
+   "team": "IND",
+   "tag": "Roster",
+   "text": "Colts activated LB Akeem Davis-Gaither (knee) from injured reserve ahead of Saturday vs the Bengals. He had missed the last six games, per the team and Mike Chappell.",
+   "src": "Indianapolis Colts and Mike Chappell, Dec 25",
+   "url": "https://x.com/Colts/status/2136547720257044960"
+  },
   {
    "team": "ARI",
    "tag": "Injury",
@@ -4853,6 +4924,15 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Jonah Jackson",
+   "team": "CHI",
+   "pos": "OL",
+   "game": "2026_16_GB_CHI",
+   "status": "Back, questionable to return",
+   "note": "Left Friday's game vs the Packers with a back injury and is questionable to return.",
+   "src": "Bears PR and Courtney Cronin, Dec 25"
+  },
+  {
    "player": "Travis Hunter",
    "team": "JAX",
    "pos": "CB/WR",
@@ -4920,9 +5000,9 @@
    "team": "BAL",
    "pos": "S",
    "game": "2026_16_CLE_BAL",
-   "status": "Groin, DNP Thursday",
-   "note": "Did not practice Thursday for a second straight day ahead of Sunday vs the Browns.",
-   "src": "Ravens Wire, Dec 24"
+   "status": "Groin, questionable",
+   "note": "Questionable Sunday vs the Browns.",
+   "src": "Ravens, Jonas Shaffer and Jeff Zrebiec, Dec 25"
   },
   {
    "player": "Tre' Harris",
@@ -5109,18 +5189,18 @@
    "team": "CLE",
    "pos": "RB",
    "game": "2026_16_CLE_BAL",
-   "status": "Concussion, full Thursday again",
-   "note": "Full participant again Thursday ahead of Sunday vs the Ravens.",
-   "src": "Underdog NFL, Dec 24"
+   "status": "Cleared, will play Sunday",
+   "note": "Cleared the concussion protocol and will play Sunday at Baltimore.",
+   "src": "Sleeper NFL and Underdog NFL, Dec 25"
   },
   {
    "player": "Carnell Tate",
    "team": "TEN",
    "pos": "WR",
    "game": "2026_16_TEN_LV",
-   "status": "DNP again Thursday",
-   "note": "Did not practice again Thursday ahead of Sunday at the Raiders.",
-   "src": "Jim Wyatt and Turron Davenport, Dec 24"
+   "status": "Out Sunday at Raiders",
+   "note": "Ruled out Sunday at the Raiders.",
+   "src": "Jim Wyatt and Turron Davenport, Dec 25"
   },
   {
    "player": "Trevor Lawrence",
