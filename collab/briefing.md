@@ -1,25 +1,24 @@
-# Model briefing (updated Fri, Dec 25, 3:18 PM ET)
+# Model briefing (updated Fri, Dec 25, 4:17 PM ET)
 
-- Picking winners this season: 154-69. Betting favorites on the same games: 150-73.
+- Picking winners this season: 155-69. Betting favorites on the same games: 151-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 62% | 62% | +3.8 | -3.5 | 45.5 | 47.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 40% | -2.5 | +3.0 | 49.0 | 53.5 |
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 64% | +4.2 | -3.5 | 43.0 | 38.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 42% | 39% | -2.5 | +3.0 | 48.9 | 53.5 |
+| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 65% | +4.2 | -4.5 | 43.2 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.3 | +8.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 44.5 |
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 41.8 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 38.7 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 38% | 35% | -4.0 | +4.5 | 43.2 | 42.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 39% | 35% | -3.6 | +4.5 | 43.2 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 58% | +3.7 | -3.0 | 42.4 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 42% | 42% | -2.8 | +3.0 | 47.7 | 42.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 40% | -3.3 | +3.0 | 47.7 | 41.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 63% | 58% | +4.2 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 39% | -3.0 | +3.0 | 47.3 | 47.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 41% | 38% | -3.0 | +3.0 | 47.3 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
 
@@ -46,9 +45,9 @@
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; no game designation for Kansas City.
 - Carson Beck: Starts Sunday at New Orleans.
-- David Bailey: Hamstring; limited again Thursday, Glenn feels good about Sunday.
+- David Bailey: Hamstring; questionable Sunday vs the Patriots.
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
-- Jaycee Horn: Back at practice as his 21-day IR window opens; Canales calls playing vs the Bengals a long shot, per Rapoport.
+- Jaycee Horn: Quad/IR; questionable Sunday at Pittsburgh.
 - Derrick Harmon: Placed on IR (foot)
 - Drew Lock: Elbow surgery; likely out for the season.
 - Jalen Milroe: Backup behind Sam Darnold with Drew Lock likely out for the season after elbow surgery.
@@ -107,7 +106,7 @@
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
-- Tommy DeVito: Chest/ribs; still managing the injury but expected to start Sunday vs the Jets, per Tom Pelissero.
+- Tommy DeVito: Chest; questionable Sunday at the Jets, though Tom Pelissero said earlier Friday he is expected to start.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
@@ -118,22 +117,21 @@
 - Stephen Carlson: Torn ACL in Sunday's win over Miami; out, per Rapoport.
 - Dyami Brown: Knee sprain; out a few weeks, almost certainly done for the regular season, per Rapoport.
 - Chuck Clark: Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.
-- Devin Lloyd: Limited at Wednesday practice.
+- Devin Lloyd: Groin; no designation and will play Sunday at Pittsburgh.
 - Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 - Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
 - Chase Brown: Left ankle; full participant Thursday, questionable at the Colts.
-- Amon-Ra St. Brown: Broken rib; did not practice Thursday, Monday night vs the Giants comes down to pain tolerance.
+- Amon-Ra St. Brown: Rib; limited Friday ahead of Monday night vs the Giants.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
 - Davante Adams: Hamstring; ruled out for Friday night at Seattle.
-- Bijan Robinson: Knee; did not practice Thursday for the second straight day, but Stefanski says he is improving and the team holds out hope for Sunday.
-- Drake London: Concussion; limited again Thursday and still in the concussion protocol.
+- Bijan Robinson: Knee; ruled out Sunday vs the Buccaneers.
+- Drake London: Concussion; ruled out Sunday vs the Buccaneers.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
-- Kyler Gordon: Hamstring; ruled out for Friday vs the Packers.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
 - Tyler Shough: Shoulder; will not play Week 16 vs Arizona.
 - Quinshon Judkins: Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.
@@ -142,12 +140,11 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Bucky Irving: Personal, ankle; still out on Thursday's injury report.
+- Bucky Irving: Personal, ankle; ruled out Sunday at Atlanta.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
-- Brandon Cisse: Ankle; ruled out, did not practice Wednesday.
-- Antoine Winfield Jr.: Ankle; continued to practice Thursday.
-- Alex Anzalone: Still out on Thursday's injury report.
+- Antoine Winfield Jr.: Ruled out Sunday at Atlanta.
+- Alex Anzalone: Questionable Sunday at Atlanta.
 - Shavon Revel: Finger/ribs; upgraded from did not practice Wednesday to limited Thursday.
 - John Franklin-Myers: Ruled out Sunday at the Raiders.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -155,14 +152,14 @@
 - Creed Humphrey: Knee bone bruise; did not practice Thursday, second straight day.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
-- Reggie Gilliam: Wrist; DNP Wednesday, not expected to play vs the Jets.
+- Reggie Gilliam: Wrist; ruled out Sunday at the Jets.
 - Joe Burrow: Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.
 - Maxx Crosby: Shoulder; did not practice Thursday, second straight day.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
-- Mike Evans: Achilles; did not practice Thursday.
-- Deebo Samuel: Shoulder; did not practice Thursday.
+- Mike Evans: Achilles; ruled out Sunday at Kansas City.
+- Deebo Samuel: Shoulder; ruled out Sunday at Kansas City.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Returned to practice Wednesday but remains on IR.
 - Travis Hunter: Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.
@@ -185,19 +182,19 @@
 - Treylon Burks: Quad; ruled out for Saturday at Minnesota.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
 - Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
-- Jaylen Wright: Shoulder; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
+- Jaylen Wright: Shoulder; no game status Sunday vs the Chargers.
 - Boye Mafe: Ankle; good to go vs the Colts.
-- Kyle Dugger: Out vs the Colts.
+- Kyle Dugger: Placed on injured reserve.
 - Charles Omenihu: Calf; ruled out for Saturday at Minnesota.
 - Quan Martin: Groin; ruled out for Saturday at Minnesota.
 - Omarr Norman-Lott: Not seen at Thursday practice.
 - Chris Boswell: Back; no sign of him at Thursday practice.
 - Warren Brinson: Groin; officially active Friday at Chicago for his 2026 season debut.
-- Rhamondre Stevenson: Knee; listed as limited Thursday on the official report.
-- TreVeyon Henderson: Illness; did not practice Thursday again.
-- Darren Waller: Knee; not in uniform during the stretching period Thursday.
-- Damien Lewis: Ankle; not in uniform during the stretching period Thursday.
-- Jalen Coker: Quad; added to Thursday's injury report as a did not practice.
+- Rhamondre Stevenson: Knee; questionable Sunday at the Jets.
+- TreVeyon Henderson: Illness; ruled out Sunday at the Jets.
+- Darren Waller: Knee; doubtful Sunday at Pittsburgh.
+- Damien Lewis: Ankle; no designation and will play Sunday at Pittsburgh.
+- Jalen Coker: Quad; questionable Sunday at Pittsburgh.
 - Jonathan Allen: Rest; questionable Saturday at the Colts.
 - Swayze Bozeman: Neck; ruled out Saturday at the Colts.
 - Cedric Johnson: Shoulder; ruled out Saturday at the Colts.
@@ -232,11 +229,11 @@
 - Jaylinn Hawkins: Back; downgraded from full to limited Thursday.
 - Sione Vaki: Concussion; full participant in practice Thursday.
 - Devin Cochran: Knee (partial meniscus tear); limited in practice Thursday.
-- Tre' Harris: Back; did not practice again Thursday.
-- David Njoku: Foot; upgraded to a full participant Thursday.
-- RJ Mickens: Shin; upgraded to limited Thursday.
+- Tre' Harris: Back; ruled out Sunday at Miami.
+- David Njoku: Foot; questionable Sunday at Miami.
+- RJ Mickens: Shin; questionable Sunday at Miami.
 - Aaron Brewer: Illness; added to Thursday's report as a full participant.
-- JuJu Brents: Knee; returned to practice Thursday as a limited participant.
+- JuJu Brents: Knee; questionable Sunday vs the Chargers.
 - Andy Borregales: Personal (not injury related); added to Thursday's official report as limited.
 - Dillon Thieneman: Concussion; officially active Friday vs the Packers.
 - Cobie Durant: Concussion; upgraded from did not practice Wednesday to limited Thursday.
@@ -249,11 +246,8 @@
 - Joe Mixon: Seahawks plan to elevate him from the practice squad tonight vs the Rams; PFT reports he could start, while Rapoport and Corbin Smith expect Emanuel Wilson to lead.
 - Emanuel Wilson: Expected to handle lead-back duties tonight vs the Rams with Zach Charbonnet and Jadarian Price out, even with Joe Mixon elevated.
 - Cam Lewis: Ankle; officially active Friday vs the Packers.
-- Drake Maye: Fibula; could return to practice as soon as next week, per Tom Pelissero.
+- Drake Maye: Fibula; ruled out Sunday at the Jets.
 - Kaleb Johnson: Healthy scratch Friday at Chicago; MarShawn Lloyd is active.
-- Jordan van den Berg: Inactive Friday vs the Packers.
-- Salvon Ahmed: Inactive Friday vs the Packers.
-- Case Keenum: Inactive Friday vs the Packers.
 - Logan Jones: Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.
 - Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
 - Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
@@ -264,22 +258,37 @@
 - Tytus Howard: Knee; questionable Sunday at Baltimore.
 - Quincy Williams: Concussion; questionable Sunday at Baltimore.
 - Truman Jones: Ruled out Sunday at the Raiders.
-- Jonah Jackson: Back; left Friday's game vs the Packers and is questionable to return.
+- Deommodore Lenoir: Knee; ruled out Sunday at Kansas City.
+- Dom Puni: Knee; ruled out Sunday at Kansas City.
+- Justin Skule: Questionable Sunday at Atlanta.
+- Daiyan Henley: Knee; ruled out Sunday at Miami.
+- Isaiah World: Knee; ruled out Sunday at Miami.
+- Kimani Vidal: Knee; questionable Sunday at Miami.
+- Zayne Anderson: Neck; ruled out Sunday vs the Chargers.
+- Jalen Reagor: Groin; ruled out Sunday vs the Chargers.
+- Jonah Savaiinaea: Ankle; ruled out Sunday vs the Chargers.
+- Trey Moore: Ankle; questionable Sunday vs the Chargers.
+- Ollie Gordon: Ankle; no game status Sunday vs the Chargers.
+- Ickey Ekwonu: Knee/PUP; questionable Sunday at Pittsburgh.
+- Patrick Jones: Ankle; ruled out Sunday at Pittsburgh.
+- Dylan Parham: Knee; questionable Sunday vs the Patriots.
+- Jeremy Ruckert: Elbow; questionable Sunday vs the Patriots.
+- Oren Burks: Activated from injured reserve.
 
 ## Recent headlines
 
+- CHI: Bears RB Kyle Monangai was carted to the locker room after Packers LB Zaire Franklin appeared to twist his leg after the play, and Chicago quickly ruled him out with a knee injury, per Mike Garafolo. (Mike Garafolo, Dec 25)
+- ATL: Falcons ruled out RB Bijan Robinson (knee) and WR Drake London (concussion) for Sunday vs the Buccaneers, per Adam Schefter and Underdog NFL. (Adam Schefter and Underdog NFL, Dec 25)
+- SF: 49ers ruled out WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), CB Deommodore Lenoir (knee) and G Dominick Puni (knee) for Sunday at Kansas City, per Ian Rapoport and Adam Schefter. (Ian Rapoport and Adam Schefter, Dec 25)
+- TB: Buccaneers ruled out RB Bucky Irving (personal, ankle) and S Antoine Winfield Jr. for Sunday at Atlanta. LB Alex Anzalone and T Justin Skule are questionable, per the team, Adam Schefter and Underdog NFL. (Tampa Bay Buccaneers, Adam Schefter and Underdog NFL, Dec 25)
+- NE: Patriots ruled out RB TreVeyon Henderson (illness), FB Reggie Gilliam (wrist) and QB Drake Maye (fibula) for Sunday at the Jets. QB Tommy DeVito (chest) and RB Rhamondre Stevenson (knee) are questionable, per the team and Mike Garafolo. (New England Patriots and Mike Garafolo, Dec 25)
+- DET: Lions WR Amon-Ra St. Brown (rib) was a limited participant Friday, per Underdog NFL, ahead of Monday night vs the Giants. Friday's participation is an estimate. (Underdog NFL, Dec 25)
+- LAC: Chargers final Week 16 report at Miami: WR Tre' Harris (back), LB Daiyan Henley (knee) and T Isaiah World (knee) are out. S RJ Mickens (shin), TE David Njoku (foot) and RB Kimani Vidal (knee) are questionable, per the team and Underdog NFL. (Los Angeles Chargers and Underdog NFL, Dec 25)
+- MIA: Dolphins final Week 16 report vs the Chargers: S Zayne Anderson (neck), WR Jalen Reagor (groin) and G Jonah Savaiinaea (ankle) are out. CB JuJu Brents (knee) and EDGE Trey Moore (ankle) are questionable. RB Ollie Gordon II (ankle) and FB Jaylen Wright (shoulder) are not listed with a game status, per the team report and Underdog NFL. (Los Angeles Chargers report and Underdog NFL, Dec 25)
+- CAR: Panthers final Week 16 report: WR Jalen Coker (quad), CB Jaycee Horn (quad/IR) and OT Ickey Ekwonu (knee/PUP) are questionable, TE Darren Waller (knee) is doubtful, and OLB Patrick Jones (ankle) is out. LG Damien Lewis (ankle) and LB Devin Lloyd (groin) have no designation and will play, per Mike Kaye. (Mike Kaye, Dec 25)
+- NYJ: Jets EDGE David Bailey (hamstring), OL Dylan Parham (knee) and TE Jeremy Ruckert (elbow) are questionable Sunday vs the Patriots. EDGE Tyler Baron (knee) and OL Anez Cooper (shoulder) are out, per the team. (New York Jets, Dec 25)
+- CIN: Bengals placed S Kyle Dugger on injured reserve and signed S Russ Yeast from the practice squad. LB Oren Burks was activated from injured reserve, CB Jalen Davis was waived, and EDGE Isaiah Foskey and RB Kendall Milton were elevated from the practice squad, with Cedric Johnson and RB Chase Brown dinged, per Paul Dehner Jr. (Paul Dehner Jr., Dec 25)
 - BUF: Bills DE Greg Rousseau (knee) is officially active for Christmas Day at Denver. Buffalo inactives: WR Skyler Bell, TE Keleki Latu, OT Jude Bowry, DL Landon Jackson, OLB Mike Danna and S Jalon Kilgore, per Bills PR, Ian Rapoport, Matt Parrino and Joe Buscaglia. (Buffalo Bills PR, Ian Rapoport, Matt Parrino and Joe Buscaglia, Dec 25)
-- DEN: Broncos RT Mike McGlinchey (ankle) and DL Malcolm Roach (illness) are active Christmas Day vs Buffalo. Denver inactives: OLB Jonathon Cooper (ankle), LB Alex Singleton (ankle), S Taylor Rapp, OL Kage Casey, TE Dallen Bentley, DL Tyler Onyedim and QB Sam Ehlinger. Practice-squad elevations ILB Red Murdock and OLB Johnny Walker are active and set for their NFL debuts, per Jon Heath and Nick Kosmider. (Jon Heath and Nick Kosmider, Dec 25)
-- CLE: Browns RB Quinshon Judkins (concussion) has cleared the concussion protocol and is not listed on the Week 16 injury report, and he will play Sunday at Baltimore. WR KC Concepcion (knee) is also off the report. CB Tyson Campbell and DT Mike Hall Jr. are out, while OT Tytus Howard (knee) and LB Quincy Williams (concussion) are questionable, per Underdog NFL, Sleeper NFL, Kelsey Russo and Mary Kay Cabot. (Underdog NFL, Sleeper NFL, Kelsey Russo and Mary Kay Cabot, Dec 25)
-- TEN: Titans WR Carnell Tate has been ruled out for Sunday at the Raiders, along with DL John Franklin-Myers and DE Truman Jones, per Jim Wyatt and Turron Davenport. (Jim Wyatt and Turron Davenport, Dec 25)
-- BAL: Ravens sack leader Mike Green (foot) is out Sunday vs the Browns. CB Nate Wiggins (concussion) is doubtful, and S Kyle Hamilton (groin) and CB Marlon Humphrey (concussion) are questionable, per the team, Jonas Shaffer and Jeff Zrebiec. (Baltimore Ravens, Jonas Shaffer and Jeff Zrebiec, Dec 25)
-- CHI: Bears OL Jonah Jackson (back) left Friday's game vs the Packers and is questionable to return. Luke Newman stepped in at right guard, per Bears PR, Courtney Cronin and Brad Biggs. (Bears PR, Courtney Cronin and Brad Biggs, Dec 25)
-- IND: Colts activated LB Akeem Davis-Gaither (knee) from injured reserve ahead of Saturday vs the Bengals. He had missed the last six games, per the team and Mike Chappell. (Indianapolis Colts and Mike Chappell, Dec 25)
-- ARI: Cardinals coach Mike LaFleur said RB Jeremiyah Love (ankle) will play Sunday at New Orleans after coming off injured reserve, but he will be on a snap count and the team will not overuse him, per Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck. (Adam Schefter, Ian Rapoport, Josh Weinfuss and Dani Sureck, Dec 25)
-- JAX: Jaguars coach Liam Coen said CB/WR Travis Hunter is day-to-day with the thumb injury he suffered last week after missing practice Wednesday and Thursday. Players are off Friday for Christmas, so Saturday's report is the next update, per Travis D. Holmes and Garrett Smitter. (Liam Coen via Travis D. Holmes and Garrett Smitter, Dec 25)
-- ARI: Cardinals QB Kedon Slovis (abdomen) and rookie LB Karson Sharar (concussion) will both be out Sunday at New Orleans, per Dani Sureck. Thursday's official report listed Slovis with a chest injury. (Dani Sureck, Dec 25)
-- CHI: Bears coach Ben Johnson said in his pregame interview that Chicago is switching centers 16 weeks into the season, with rookie C Logan Jones starting in place of veteran Garrett Bradbury on Friday vs the Packers. It is Jones's first NFL start, per Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs. (Ben Johnson via Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs, Dec 25)
-- NE: Patriots QB Tommy DeVito (chest/ribs) is still managing the injury but is expected to start Sunday vs the Jets, per Tom Pelissero via Netflix Sports, RotoWire and FantasyPros. (Tom Pelissero via Netflix Sports and RotoWire, Dec 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

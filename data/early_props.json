@@ -1,66 +1,7 @@
 {
  "week": 16,
- "asof": "Fri, Dec 25, 3:21 PM ET",
+ "asof": "Fri, Dec 25, 4:20 PM ET",
  "games": [
-  {
-   "id": "2026_16_GB_CHI",
-   "a": "GB",
-   "h": "CHI",
-   "day": "2026-12-25",
-   "time": "13:00",
-   "leans": [
-    {
-     "player": "Matthew Golden",
-     "team": "GB",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 86.5,
-     "proj": 83.2,
-     "p_over": 0.316,
-     "conf": 0.592,
-     "side": "Under",
-     "games": 14
-    },
-    {
-     "player": "Kyle Monangai",
-     "team": "CHI",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 47.5,
-     "proj": 61.5,
-     "p_over": 0.659,
-     "conf": 0.579,
-     "side": "Over",
-     "games": 9
-    },
-    {
-     "player": "Caleb Williams",
-     "team": "CHI",
-     "pos": "QB",
-     "stat": "pass_yds",
-     "line": 269.5,
-     "proj": 243.1,
-     "p_over": 0.362,
-     "conf": 0.569,
-     "side": "Under",
-     "games": 11
-    }
-   ],
-   "td": [
-    {
-     "player": "Kyle Monangai",
-     "team": "CHI",
-     "pos": "RB",
-     "p": 0.543
-    },
-    {
-     "player": "Josh Jacobs",
-     "team": "GB",
-     "pos": "RB",
-     "p": 0.524
-    }
-   ]
-  },
   {
    "id": "2026_16_BUF_DEN",
    "a": "BUF",

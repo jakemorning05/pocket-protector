@@ -257,7 +257,6 @@
   "Bijan Robinson": "Knee; ruled out Sunday vs the Buccaneers.",
   "Drake London": "Concussion; ruled out Sunday vs the Buccaneers.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
-  "Kyler Gordon": "Hamstring; ruled out for Friday vs the Packers.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
   "Tyler Shough": "Shoulder; will not play Week 16 vs Arizona.",
   "Quinshon Judkins": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
@@ -269,7 +268,6 @@
   "Bucky Irving": "Personal, ankle; ruled out Sunday at Atlanta.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
-  "Brandon Cisse": "Ankle; ruled out, did not practice Wednesday.",
   "Antoine Winfield Jr.": "Ruled out Sunday at Atlanta.",
   "Alex Anzalone": "Questionable Sunday at Atlanta.",
   "Shavon Revel": "Finger/ribs; upgraded from did not practice Wednesday to limited Thursday.",
@@ -375,9 +373,6 @@
   "Cam Lewis": "Ankle; officially active Friday vs the Packers.",
   "Drake Maye": "Fibula; ruled out Sunday at the Jets.",
   "Kaleb Johnson": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
-  "Jordan van den Berg": "Inactive Friday vs the Packers.",
-  "Salvon Ahmed": "Inactive Friday vs the Packers.",
-  "Case Keenum": "Inactive Friday vs the Packers.",
   "Logan Jones": "Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.",
   "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
   "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
@@ -388,8 +383,6 @@
   "Tytus Howard": "Knee; questionable Sunday at Baltimore.",
   "Quincy Williams": "Concussion; questionable Sunday at Baltimore.",
   "Truman Jones": "Ruled out Sunday at the Raiders.",
-  "Jonah Jackson": "Back; left Friday's game vs the Packers and is questionable to return.",
-  "Kyle Monangai": "Knee; carted off and ruled out Friday vs the Packers.",
   "Deommodore Lenoir": "Knee; ruled out Sunday at Kansas City.",
   "Dom Puni": "Knee; ruled out Sunday at Kansas City.",
   "Justin Skule": "Questionable Sunday at Atlanta.",
@@ -5037,24 +5030,6 @@
  "injury_week": 16,
  "watch": [
   {
-   "player": "Kyle Monangai",
-   "team": "CHI",
-   "pos": "RB",
-   "game": "2026_16_GB_CHI",
-   "status": "Knee, ruled out Friday",
-   "note": "Carted off and ruled out with a knee injury Friday vs the Packers.",
-   "src": "Mike Garafolo, Dec 25"
-  },
-  {
-   "player": "Jonah Jackson",
-   "team": "CHI",
-   "pos": "OL",
-   "game": "2026_16_GB_CHI",
-   "status": "Back, questionable to return",
-   "note": "Left Friday's game vs the Packers with a back injury and is questionable to return.",
-   "src": "Bears PR and Courtney Cronin, Dec 25"
-  },
-  {
    "player": "Travis Hunter",
    "team": "JAX",
    "pos": "CB/WR",
@@ -5089,15 +5064,6 @@
    "status": "Fibula, could practice next week",
    "note": "Could return to practice as soon as next week, per Tom Pelissero.",
    "src": "Tom Pelissero via Underdog NFL, Dec 25"
-  },
-  {
-   "player": "Dillon Thieneman",
-   "team": "CHI",
-   "pos": "S",
-   "game": "2026_16_GB_CHI",
-   "status": "Active Friday vs Packers",
-   "note": "Officially active Friday vs the Packers after clearing concussion protocol.",
-   "src": "Dan Wiederer and Chicago Bears, Dec 25"
   },
   {
    "player": "Brock Bowers",
@@ -5226,15 +5192,6 @@
    "src": "Turron Davenport, Dec 23"
   },
   {
-   "player": "Christian Watson",
-   "team": "GB",
-   "pos": "WR",
-   "game": "2026_16_GB_CHI",
-   "status": "Quad, no designation, good to go",
-   "note": "No injury designation for Friday vs the Bears and good to go.",
-   "src": "Adam Schefter, Dec 24"
-  },
-  {
    "player": "Bucky Irving",
    "team": "TB",
    "pos": "RB",
@@ -5251,15 +5208,6 @@
    "status": "Core/groin, starting Sunday",
    "note": "Core injury affecting the groin, but set to start Sunday vs the Chargers.",
    "src": "Omar Kelly, Dec 23"
-  },
-  {
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "pos": "TE",
-   "game": "2026_16_GB_CHI",
-   "status": "Active Friday vs Packers",
-   "note": "Officially active Friday vs the Packers after returning from a knee injury.",
-   "src": "Dan Wiederer and Chicago Bears, Dec 25"
   },
   {
    "player": "Chase Brown",

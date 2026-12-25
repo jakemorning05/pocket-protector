@@ -3003,9 +3003,9 @@
   "p": 0.529,
   "ev": 0.009,
   "logged": "Dec 15, 6:29 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 3.5,
+  "clv": -1.0,
+  "result": "loss",
   "conf": 0.492
  },
  {
@@ -3020,9 +3020,9 @@
   "p": 0.655,
   "ev": 0.251,
   "logged": "Dec 15, 6:29 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 47.5,
+  "clv": 2.0,
+  "result": "win",
   "conf": 0.508
  },
  {
