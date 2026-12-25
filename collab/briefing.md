@@ -9,12 +9,12 @@
 |---|---|---|---|---|---|---|---|---|
 | HOU @ PHI | 2026-12-24 20:15 | C.J. Stroud / Tanner McKee | 31% | 29% | -6.5 | +6.5 | 37.1 | 35.5 |
 | GB @ CHI | 2026-12-25 13:00 | Jordan Love / Caleb Williams | 63% | 61% | +4.4 | -3.0 | 45.2 | 48.5 |
-| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 39% | -2.0 | +3.0 | 49.6 | 52.5 |
+| BUF @ DEN | 2026-12-25 16:30 | Josh Allen / Bo Nix | 44% | 38% | -2.0 | +3.0 | 49.6 | 52.5 |
 | LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 64% | 65% | +4.6 | -3.5 | 42.1 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 23% | -6.4 | +7.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 67% | 74% | +5.6 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 71% | +6.5 | -6.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 43% | -3.0 | +3.0 | 42.2 | 42.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.2 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 37.7 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Kyle McCord | 25% | 35% | -8.7 | +4.5 | 39.9 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 57% | +3.7 | -3.0 | 42.5 | 41.5 |
