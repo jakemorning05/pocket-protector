@@ -289,8 +289,8 @@
    "seen": "2026-12-13"
   },
   "Greg Rousseau": {
-   "note": "Knee; limited all week, questionable Christmas Day at Denver.",
-   "seen": "2026-12-24"
+   "note": "Knee; officially active Christmas Day at Denver.",
+   "seen": "2026-12-25"
   },
   "Trey Hendrickson": {
    "note": "Elbow; out for Sunday vs Tampa Bay.",
@@ -425,12 +425,12 @@
    "seen": "2026-12-22"
   },
   "Quinshon Judkins": {
-   "note": "Concussion; full participant again Thursday ahead of Sunday vs the Ravens.",
-   "seen": "2026-12-24"
+   "note": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
+   "seen": "2026-12-25"
   },
   "Carnell Tate": {
-   "note": "Did not practice again Thursday ahead of Sunday at the Raiders.",
-   "seen": "2026-12-24"
+   "note": "Ruled out Sunday at the Raiders.",
+   "seen": "2026-12-25"
   },
   "Trevor Lawrence": {
    "note": "Cleared the concussion protocol; will start Sunday night at Dallas.",
@@ -477,8 +477,8 @@
    "seen": "2026-12-24"
   },
   "John Franklin-Myers": {
-   "note": "Remains in the concussion protocol.",
-   "seen": "2026-12-23"
+   "note": "Ruled out Sunday at the Raiders.",
+   "seen": "2026-12-25"
   },
   "DaRon Bland": {
    "note": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
@@ -549,12 +549,12 @@
    "seen": "2026-12-24"
   },
   "Kyle Hamilton": {
-   "note": "Groin; did not practice Thursday, second straight day.",
-   "seen": "2026-12-24"
+   "note": "Groin; questionable Sunday vs the Browns.",
+   "seen": "2026-12-25"
   },
   "Marlon Humphrey": {
-   "note": "Concussion; returned to practice Thursday as a limited participant.",
-   "seen": "2026-12-24"
+   "note": "Concussion; questionable Sunday vs the Browns.",
+   "seen": "2026-12-25"
   },
   "Cade Mays": {
    "note": "Ankle, on IR; Campbell does not expect him to play again this season.",
@@ -685,8 +685,8 @@
    "seen": "2026-12-24"
   },
   "Akeem Davis-Gaither": {
-   "note": "Knee; questionable Saturday vs the Bengals after a full Thursday practice.",
-   "seen": "2026-12-24"
+   "note": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
+   "seen": "2026-12-25"
   },
   "Xavier Hutchinson": {
    "note": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
@@ -737,8 +737,8 @@
    "seen": "2026-12-24"
   },
   "Mike McGlinchey": {
-   "note": "Ankle; questionable Christmas Day vs Buffalo.",
-   "seen": "2026-12-24"
+   "note": "Ankle; active Christmas Day vs Buffalo.",
+   "seen": "2026-12-25"
   },
   "Kyle Van Noy": {
    "note": "Hamstring; ruled out Saturday vs the Commanders.",
@@ -769,8 +769,8 @@
    "seen": "2026-12-24"
   },
   "KC Concepcion": {
-   "note": "Knee; limited again Thursday.",
-   "seen": "2026-12-24"
+   "note": "Knee; off the Week 16 injury report ahead of Sunday at Baltimore.",
+   "seen": "2026-12-25"
   },
   "Michael Mayer": {
    "note": "Knee; did not practice Thursday.",
@@ -785,12 +785,12 @@
    "seen": "2026-12-24"
   },
   "Nate Wiggins": {
-   "note": "Concussion; did not practice Thursday, second straight day.",
-   "seen": "2026-12-24"
+   "note": "Concussion; doubtful Sunday vs the Browns.",
+   "seen": "2026-12-25"
   },
   "Mike Green": {
-   "note": "Foot; did not practice Thursday, second straight day.",
-   "seen": "2026-12-24"
+   "note": "Foot; out Sunday vs the Browns.",
+   "seen": "2026-12-25"
   },
   "Keondre Jackson": {
    "note": "Foot; downgraded from limited to did not practice Thursday.",
@@ -910,6 +910,34 @@
   },
   "Karson Sharar": {
    "note": "Concussion; ruled out Sunday at New Orleans.",
+   "seen": "2026-12-25"
+  },
+  "Malcolm Roach": {
+   "note": "Illness; active Christmas Day vs Buffalo.",
+   "seen": "2026-12-25"
+  },
+  "Tyson Campbell": {
+   "note": "Ruled out Sunday at Baltimore.",
+   "seen": "2026-12-25"
+  },
+  "Mike Hall Jr.": {
+   "note": "Ruled out Sunday at Baltimore.",
+   "seen": "2026-12-25"
+  },
+  "Tytus Howard": {
+   "note": "Knee; questionable Sunday at Baltimore.",
+   "seen": "2026-12-25"
+  },
+  "Quincy Williams": {
+   "note": "Concussion; questionable Sunday at Baltimore.",
+   "seen": "2026-12-25"
+  },
+  "Truman Jones": {
+   "note": "Ruled out Sunday at the Raiders.",
+   "seen": "2026-12-25"
+  },
+  "Jonah Jackson": {
+   "note": "Back; left Friday's game vs the Packers and is questionable to return.",
    "seen": "2026-12-25"
   }
  }

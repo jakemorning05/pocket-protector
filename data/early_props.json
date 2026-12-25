@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Fri, Dec 25, 2:21 PM ET",
+ "asof": "Fri, Dec 25, 3:21 PM ET",
  "games": [
   {
    "id": "2026_16_GB_CHI",
@@ -621,6 +621,18 @@
      "conf": 0.592,
      "side": "Over",
      "games": 6
+    },
+    {
+     "player": "Elic Ayomanor",
+     "team": "TEN",
+     "pos": "WR",
+     "stat": "rec_yds",
+     "line": 27.5,
+     "proj": 42.7,
+     "p_over": 0.623,
+     "conf": 0.562,
+     "side": "Over",
+     "games": 14
     }
    ],
    "td": [
