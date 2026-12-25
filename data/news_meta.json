@@ -33,8 +33,8 @@
    "seen": "2026-12-01"
   },
   "Mason Rudolph": {
-   "note": "Severe hamstring; expected to miss the rest of the regular season, could return for the postseason.",
-   "seen": "2026-12-23"
+   "note": "Hamstring; ruled out Sunday vs the Panthers.",
+   "seen": "2026-12-25"
   },
   "Shedeur Sanders": {
    "note": "Browns starting QB with Deshaun Watson out for the season (knee).",
@@ -114,10 +114,6 @@
   },
   "Kedon Slovis": {
    "note": "Abdomen (Thursday's report listed chest); ruled out Sunday at New Orleans.",
-   "seen": "2026-12-25"
-  },
-  "Jeremiyah Love": {
-   "note": "Ankle; will play Sunday at New Orleans on a snap count, and the Cardinals will not overuse him, per Mike LaFleur.",
    "seen": "2026-12-25"
   },
   "J.K. Dobbins": {
@@ -417,8 +413,8 @@
    "seen": "2026-12-22"
   },
   "Tyler Shough": {
-   "note": "Shoulder; will not play Week 16 vs Arizona.",
-   "seen": "2026-12-22"
+   "note": "Right shoulder; ruled out Sunday vs the Cardinals.",
+   "seen": "2026-12-25"
   },
   "Quinshon Judkins": {
    "note": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
@@ -481,8 +477,8 @@
    "seen": "2026-12-23"
   },
   "Creed Humphrey": {
-   "note": "Knee bone bruise; did not practice Thursday, second straight day.",
-   "seen": "2026-12-24"
+   "note": "Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.",
+   "seen": "2026-12-25"
   },
   "Christian Watson": {
    "note": "Quad; no injury designation Friday vs the Bears, good to go.",
@@ -529,8 +525,8 @@
    "seen": "2026-12-23"
   },
   "Mason McCormick": {
-   "note": "Returned to practice Wednesday but remains on IR.",
-   "seen": "2026-12-23"
+   "note": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
+   "seen": "2026-12-25"
   },
   "Travis Hunter": {
    "note": "Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.",
@@ -565,12 +561,12 @@
    "seen": "2026-12-24"
   },
   "Pat Freiermuth": {
-   "note": "Knee and hamstring; officially did not practice Thursday, worked off to the side.",
-   "seen": "2026-12-24"
+   "note": "Knee and hamstring; questionable Sunday vs the Panthers.",
+   "seen": "2026-12-25"
   },
   "Nick Herbig": {
-   "note": "Ribs; did not practice Thursday.",
-   "seen": "2026-12-24"
+   "note": "Ribs; questionable Sunday vs the Panthers.",
+   "seen": "2026-12-25"
   },
   "Alex Singleton": {
    "note": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
@@ -633,12 +629,12 @@
    "seen": "2026-12-24"
   },
   "Omarr Norman-Lott": {
-   "note": "Not seen at Thursday practice.",
-   "seen": "2026-12-24"
+   "note": "Knee, illness; ruled out Sunday vs the 49ers.",
+   "seen": "2026-12-25"
   },
   "Chris Boswell": {
-   "note": "Back; no sign of him at Thursday practice.",
-   "seen": "2026-12-24"
+   "note": "Back; questionable Sunday vs the Panthers.",
+   "seen": "2026-12-25"
   },
   "Warren Brinson": {
    "note": "Groin; officially active Friday at Chicago for his 2026 season debut.",
@@ -753,8 +749,8 @@
    "seen": "2026-12-24"
   },
   "Dre Greenlaw": {
-   "note": "Neck; back at practice Thursday.",
-   "seen": "2026-12-24"
+   "note": "Neck, rest; questionable Sunday at Kansas City.",
+   "seen": "2026-12-25"
   },
   "DeMario Douglas": {
    "note": "Ankle/hip; full participant Thursday.",
@@ -857,7 +853,7 @@
    "seen": "2026-12-24"
   },
   "Joe Mixon": {
-   "note": "Seahawks plan to elevate him from the practice squad tonight vs the Rams; PFT reports he could start, while Rapoport and Corbin Smith expect Emanuel Wilson to lead.",
+   "note": "Officially elevated from the practice squad for Friday night vs the Rams; first NFL game since Jan. 18, 2025.",
    "seen": "2026-12-25"
   },
   "Emanuel Wilson": {
@@ -978,6 +974,50 @@
   },
   "Oren Burks": {
    "note": "Activated from injured reserve.",
+   "seen": "2026-12-25"
+  },
+  "Felix Anudike-Uzomah": {
+   "note": "Elbow; ruled out Sunday vs the 49ers.",
+   "seen": "2026-12-25"
+  },
+  "Isaac Guerendo": {
+   "note": "Pectoral; questionable Sunday at Kansas City.",
+   "seen": "2026-12-25"
+  },
+  "Sean Murphy-Bunting": {
+   "note": "Quad; ruled out Sunday vs the Panthers.",
+   "seen": "2026-12-25"
+  },
+  "Donte Kent": {
+   "note": "Knee, injured reserve; ruled out Sunday vs the Panthers.",
+   "seen": "2026-12-25"
+  },
+  "Martin Emerson Jr.": {
+   "note": "Shin; ruled out Sunday vs the Cardinals.",
+   "seen": "2026-12-25"
+  },
+  "Anfernee Jennings": {
+   "note": "Hamstring; ruled out Sunday vs the Cardinals.",
+   "seen": "2026-12-25"
+  },
+  "Barion Brown": {
+   "note": "Knee; ruled out Sunday vs the Cardinals.",
+   "seen": "2026-12-25"
+  },
+  "Ke'Shawn Williams": {
+   "note": "Knee; questionable Sunday at New Orleans.",
+   "seen": "2026-12-25"
+  },
+  "Wydett Williams Jr.": {
+   "note": "Knee; questionable Sunday at New Orleans.",
+   "seen": "2026-12-25"
+  },
+  "Andrew Wingard": {
+   "note": "Elbow; questionable Sunday at New Orleans.",
+   "seen": "2026-12-25"
+  },
+  "Michael Dansby": {
+   "note": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
    "seen": "2026-12-25"
   }
  }
