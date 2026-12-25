@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 12:22 PM ET",
+ "asof": "Fri, Dec 25, 1:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -195,7 +195,7 @@
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
   "Ollie Gordon II": "Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.",
-  "Tommy DeVito": "Rib injury; status in doubt for next Monday night vs Kansas City, with Drake Maye out for weeks. Behren Morton and Brandon Allen are behind him, per Rapoport.",
+  "Tommy DeVito": "Chest/ribs; still managing the injury but expected to start Sunday vs the Jets, per Tom Pelissero.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
@@ -341,9 +341,33 @@
   "Kaleb Johnson": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
   "Jordan van den Berg": "Inactive Friday vs the Packers.",
   "Salvon Ahmed": "Inactive Friday vs the Packers.",
-  "Case Keenum": "Inactive Friday vs the Packers."
+  "Case Keenum": "Inactive Friday vs the Packers.",
+  "Logan Jones": "Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.",
+  "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
+  "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz."
  },
  "items": [
+  {
+   "team": "CHI",
+   "tag": "Lineup",
+   "text": "Bears coach Ben Johnson said in his pregame interview that Chicago is switching centers 16 weeks into the season, with rookie C Logan Jones starting in place of veteran Garrett Bradbury on Friday vs the Packers. It is Jones's first NFL start, per Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs.",
+   "src": "Ben Johnson via Peggy Kusinski, Courtney Cronin, Ian Rapoport and Brad Biggs, Dec 25",
+   "url": "https://x.com/CourtneyRCronin/status/2136519870351093926"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots QB Tommy DeVito (chest/ribs) is still managing the injury but is expected to start Sunday vs the Jets, per Tom Pelissero via Netflix Sports, RotoWire and FantasyPros.",
+   "src": "Tom Pelissero via Netflix Sports and RotoWire, Dec 25",
+   "url": "https://x.com/RotoWireNFL/status/2136510305056227365"
+  },
+  {
+   "team": "GB",
+   "tag": "Lineup",
+   "text": "Packers DT Mazi Smith, signed to the 53-man roster Thursday, is getting his first NFL start since the 2024 season on Friday at Chicago, per Wes Hodkiewicz.",
+   "src": "Wes Hodkiewicz, Dec 25",
+   "url": "https://x.com/WesHod/status/2136525065407889859"
+  },
   {
    "team": "SEA",
    "tag": "Roster",
@@ -4804,6 +4828,15 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "pos": "QB",
+   "game": "2026_16_NE_NYJ",
+   "status": "Expected to start Sunday vs Jets",
+   "note": "Still managing a chest/rib injury but expected to start Sunday vs the Jets, per Tom Pelissero.",
+   "src": "Tom Pelissero via RotoWire, Dec 25"
+  },
   {
    "player": "Joe Mixon",
    "team": "SEA",
