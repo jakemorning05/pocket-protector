@@ -1,6 +1,6 @@
 {
  "week": 16,
- "asof": "Fri, Dec 25, 11:28 AM ET",
+ "asof": "Fri, Dec 25, 12:25 PM ET",
  "games": [
   {
    "id": "2026_16_GB_CHI",
@@ -48,15 +48,15 @@
    ],
    "td": [
     {
+     "player": "Kyle Monangai",
+     "team": "CHI",
+     "pos": "RB",
+     "p": 0.543
+    },
+    {
      "player": "Josh Jacobs",
      "team": "GB",
      "pos": "RB",
-     "p": 0.524
-    },
-    {
-     "player": "Christian Watson",
-     "team": "GB",
-     "pos": "WR",
      "p": 0.524
     }
    ]
