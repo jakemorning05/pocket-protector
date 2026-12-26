@@ -7,16 +7,16 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 22% | -6.3 | +9.5 | 52.3 | 53.5 |
-| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 75% | +6.7 | -7.0 | 44.2 | 42.5 |
+| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 21% | -6.3 | +9.5 | 52.3 | 53.5 |
+| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 41.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 45.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 41.8 | 42.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.0 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 69% | 59% | +6.4 | -3.0 | 39.4 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 35% | -4.7 | +4.5 | 43.2 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 62% | 58% | +3.9 | -3.0 | 42.3 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 41.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 35% | -4.7 | +4.5 | 43.3 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 62% | 56% | +3.9 | -2.5 | 42.3 | 40.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.5 | 47.7 | 41.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 59% | +3.0 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 41% | +1.5 | +2.5 | 48.0 | 46.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 42% | +1.5 | +2.5 | 48.0 | 46.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
 
@@ -46,6 +46,7 @@
 | CAR @ PIT | Tetairoa McMillan | 70+ rec yds | 50% | 40% | PASS |
 | CAR @ PIT | DK Metcalf | 40+ rec yds | 55% | 46% | PASS |
 | CAR @ PIT | Bryce Young | 225+ pass yds | 52% | 60% | PASS |
+| CAR @ PIT | Tommy Tremble | 40+ rec yds | 47% | 40% | PASS |
 | CAR @ PIT | Chuba Hubbard | 80+ rush yds | 51% | 45% | PASS |
 | CAR @ PIT | Pat Freiermuth | 25+ rec yds | 51% | 46% | PASS |
 | CAR @ PIT | Jonathon Brooks | 15+ rush yds | 54% | 58% | PASS |
@@ -59,6 +60,7 @@
 | CIN @ IND | Anthony Richardson | 50+ rush yds | 52% | 27% | NO |
 | CIN @ IND | Jonathan Taylor | 60+ rush yds | 46% | 64% | YES |
 | CIN @ IND | Anthony Gould | 30+ rec yds | 52% | 36% | NO |
+| CIN @ IND | Samaje Perine | 10+ rec yds | 44% | 30% | NO |
 | CIN @ IND | Joe Burrow | 300+ pass yds | 50% | 40% | PASS |
 | CIN @ IND | Seth McGowan | 25+ rush yds | 46% | 55% | PASS |
 | CIN @ IND | Joe Burrow | 10+ rush yds | 42% | 50% | PASS |
@@ -109,9 +111,13 @@
 | LAC @ MIA | Greg Dulcich | 30+ rec yds | 48% | 60% | PASS |
 | LAC @ MIA | Malik Willis | 25+ rush yds | 55% | 44% | PASS |
 | LAC @ MIA | Ladd McConkey | 60+ rec yds | 52% | 42% | PASS |
+| LAC @ MIA | Ollie Gordon II | 10+ rec yds | 50% | 58% | PASS |
 | LAC @ MIA | Justin Herbert | 25+ rush yds | 52% | 45% | PASS |
+| LAC @ MIA | Charlie Kolar | 15+ rec yds | 50% | 56% | PASS |
 | LAC @ MIA | Justin Herbert | 225+ pass yds | 50% | 52% | PASS |
+| LAC @ MIA | Ollie Gordon II | 60+ rush yds | 46% | 47% | PASS |
 | LAC @ MIA | Chris Bell | 30+ rec yds | 50% | 48% | PASS |
+| LAC @ MIA | Quentin Johnston | 40+ rec yds | 50% | 51% | PASS |
 | NE @ NYJ | Eli Raridon | 25+ rec yds | 46% | 63% | YES |
 | NE @ NYJ | Braelon Allen | 10+ rec yds | 44% | 60% | YES |
 | NE @ NYJ | Breece Hall | 40+ rush yds | 50% | 64% | YES |
@@ -166,7 +172,9 @@
 | TB @ ATL | Ted Hurst III | 40+ rec yds | 48% | 41% | PASS |
 | TB @ ATL | Emeka Egbuka | 40+ rec yds | 46% | 50% | PASS |
 | TB @ ATL | Jahan Dotson | 40+ rec yds | 52% | 48% | PASS |
+| TEN @ LV | Elic Ayomanor | 50+ rec yds | 55% | 35% | NO |
 | TEN @ LV | Brock Bowers | 80+ rec yds | 50% | 32% | NO |
+| TEN @ LV | Xavier Restrepo | 50+ rec yds | 51% | 34% | NO |
 | TEN @ LV | Tre Tucker | 30+ rec yds | 56% | 69% | YES |
 | TEN @ LV | Ashton Jeanty | 40+ rec yds | 46% | 55% | PASS |
 | TEN @ LV | Ashton Jeanty | 45+ rush yds | 50% | 40% | PASS |

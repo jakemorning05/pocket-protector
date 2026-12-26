@@ -1,6 +1,6 @@
 {
- "asof": "Sat, Dec 26, 12:52 AM ET",
- "asof_iso": "2026-12-26T00:52-05:00",
+ "asof": "Sat, Dec 26, 2:59 PM ET",
+ "asof_iso": "2026-12-26T14:59-05:00",
  "ok": true,
  "error": null,
  "api": "https://api.elections.kalshi.com/trade-api/v2",
@@ -16,18 +16,18 @@
   "KXNFLRSHYDS": {
    "events": 12,
    "events_this_week": 12,
-   "markets": 563,
+   "markets": 580,
    "status": {
-    "active": 563
+    "active": 580
    }
   },
   "KXNFLRECYDS": {
    "events": 12,
    "events_this_week": 12,
-   "markets": 1229,
+   "markets": 1360,
    "status": {
-    "active": 1218,
-    "inactive": 11
+    "active": 1339,
+    "inactive": 21
    }
   }
  },
@@ -81,17 +81,17 @@
    "expected_expiration_time": "2026-12-27T00:30:00Z",
    "expiration_value": "",
    "floor_strike": 274.5,
-   "last_price_dollars": "0.6400",
+   "last_price_dollars": "0.6500",
    "latest_expiration_time": "2026-12-28T21:30:00Z",
    "market_type": "binary",
-   "no_ask_dollars": "0.3800",
-   "no_bid_dollars": "0.3700",
+   "no_ask_dollars": "0.3600",
+   "no_bid_dollars": "0.3500",
    "no_sub_title": "Joe Burrow: 275+",
    "notional_value_dollars": "1.0000",
    "occurrence_datetime": "2026-12-27T00:30:00Z",
-   "open_interest_fp": "273.24",
+   "open_interest_fp": "8353.47",
    "open_time": "2026-12-21T22:15:00Z",
-   "previous_price_dollars": "0.0000",
+   "previous_price_dollars": "0.6400",
    "previous_yes_ask_dollars": "0.6400",
    "previous_yes_bid_dollars": "0.6200",
    "price_level_structure": "linear_cent",
@@ -113,12 +113,12 @@
    "ticker": "KXNFLPASSYDS-26DEC26CININD-CINJBURROW9-275",
    "title": "Joe Burrow: 275+ passing yards",
    "updated_time": "2026-12-21T22:15:00.806545Z",
-   "volume_24h_fp": "273.24",
-   "volume_fp": "273.24",
-   "yes_ask_dollars": "0.6300",
-   "yes_ask_size_fp": "18.00",
-   "yes_bid_dollars": "0.6200",
-   "yes_bid_size_fp": "825.00",
+   "volume_24h_fp": "8492.89",
+   "volume_fp": "8560.69",
+   "yes_ask_dollars": "0.6500",
+   "yes_ask_size_fp": "11288.00",
+   "yes_bid_dollars": "0.6400",
+   "yes_bid_size_fp": "514.44",
    "yes_sub_title": "Joe Burrow: 275+"
   },
   "KXNFLRSHYDS": {
@@ -135,19 +135,19 @@
    "expected_expiration_time": "2026-12-27T00:30:00Z",
    "expiration_value": "",
    "floor_strike": 59.5,
-   "last_price_dollars": "0.3800",
+   "last_price_dollars": "0.3900",
    "latest_expiration_time": "2026-12-28T21:30:00Z",
    "market_type": "binary",
-   "no_ask_dollars": "0.6400",
-   "no_bid_dollars": "0.6200",
+   "no_ask_dollars": "0.6300",
+   "no_bid_dollars": "0.6100",
    "no_sub_title": "Anthony Richardson Sr.: 60+",
    "notional_value_dollars": "1.0000",
    "occurrence_datetime": "2026-12-27T00:30:00Z",
-   "open_interest_fp": "189.39",
+   "open_interest_fp": "1087.28",
    "open_time": "2026-12-22T02:15:00Z",
    "previous_price_dollars": "0.3700",
-   "previous_yes_ask_dollars": "0.3600",
-   "previous_yes_bid_dollars": "0.3200",
+   "previous_yes_ask_dollars": "0.3900",
+   "previous_yes_bid_dollars": "0.3400",
    "price_level_structure": "linear_cent",
    "price_ranges": [
     {
@@ -167,41 +167,41 @@
    "ticker": "KXNFLRSHYDS-26DEC26CININD-INDARICHARDSON5-60",
    "title": "Anthony Richardson Sr.: 60+ rushing yards",
    "updated_time": "2026-12-22T02:15:00.80391Z",
-   "volume_24h_fp": "113.56",
-   "volume_fp": "240.96",
-   "yes_ask_dollars": "0.3800",
-   "yes_ask_size_fp": "740.44",
-   "yes_bid_dollars": "0.3600",
-   "yes_bid_size_fp": "800.00",
+   "volume_24h_fp": "1011.61",
+   "volume_fp": "1140.85",
+   "yes_ask_dollars": "0.3900",
+   "yes_ask_size_fp": "7788.16",
+   "yes_bid_dollars": "0.3700",
+   "yes_bid_size_fp": "3.00",
    "yes_sub_title": "Anthony Richardson Sr.: 60+"
   },
   "KXNFLRECYDS": {
    "can_close_early": true,
    "close_time": "2026-12-28T21:30:00Z",
-   "created_time": "2026-12-23T09:09:47.429757Z",
+   "created_time": "2026-12-26T07:07:18.674619Z",
    "custom_strike": {
-    "football_player": "36a35fe8-2829-4d2b-9b05-0d46ef1bb6e7",
-    "football_team": "fe5f8219-fef4-4498-83d5-f6cc6f2cb7bf"
+    "football_player": "8379927e-b1b4-4e3c-a9b0-29dcc9a4c32f",
+    "football_team": "b007a1ab-bca6-42c7-8706-62607a605866"
    },
    "early_close_condition": "This market will close and expire early if the event occurs.",
    "event_ticker": "KXNFLRECYDS-26DEC26CININD",
    "exchange_index": 0,
    "expected_expiration_time": "2026-12-27T00:30:00Z",
    "expiration_value": "",
-   "floor_strike": 59.5,
-   "last_price_dollars": "0.3400",
+   "floor_strike": 19.5,
+   "last_price_dollars": "0.2200",
    "latest_expiration_time": "2026-12-28T21:30:00Z",
    "market_type": "binary",
-   "no_ask_dollars": "0.6900",
-   "no_bid_dollars": "0.6600",
-   "no_sub_title": "Tyler Warren: 60+",
+   "no_ask_dollars": "0.7900",
+   "no_bid_dollars": "0.7500",
+   "no_sub_title": "Samaje Perine: 20+",
    "notional_value_dollars": "1.0000",
    "occurrence_datetime": "2026-12-27T00:30:00Z",
-   "open_interest_fp": "159.03",
-   "open_time": "2026-12-23T09:16:00Z",
-   "previous_price_dollars": "0.3300",
-   "previous_yes_ask_dollars": "0.3300",
-   "previous_yes_bid_dollars": "0.2700",
+   "open_interest_fp": "488.79",
+   "open_time": "2026-12-26T07:15:00Z",
+   "previous_price_dollars": "0.0000",
+   "previous_yes_ask_dollars": "0.0000",
+   "previous_yes_bid_dollars": "0.0000",
    "price_level_structure": "linear_cent",
    "price_ranges": [
     {
@@ -212,31 +212,31 @@
    ],
    "primary_participant_key": "football_player",
    "result": "",
-   "rules_primary": "If Tyler Warren records 60+ receiving yards in the Cincinnati vs Indianapolis Pro Football game originally scheduled for Dec 26, 2026, then the market resolves to Yes.",
-   "rules_secondary": "The following market refers to Tyler Warren in the Cincinnati vs Indianapolis Pro Football game originally scheduled for Dec 26, 2026. If Tyler Warren is active but does not appear in any live play, the market settles to the fair market price before game start. Once Tyler Warren appears in at least one live play, even if nullified by penalty, the market settles based on receiving yards recorded.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "rules_primary": "If Samaje Perine records 20+ receiving yards in the Cincinnati vs Indianapolis Pro Football game originally scheduled for Dec 26, 2026, then the market resolves to Yes.",
+   "rules_secondary": "The following market refers to Samaje Perine in the Cincinnati vs Indianapolis Pro Football game originally scheduled for Dec 26, 2026. If Samaje Perine is active but does not appear in any live play, the market settles to the fair market price before game start. Once Samaje Perine appears in at least one live play, even if nullified by penalty, the market settles based on receiving yards recorded.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
    "settlement_bounds_type": "default",
    "settlement_timer_seconds": 60,
    "status": "active",
    "strike_type": "greater",
-   "ticker": "KXNFLRECYDS-26DEC26CININD-INDTWARREN84-60",
-   "title": "Tyler Warren: 60+ receiving yards",
-   "updated_time": "2026-12-23T09:16:00.804023Z",
-   "volume_24h_fp": "144.56",
-   "volume_fp": "159.03",
-   "yes_ask_dollars": "0.3400",
-   "yes_ask_size_fp": "301.44",
-   "yes_bid_dollars": "0.3100",
-   "yes_bid_size_fp": "146.00",
-   "yes_sub_title": "Tyler Warren: 60+"
+   "ticker": "KXNFLRECYDS-26DEC26CININD-CINSPERINE34-20",
+   "title": "Samaje Perine: 20+ receiving yards",
+   "updated_time": "2026-12-26T07:15:00.485241Z",
+   "volume_24h_fp": "503.79",
+   "volume_fp": "503.79",
+   "yes_ask_dollars": "0.2500",
+   "yes_ask_size_fp": "3508.00",
+   "yes_bid_dollars": "0.2100",
+   "yes_bid_size_fp": "500.00",
+   "yes_sub_title": "Samaje Perine: 20+"
   }
  },
  "skipped": {
   "other_week": 0,
-  "unmatched": 287,
-  "inactive": 11,
+  "unmatched": 350,
+  "inactive": 21,
   "no_price": 0,
   "no_threshold": 0,
-  "injury": 0,
+  "injury": 27,
   "wide_or_lopsided": 4
  },
  "selected": [
@@ -247,8 +247,8 @@
    "stat": "pass_yds",
    "thr": 200,
    "bid": 0.55,
-   "ask": 0.6,
-   "price": 0.575,
+   "ask": 0.57,
+   "price": 0.56,
    "ticker": "KXNFLPASSYDS-26DEC27ARINO-ARICBECK19-200"
   },
   {
@@ -258,8 +258,8 @@
    "stat": "pass_yds",
    "thr": 250,
    "bid": 0.46,
-   "ask": 0.47,
-   "price": 0.465,
+   "ask": 0.48,
+   "price": 0.47,
    "ticker": "KXNFLPASSYDS-26DEC27ARINO-NOSRATTLER2-250"
   },
   {
@@ -268,9 +268,9 @@
    "pid": "00-0037239",
    "stat": "rec_yds",
    "thr": 70,
-   "bid": 0.5,
-   "ask": 0.51,
-   "price": 0.505,
+   "bid": 0.51,
+   "ask": 0.52,
+   "price": 0.515,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-NOCOLAVE12-70"
   },
   {
@@ -291,8 +291,8 @@
    "stat": "rec_yds",
    "thr": 50,
    "bid": 0.51,
-   "ask": 0.55,
-   "price": 0.53,
+   "ask": 0.53,
+   "price": 0.52,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-ARIHWALLACE30-50"
   },
   {
@@ -301,9 +301,9 @@
    "pid": "00-0041029",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.44,
-   "ask": 0.49,
-   "price": 0.465,
+   "bid": 0.45,
+   "ask": 0.47,
+   "price": 0.46,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-NOJTYSON0-40"
   },
   {
@@ -313,8 +313,8 @@
    "stat": "rec_yds",
    "thr": 30,
    "bid": 0.56,
-   "ask": 0.58,
-   "price": 0.57,
+   "ask": 0.57,
+   "price": 0.565,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-NOJJOHNSON83-30"
   },
   {
@@ -323,9 +323,9 @@
    "pid": "00-0041070",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.53,
-   "ask": 0.54,
-   "price": 0.535,
+   "bid": 0.52,
+   "ask": 0.53,
+   "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-ARIRVIRGIL82-30"
   },
   {
@@ -345,9 +345,9 @@
    "pid": "00-0037744",
    "stat": "rec_yds",
    "thr": 60,
-   "bid": 0.49,
+   "bid": 0.5,
    "ask": 0.53,
-   "price": 0.51,
+   "price": 0.515,
    "ticker": "KXNFLRECYDS-26DEC27ARINO-ARITMCBRIDE85-60"
   },
   {
@@ -357,8 +357,8 @@
    "stat": "rush_yds",
    "thr": 30,
    "bid": 0.51,
-   "ask": 0.55,
-   "price": 0.53,
+   "ask": 0.54,
+   "price": 0.525,
    "ticker": "KXNFLRSHYDS-26DEC27ARINO-NOAESTIME30-30"
   },
   {
@@ -368,8 +368,8 @@
    "stat": "rush_yds",
    "thr": 5,
    "bid": 0.49,
-   "ask": 0.52,
-   "price": 0.505,
+   "ask": 0.53,
+   "price": 0.51,
    "ticker": "KXNFLRSHYDS-26DEC27ARINO-ARICBECK19-5"
   },
   {
@@ -377,11 +377,11 @@
    "player": "Jeremiyah Love",
    "pid": "00-0041027",
    "stat": "rush_yds",
-   "thr": 40,
-   "bid": 0.41,
-   "ask": 0.46,
-   "price": 0.435,
-   "ticker": "KXNFLRSHYDS-26DEC27ARINO-ARIJLOVE4-40"
+   "thr": 25,
+   "bid": 0.49,
+   "ask": 0.52,
+   "price": 0.505,
+   "ticker": "KXNFLRSHYDS-26DEC27ARINO-ARIJLOVE4-25"
   },
   {
    "game": "2026_16_ARI_NO",
@@ -390,8 +390,8 @@
    "stat": "rush_yds",
    "thr": 20,
    "bid": 0.45,
-   "ask": 0.46,
-   "price": 0.455,
+   "ask": 0.47,
+   "price": 0.46,
    "ticker": "KXNFLRSHYDS-26DEC27ARINO-NOSRATTLER2-20"
   },
   {
@@ -401,8 +401,8 @@
    "stat": "rush_yds",
    "thr": 50,
    "bid": 0.5,
-   "ask": 0.53,
-   "price": 0.515,
+   "ask": 0.52,
+   "price": 0.51,
    "ticker": "KXNFLRSHYDS-26DEC27ARINO-NOTETIENNE3-50"
   },
   {
@@ -411,9 +411,9 @@
    "pid": "00-0039150",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.5,
-   "ask": 0.55,
-   "price": 0.525,
+   "bid": 0.52,
+   "ask": 0.54,
+   "price": 0.53,
    "ticker": "KXNFLPASSYDS-26DEC27CARPIT-CARBYOUNG9-225"
   },
   {
@@ -422,9 +422,9 @@
    "pid": "new:Will Howard",
    "stat": "pass_yds",
    "thr": 175,
-   "bid": 0.48,
-   "ask": 0.49,
-   "price": 0.485,
+   "bid": 0.49,
+   "ask": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLPASSYDS-26DEC27CARPIT-PITWHOWARD18-175"
   },
   {
@@ -433,9 +433,9 @@
    "pid": "00-0036555",
    "stat": "rec_yds",
    "thr": 20,
-   "bid": 0.49,
+   "bid": 0.5,
    "ask": 0.51,
-   "price": 0.5,
+   "price": 0.505,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARCHUBBARD30-20"
   },
   {
@@ -444,9 +444,9 @@
    "pid": "00-0035640",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.53,
+   "bid": 0.54,
    "ask": 0.57,
-   "price": 0.55,
+   "price": 0.555,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-40"
   },
   {
@@ -455,21 +455,10 @@
    "pid": "00-0041489",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.47,
-   "ask": 0.48,
-   "price": 0.475,
+   "bid": 0.45,
+   "ask": 0.47,
+   "price": 0.46,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITGBERNARD17-30"
-  },
-  {
-   "game": "2026_16_CAR_PIT",
-   "player": "Jalen Coker",
-   "pid": "00-0039491",
-   "stat": "rec_yds",
-   "thr": 40,
-   "bid": 0.54,
-   "ask": 0.57,
-   "price": 0.555,
-   "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARJCOKER18-40"
   },
   {
    "game": "2026_16_CAR_PIT",
@@ -478,8 +467,8 @@
    "stat": "rec_yds",
    "thr": 20,
    "bid": 0.44,
-   "ask": 0.46,
-   "price": 0.45,
+   "ask": 0.47,
+   "price": 0.455,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITJWARREN30-20"
   },
   {
@@ -489,20 +478,9 @@
    "stat": "rec_yds",
    "thr": 10,
    "bid": 0.46,
-   "ask": 0.49,
-   "price": 0.475,
+   "ask": 0.47,
+   "price": 0.465,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITMPITTMAN11-10"
-  },
-  {
-   "game": "2026_16_CAR_PIT",
-   "player": "Pat Freiermuth",
-   "pid": "00-0036894",
-   "stat": "rec_yds",
-   "thr": 25,
-   "bid": 0.48,
-   "ask": 0.54,
-   "price": 0.51,
-   "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITPFREIERMUTH88-25"
   },
   {
    "game": "2026_16_CAR_PIT",
@@ -511,8 +489,8 @@
    "stat": "rec_yds",
    "thr": 10,
    "bid": 0.45,
-   "ask": 0.49,
-   "price": 0.47,
+   "ask": 0.47,
+   "price": 0.46,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITRDOWDLE13-10"
   },
   {
@@ -522,9 +500,20 @@
    "stat": "rec_yds",
    "thr": 70,
    "bid": 0.48,
-   "ask": 0.51,
-   "price": 0.495,
+   "ask": 0.49,
+   "price": 0.485,
    "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTMCMILLAN4-70"
+  },
+  {
+   "game": "2026_16_CAR_PIT",
+   "player": "Tommy Tremble",
+   "pid": "00-0037005",
+   "stat": "rec_yds",
+   "thr": 40,
+   "bid": 0.46,
+   "ask": 0.48,
+   "price": 0.47,
+   "ticker": "KXNFLRECYDS-26DEC27CARPIT-CARTTREMBLE82-40"
   },
   {
    "game": "2026_16_CAR_PIT",
@@ -532,9 +521,9 @@
    "pid": "00-0039150",
    "stat": "rush_yds",
    "thr": 5,
-   "bid": 0.47,
-   "ask": 0.49,
-   "price": 0.48,
+   "bid": 0.44,
+   "ask": 0.45,
+   "price": 0.445,
    "ticker": "KXNFLRSHYDS-26DEC27CARPIT-CARBYOUNG9-5"
   },
   {
@@ -543,9 +532,9 @@
    "pid": "00-0036555",
    "stat": "rush_yds",
    "thr": 80,
-   "bid": 0.5,
-   "ask": 0.52,
-   "price": 0.51,
+   "bid": 0.49,
+   "ask": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLRSHYDS-26DEC27CARPIT-CARCHUBBARD30-80"
   },
   {
@@ -554,9 +543,9 @@
    "pid": "00-0037228",
    "stat": "rush_yds",
    "thr": 50,
-   "bid": 0.54,
-   "ask": 0.57,
-   "price": 0.555,
+   "bid": 0.53,
+   "ask": 0.55,
+   "price": 0.54,
    "ticker": "KXNFLRSHYDS-26DEC27CARPIT-PITJWARREN30-50"
   },
   {
@@ -577,8 +566,8 @@
    "stat": "rush_yds",
    "thr": 40,
    "bid": 0.47,
-   "ask": 0.49,
-   "price": 0.48,
+   "ask": 0.48,
+   "price": 0.475,
    "ticker": "KXNFLRSHYDS-26DEC27CARPIT-PITRDOWDLE13-40"
   },
   {
@@ -587,9 +576,9 @@
    "pid": "new:Will Howard",
    "stat": "rush_yds",
    "thr": 20,
-   "bid": 0.46,
+   "bid": 0.45,
    "ask": 0.47,
-   "price": 0.465,
+   "price": 0.46,
    "ticker": "KXNFLRSHYDS-26DEC27CARPIT-PITWHOWARD18-20"
   },
   {
@@ -598,9 +587,9 @@
    "pid": "00-0039164",
    "stat": "pass_yds",
    "thr": 200,
-   "bid": 0.49,
-   "ask": 0.5,
-   "price": 0.495,
+   "bid": 0.45,
+   "ask": 0.46,
+   "price": 0.455,
    "ticker": "KXNFLPASSYDS-26DEC26CININD-INDARICHARDSON5-200"
   },
   {
@@ -620,9 +609,9 @@
    "pid": "00-0039816",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.5,
+   "bid": 0.52,
    "ask": 0.55,
-   "price": 0.525,
+   "price": 0.535,
    "ticker": "KXNFLRECYDS-26DEC26CININD-INDAGOULD6-30"
   },
   {
@@ -631,9 +620,9 @@
    "pid": "00-0036900",
    "stat": "rec_yds",
    "thr": 100,
-   "bid": 0.48,
-   "ask": 0.49,
-   "price": 0.485,
+   "bid": 0.49,
+   "ask": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLRECYDS-26DEC26CININD-CINJCHASE1-100"
   },
   {
@@ -642,9 +631,9 @@
    "pid": "00-0036223",
    "stat": "rec_yds",
    "thr": 25,
-   "bid": 0.48,
+   "bid": 0.47,
    "ask": 0.49,
-   "price": 0.485,
+   "price": 0.48,
    "ticker": "KXNFLRECYDS-26DEC26CININD-INDJTAYLOR28-25"
   },
   {
@@ -653,9 +642,9 @@
    "pid": "00-0032951",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.47,
-   "ask": 0.48,
-   "price": 0.475,
+   "bid": 0.5,
+   "ask": 0.51,
+   "price": 0.505,
    "ticker": "KXNFLRECYDS-26DEC26CININD-INDLTREADWELL13-30"
   },
   {
@@ -663,11 +652,22 @@
    "player": "Mike Gesicki",
    "pid": "00-0034829",
    "stat": "rec_yds",
-   "thr": 20,
-   "bid": 0.52,
-   "ask": 0.55,
-   "price": 0.535,
-   "ticker": "KXNFLRECYDS-26DEC26CININD-CINMGESICKI88-20"
+   "thr": 25,
+   "bid": 0.48,
+   "ask": 0.49,
+   "price": 0.485,
+   "ticker": "KXNFLRECYDS-26DEC26CININD-CINMGESICKI88-25"
+  },
+  {
+   "game": "2026_16_CIN_IND",
+   "player": "Samaje Perine",
+   "pid": "00-0033526",
+   "stat": "rec_yds",
+   "thr": 10,
+   "bid": 0.43,
+   "ask": 0.46,
+   "price": 0.445,
+   "ticker": "KXNFLRECYDS-26DEC26CININD-CINSPERINE34-10"
   },
   {
    "game": "2026_16_CIN_IND",
@@ -686,9 +686,9 @@
    "pid": "00-0040128",
    "stat": "rec_yds",
    "thr": 50,
-   "bid": 0.44,
-   "ask": 0.45,
-   "price": 0.445,
+   "bid": 0.46,
+   "ask": 0.48,
+   "price": 0.47,
    "ticker": "KXNFLRECYDS-26DEC26CININD-INDTWARREN84-50"
   },
   {
@@ -708,9 +708,9 @@
    "pid": "00-0036442",
    "stat": "rush_yds",
    "thr": 10,
-   "bid": 0.41,
-   "ask": 0.44,
-   "price": 0.425,
+   "bid": 0.45,
+   "ask": 0.46,
+   "price": 0.455,
    "ticker": "KXNFLRSHYDS-26DEC26CININD-CINJBURROW9-10"
   },
   {
@@ -719,9 +719,9 @@
    "pid": "00-0036223",
    "stat": "rush_yds",
    "thr": 60,
-   "bid": 0.46,
-   "ask": 0.47,
-   "price": 0.465,
+   "bid": 0.47,
+   "ask": 0.48,
+   "price": 0.475,
    "ticker": "KXNFLRSHYDS-26DEC26CININD-INDJTAYLOR28-60"
   },
   {
@@ -729,11 +729,11 @@
    "player": "Samaje Perine",
    "pid": "00-0033526",
    "stat": "rush_yds",
-   "thr": 25,
-   "bid": 0.51,
-   "ask": 0.52,
-   "price": 0.515,
-   "ticker": "KXNFLRSHYDS-26DEC26CININD-CINSPERINE34-25"
+   "thr": 30,
+   "bid": 0.44,
+   "ask": 0.48,
+   "price": 0.46,
+   "ticker": "KXNFLRSHYDS-26DEC26CININD-CINSPERINE34-30"
   },
   {
    "game": "2026_16_CIN_IND",
@@ -741,9 +741,9 @@
    "pid": "00-0041125",
    "stat": "rush_yds",
    "thr": 25,
-   "bid": 0.46,
-   "ask": 0.47,
-   "price": 0.465,
+   "bid": 0.44,
+   "ask": 0.46,
+   "price": 0.45,
    "ticker": "KXNFLRSHYDS-26DEC26CININD-INDSMCGOWAN20-25"
   },
   {
@@ -752,9 +752,9 @@
    "pid": "00-0033119",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.5,
-   "ask": 0.53,
-   "price": 0.515,
+   "bid": 0.49,
+   "ask": 0.51,
+   "price": 0.5,
    "ticker": "KXNFLPASSYDS-26DEC27CLEBAL-BALJBRISSETT7-225"
   },
   {
@@ -762,11 +762,11 @@
    "player": "Shedeur Sanders",
    "pid": "00-0040668",
    "stat": "pass_yds",
-   "thr": 200,
-   "bid": 0.56,
-   "ask": 0.58,
-   "price": 0.57,
-   "ticker": "KXNFLPASSYDS-26DEC27CLEBAL-CLESSANDERS2-200"
+   "thr": 225,
+   "bid": 0.43,
+   "ask": 0.44,
+   "price": 0.435,
+   "ticker": "KXNFLPASSYDS-26DEC27CLEBAL-CLESSANDERS2-225"
   },
   {
    "game": "2026_16_CLE_BAL",
@@ -774,9 +774,9 @@
    "pid": "00-0032764",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.45,
-   "ask": 0.48,
-   "price": 0.465,
+   "bid": 0.44,
+   "ask": 0.46,
+   "price": 0.45,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALDHENRY22-10"
   },
   {
@@ -786,8 +786,8 @@
    "stat": "rec_yds",
    "thr": 50,
    "bid": 0.53,
-   "ask": 0.55,
-   "price": 0.54,
+   "ask": 0.56,
+   "price": 0.545,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-CLEHFANNIN44-50"
   },
   {
@@ -796,9 +796,9 @@
    "pid": "00-0040870",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.41,
-   "ask": 0.47,
-   "price": 0.44,
+   "bid": 0.5,
+   "ask": 0.51,
+   "price": 0.505,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALJLANE6-40"
   },
   {
@@ -807,9 +807,9 @@
    "pid": "00-0036407",
    "stat": "rec_yds",
    "thr": 20,
-   "bid": 0.44,
+   "bid": 0.45,
    "ask": 0.49,
-   "price": 0.465,
+   "price": 0.47,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-CLEJJEUDY3-20"
   },
   {
@@ -818,9 +818,9 @@
    "pid": "00-0034975",
    "stat": "rec_yds",
    "thr": 20,
-   "bid": 0.45,
+   "bid": 0.44,
    "ask": 0.48,
-   "price": 0.465,
+   "price": 0.46,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALJHILL43-20"
   },
   {
@@ -840,9 +840,9 @@
    "pid": "00-0034753",
    "stat": "rec_yds",
    "thr": 25,
-   "bid": 0.47,
-   "ask": 0.51,
-   "price": 0.49,
+   "bid": 0.46,
+   "ask": 0.48,
+   "price": 0.47,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALMANDREWS89-25"
   },
   {
@@ -851,9 +851,9 @@
    "pid": "00-0040784",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.36,
-   "ask": 0.41,
-   "price": 0.385,
+   "bid": 0.39,
+   "ask": 0.42,
+   "price": 0.405,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-CLEQJUDKINS10-10"
   },
   {
@@ -863,8 +863,8 @@
    "stat": "rec_yds",
    "thr": 70,
    "bid": 0.48,
-   "ask": 0.52,
-   "price": 0.5,
+   "ask": 0.5,
+   "price": 0.49,
    "ticker": "KXNFLRECYDS-26DEC27CLEBAL-BALZFLOWERS4-70"
   },
   {
@@ -873,9 +873,9 @@
    "pid": "00-0032764",
    "stat": "rush_yds",
    "thr": 60,
-   "bid": 0.5,
-   "ask": 0.52,
-   "price": 0.51,
+   "bid": 0.49,
+   "ask": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-BALDHENRY22-60"
   },
   {
@@ -884,9 +884,9 @@
    "pid": "00-0033119",
    "stat": "rush_yds",
    "thr": 10,
-   "bid": 0.33,
+   "bid": 0.36,
    "ask": 0.37,
-   "price": 0.35,
+   "price": 0.365,
    "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-BALJBRISSETT7-10"
   },
   {
@@ -895,9 +895,9 @@
    "pid": "00-0034975",
    "stat": "rush_yds",
    "thr": 25,
-   "bid": 0.44,
+   "bid": 0.46,
    "ask": 0.47,
-   "price": 0.455,
+   "price": 0.465,
    "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-BALJHILL43-25"
   },
   {
@@ -907,8 +907,8 @@
    "stat": "rush_yds",
    "thr": 40,
    "bid": 0.49,
-   "ask": 0.51,
-   "price": 0.5,
+   "ask": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-CLEQJUDKINS10-40"
   },
   {
@@ -928,9 +928,9 @@
    "pid": "00-0040668",
    "stat": "rush_yds",
    "thr": 25,
-   "bid": 0.52,
-   "ask": 0.55,
-   "price": 0.535,
+   "bid": 0.53,
+   "ask": 0.56,
+   "price": 0.545,
    "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-CLESSANDERS2-25"
   },
   {
@@ -938,11 +938,11 @@
    "player": "Dak Prescott",
    "pid": "00-0033077",
    "stat": "pass_yds",
-   "thr": 250,
-   "bid": 0.57,
-   "ask": 0.58,
-   "price": 0.575,
-   "ticker": "KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-250"
+   "thr": 275,
+   "bid": 0.4,
+   "ask": 0.46,
+   "price": 0.43,
+   "ticker": "KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-275"
   },
   {
    "game": "2026_16_JAX_DAL",
@@ -961,9 +961,9 @@
    "pid": "00-0040719",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.45,
-   "ask": 0.48,
-   "price": 0.465,
+   "bid": 0.47,
+   "ask": 0.49,
+   "price": 0.48,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-15"
   },
   {
@@ -972,9 +972,9 @@
    "pid": "00-0038935",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.43,
+   "bid": 0.46,
    "ask": 0.5,
-   "price": 0.465,
+   "price": 0.48,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-30"
   },
   {
@@ -983,9 +983,9 @@
    "pid": "00-0039893",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.47,
+   "bid": 0.46,
    "ask": 0.49,
-   "price": 0.48,
+   "price": 0.475,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-15"
   },
   {
@@ -995,8 +995,8 @@
    "stat": "rec_yds",
    "thr": 90,
    "bid": 0.48,
-   "ask": 0.49,
-   "price": 0.485,
+   "ask": 0.5,
+   "price": 0.49,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-90"
   },
   {
@@ -1005,9 +1005,9 @@
    "pid": "00-0037247",
    "stat": "rec_yds",
    "thr": 70,
-   "bid": 0.48,
+   "bid": 0.49,
    "ask": 0.55,
-   "price": 0.515,
+   "price": 0.52,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-70"
   },
   {
@@ -1017,8 +1017,8 @@
    "stat": "rec_yds",
    "thr": 50,
    "bid": 0.44,
-   "ask": 0.5,
-   "price": 0.47,
+   "ask": 0.49,
+   "price": 0.465,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-50"
   },
   {
@@ -1027,8 +1027,8 @@
    "pid": "00-0036997",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.43,
-   "ask": 0.46,
+   "bid": 0.42,
+   "ask": 0.47,
    "price": 0.445,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-15"
   },
@@ -1038,9 +1038,9 @@
    "pid": "00-0041100",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.5,
-   "ask": 0.54,
-   "price": 0.52,
+   "bid": 0.53,
+   "ask": 0.55,
+   "price": 0.54,
    "ticker": "KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-15"
   },
   {
@@ -1061,8 +1061,8 @@
    "stat": "rush_yds",
    "thr": 70,
    "bid": 0.44,
-   "ask": 0.48,
-   "price": 0.46,
+   "ask": 0.47,
+   "price": 0.455,
    "ticker": "KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-70"
   },
   {
@@ -1082,9 +1082,9 @@
    "pid": "00-0036158",
    "stat": "rush_yds",
    "thr": 30,
-   "bid": 0.55,
-   "ask": 0.56,
-   "price": 0.555,
+   "bid": 0.54,
+   "ask": 0.55,
+   "price": 0.545,
    "ticker": "KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-30"
   },
   {
@@ -1093,9 +1093,9 @@
    "pid": "00-0036997",
    "stat": "rush_yds",
    "thr": 60,
-   "bid": 0.48,
-   "ask": 0.5,
-   "price": 0.49,
+   "bid": 0.44,
+   "ask": 0.46,
+   "price": 0.45,
    "ticker": "KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-60"
   },
   {
@@ -1115,9 +1115,9 @@
    "pid": "00-0036355",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.48,
+   "bid": 0.5,
    "ask": 0.51,
-   "price": 0.495,
+   "price": 0.505,
    "ticker": "KXNFLPASSYDS-26DEC27LACMIA-LACJHERBERT10-225"
   },
   {
@@ -1126,10 +1126,21 @@
    "pid": "00-0038128",
    "stat": "pass_yds",
    "thr": 200,
-   "bid": 0.41,
-   "ask": 0.42,
-   "price": 0.415,
+   "bid": 0.42,
+   "ask": 0.43,
+   "price": 0.425,
    "ticker": "KXNFLPASSYDS-26DEC27LACMIA-MIAMWILLIS2-200"
+  },
+  {
+   "game": "2026_16_LAC_MIA",
+   "player": "Charlie Kolar",
+   "pid": "00-0038046",
+   "stat": "rec_yds",
+   "thr": 15,
+   "bid": 0.48,
+   "ask": 0.52,
+   "price": 0.5,
+   "ticker": "KXNFLRECYDS-26DEC27LACMIA-LACCKOLAR88-15"
   },
   {
    "game": "2026_16_LAC_MIA",
@@ -1137,8 +1148,8 @@
    "pid": "00-0041525",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.47,
-   "ask": 0.52,
+   "bid": 0.48,
+   "ask": 0.51,
    "price": 0.495,
    "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIACBELL18-30"
   },
@@ -1148,9 +1159,9 @@
    "pid": "00-0037252",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.45,
+   "bid": 0.47,
    "ask": 0.51,
-   "price": 0.48,
+   "price": 0.49,
    "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIAGDULCICH85-30"
   },
   {
@@ -1159,10 +1170,21 @@
    "pid": "00-0039915",
    "stat": "rec_yds",
    "thr": 60,
-   "bid": 0.51,
+   "bid": 0.5,
    "ask": 0.52,
-   "price": 0.515,
+   "price": 0.51,
    "ticker": "KXNFLRECYDS-26DEC27LACMIA-LACLMCCONKEY15-60"
+  },
+  {
+   "game": "2026_16_LAC_MIA",
+   "player": "Ollie Gordon II",
+   "pid": "00-0040198",
+   "stat": "rec_yds",
+   "thr": 10,
+   "bid": 0.47,
+   "ask": 0.52,
+   "price": 0.495,
+   "ticker": "KXNFLRECYDS-26DEC27LACMIA-MIAOGORDON0-10"
   },
   {
    "game": "2026_16_LAC_MIA",
@@ -1170,10 +1192,21 @@
    "pid": "00-0040666",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.48,
-   "ask": 0.51,
-   "price": 0.495,
+   "bid": 0.46,
+   "ask": 0.48,
+   "price": 0.47,
    "ticker": "KXNFLRECYDS-26DEC27LACMIA-LACOHAMPTON8-10"
+  },
+  {
+   "game": "2026_16_LAC_MIA",
+   "player": "Quentin Johnston",
+   "pid": "00-0038544",
+   "stat": "rec_yds",
+   "thr": 40,
+   "bid": 0.49,
+   "ask": 0.52,
+   "price": 0.505,
+   "ticker": "KXNFLRECYDS-26DEC27LACMIA-LACQJOHNSTON1-40"
   },
   {
    "game": "2026_16_LAC_MIA",
@@ -1181,9 +1214,9 @@
    "pid": "00-0036355",
    "stat": "rush_yds",
    "thr": 25,
-   "bid": 0.51,
-   "ask": 0.54,
-   "price": 0.525,
+   "bid": 0.47,
+   "ask": 0.48,
+   "price": 0.475,
    "ticker": "KXNFLRSHYDS-26DEC27LACMIA-LACJHERBERT10-25"
   },
   {
@@ -1193,9 +1226,20 @@
    "stat": "rush_yds",
    "thr": 25,
    "bid": 0.53,
-   "ask": 0.57,
-   "price": 0.55,
+   "ask": 0.55,
+   "price": 0.54,
    "ticker": "KXNFLRSHYDS-26DEC27LACMIA-MIAMWILLIS2-25"
+  },
+  {
+   "game": "2026_16_LAC_MIA",
+   "player": "Ollie Gordon II",
+   "pid": "00-0040198",
+   "stat": "rush_yds",
+   "thr": 60,
+   "bid": 0.43,
+   "ask": 0.48,
+   "price": 0.455,
+   "ticker": "KXNFLRSHYDS-26DEC27LACMIA-MIAOGORDON0-60"
   },
   {
    "game": "2026_16_LAC_MIA",
@@ -1203,9 +1247,9 @@
    "pid": "00-0040666",
    "stat": "rush_yds",
    "thr": 70,
-   "bid": 0.52,
-   "ask": 0.54,
-   "price": 0.53,
+   "bid": 0.5,
+   "ask": 0.52,
+   "price": 0.51,
    "ticker": "KXNFLRSHYDS-26DEC27LACMIA-LACOHAMPTON8-70"
   },
   {
@@ -1214,21 +1258,10 @@
    "pid": "00-0030565",
    "stat": "pass_yds",
    "thr": 200,
-   "bid": 0.55,
-   "ask": 0.61,
-   "price": 0.58,
+   "bid": 0.56,
+   "ask": 0.58,
+   "price": 0.57,
    "ticker": "KXNFLPASSYDS-26DEC27NENYJ-NYJGSMITH7-200"
-  },
-  {
-   "game": "2026_16_NE_NYJ",
-   "player": "Tommy DeVito",
-   "pid": "00-0038476",
-   "stat": "pass_yds",
-   "thr": 200,
-   "bid": 0.4,
-   "ask": 0.46,
-   "price": 0.43,
-   "ticker": "KXNFLPASSYDS-26DEC27NENYJ-NETDEVITO16-200"
   },
   {
    "game": "2026_16_NE_NYJ",
@@ -1236,9 +1269,9 @@
    "pid": "00-0039890",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.48,
-   "ask": 0.52,
-   "price": 0.5,
+   "bid": 0.5,
+   "ask": 0.51,
+   "price": 0.505,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NYJAMITCHELL15-30"
   },
   {
@@ -1247,9 +1280,9 @@
    "pid": "00-0039794",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.42,
+   "bid": 0.43,
    "ask": 0.47,
-   "price": 0.445,
+   "price": 0.45,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NYJBALLEN0-10"
   },
   {
@@ -1258,8 +1291,8 @@
    "pid": "00-0038120",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.51,
-   "ask": 0.56,
+   "bid": 0.52,
+   "ask": 0.55,
    "price": 0.535,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NYJBHALL20-15"
   },
@@ -1269,9 +1302,9 @@
    "pid": "00-0041395",
    "stat": "rec_yds",
    "thr": 25,
-   "bid": 0.43,
-   "ask": 0.48,
-   "price": 0.455,
+   "bid": 0.47,
+   "ask": 0.49,
+   "price": 0.48,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NEERARIDON82-25"
   },
   {
@@ -1280,9 +1313,9 @@
    "pid": "00-0037740",
    "stat": "rec_yds",
    "thr": 50,
-   "bid": 0.51,
-   "ask": 0.54,
-   "price": 0.525,
+   "bid": 0.52,
+   "ask": 0.55,
+   "price": 0.535,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NYJGWILSON5-50"
   },
   {
@@ -1292,8 +1325,8 @@
    "stat": "rec_yds",
    "thr": 30,
    "bid": 0.53,
-   "ask": 0.56,
-   "price": 0.545,
+   "ask": 0.55,
+   "price": 0.54,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NEHHENRY85-30"
   },
   {
@@ -1302,9 +1335,9 @@
    "pid": "00-0041032",
    "stat": "rec_yds",
    "thr": 20,
-   "bid": 0.49,
-   "ask": 0.55,
-   "price": 0.52,
+   "bid": 0.51,
+   "ask": 0.54,
+   "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC27NENYJ-NYJKSADIQ16-20"
   },
   {
@@ -1347,8 +1380,8 @@
    "stat": "rush_yds",
    "thr": 60,
    "bid": 0.44,
-   "ask": 0.49,
-   "price": 0.465,
+   "ask": 0.47,
+   "price": 0.455,
    "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NYJBALLEN0-60"
   },
   {
@@ -1357,9 +1390,9 @@
    "pid": "00-0038120",
    "stat": "rush_yds",
    "thr": 40,
-   "bid": 0.49,
-   "ask": 0.5,
-   "price": 0.495,
+   "bid": 0.51,
+   "ask": 0.54,
+   "price": 0.525,
    "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NYJBHALL20-40"
   },
   {
@@ -1374,25 +1407,14 @@
    "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NYJGSMITH7-5"
   },
   {
-   "game": "2026_16_NE_NYJ",
-   "player": "Tommy DeVito",
-   "pid": "00-0038476",
-   "stat": "rush_yds",
-   "thr": 10,
-   "bid": 0.53,
-   "ask": 0.56,
-   "price": 0.545,
-   "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NETDEVITO16-10"
-  },
-  {
    "game": "2026_16_NYG_DET",
    "player": "J.J. McCarthy",
    "pid": "00-0039923",
    "stat": "pass_yds",
    "thr": 225,
    "bid": 0.47,
-   "ask": 0.5,
-   "price": 0.485,
+   "ask": 0.52,
+   "price": 0.495,
    "ticker": "KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-225"
   },
   {
@@ -1401,9 +1423,9 @@
    "pid": "00-0033106",
    "stat": "pass_yds",
    "thr": 250,
-   "bid": 0.53,
+   "bid": 0.54,
    "ask": 0.57,
-   "price": 0.55,
+   "price": 0.555,
    "ticker": "KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-250"
   },
   {
@@ -1413,8 +1435,8 @@
    "stat": "rec_yds",
    "thr": 10,
    "bid": 0.47,
-   "ask": 0.49,
-   "price": 0.48,
+   "ask": 0.5,
+   "price": 0.485,
    "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-10"
   },
   {
@@ -1424,8 +1446,8 @@
    "stat": "rec_yds",
    "thr": 50,
    "bid": 0.54,
-   "ask": 0.55,
-   "price": 0.545,
+   "ask": 0.56,
+   "price": 0.55,
    "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-50"
   },
   {
@@ -1445,9 +1467,9 @@
    "pid": "00-0039337",
    "stat": "rec_yds",
    "thr": 70,
-   "bid": 0.45,
+   "bid": 0.44,
    "ask": 0.46,
-   "price": 0.455,
+   "price": 0.45,
    "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-70"
   },
   {
@@ -1456,9 +1478,9 @@
    "pid": "00-0039384",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.43,
+   "bid": 0.42,
    "ask": 0.46,
-   "price": 0.445,
+   "price": 0.44,
    "ticker": "KXNFLRECYDS-26DEC28NYGDET-NYGTTRACY29-10"
   },
   {
@@ -1467,9 +1489,9 @@
    "pid": "00-0040715",
    "stat": "rush_yds",
    "thr": 50,
-   "bid": 0.49,
+   "bid": 0.48,
    "ask": 0.5,
-   "price": 0.495,
+   "price": 0.49,
    "ticker": "KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-50"
   },
   {
@@ -1489,9 +1511,9 @@
    "pid": "00-0039384",
    "stat": "rush_yds",
    "thr": 25,
-   "bid": 0.45,
-   "ask": 0.47,
-   "price": 0.46,
+   "bid": 0.44,
+   "ask": 0.49,
+   "price": 0.465,
    "ticker": "KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-25"
   },
   {
@@ -1500,9 +1522,9 @@
    "pid": "00-0037834",
    "stat": "pass_yds",
    "thr": 250,
-   "bid": 0.54,
-   "ask": 0.55,
-   "price": 0.545,
+   "bid": 0.53,
+   "ask": 0.54,
+   "price": 0.535,
    "ticker": "KXNFLPASSYDS-26DEC27SFKC-SFBPURDY13-250"
   },
   {
@@ -1522,9 +1544,9 @@
    "pid": "00-0033280",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.53,
-   "ask": 0.54,
-   "price": 0.535,
+   "bid": 0.52,
+   "ask": 0.53,
+   "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC27SFKC-SFCMCCAFFREY23-40"
   },
   {
@@ -1544,9 +1566,9 @@
    "pid": "00-0033288",
    "stat": "rec_yds",
    "thr": 70,
-   "bid": 0.45,
-   "ask": 0.48,
-   "price": 0.465,
+   "bid": 0.44,
+   "ask": 0.47,
+   "price": 0.455,
    "ticker": "KXNFLRECYDS-26DEC27SFKC-SFGKITTLE85-70"
   },
   {
@@ -1556,8 +1578,8 @@
    "stat": "rec_yds",
    "thr": 40,
    "bid": 0.42,
-   "ask": 0.47,
-   "price": 0.445,
+   "ask": 0.48,
+   "price": 0.45,
    "ticker": "KXNFLRECYDS-26DEC27SFKC-KCJDOWNS2-40"
   },
   {
@@ -1566,9 +1588,9 @@
    "pid": "00-0030279",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.52,
+   "bid": 0.54,
    "ask": 0.56,
-   "price": 0.54,
+   "price": 0.55,
    "ticker": "KXNFLRECYDS-26DEC27SFKC-SFKALLEN10-40"
   },
   {
@@ -1610,9 +1632,9 @@
    "pid": "00-0030506",
    "stat": "rec_yds",
    "thr": 60,
-   "bid": 0.45,
-   "ask": 0.49,
-   "price": 0.47,
+   "bid": 0.46,
+   "ask": 0.5,
+   "price": 0.48,
    "ticker": "KXNFLRECYDS-26DEC27SFKC-KCTKELCE87-60"
   },
   {
@@ -1622,8 +1644,8 @@
    "stat": "rush_yds",
    "thr": 15,
    "bid": 0.55,
-   "ask": 0.57,
-   "price": 0.56,
+   "ask": 0.58,
+   "price": 0.565,
    "ticker": "KXNFLRSHYDS-26DEC27SFKC-SFBPURDY13-15"
   },
   {
@@ -1633,8 +1655,8 @@
    "stat": "rush_yds",
    "thr": 60,
    "bid": 0.44,
-   "ask": 0.47,
-   "price": 0.455,
+   "ask": 0.48,
+   "price": 0.46,
    "ticker": "KXNFLRSHYDS-26DEC27SFKC-SFCMCCAFFREY23-60"
   },
   {
@@ -1643,9 +1665,9 @@
    "pid": "00-0041013",
    "stat": "rush_yds",
    "thr": 10,
-   "bid": 0.51,
-   "ask": 0.54,
-   "price": 0.525,
+   "bid": 0.48,
+   "ask": 0.52,
+   "price": 0.5,
    "ticker": "KXNFLRSHYDS-26DEC27SFKC-KCEJOHNSON10-10"
   },
   {
@@ -1653,11 +1675,11 @@
    "player": "Kaelon Black",
    "pid": "00-0041052",
    "stat": "rush_yds",
-   "thr": 30,
-   "bid": 0.44,
-   "ask": 0.49,
-   "price": 0.465,
-   "ticker": "KXNFLRSHYDS-26DEC27SFKC-SFKBLACK26-30"
+   "thr": 25,
+   "bid": 0.52,
+   "ask": 0.57,
+   "price": 0.545,
+   "ticker": "KXNFLRSHYDS-26DEC27SFKC-SFKBLACK26-25"
   },
   {
    "game": "2026_16_SF_KC",
@@ -1665,9 +1687,9 @@
    "pid": "00-0038134",
    "stat": "rush_yds",
    "thr": 80,
-   "bid": 0.48,
+   "bid": 0.47,
    "ask": 0.49,
-   "price": 0.485,
+   "price": 0.48,
    "ticker": "KXNFLRSHYDS-26DEC27SFKC-KCKWALKER9-80"
   },
   {
@@ -1677,8 +1699,8 @@
    "stat": "rush_yds",
    "thr": 10,
    "bid": 0.55,
-   "ask": 0.57,
-   "price": 0.56,
+   "ask": 0.58,
+   "price": 0.565,
    "ticker": "KXNFLRSHYDS-26DEC27SFKC-KCPMAHOMES15-10"
   },
   {
@@ -1687,9 +1709,9 @@
    "pid": "00-0034855",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.39,
+   "bid": 0.42,
    "ask": 0.46,
-   "price": 0.425,
+   "price": 0.44,
    "ticker": "KXNFLPASSYDS-26DEC27TBATL-TBBMAYFIELD6-225"
   },
   {
@@ -1698,9 +1720,9 @@
    "pid": "00-0038129",
    "stat": "rec_yds",
    "thr": 25,
-   "bid": 0.5,
+   "bid": 0.52,
    "ask": 0.55,
-   "price": 0.525,
+   "price": 0.535,
    "ticker": "KXNFLRECYDS-26DEC27TBATL-TBCOTTON88-25"
   },
   {
@@ -1709,9 +1731,9 @@
    "pid": "00-0040129",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.43,
+   "bid": 0.45,
    "ask": 0.48,
-   "price": 0.455,
+   "price": 0.465,
    "ticker": "KXNFLRECYDS-26DEC27TBATL-TBEEGBUKA2-40"
   },
   {
@@ -1720,9 +1742,9 @@
    "pid": "00-0037741",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.47,
-   "ask": 0.57,
-   "price": 0.52,
+   "bid": 0.51,
+   "ask": 0.54,
+   "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC27TBATL-ATLJDOTSON4-40"
   },
   {
@@ -1731,8 +1753,8 @@
    "pid": "00-0039855",
    "stat": "rec_yds",
    "thr": 25,
-   "bid": 0.49,
-   "ask": 0.56,
+   "bid": 0.5,
+   "ask": 0.55,
    "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC27TBATL-TBJMCMILLAN11-25"
   },
@@ -1754,8 +1776,8 @@
    "stat": "rec_yds",
    "thr": 40,
    "bid": 0.46,
-   "ask": 0.5,
-   "price": 0.48,
+   "ask": 0.47,
+   "price": 0.465,
    "ticker": "KXNFLRECYDS-26DEC27TBATL-TBTHURST17-40"
   },
   {
@@ -1763,11 +1785,11 @@
    "player": "Zachariah Branch",
    "pid": "00-0041044",
    "stat": "rec_yds",
-   "thr": 40,
-   "bid": 0.4,
-   "ask": 0.46,
-   "price": 0.43,
-   "ticker": "KXNFLRECYDS-26DEC27TBATL-ATLZBRANCH17-40"
+   "thr": 30,
+   "bid": 0.53,
+   "ask": 0.56,
+   "price": 0.545,
+   "ticker": "KXNFLRECYDS-26DEC27TBATL-ATLZBRANCH17-30"
   },
   {
    "game": "2026_16_TB_ATL",
@@ -1776,8 +1798,8 @@
    "stat": "rush_yds",
    "thr": 15,
    "bid": 0.5,
-   "ask": 0.52,
-   "price": 0.51,
+   "ask": 0.51,
+   "price": 0.505,
    "ticker": "KXNFLRSHYDS-26DEC27TBATL-TBBMAYFIELD6-15"
   },
   {
@@ -1796,11 +1818,11 @@
    "player": "Sean Tucker",
    "pid": "00-0038951",
    "stat": "rush_yds",
-   "thr": 70,
-   "bid": 0.53,
-   "ask": 0.58,
-   "price": 0.555,
-   "ticker": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-70"
+   "thr": 80,
+   "bid": 0.44,
+   "ask": 0.46,
+   "price": 0.45,
+   "ticker": "KXNFLRSHYDS-26DEC27TBATL-TBSTUCKER44-80"
   },
   {
    "game": "2026_16_TEN_LV",
@@ -1808,9 +1830,9 @@
    "pid": "00-0040676",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.56,
+   "bid": 0.55,
    "ask": 0.57,
-   "price": 0.565,
+   "price": 0.56,
    "ticker": "KXNFLPASSYDS-26DEC27TENLV-TENCWARD1-225"
   },
   {
@@ -1819,9 +1841,9 @@
    "pid": "00-0041562",
    "stat": "pass_yds",
    "thr": 225,
-   "bid": 0.52,
-   "ask": 0.53,
-   "price": 0.525,
+   "bid": 0.53,
+   "ask": 0.55,
+   "price": 0.54,
    "ticker": "KXNFLPASSYDS-26DEC27TENLV-LVFMENDOZA15-225"
   },
   {
@@ -1830,8 +1852,8 @@
    "pid": "00-0040122",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.45,
-   "ask": 0.46,
+   "bid": 0.44,
+   "ask": 0.47,
    "price": 0.455,
    "ticker": "KXNFLRECYDS-26DEC27TENLV-LVAJEANTY2-40"
   },
@@ -1842,9 +1864,20 @@
    "stat": "rec_yds",
    "thr": 80,
    "bid": 0.49,
-   "ask": 0.5,
-   "price": 0.495,
+   "ask": 0.51,
+   "price": 0.5,
    "ticker": "KXNFLRECYDS-26DEC27TENLV-LVBBOWERS89-80"
+  },
+  {
+   "game": "2026_16_TEN_LV",
+   "player": "Elic Ayomanor",
+   "pid": "00-0040170",
+   "stat": "rec_yds",
+   "thr": 50,
+   "bid": 0.53,
+   "ask": 0.56,
+   "price": 0.545,
+   "ticker": "KXNFLRECYDS-26DEC27TENLV-TENEAYOMANOR5-50"
   },
   {
    "game": "2026_16_TEN_LV",
@@ -1853,8 +1886,8 @@
    "stat": "rec_yds",
    "thr": 15,
    "bid": 0.51,
-   "ask": 0.52,
-   "price": 0.515,
+   "ask": 0.53,
+   "price": 0.52,
    "ticker": "KXNFLRECYDS-26DEC27TENLV-TENTPOLLARD20-15"
   },
   {
@@ -1862,11 +1895,22 @@
    "player": "Tre Tucker",
    "pid": "00-0038563",
    "stat": "rec_yds",
-   "thr": 30,
-   "bid": 0.55,
-   "ask": 0.56,
-   "price": 0.555,
-   "ticker": "KXNFLRECYDS-26DEC27TENLV-LVTTUCKER1-30"
+   "thr": 40,
+   "bid": 0.44,
+   "ask": 0.47,
+   "price": 0.455,
+   "ticker": "KXNFLRECYDS-26DEC27TENLV-LVTTUCKER1-40"
+  },
+  {
+   "game": "2026_16_TEN_LV",
+   "player": "Xavier Restrepo",
+   "pid": "00-0040522",
+   "stat": "rec_yds",
+   "thr": 50,
+   "bid": 0.49,
+   "ask": 0.53,
+   "price": 0.51,
+   "ticker": "KXNFLRECYDS-26DEC27TENLV-TENXRESTREPO87-50"
   },
   {
    "game": "2026_16_TEN_LV",
@@ -1874,9 +1918,9 @@
    "pid": "00-0040122",
    "stat": "rush_yds",
    "thr": 45,
-   "bid": 0.48,
-   "ask": 0.51,
-   "price": 0.495,
+   "bid": 0.49,
+   "ask": 0.52,
+   "price": 0.505,
    "ticker": "KXNFLRSHYDS-26DEC27TENLV-LVAJEANTY2-45"
   },
   {
@@ -1885,9 +1929,9 @@
    "pid": "00-0040676",
    "stat": "rush_yds",
    "thr": 15,
-   "bid": 0.49,
+   "bid": 0.48,
    "ask": 0.51,
-   "price": 0.5,
+   "price": 0.495,
    "ticker": "KXNFLRSHYDS-26DEC27TENLV-TENCWARD1-15"
   },
   {
@@ -1928,11 +1972,11 @@
    "player": "Jayden Daniels",
    "pid": "00-0039910",
    "stat": "pass_yds",
-   "thr": 200,
-   "bid": 0.41,
-   "ask": 0.42,
-   "price": 0.415,
-   "ticker": "KXNFLPASSYDS-26DEC26WASMIN-WASJDANIELS5-200"
+   "thr": 175,
+   "bid": 0.58,
+   "ask": 0.59,
+   "price": 0.585,
+   "ticker": "KXNFLPASSYDS-26DEC26WASMIN-WASJDANIELS5-175"
   },
   {
    "game": "2026_16_WAS_MIN",
@@ -1951,9 +1995,9 @@
    "pid": "00-0033293",
    "stat": "rec_yds",
    "thr": 15,
-   "bid": 0.52,
-   "ask": 0.54,
-   "price": 0.53,
+   "bid": 0.54,
+   "ask": 0.55,
+   "price": 0.545,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINAJONES33-15"
   },
   {
@@ -1963,8 +2007,8 @@
    "stat": "rec_yds",
    "thr": 40,
    "bid": 0.53,
-   "ask": 0.55,
-   "price": 0.54,
+   "ask": 0.54,
+   "price": 0.535,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-WASAWILLIAMS14-40"
   },
   {
@@ -1973,8 +2017,8 @@
    "pid": "00-0033699",
    "stat": "rec_yds",
    "thr": 10,
-   "bid": 0.41,
-   "ask": 0.44,
+   "bid": 0.42,
+   "ask": 0.43,
    "price": 0.425,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-WASAEKELER30-10"
   },
@@ -1984,9 +2028,9 @@
    "pid": "00-0037809",
    "stat": "rec_yds",
    "thr": 30,
-   "bid": 0.48,
-   "ask": 0.49,
-   "price": 0.485,
+   "bid": 0.54,
+   "ask": 0.55,
+   "price": 0.545,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-WASCOKONKWO85-30"
   },
   {
@@ -1995,9 +2039,9 @@
    "pid": "00-0038994",
    "stat": "rec_yds",
    "thr": 50,
-   "bid": 0.5,
-   "ask": 0.51,
-   "price": 0.505,
+   "bid": 0.48,
+   "ask": 0.5,
+   "price": 0.49,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINJADDISON3-50"
   },
   {
@@ -2006,9 +2050,9 @@
    "pid": "00-0036322",
    "stat": "rec_yds",
    "thr": 80,
-   "bid": 0.51,
-   "ask": 0.52,
-   "price": 0.515,
+   "bid": 0.52,
+   "ask": 0.53,
+   "price": 0.525,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINJJEFFERSON18-80"
   },
   {
@@ -2017,9 +2061,9 @@
    "pid": "00-0031588",
    "stat": "rec_yds",
    "thr": 40,
-   "bid": 0.52,
-   "ask": 0.53,
-   "price": 0.525,
+   "bid": 0.54,
+   "ask": 0.55,
+   "price": 0.545,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-WASSDIGGS3-40"
   },
   {
@@ -2028,9 +2072,9 @@
    "pid": "00-0035229",
    "stat": "rec_yds",
    "thr": 50,
-   "bid": 0.47,
-   "ask": 0.48,
-   "price": 0.475,
+   "bid": 0.49,
+   "ask": 0.51,
+   "price": 0.5,
    "ticker": "KXNFLRECYDS-26DEC26WASMIN-MINTHOCKENSON87-50"
   },
   {
@@ -2050,9 +2094,9 @@
    "pid": "00-0033699",
    "stat": "rush_yds",
    "thr": 15,
-   "bid": 0.5,
+   "bid": 0.52,
    "ask": 0.54,
-   "price": 0.52,
+   "price": 0.53,
    "ticker": "KXNFLRSHYDS-26DEC26WASMIN-WASAEKELER30-15"
   },
   {
@@ -2061,9 +2105,9 @@
    "pid": "00-0040242",
    "stat": "rush_yds",
    "thr": 50,
-   "bid": 0.48,
+   "bid": 0.49,
    "ask": 0.5,
-   "price": 0.49,
+   "price": 0.495,
    "ticker": "KXNFLRSHYDS-26DEC26WASMIN-WASJCROSKEYMERRITT22-50"
   },
   {
@@ -2071,11 +2115,11 @@
    "player": "Jayden Daniels",
    "pid": "00-0039910",
    "stat": "rush_yds",
-   "thr": 30,
-   "bid": 0.45,
-   "ask": 0.46,
-   "price": 0.455,
-   "ticker": "KXNFLRSHYDS-26DEC26WASMIN-WASJDANIELS5-30"
+   "thr": 25,
+   "bid": 0.54,
+   "ask": 0.55,
+   "price": 0.545,
+   "ticker": "KXNFLRSHYDS-26DEC26WASMIN-WASJDANIELS5-25"
   },
   {
    "game": "2026_16_WAS_MIN",
@@ -2083,9 +2127,9 @@
    "pid": "00-0037525",
    "stat": "rush_yds",
    "thr": 45,
-   "bid": 0.48,
-   "ask": 0.51,
-   "price": 0.495,
+   "bid": 0.52,
+   "ask": 0.53,
+   "price": 0.525,
    "ticker": "KXNFLRSHYDS-26DEC26WASMIN-MINJMASON27-45"
   }
  ],
@@ -2102,10 +2146,10 @@
   "Dylan Sampson: 25+",
   "Dylan Sampson: 20+",
   "Dylan Sampson: 40+",
-  "Josh Williams: 15+",
-  "Josh Williams: 50+",
-  "Josh Williams: 10+",
-  "Josh Williams: 20+"
+  "Khalil Herbert: 10+",
+  "Khalil Herbert: 15+",
+  "Khalil Herbert: 20+",
+  "Khalil Herbert: 25+"
  ],
  "games": [
   "2026_16_ARI_NO",

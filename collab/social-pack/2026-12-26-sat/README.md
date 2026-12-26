@@ -1,4 +1,4 @@
-# Social pack: Saturday, Week 16 (Sat Dec 26, 8:39 AM ET)
+# Social pack: Saturday, Week 16 (Sat Dec 26, 3:02 PM ET)
 
 **When to post:** TikTok start / sit and the X edge card around 11 AM ET, before lineups lock.
 
@@ -17,7 +17,7 @@ Week 16 model edge picks 📈 Biggest gaps between our model and the line:
 • KC +2.5 (4.0 pts)
 • BAL −3 (3.4 pts)
 • IND +9.5 (3.2 pts)
-• NYJ −3 (0.9 pts)
+• NYJ −2.5 (1.4 pts)
 
 For fun, not advice. Full board: https://pocketprotector.live/#betting
 ```
