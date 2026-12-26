@@ -461,8 +461,8 @@
    "seen": "2026-12-25"
   },
   "Shavon Revel": {
-   "note": "Finger/ribs; upgraded from did not practice Wednesday to limited Thursday.",
-   "seen": "2026-12-24"
+   "note": "Finger, ribs; full Friday, no game status Sunday vs the Jaguars.",
+   "seen": "2026-12-25"
   },
   "John Franklin-Myers": {
    "note": "Ruled out Sunday at the Raiders.",
@@ -497,8 +497,8 @@
    "seen": "2026-12-24"
   },
   "Maxx Crosby": {
-   "note": "Shoulder; did not practice Thursday, second straight day.",
-   "seen": "2026-12-24"
+   "note": "Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.",
+   "seen": "2026-12-25"
   },
   "Darnell Mooney": {
    "note": "Knee; did not practice Thursday.",
@@ -529,7 +529,7 @@
    "seen": "2026-12-25"
   },
   "Travis Hunter": {
-   "note": "Thumb; day-to-day after missing practice Wednesday and Thursday, per Liam Coen.",
+   "note": "Thumb; questionable Sunday at Dallas after an estimated limited Friday.",
    "seen": "2026-12-25"
   },
   "Josh Jacobs": {
@@ -589,8 +589,8 @@
    "seen": "2026-12-24"
   },
   "Myles Garrett": {
-   "note": "Knee; limited Thursday, questionable but expected to play Friday at Seattle.",
-   "seen": "2026-12-24"
+   "note": "Knee; active Christmas night at Seattle.",
+   "seen": "2026-12-25"
   },
   "Omar Speights": {
    "note": "Knee; ruled out for Friday night at Seattle.",
@@ -761,12 +761,12 @@
    "seen": "2026-12-25"
   },
   "Michael Mayer": {
-   "note": "Knee; did not practice Thursday.",
-   "seen": "2026-12-24"
+   "note": "Knee; ruled out Sunday vs the Titans.",
+   "seen": "2026-12-25"
   },
   "Jeremy Chinn": {
-   "note": "Back; did not practice Thursday.",
-   "seen": "2026-12-24"
+   "note": "Back; ruled out Sunday vs the Titans.",
+   "seen": "2026-12-25"
   },
   "Adam Butler": {
    "note": "Illness; added to Thursday's report as a did not practice.",
@@ -825,12 +825,12 @@
    "seen": "2026-12-25"
   },
   "Cobie Durant": {
-   "note": "Concussion; upgraded from did not practice Wednesday to limited Thursday.",
-   "seen": "2026-12-24"
+   "note": "Concussion; full Friday, no game status Sunday vs the Jaguars.",
+   "seen": "2026-12-25"
   },
   "Camden Brown": {
-   "note": "Collarbone; downgraded from limited Wednesday to did not practice Thursday.",
-   "seen": "2026-12-24"
+   "note": "Collarbone; ruled out Sunday vs the Jaguars.",
+   "seen": "2026-12-25"
   },
   "Chris Rodriguez Jr.": {
    "note": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
@@ -853,7 +853,7 @@
    "seen": "2026-12-24"
   },
   "Joe Mixon": {
-   "note": "Officially elevated from the practice squad for Friday night vs the Rams; first NFL game since Jan. 18, 2025.",
+   "note": "Active Christmas night vs the Rams. Emanuel Wilson led the early running back warmup rotation.",
    "seen": "2026-12-25"
   },
   "Emanuel Wilson": {
@@ -1030,6 +1030,34 @@
   },
   "Justin Strnad": {
    "note": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
+   "seen": "2026-12-25"
+  },
+  "LeQuint Allen": {
+   "note": "Shoulder; ruled out Sunday at Dallas.",
+   "seen": "2026-12-25"
+  },
+  "Zach Durfee": {
+   "note": "Oblique; ruled out Sunday at Dallas.",
+   "seen": "2026-12-25"
+  },
+  "Daniel Faalele": {
+   "note": "Ankle; questionable Sunday at Dallas.",
+   "seen": "2026-12-25"
+  },
+  "Tyler Goodson": {
+   "note": "Knee; questionable Sunday vs the Jaguars.",
+   "seen": "2026-12-25"
+  },
+  "Otito Ogbonnia": {
+   "note": "Ankle; questionable Sunday vs the Jaguars.",
+   "seen": "2026-12-25"
+  },
+  "DJ Moore": {
+   "note": "Knee; went to the medical tent Christmas Day at Denver and later returned.",
+   "seen": "2026-12-25"
+  },
+  "Zach Allen": {
+   "note": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
    "seen": "2026-12-25"
   }
  }
