@@ -2832,5 +2832,29 @@
   "pick": "Arizona",
   "line": -5.5,
   "logged": "Fri Dec 25, 11:28 AM ET"
+ },
+ {
+  "id": 401874424,
+  "wk": 21,
+  "day": "2026-12-29",
+  "a": "East Carolina",
+  "h": "South Carolina",
+  "m": 14.0,
+  "p": 0.817,
+  "pick": "South Carolina",
+  "line": -15.5,
+  "logged": "Sat Dec 26, 8:37 AM ET"
+ },
+ {
+  "id": 401874425,
+  "wk": 21,
+  "day": "2026-12-29",
+  "a": "Oklahoma State",
+  "h": "Clemson",
+  "m": -3.1,
+  "p": 0.421,
+  "pick": "Oklahoma State",
+  "line": -2.5,
+  "logged": "Sat Dec 26, 8:37 AM ET"
  }
 ]
