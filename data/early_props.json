@@ -1,66 +1,7 @@
 {
  "week": 16,
- "asof": "Fri, Dec 25, 7:54 PM ET",
+ "asof": "Fri, Dec 25, 8:21 PM ET",
  "games": [
-  {
-   "id": "2026_16_BUF_DEN",
-   "a": "BUF",
-   "h": "DEN",
-   "day": "2026-12-25",
-   "time": "16:30",
-   "leans": [
-    {
-     "player": "DJ Moore",
-     "team": "BUF",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 74.5,
-     "proj": 54.3,
-     "p_over": 0.271,
-     "conf": 0.614,
-     "side": "Under",
-     "games": 12
-    },
-    {
-     "player": "Khalil Shakir",
-     "team": "BUF",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 61.5,
-     "proj": 53.9,
-     "p_over": 0.376,
-     "conf": 0.562,
-     "side": "Under",
-     "games": 14
-    },
-    {
-     "player": "Jonah Coleman",
-     "team": "DEN",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 44.5,
-     "proj": 55.2,
-     "p_over": 0.61,
-     "conf": 0.555,
-     "side": "Over",
-     "games": 10
-    }
-   ],
-   "td": [
-    {
-     "player": "James Cook",
-     "team": "BUF",
-     "pos": "RB",
-     "p": 0.619
-    },
-    {
-     "player": "Jonah Coleman",
-     "team": "DEN",
-     "pos": "RB",
-     "p": 0.588
-    }
-   ]
-  },
   {
    "id": "2026_16_LA_SEA",
    "a": "LA",

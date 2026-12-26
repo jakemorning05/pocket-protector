@@ -344,10 +344,7 @@
   "Coby Bryant": "Knee; downgraded to out Friday vs the Packers.",
   "Zavier Scott": "Thumb; downgraded to out Friday vs the Packers.",
   "Greg Gaines": "Ankle; placed on injured reserve and ruled out Christmas Day at Denver.",
-  "Landon Jackson": "Concussion; ruled out Christmas Day at Denver.",
   "Zane Durant": "Neck; on injured reserve, ruled out and not activated yet for Christmas Day at Denver.",
-  "Keleki Latu": "Thumb; ruled out Christmas Day at Denver.",
-  "Jonathon Cooper": "Ankle; ruled out Christmas Day vs Buffalo.",
   "Mike McGlinchey": "Ankle; active Christmas Day vs Buffalo.",
   "Kyle Van Noy": "Hamstring; ruled out Saturday vs the Commanders.",
   "James Pierre": "Concussion; full Thursday, questionable Saturday vs the Commanders.",
@@ -423,7 +420,6 @@
   "Andrew Wingard": "Elbow; questionable Sunday at New Orleans.",
   "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
   "Kyle Monangai": "Knee; preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.",
-  "Riley Moss": "Migraine; questionable to return Christmas Day vs Buffalo. Kris Abrams-Draine stepped in at cornerback.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
   "LeQuint Allen": "Shoulder; ruled out Sunday at Dallas.",
   "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
@@ -5212,42 +5208,6 @@
  ],
  "injury_week": 16,
  "watch": [
-  {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "pos": "TE",
-   "game": "2026_16_BUF_DEN",
-   "status": "Right leg/hip, late exit",
-   "note": "Limped off with 1:25 left in the 4th quarter at Denver favoring his right leg/hip and did not return. Monitor Week 17 status.",
-   "src": "Jay Skurski and Banged Up Bills, Dec 25"
-  },
-  {
-   "player": "DJ Moore",
-   "team": "BUF",
-   "pos": "WR",
-   "game": "2026_16_BUF_DEN",
-   "status": "Knee, monitor Saturday",
-   "note": "Went to the tent and returned in Buffalo's win at Denver, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'",
-   "src": "Netflix Sports and Tyler Dunne, Dec 25"
-  },
-  {
-   "player": "Riley Moss",
-   "team": "DEN",
-   "pos": "CB",
-   "game": "2026_16_BUF_DEN",
-   "status": "Migraine, questionable to return",
-   "note": "Questionable to return Christmas Day vs Buffalo with a migraine. Kris Abrams-Draine stepped in at cornerback.",
-   "src": "Parker Gabriel and Susie Wargin, Dec 25"
-  },
-  {
-   "player": "Justin Strnad",
-   "team": "DEN",
-   "pos": "LB",
-   "game": "2026_16_BUF_DEN",
-   "status": "Right shoulder, sideline",
-   "note": "Went to the sideline favoring his right shoulder after a sack of Josh Allen. No official game status yet.",
-   "src": "Troy Renck, Dec 25"
-  },
   {
    "player": "Creed Humphrey",
    "team": "KC",
