@@ -230,7 +230,6 @@
   "L.T. Overton": "Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
-  "Zach Charbonnet": "Concussion; ruled out for Christmas night vs the Rams.",
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
   "Kyle Pitts": "Foot; limited in practice again Thursday.",
   "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
@@ -265,7 +264,6 @@
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
-  "Davante Adams": "Hamstring; ruled out for Friday night at Seattle.",
   "Bijan Robinson": "Knee; ruled out Sunday vs the Buccaneers.",
   "Drake London": "Concussion; ruled out Sunday vs the Buccaneers.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
@@ -310,12 +308,9 @@
   "Pat Freiermuth": "Knee and hamstring; questionable Sunday vs the Panthers.",
   "Nick Herbig": "Ribs; questionable Sunday vs the Panthers.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
-  "Quenton Nelson": "Knee; returned to limited practice Wednesday.",
-  "Josh Jobe": "Knee; ruled out for Christmas night vs the Rams.",
   "Justin Walley": "Concussion; ruled out Saturday vs the Bengals.",
   "Josh Oliver": "Biceps; in his 21-day return window, ruled out Saturday vs the Commanders.",
   "Myles Garrett": "Knee; active Christmas night at Seattle.",
-  "Omar Speights": "Knee; ruled out for Friday night at Seattle.",
   "Treylon Burks": "Quad; ruled out for Saturday at Minnesota.",
   "Greg Newsome II": "Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said \"we shall see Monday\" vs the Lions.",
   "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day.",
@@ -338,8 +333,6 @@
   "Akeem Davis-Gaither": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
   "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
   "Jordyn Tyson": "Knee; upgraded to a full participant Thursday.",
-  "Julian Neal": "Hamstring; ruled out for Christmas night vs the Rams despite full practices all week.",
-  "Irvin Charles": "Ribs; questionable Friday vs the Rams.",
   "Elijah Hicks": "Placed on injured reserve ahead of Friday vs the Packers.",
   "Coby Bryant": "Knee; downgraded to out Friday vs the Packers.",
   "Zavier Scott": "Thumb; downgraded to out Friday vs the Packers.",
@@ -5236,15 +5229,6 @@
    "src": "Patriots and Mike Garafolo, Dec 25"
   },
   {
-   "player": "Joe Mixon",
-   "team": "SEA",
-   "pos": "RB",
-   "game": "2026_16_LA_SEA",
-   "status": "Active, behind Wilson",
-   "note": "Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson. GM John Schneider compared Mixon's foot injury to Garrison Hearst's avascular necrosis.",
-   "src": "Jay Glazer and Brady Henderson, Dec 25"
-  },
-  {
    "player": "Drake Maye",
    "team": "NE",
    "pos": "QB",
@@ -5288,24 +5272,6 @@
    "status": "Back, out Sunday",
    "note": "Ruled out Sunday at Miami.",
    "src": "Chargers, Dec 25"
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "pos": "RB",
-   "game": "2026_16_LA_SEA",
-   "status": "Concussion, ruled out Friday",
-   "note": "Ruled out for Christmas night vs the Rams; a Joe Mixon elevation from the practice squad is more likely.",
-   "src": "Brady Henderson and Gregg Bell, Dec 24"
-  },
-  {
-   "player": "Myles Garrett",
-   "team": "LA",
-   "pos": "EDGE",
-   "game": "2026_16_LA_SEA",
-   "status": "Knee, active",
-   "note": "Active Christmas night at Seattle.",
-   "src": "ProFootballTalk, Dec 25"
   },
   {
    "player": "Rhamondre Stevenson",
@@ -5414,15 +5380,6 @@
    "status": "Rib, limited Friday",
    "note": "Limited participant Friday ahead of Monday night vs the Giants.",
    "src": "Underdog NFL, Dec 25"
-  },
-  {
-   "player": "Davante Adams",
-   "team": "LA",
-   "pos": "WR",
-   "game": "2026_16_LA_SEA",
-   "status": "Ruled out Friday",
-   "note": "Ruled out for Friday night at Seattle on the final injury report.",
-   "src": "Greg Beacham and Nate Atkins, Dec 24"
   },
   {
    "player": "Bijan Robinson",

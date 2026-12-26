@@ -2545,5 +2545,104 @@
   "name": "Riley Moss",
   "why": "game-status note; DEN has played since (2026_16_BUF_DEN)",
   "source": "Migraine; questionable to return Christmas Day vs Buffalo. Kris Abrams-Draine stepped in at cornerback."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "watch",
+  "team": "SEA",
+  "name": "Joe Mixon",
+  "why": "2026_16_LA_SEA is final",
+  "source": "Jay Glazer and Brady Henderson, Dec 25"
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "watch",
+  "team": "SEA",
+  "name": "Zach Charbonnet",
+  "why": "2026_16_LA_SEA is final",
+  "source": "Brady Henderson and Gregg Bell, Dec 24"
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "watch",
+  "team": "LA",
+  "name": "Myles Garrett",
+  "why": "2026_16_LA_SEA is final",
+  "source": "ProFootballTalk, Dec 25"
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "watch",
+  "team": "LA",
+  "name": "Davante Adams",
+  "why": "2026_16_LA_SEA is final",
+  "source": "Greg Beacham and Nate Atkins, Dec 24"
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Zach Charbonnet",
+  "why": "game-status note; SEA has played since (2026_16_LA_SEA)",
+  "source": "Concussion; ruled out for Christmas night vs the Rams."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "LA",
+  "name": "Davante Adams",
+  "why": "game-status note; LA has played since (2026_16_LA_SEA)",
+  "source": "Hamstring; ruled out for Friday night at Seattle."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Quenton Nelson",
+  "why": "game-status note; SEA has played since (2026_16_LA_SEA)",
+  "source": "Knee; returned to limited practice Wednesday."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Josh Jobe",
+  "why": "game-status note; SEA has played since (2026_16_LA_SEA)",
+  "source": "Knee; ruled out for Christmas night vs the Rams."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "LA",
+  "name": "Omar Speights",
+  "why": "game-status note; LA has played since (2026_16_LA_SEA)",
+  "source": "Knee; ruled out for Friday night at Seattle."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Julian Neal",
+  "why": "game-status note; SEA has played since (2026_16_LA_SEA)",
+  "source": "Hamstring; ruled out for Christmas night vs the Rams despite full practices all week."
+ },
+ {
+  "date": "2026-12-26",
+  "week": 16,
+  "what": "flag",
+  "team": "SEA",
+  "name": "Irvin Charles",
+  "why": "game-status note; SEA has played since (2026_16_LA_SEA)",
+  "source": "Ribs; questionable Friday vs the Rams."
  }
 ]

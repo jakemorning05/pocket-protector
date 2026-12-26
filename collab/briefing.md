@@ -1,23 +1,22 @@
 # Model briefing (updated Fri, Dec 25, 8:18 PM ET)
 
-- Picking winners this season: 156-69. Betting favorites on the same games: 152-73.
+- Picking winners this season: 157-69. Betting favorites on the same games: 153-73.
 - Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| LA @ SEA | 2026-12-25 20:15 | Matthew Stafford / Sam Darnold | 63% | 65% | +4.2 | -3.5 | 42.8 | 38.5 |
 | CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 22% | -6.3 | +8.5 | 52.3 | 53.5 |
 | WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 42.5 |
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 44.5 |
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 42% | 42% | -2.5 | +2.5 | 41.7 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 39.1 | 41.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 70% | 59% | +6.7 | -3.0 | 39.4 | 41.5 |
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 39% | 35% | -3.6 | +4.5 | 43.5 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 58% | +3.7 | -3.0 | 42.4 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 41.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 63% | 59% | +4.2 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 48% | 41% | -0.7 | +2.5 | 47.9 | 46.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 48% | 41% | -0.7 | +2.5 | 47.6 | 46.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 41% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
 
@@ -25,6 +24,174 @@
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
+| ARI @ NO | Jeremiyah Love | 40+ rush yds | 44% | 60% | YES |
+| ARI @ NO | Devaughn Vele | 25+ rec yds | 52% | 64% | PASS |
+| ARI @ NO | Reggie Virgil | 30+ rec yds | 54% | 64% | PASS |
+| ARI @ NO | Carson Beck | 200+ pass yds | 57% | 68% | PASS |
+| ARI @ NO | Spencer Rattler | 250+ pass yds | 46% | 39% | PASS |
+| ARI @ NO | Chris Olave | 70+ rec yds | 50% | 56% | PASS |
+| ARI @ NO | Spencer Rattler | 20+ rush yds | 46% | 50% | PASS |
+| ARI @ NO | Harrison Wallace III | 50+ rec yds | 53% | 56% | PASS |
+| ARI @ NO | Travis Etienne | 15+ rec yds | 44% | 46% | PASS |
+| ARI @ NO | Audric Estime | 30+ rush yds | 53% | 55% | PASS |
+| ARI @ NO | Juwan Johnson | 30+ rec yds | 57% | 55% | PASS |
+| ARI @ NO | Trey McBride | 60+ rec yds | 51% | 50% | PASS |
+| ARI @ NO | Travis Etienne | 50+ rush yds | 52% | 50% | PASS |
+| ARI @ NO | Carson Beck | 5+ rush yds | 50% | 50% | PASS |
+| ARI @ NO | Jordyn Tyson | 40+ rec yds | 46% | 47% | PASS |
+| CAR @ PIT | Will Howard | 175+ pass yds | 48% | 69% | YES |
+| CAR @ PIT | Michael Pittman | 10+ rec yds | 48% | 62% | YES |
+| CAR @ PIT | Rico Dowdle | 40+ rush yds | 48% | 36% | NO |
+| CAR @ PIT | Jaylen Warren | 50+ rush yds | 56% | 66% | PASS |
+| CAR @ PIT | Tetairoa McMillan | 70+ rec yds | 50% | 40% | PASS |
+| CAR @ PIT | DK Metcalf | 40+ rec yds | 55% | 46% | PASS |
+| CAR @ PIT | Bryce Young | 225+ pass yds | 52% | 60% | PASS |
+| CAR @ PIT | Chuba Hubbard | 80+ rush yds | 51% | 45% | PASS |
+| CAR @ PIT | Pat Freiermuth | 25+ rec yds | 51% | 46% | PASS |
+| CAR @ PIT | Jonathon Brooks | 15+ rush yds | 54% | 58% | PASS |
+| CAR @ PIT | Will Howard | 20+ rush yds | 46% | 50% | PASS |
+| CAR @ PIT | Chuba Hubbard | 20+ rec yds | 50% | 53% | PASS |
+| CAR @ PIT | Jalen Coker | 40+ rec yds | 56% | 52% | PASS |
+| CAR @ PIT | Germie Bernard | 30+ rec yds | 48% | 51% | PASS |
+| CAR @ PIT | Rico Dowdle | 10+ rec yds | 47% | 50% | PASS |
+| CAR @ PIT | Jaylen Warren | 20+ rec yds | 45% | 42% | PASS |
+| CAR @ PIT | Bryce Young | 5+ rush yds | 48% | 50% | PASS |
+| CIN @ IND | Anthony Richardson | 50+ rush yds | 52% | 27% | NO |
+| CIN @ IND | Jonathan Taylor | 60+ rush yds | 46% | 64% | YES |
+| CIN @ IND | Anthony Gould | 30+ rec yds | 52% | 36% | NO |
+| CIN @ IND | Joe Burrow | 300+ pass yds | 50% | 40% | PASS |
+| CIN @ IND | Seth McGowan | 25+ rush yds | 46% | 55% | PASS |
+| CIN @ IND | Joe Burrow | 10+ rush yds | 42% | 50% | PASS |
+| CIN @ IND | Ja'Marr Chase | 100+ rec yds | 48% | 41% | PASS |
+| CIN @ IND | Anthony Richardson | 200+ pass yds | 50% | 42% | PASS |
+| CIN @ IND | Laquon Treadwell | 30+ rec yds | 48% | 41% | PASS |
+| CIN @ IND | Tee Higgins | 80+ rec yds | 46% | 39% | PASS |
+| CIN @ IND | Tyler Warren | 50+ rec yds | 44% | 39% | PASS |
+| CIN @ IND | Jonathan Taylor | 25+ rec yds | 48% | 44% | PASS |
+| CIN @ IND | Samaje Perine | 25+ rush yds | 52% | 48% | PASS |
+| CIN @ IND | Mike Gesicki | 20+ rec yds | 54% | 51% | PASS |
+| CLE @ BAL | Quinshon Judkins | 10+ rec yds | 38% | 59% | YES |
+| CLE @ BAL | Raheim Sanders | 10+ rush yds | 55% | 73% | YES |
+| CLE @ BAL | Shedeur Sanders | 25+ rush yds | 54% | 37% | NO |
+| CLE @ BAL | Jerry Jeudy | 20+ rec yds | 46% | 62% | PASS |
+| CLE @ BAL | Jacoby Brissett | 10+ rush yds | 35% | 50% | YES |
+| CLE @ BAL | Justice Hill | 25+ rush yds | 46% | 54% | PASS |
+| CLE @ BAL | Shedeur Sanders | 200+ pass yds | 57% | 50% | PASS |
+| CLE @ BAL | Zay Flowers | 70+ rec yds | 50% | 44% | PASS |
+| CLE @ BAL | Quinshon Judkins | 40+ rush yds | 50% | 45% | PASS |
+| CLE @ BAL | Jacoby Brissett | 225+ pass yds | 52% | 47% | PASS |
+| CLE @ BAL | Derrick Henry | 10+ rec yds | 46% | 50% | PASS |
+| CLE @ BAL | Ja'Kobi Lane | 40+ rec yds | 44% | 40% | PASS |
+| CLE @ BAL | KC Concepcion | 45+ rec yds | 52% | 50% | PASS |
+| CLE @ BAL | Mark Andrews | 25+ rec yds | 49% | 47% | PASS |
+| CLE @ BAL | Harold Fannin Jr. | 50+ rec yds | 54% | 56% | PASS |
+| CLE @ BAL | Derrick Henry | 60+ rush yds | 51% | 52% | PASS |
+| CLE @ BAL | Justice Hill | 20+ rec yds | 46% | 48% | PASS |
+| JAX @ DAL | Josh Cameron | 15+ rec yds | 52% | 76% | YES |
+| JAX @ DAL | Jakobi Meyers | 50+ rec yds | 47% | 61% | PASS |
+| JAX @ DAL | Dak Prescott | 250+ pass yds | 57% | 46% | NO |
+| JAX @ DAL | Ryan Flournoy | 30+ rec yds | 51% | 61% | PASS |
+| JAX @ DAL | CeeDee Lamb | 90+ rec yds | 48% | 41% | PASS |
+| JAX @ DAL | Brian Thomas Jr. | 15+ rec yds | 48% | 55% | PASS |
+| JAX @ DAL | Bhayshul Tuten | 70+ rush yds | 46% | 52% | PASS |
+| JAX @ DAL | J.K. Dobbins | 30+ rush yds | 56% | 61% | PASS |
+| JAX @ DAL | Javonte Williams | 15+ rec yds | 44% | 50% | PASS |
+| JAX @ DAL | Dak Prescott | 15+ rush yds | 44% | 50% | PASS |
+| JAX @ DAL | Bhayshul Tuten | 15+ rec yds | 46% | 51% | PASS |
+| JAX @ DAL | Trevor Lawrence | 10+ rush yds | 54% | 58% | PASS |
+| JAX @ DAL | George Pickens | 70+ rec yds | 52% | 48% | PASS |
+| JAX @ DAL | Javonte Williams | 60+ rush yds | 49% | 51% | PASS |
+| JAX @ DAL | Trevor Lawrence | 250+ pass yds | 52% | 52% | PASS |
+| JAX @ DAL | Brenton Strange | 30+ rec yds | 46% | 46% | PASS |
+| LAC @ MIA | Omarion Hampton | 70+ rush yds | 53% | 30% | NO |
+| LAC @ MIA | Omarion Hampton | 10+ rec yds | 50% | 67% | YES |
+| LAC @ MIA | Malik Willis | 200+ pass yds | 42% | 57% | YES |
+| LAC @ MIA | Greg Dulcich | 30+ rec yds | 48% | 60% | PASS |
+| LAC @ MIA | Malik Willis | 25+ rush yds | 55% | 44% | PASS |
+| LAC @ MIA | Ladd McConkey | 60+ rec yds | 52% | 42% | PASS |
+| LAC @ MIA | Justin Herbert | 25+ rush yds | 52% | 45% | PASS |
+| LAC @ MIA | Justin Herbert | 225+ pass yds | 50% | 52% | PASS |
+| LAC @ MIA | Chris Bell | 30+ rec yds | 50% | 48% | PASS |
+| NE @ NYJ | Eli Raridon | 25+ rec yds | 46% | 63% | YES |
+| NE @ NYJ | Braelon Allen | 10+ rec yds | 44% | 60% | YES |
+| NE @ NYJ | Breece Hall | 40+ rush yds | 50% | 64% | YES |
+| NE @ NYJ | Garrett Wilson | 50+ rec yds | 52% | 66% | YES |
+| NE @ NYJ | Adonai Mitchell | 30+ rec yds | 50% | 63% | PASS |
+| NE @ NYJ | Romeo Doubs | 25+ rec yds | 50% | 62% | PASS |
+| NE @ NYJ | Braelon Allen | 60+ rush yds | 46% | 57% | PASS |
+| NE @ NYJ | Tommy DeVito | 200+ pass yds | 43% | 54% | PASS |
+| NE @ NYJ | Breece Hall | 15+ rec yds | 54% | 63% | PASS |
+| NE @ NYJ | Kenyon Sadiq | 20+ rec yds | 52% | 46% | PASS |
+| NE @ NYJ | Mack Hollins | 30+ rec yds | 55% | 61% | PASS |
+| NE @ NYJ | Geno Smith | 200+ pass yds | 58% | 64% | PASS |
+| NE @ NYJ | Hunter Henry | 30+ rec yds | 55% | 59% | PASS |
+| NE @ NYJ | Tommy DeVito | 10+ rush yds | 55% | 50% | PASS |
+| NE @ NYJ | Mason Taylor | 25+ rec yds | 46% | 41% | PASS |
+| NE @ NYJ | Geno Smith | 5+ rush yds | 50% | 50% | PASS |
+| NYG @ DET | Tyrone Tracy Jr. | 25+ rush yds | 46% | 25% | NO |
+| NYG @ DET | Cam Skattebo | 50+ rush yds | 50% | 66% | YES |
+| NYG @ DET | Jared Goff | 250+ pass yds | 55% | 47% | PASS |
+| NYG @ DET | J.J. McCarthy | 15+ rush yds | 46% | 38% | PASS |
+| NYG @ DET | Malik Nabers | 70+ rec yds | 46% | 39% | PASS |
+| NYG @ DET | Cam Skattebo | 10+ rec yds | 48% | 54% | PASS |
+| NYG @ DET | J.J. McCarthy | 225+ pass yds | 48% | 43% | PASS |
+| NYG @ DET | Tyrone Tracy Jr. | 10+ rec yds | 44% | 50% | PASS |
+| NYG @ DET | Malachi Fields | 40+ rec yds | 46% | 41% | PASS |
+| NYG @ DET | Isaiah Likely | 50+ rec yds | 55% | 50% | PASS |
+| SF @ KC | Emmett Johnson | 10+ rush yds | 52% | 75% | YES |
+| SF @ KC | George Kittle | 70+ rec yds | 46% | 28% | NO |
+| SF @ KC | Emmett Johnson | 10+ rec yds | 49% | 67% | YES |
+| SF @ KC | Keenan Allen | 40+ rec yds | 54% | 41% | PASS |
+| SF @ KC | Brock Purdy | 15+ rush yds | 56% | 46% | PASS |
+| SF @ KC | Brock Purdy | 250+ pass yds | 55% | 45% | PASS |
+| SF @ KC | Travis Kelce | 60+ rec yds | 47% | 38% | PASS |
+| SF @ KC | Noah Gray | 15+ rec yds | 48% | 56% | PASS |
+| SF @ KC | Patrick Mahomes | 10+ rush yds | 56% | 50% | PASS |
+| SF @ KC | Kaelon Black | 30+ rush yds | 46% | 43% | PASS |
+| SF @ KC | Christian McCaffrey | 40+ rec yds | 54% | 52% | PASS |
+| SF @ KC | Patrick Mahomes | 250+ pass yds | 46% | 45% | PASS |
+| SF @ KC | Rashee Rice | 40+ rec yds | 48% | 49% | PASS |
+| SF @ KC | Christian McCaffrey | 60+ rush yds | 46% | 45% | PASS |
+| SF @ KC | Josh Downs | 40+ rec yds | 44% | 44% | PASS |
+| SF @ KC | Kenneth Walker III | 80+ rush yds | 48% | 49% | PASS |
+| SF @ KC | Kenneth Walker III | 15+ rec yds | 56% | 56% | PASS |
+| TB @ ATL | Sean Tucker | 70+ rush yds | 56% | 4% | NO |
+| TB @ ATL | Brian Robinson | 60+ rush yds | 52% | 17% | NO |
+| TB @ ATL | Zachariah Branch | 40+ rec yds | 43% | 17% | NO |
+| TB @ ATL | Kyle Pitts | 45+ rec yds | 49% | 35% | NO |
+| TB @ ATL | Baker Mayfield | 15+ rush yds | 51% | 38% | PASS |
+| TB @ ATL | Cade Otton | 25+ rec yds | 52% | 61% | PASS |
+| TB @ ATL | Baker Mayfield | 225+ pass yds | 42% | 51% | PASS |
+| TB @ ATL | Jalen McMillan | 25+ rec yds | 52% | 46% | PASS |
+| TB @ ATL | Ted Hurst III | 40+ rec yds | 48% | 41% | PASS |
+| TB @ ATL | Emeka Egbuka | 40+ rec yds | 46% | 50% | PASS |
+| TB @ ATL | Jahan Dotson | 40+ rec yds | 52% | 48% | PASS |
+| TEN @ LV | Brock Bowers | 80+ rec yds | 50% | 32% | NO |
+| TEN @ LV | Tre Tucker | 30+ rec yds | 56% | 69% | YES |
+| TEN @ LV | Ashton Jeanty | 40+ rec yds | 46% | 55% | PASS |
+| TEN @ LV | Ashton Jeanty | 45+ rush yds | 50% | 40% | PASS |
+| TEN @ LV | Mike Washington Jr. | 40+ rush yds | 48% | 39% | PASS |
+| TEN @ LV | Tony Pollard | 90+ rush yds | 50% | 46% | PASS |
+| TEN @ LV | Cam Ward | 15+ rush yds | 50% | 55% | PASS |
+| TEN @ LV | Fernando Mendoza | 20+ rush yds | 51% | 47% | PASS |
+| TEN @ LV | Cam Ward | 225+ pass yds | 56% | 61% | PASS |
+| TEN @ LV | Tony Pollard | 15+ rec yds | 52% | 55% | PASS |
+| TEN @ LV | Fernando Mendoza | 225+ pass yds | 52% | 53% | PASS |
+| WAS @ MIN | Austin Ekeler | 10+ rec yds | 42% | 67% | YES |
+| WAS @ MIN | Jordan Addison | 50+ rec yds | 50% | 37% | NO |
+| WAS @ MIN | Justin Jefferson | 80+ rec yds | 52% | 40% | NO |
+| WAS @ MIN | Aaron Jones | 15+ rec yds | 53% | 43% | PASS |
+| WAS @ MIN | Jordan Mason | 45+ rush yds | 50% | 40% | PASS |
+| WAS @ MIN | Jayden Daniels | 200+ pass yds | 42% | 50% | PASS |
+| WAS @ MIN | Austin Ekeler | 15+ rush yds | 52% | 59% | PASS |
+| WAS @ MIN | Antonio Williams | 40+ rec yds | 54% | 48% | PASS |
+| WAS @ MIN | Aaron Jones | 40+ rush yds | 42% | 48% | PASS |
+| WAS @ MIN | T.J. Hockenson | 50+ rec yds | 48% | 43% | PASS |
+| WAS @ MIN | Chig Okonkwo | 30+ rec yds | 48% | 51% | PASS |
+| WAS @ MIN | Jayden Daniels | 30+ rush yds | 46% | 47% | PASS |
+| WAS @ MIN | Jacory Croskey-Merritt | 50+ rush yds | 49% | 50% | PASS |
+| WAS @ MIN | Stefon Diggs | 40+ rec yds | 52% | 51% | PASS |
+| WAS @ MIN | Kirk Cousins | 250+ pass yds | 48% | 48% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -91,7 +258,6 @@
 - L.T. Overton: Placed on injured reserve (shoulder) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
-- Zach Charbonnet: Concussion; ruled out for Christmas night vs the Rams.
 - Puka Nacua: Suspension lifted, but still out with the knee injury.
 - Kyle Pitts: Foot; limited in practice again Thursday.
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
@@ -126,7 +292,6 @@
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
-- Davante Adams: Hamstring; ruled out for Friday night at Seattle.
 - Bijan Robinson: Knee; ruled out Sunday vs the Buccaneers.
 - Drake London: Concussion; ruled out Sunday vs the Buccaneers.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
@@ -171,12 +336,9 @@
 - Pat Freiermuth: Knee and hamstring; questionable Sunday vs the Panthers.
 - Nick Herbig: Ribs; questionable Sunday vs the Panthers.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
-- Quenton Nelson: Knee; returned to limited practice Wednesday.
-- Josh Jobe: Knee; ruled out for Christmas night vs the Rams.
 - Justin Walley: Concussion; ruled out Saturday vs the Bengals.
 - Josh Oliver: Biceps; in his 21-day return window, ruled out Saturday vs the Commanders.
 - Myles Garrett: Knee; active Christmas night at Seattle.
-- Omar Speights: Knee; ruled out for Friday night at Seattle.
 - Treylon Burks: Quad; ruled out for Saturday at Minnesota.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
 - Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
@@ -199,8 +361,6 @@
 - Akeem Davis-Gaither: Knee; activated from injured reserve ahead of Saturday vs the Bengals.
 - Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
 - Jordyn Tyson: Knee; upgraded to a full participant Thursday.
-- Julian Neal: Hamstring; ruled out for Christmas night vs the Rams despite full practices all week.
-- Irvin Charles: Ribs; questionable Friday vs the Rams.
 - Elijah Hicks: Placed on injured reserve ahead of Friday vs the Packers.
 - Coby Bryant: Knee; downgraded to out Friday vs the Packers.
 - Zavier Scott: Thumb; downgraded to out Friday vs the Packers.
