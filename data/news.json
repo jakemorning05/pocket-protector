@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 7:18 PM ET",
+ "asof": "Fri, Dec 25, 8:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -380,8 +380,8 @@
   "Kayshon Boutte": "Active Thursday night at Philadelphia.",
   "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
   "Ajani Cornelius": "Inactive Thursday night vs Houston.",
-  "Joe Mixon": "Active Christmas night vs the Rams. Emanuel Wilson led the early running back warmup rotation.",
-  "Emanuel Wilson": "Expected to handle lead-back duties tonight vs the Rams with Zach Charbonnet and Jadarian Price out, even with Joe Mixon elevated.",
+  "Joe Mixon": "Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson; GM John Schneider said Mixon's foot issue is similar to Garrison Hearst's avascular necrosis.",
+  "Emanuel Wilson": "Confirmed as Seattle's feature back Christmas night vs the Rams, with Joe Mixon worked in alongside him, per Jay Glazer.",
   "Cam Lewis": "Ankle; officially active Friday vs the Packers.",
   "Drake Maye": "Fibula; ruled out Sunday at the Jets.",
   "Kaleb Johnson": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
@@ -430,10 +430,48 @@
   "Daniel Faalele": "Ankle; questionable Sunday at Dallas.",
   "Tyler Goodson": "Knee; questionable Sunday vs the Jaguars.",
   "Otito Ogbonnia": "Ankle; questionable Sunday vs the Jaguars.",
-  "DJ Moore": "Knee; went to the medical tent Christmas Day at Denver and later returned.",
-  "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet."
+  "DJ Moore": "Knee; went to the medical tent Christmas Day at Denver and returned, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'",
+  "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
+  "Dalton Kincaid": "Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.",
+  "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
+  "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation."
  },
  "items": [
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills TE Dalton Kincaid limped off the field with 1:25 left in the fourth quarter at Denver favoring his right leg and briefly motioning to his hip, and did not have a chance to return, per Jay Skurski, Underdog NFL and Banged Up Bills. No official severity update yet.",
+   "src": "Jay Skurski, Underdog NFL and Banged Up Bills, Dec 25",
+   "url": "https://x.com/JaySkurski/status/2136623623896969578"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills WR DJ Moore told Netflix Sports after Buffalo's win at Denver that \"the leg is holding up\" and \"tomorrow's going to be the test of what it is\" following his in-game knee scare, per Netflix Sports and Tyler Dunne.",
+   "src": "Netflix Sports and Tyler Dunne, Dec 25",
+   "url": "https://x.com/netflixsports/status/2136627618820599853"
+  },
+  {
+   "team": "SEA",
+   "tag": "Depth",
+   "text": "Seahawks RB Emanuel Wilson will be Seattle's feature back Christmas night vs the Rams, with Joe Mixon expected to be worked in alongside him, per Jay Glazer on FOX pregame via Adam Levitan and Underdog NFL. Separately on Seattle Sports pregame, GM John Schneider said Mixon's foot injury is similar to the avascular necrosis former 49ers RB Garrison Hearst dealt with, per Brady Henderson.",
+   "src": "Jay Glazer, Adam Levitan and Brady Henderson, Dec 25",
+   "url": "https://x.com/adamlevitan/status/2136628933852581991"
+  },
+  {
+   "team": "SEA",
+   "tag": "Depth",
+   "text": "Seahawks announced CB Nehemiah Pritchett will start at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive, per Corbin Smith.",
+   "src": "Corbin Smith, Dec 25",
+   "url": "https://x.com/CorbinSmithNFL/status/2136630003408548158"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills TE Dawson Knox appeared to roll his right ankle late at Denver, had it taped up, and returned shortly after, per Banged Up Bills. No official injury designation has been issued.",
+   "src": "Banged Up Bills, Dec 25",
+   "url": "https://x.com/BangedUpBills/status/2136629481590722956"
+  },
   {
    "team": "LV",
    "tag": "Injury",
@@ -5175,13 +5213,22 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "pos": "TE",
+   "game": "2026_16_BUF_DEN",
+   "status": "Right leg/hip, late exit",
+   "note": "Limped off with 1:25 left in the 4th quarter at Denver favoring his right leg/hip and did not return. Monitor Week 17 status.",
+   "src": "Jay Skurski and Banged Up Bills, Dec 25"
+  },
+  {
    "player": "DJ Moore",
    "team": "BUF",
    "pos": "WR",
    "game": "2026_16_BUF_DEN",
-   "status": "Knee, returned",
-   "note": "Went to the medical tent Christmas Day at Denver and later returned to the game.",
-   "src": "Underdog NFL and Buffalo Bills PR, Dec 25"
+   "status": "Knee, monitor Saturday",
+   "note": "Went to the tent and returned in Buffalo's win at Denver, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'",
+   "src": "Netflix Sports and Tyler Dunne, Dec 25"
   },
   {
    "player": "Riley Moss",
@@ -5233,9 +5280,9 @@
    "team": "SEA",
    "pos": "RB",
    "game": "2026_16_LA_SEA",
-   "status": "Active Friday night",
-   "note": "Active Christmas night vs the Rams. Emanuel Wilson led the early running back warmup rotation.",
-   "src": "Seahawks PR and Bob Condotta, Dec 25"
+   "status": "Active, behind Wilson",
+   "note": "Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson. GM John Schneider compared Mixon's foot injury to Garrison Hearst's avascular necrosis.",
+   "src": "Jay Glazer and Brady Henderson, Dec 25"
   },
   {
    "player": "Drake Maye",
