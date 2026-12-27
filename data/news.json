@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 5:13 PM ET",
+ "asof": "Sun, Dec 27, 6:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -169,7 +169,10 @@
   "Maxx Crosby",
   "Geno Smith",
   "Josh Sweat",
-  "Taron Johnson"
+  "Taron Johnson",
+  "Mike Washington Jr.",
+  "Tyler Linderbaum",
+  "Ian Thomas"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -367,9 +370,33 @@
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
   "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
-  "Taron Johnson": "Concussion; out Sunday vs the Titans."
+  "Taron Johnson": "Concussion; out Sunday vs the Titans.",
+  "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
+  "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
+  "Ian Thomas": "Head; out Sunday vs the Titans."
  },
  "items": [
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team.",
+   "src": "Las Vegas Raiders, Dec 27",
+   "url": "https://x.com/Raiders/status/2137324823542153523"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders C Tyler Linderbaum (elbow) is out Sunday vs the Titans, per the team.",
+   "src": "Las Vegas Raiders, Dec 27",
+   "url": "https://x.com/Raiders/status/2137324724409848313"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders RB Mike Washington Jr. (concussion) is out Sunday vs the Titans, per the team.",
+   "src": "Las Vegas Raiders, Dec 27",
+   "url": "https://x.com/Raiders/status/2137316560851423568"
+  },
   {
    "team": "PIT",
    "tag": "QB",
@@ -5733,6 +5760,33 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Ian Thomas",
+   "team": "LV",
+   "pos": "TE",
+   "game": "2026_16_TEN_LV",
+   "status": "Head, out",
+   "note": "Out Sunday vs the Titans with a head injury.",
+   "src": "Las Vegas Raiders, Dec 27"
+  },
+  {
+   "player": "Tyler Linderbaum",
+   "team": "LV",
+   "pos": "C",
+   "game": "2026_16_TEN_LV",
+   "status": "Elbow, out",
+   "note": "Out Sunday vs the Titans with an elbow injury.",
+   "src": "Las Vegas Raiders, Dec 27"
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "pos": "RB",
+   "game": "2026_16_TEN_LV",
+   "status": "Concussion, out",
+   "note": "Out Sunday vs the Titans with a concussion.",
+   "src": "Las Vegas Raiders, Dec 27"
+  },
   {
    "player": "Taron Johnson",
    "team": "LV",
