@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 27, 2:16 PM ET)
+# Model briefing (updated Sun, Dec 27, 3:16 PM ET)
 
 - Picking winners this season: 158-70. Betting favorites on the same games: 154-74.
 - Prop test vs. Kalshi (since Week 9): 142-147, -4.67 units at one contract each.
@@ -9,12 +9,12 @@
 |---|---|---|---|---|---|---|---|---|
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 72% | 76% | +7.5 | -7.5 | 44.4 | 44.5 |
 | CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 39% | -3.0 | +3.0 | 42.0 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 58% | +5.8 | -3.0 | 39.5 | 42.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 44.0 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.2 | 41.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 58% | +5.8 | -3.0 | 39.9 | 42.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 42.9 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.0 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 40.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 58% | +3.0 | -3.0 | 47.5 | 52.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 47.8 | 47.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 57% | 58% | +2.4 | -3.0 | 47.5 | 51.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 45% | +1.5 | +2.5 | 48.3 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
@@ -291,7 +291,7 @@
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
 - Reggie Gilliam: Wrist; ruled out Sunday at the Jets.
-- Maxx Crosby: Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.
+- Maxx Crosby: Shoulder; inactive Sunday vs the Titans.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
@@ -301,7 +301,7 @@
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
 - Travis Hunter: Thumb; questionable Sunday at Dallas after an estimated limited Friday.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
-- Kyle Hamilton: Groin; questionable Sunday vs the Browns.
+- Kyle Hamilton: Groin; questionable to return Sunday vs the Browns.
 - Marlon Humphrey: Concussion; questionable Sunday vs the Browns.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
@@ -416,11 +416,18 @@
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
-- Geno Smith: Knee; questionable to return Sunday vs the Patriots. Rookie Cade Klubnik replaced him.
+- Geno Smith: Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.
 - Bud Dupree: Signed to the Bengals practice squad.
+- Ronnie Stanley: Ankle; questionable to return Sunday vs the Browns.
+- Jamel Dean: Quad; questionable to return Sunday vs the Panthers.
 
 ## Recent headlines
 
+- BAL: Ravens S Kyle Hamilton (groin) is questionable to return Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
+- PIT: Steelers CB Jamel Dean has a quad injury and is questionable to return Sunday vs the Panthers, per Alan Saunders. Asante Samuel Jr. has been in. (Alan Saunders, Dec 27)
+- BAL: Ravens LT Ronnie Stanley is questionable to return Sunday vs the Browns with an ankle injury, per Mike Garafolo. (Mike Garafolo, Dec 27)
+- NYJ: Jets QB Geno Smith has been downgraded to out Sunday vs the Patriots, per Adam Schefter. He had been questionable to return with a knee injury, and rookie Cade Klubnik replaced him. (Adam Schefter, Dec 27)
+- LV: Raiders DE Maxx Crosby is inactive Sunday vs the Titans, per Adam Schefter. (Adam Schefter, Dec 27)
 - NYJ: Jets QB Geno Smith is questionable to return Sunday vs the Patriots with a knee injury, and rookie QB Cade Klubnik replaced him, per Adam Schefter. Klubnik is 8-for-9 for 96 yards and a touchdown in relief, per Mike Garafolo. (Adam Schefter and Mike Garafolo, Dec 27)
 - CAR: Panthers LG Damien Lewis is questionable to return Sunday at Pittsburgh with a knee injury, per Mike Kaye. (Mike Kaye, Dec 27)
 - CIN: Bengals signed veteran DE Bud Dupree to the practice squad, per Adam Schefter. (Adam Schefter, Dec 27)
@@ -428,11 +435,6 @@
 - ARI: Cardinals RB Jeremiyah Love (ankle) will take about half the snaps in Week 16 at New Orleans, per Jay Glazer via Underdog NFL. He was already expected to play on a snap count. (Jay Glazer and Underdog NFL, Dec 27)
 - CHI: Bears RB Kyle Monangai and the team are expecting him to miss 2-4 weeks with the knee injury, and the playoffs are in sight if he is on the early side of that timeline, per Jeremy Fowler. Earlier reporting said his ACL is intact and he has an MCL sprain. (Jeremy Fowler, Dec 27)
 - NE: Patriots RB Rhamondre Stevenson is active Sunday at the Jets despite a knee injury after being listed questionable, and QB Tommy DeVito is active too, per Ian Rapoport and Adam Schefter. RB TreVeyon Henderson is out. (Ian Rapoport and Adam Schefter, Dec 27)
-- BUF: Bills TE Dalton Kincaid limped off the field with 1:25 left in the fourth quarter at Denver favoring his right leg and briefly motioning to his hip, and did not have a chance to return, per Jay Skurski, Underdog NFL and Banged Up Bills. No official severity update yet. (Jay Skurski, Underdog NFL and Banged Up Bills, Dec 25)
-- BUF: Bills WR DJ Moore told Netflix Sports after Buffalo's win at Denver that "the leg is holding up" and "tomorrow's going to be the test of what it is" following his in-game knee scare, per Netflix Sports and Tyler Dunne. (Netflix Sports and Tyler Dunne, Dec 25)
-- SEA: Seahawks RB Emanuel Wilson will be Seattle's feature back Christmas night vs the Rams, with Joe Mixon expected to be worked in alongside him, per Jay Glazer on FOX pregame via Adam Levitan and Underdog NFL. Separately on Seattle Sports pregame, GM John Schneider said Mixon's foot injury is similar to the avascular necrosis former 49ers RB Garrison Hearst dealt with, per Brady Henderson. (Jay Glazer, Adam Levitan and Brady Henderson, Dec 25)
-- SEA: Seahawks announced CB Nehemiah Pritchett will start at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive, per Corbin Smith. (Corbin Smith, Dec 25)
-- BUF: Bills TE Dawson Knox appeared to roll his right ankle late at Denver, had it taped up, and returned shortly after, per Banged Up Bills. No official injury designation has been issued. (Banged Up Bills, Dec 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

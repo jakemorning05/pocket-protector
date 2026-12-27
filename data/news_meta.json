@@ -481,8 +481,8 @@
    "seen": "2026-12-25"
   },
   "Maxx Crosby": {
-   "note": "Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.",
-   "seen": "2026-12-25"
+   "note": "Shoulder; inactive Sunday vs the Titans.",
+   "seen": "2026-12-27"
   },
   "Darnell Mooney": {
    "note": "Knee; did not practice Thursday.",
@@ -521,8 +521,8 @@
    "seen": "2026-12-24"
   },
   "Kyle Hamilton": {
-   "note": "Groin; questionable Sunday vs the Browns.",
-   "seen": "2026-12-25"
+   "note": "Groin; questionable to return Sunday vs the Browns.",
+   "seen": "2026-12-27"
   },
   "Marlon Humphrey": {
    "note": "Concussion; questionable Sunday vs the Browns.",
@@ -981,11 +981,19 @@
    "seen": "2026-12-27"
   },
   "Geno Smith": {
-   "note": "Knee; questionable to return Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
+   "note": "Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
    "seen": "2026-12-27"
   },
   "Bud Dupree": {
    "note": "Signed to the Bengals practice squad.",
+   "seen": "2026-12-27"
+  },
+  "Ronnie Stanley": {
+   "note": "Ankle; questionable to return Sunday vs the Browns.",
+   "seen": "2026-12-27"
+  },
+  "Jamel Dean": {
+   "note": "Quad; questionable to return Sunday vs the Panthers.",
    "seen": "2026-12-27"
   }
  }

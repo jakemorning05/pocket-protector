@@ -1,5 +1,21 @@
 {
- "asof": "Sun, Dec 27, 3:21 PM ET",
+ "asof": "Sun, Dec 27, 3:24 PM ET",
  "week": 16,
- "proposals": []
+ "proposals": [
+  {
+   "team": "NYJ",
+   "week": 16,
+   "game": "2026_16_NE_NYJ",
+   "out": "Geno Smith",
+   "qb": "C.Klubnik",
+   "name": "Cade Klubnik",
+   "through_week": 16,
+   "why": [
+    "news: listed out — Jets QB Geno Smith has been downgraded to out Sunday vs the Patriots, per Adam Schefter. He had been questionable to return with a knee injury, and rookie Cade Klubnik replaced him. (Adam Schefter, Dec 27)"
+   ],
+   "how": "the other QB with the most pass attempts this season (22)",
+   "source": "Auto-proposal Dec 27: Geno Smith — news: listed out — Jets QB Geno Smith has been downgraded to out Sunday vs the Patriots, per Adam Schefter. He had been questionable to return with a knee injury, and rookie Cade Klubnik replaced him. (Adam Schefter, Dec 27); Cade Klubnik is the other QB with the most pass attempts this season (22)",
+   "branch": "qb/nyj-wk16-cade-klubnik"
+  }
+ ]
 }
