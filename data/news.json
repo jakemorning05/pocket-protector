@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Dec 25, 8:18 PM ET",
+ "asof": "Sun, Dec 27, 12:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -242,7 +242,7 @@
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
   "Ollie Gordon II": "Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.",
-  "Tommy DeVito": "Chest; questionable Sunday at the Jets, though Tom Pelissero said earlier Friday he is expected to start.",
+  "Tommy DeVito": "Chest; active Sunday at the Jets.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
@@ -314,7 +314,7 @@
   "Omarr Norman-Lott": "Knee, illness; ruled out Sunday vs the 49ers.",
   "Chris Boswell": "Back; questionable Sunday vs the Panthers.",
   "Warren Brinson": "Groin; officially active Friday at Chicago for his 2026 season debut.",
-  "Rhamondre Stevenson": "Knee; questionable Sunday at the Jets.",
+  "Rhamondre Stevenson": "Knee; active Sunday at the Jets after being listed questionable.",
   "TreVeyon Henderson": "Illness; ruled out Sunday at the Jets.",
   "Darren Waller": "Knee; doubtful Sunday at Pittsburgh.",
   "Damien Lewis": "Ankle; no designation and will play Sunday at Pittsburgh.",
@@ -398,7 +398,7 @@
   "Wydett Williams Jr.": "Knee; questionable Sunday at New Orleans.",
   "Andrew Wingard": "Elbow; questionable Sunday at New Orleans.",
   "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
-  "Kyle Monangai": "Knee; preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.",
+  "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
   "LeQuint Allen": "Shoulder; ruled out Sunday at Dallas.",
   "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
@@ -412,6 +412,20 @@
   "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation."
  },
  "items": [
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears RB Kyle Monangai and the team are expecting him to miss 2-4 weeks with the knee injury, and the playoffs are in sight if he is on the early side of that timeline, per Jeremy Fowler. Earlier reporting said his ACL is intact and he has an MCL sprain.",
+   "src": "Jeremy Fowler, Dec 27",
+   "url": "https://x.com/JFowlerESPN/status/2137218353962094630"
+  },
+  {
+   "team": "NE",
+   "tag": "Active",
+   "text": "Patriots RB Rhamondre Stevenson is active Sunday at the Jets despite a knee injury after being listed questionable, and QB Tommy DeVito is active too, per Ian Rapoport and Adam Schefter. RB TreVeyon Henderson is out.",
+   "src": "Ian Rapoport and Adam Schefter, Dec 27",
+   "url": "https://x.com/RapSheet/status/2137208419262320647"
+  },
   {
    "team": "BUF",
    "tag": "Injury",
@@ -5636,6 +5650,15 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "pos": "RB",
+   "game": "2026_16_GB_CHI",
+   "status": "Knee, 2-4 weeks",
+   "note": "Bears expecting Monangai to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
+   "src": "Jeremy Fowler, Dec 27"
+  },
+  {
    "player": "Creed Humphrey",
    "team": "KC",
    "pos": "C",
@@ -5658,9 +5681,9 @@
    "team": "NE",
    "pos": "QB",
    "game": "2026_16_NE_NYJ",
-   "status": "Chest, questionable",
-   "note": "Questionable Sunday at the Jets. Earlier Friday, Tom Pelissero said he is expected to start.",
-   "src": "Patriots and Mike Garafolo, Dec 25"
+   "status": "Chest, active",
+   "note": "Active Sunday at the Jets.",
+   "src": "Adam Schefter, Dec 27"
   },
   {
    "player": "Drake Maye",
@@ -5712,9 +5735,9 @@
    "team": "NE",
    "pos": "RB",
    "game": "2026_16_NE_NYJ",
-   "status": "Knee, questionable",
-   "note": "Questionable Sunday at the Jets.",
-   "src": "Patriots and Mike Garafolo, Dec 25"
+   "status": "Knee, active",
+   "note": "Active Sunday at the Jets despite the knee after being listed questionable.",
+   "src": "Ian Rapoport and Adam Schefter, Dec 27"
   },
   {
    "player": "Darnell Mooney",
