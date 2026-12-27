@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 4:19 PM ET",
+ "asof": "Sun, Dec 27, 5:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -168,7 +168,8 @@
   "Shemar Stewart",
   "Maxx Crosby",
   "Geno Smith",
-  "Josh Sweat"
+  "Josh Sweat",
+  "Taron Johnson"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -375,9 +376,33 @@
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
   "Bud Dupree": "Signed to the Bengals practice squad.",
   "Ronnie Stanley": "Ankle; questionable to return Sunday vs the Browns.",
-  "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns."
+  "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
+  "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
+  "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
+  "Taron Johnson": "Concussion; out Sunday vs the Titans."
  },
  "items": [
+  {
+   "team": "PIT",
+   "tag": "QB",
+   "text": "Steelers rookie QB Drew Allar will start next week at Tennessee, coach Mike McCarthy announced, per Tom Pelissero and Ian Rapoport. Allar relieved Will Howard, who threw four interceptions in his first NFL start. Rapoport noted the fourth quarterback Pittsburgh began the season with will now get a start.",
+   "src": "Tom Pelissero and Ian Rapoport, Dec 27",
+   "url": "https://x.com/TomPelissero/status/2137309117941452997"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns DT Maliek Collins has an Achilles injury, coach Todd Monken said, and the team does not know the severity yet, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 27",
+   "url": "https://x.com/MikeGarafolo/status/2137307757669761047"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders CB Taron Johnson (concussion) is out Sunday vs the Titans, per the team.",
+   "src": "Las Vegas Raiders, Dec 27",
+   "url": "https://x.com/Raiders/status/2137307639180824768"
+  },
   {
    "team": "NYJ",
    "tag": "Injury",
@@ -5720,6 +5745,33 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Drew Allar",
+   "team": "PIT",
+   "pos": "QB",
+   "game": "2026_16_CAR_PIT",
+   "status": "Will start next week at Tennessee",
+   "note": "Will start next week at Tennessee, coach Mike McCarthy announced. Relieved Will Howard on Sunday.",
+   "src": "Tom Pelissero and Ian Rapoport, Dec 27"
+  },
+  {
+   "player": "Maliek Collins",
+   "team": "CLE",
+   "pos": "DT",
+   "game": "2026_16_CLE_BAL",
+   "status": "Achilles, severity TBD",
+   "note": "Has an Achilles injury, per Todd Monken. Severity unknown.",
+   "src": "Mike Garafolo, Dec 27"
+  },
+  {
+   "player": "Taron Johnson",
+   "team": "LV",
+   "pos": "CB",
+   "game": "2026_16_TEN_LV",
+   "status": "Concussion, out",
+   "note": "Out Sunday vs the Titans with a concussion.",
+   "src": "Las Vegas Raiders, Dec 27"
+  },
   {
    "player": "Kaimon Rucker",
    "team": "BAL",
