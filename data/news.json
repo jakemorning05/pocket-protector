@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 3:16 PM ET",
+ "asof": "Sun, Dec 27, 4:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -167,7 +167,8 @@
   "Camden Brown",
   "Shemar Stewart",
   "Maxx Crosby",
-  "Geno Smith"
+  "Geno Smith",
+  "Josh Sweat"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -415,12 +416,51 @@
   "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
-  "Geno Smith": "Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
+  "Geno Smith": "Likely MCL, per Aaron Glenn; ruled out Sunday vs the Patriots. Team will wait to see more. Rookie Cade Klubnik replaced him.",
   "Bud Dupree": "Signed to the Bengals practice squad.",
   "Ronnie Stanley": "Ankle; questionable to return Sunday vs the Browns.",
-  "Jamel Dean": "Quad; questionable to return Sunday vs the Panthers."
+  "Jamel Dean": "Quad; questionable to return Sunday vs the Panthers.",
+  "Josh Sweat": "Foot; ruled out Sunday at the Saints.",
+  "Teair Tart": "Hamstring; questionable to return Sunday at Miami.",
+  "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
+  "Cory Durden": "Chest; questionable to return Sunday at the Jets."
  },
  "items": [
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets QB Geno Smith's injury is likely an MCL, coach Aaron Glenn said, but the team will wait to see more, per Zack Rosenblatt and Rich Cimini. Geno was ruled out Sunday vs the Patriots, and rookie Cade Klubnik replaced him.",
+   "src": "Zack Rosenblatt and Rich Cimini, Dec 27",
+   "url": "https://x.com/ZackBlatt/status/2137295895683092668"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals OLB Josh Sweat (foot) has been ruled out Sunday at the Saints, per the team.",
+   "src": "Arizona Cardinals, Dec 27",
+   "url": "https://x.com/AZCardinals/status/2137289761517863263"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots DT Cory Durden (chest) is questionable to return Sunday at the Jets, per Doug Kyed.",
+   "src": "Doug Kyed, Dec 27",
+   "url": "https://x.com/DougKyed/status/2137289630756356231"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens LB Kaimon Rucker is being evaluated for a concussion Sunday vs the Browns, per the team.",
+   "src": "Baltimore Ravens, Dec 27",
+   "url": "https://x.com/Ravens/status/2137285365962883387"
+  },
+  {
+   "team": "LAC",
+   "tag": "Injury",
+   "text": "Chargers DT Teair Tart (hamstring) is questionable to return Sunday at Miami, per the team.",
+   "src": "Los Angeles Chargers, Dec 27",
+   "url": "https://x.com/chargers/status/2137284736141898076"
+  },
   {
    "team": "BAL",
    "tag": "Injury",
@@ -5729,6 +5769,42 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Josh Sweat",
+   "team": "ARI",
+   "pos": "OLB",
+   "game": "2026_16_ARI_NO",
+   "status": "Foot, out",
+   "note": "Ruled out Sunday at the Saints with a foot injury.",
+   "src": "Arizona Cardinals, Dec 27"
+  },
+  {
+   "player": "Cory Durden",
+   "team": "NE",
+   "pos": "DT",
+   "game": "2026_16_NE_NYJ",
+   "status": "Chest, questionable to return",
+   "note": "Questionable to return Sunday at the Jets with a chest injury.",
+   "src": "Doug Kyed, Dec 27"
+  },
+  {
+   "player": "Kaimon Rucker",
+   "team": "BAL",
+   "pos": "LB",
+   "game": "2026_16_CLE_BAL",
+   "status": "Concussion evaluation",
+   "note": "Being evaluated for a concussion Sunday vs the Browns.",
+   "src": "Baltimore Ravens, Dec 27"
+  },
+  {
+   "player": "Teair Tart",
+   "team": "LAC",
+   "pos": "DT",
+   "game": "2026_16_LAC_MIA",
+   "status": "Hamstring, questionable to return",
+   "note": "Questionable to return Sunday at Miami with a hamstring injury.",
+   "src": "Los Angeles Chargers, Dec 27"
+  },
+  {
    "player": "Ronnie Stanley",
    "team": "BAL",
    "pos": "LT",
@@ -5760,9 +5836,9 @@
    "team": "NYJ",
    "pos": "QB",
    "game": "2026_16_NE_NYJ",
-   "status": "Knee, out",
-   "note": "Downgraded to out Sunday vs the Patriots after a knee injury. Rookie Cade Klubnik replaced him.",
-   "src": "Adam Schefter, Dec 27"
+   "status": "Likely MCL, out",
+   "note": "Injury is likely an MCL, per Aaron Glenn, but the team will wait to see more. Ruled out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
+   "src": "Zack Rosenblatt and Rich Cimini, Dec 27"
   },
   {
    "player": "Creed Humphrey",
