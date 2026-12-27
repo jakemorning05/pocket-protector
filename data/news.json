@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 12:15 PM ET",
+ "asof": "Sun, Dec 27, 1:18 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -164,7 +164,8 @@
   "Jeremy Chinn",
   "LeQuint Allen",
   "Zach Durfee",
-  "Camden Brown"
+  "Camden Brown",
+  "Shemar Stewart"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -409,9 +410,25 @@
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
   "Dalton Kincaid": "Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
-  "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation."
+  "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
+  "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
+  "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer."
  },
  "items": [
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals EDGE Shemar Stewart, who left Saturday's game with a knee injury, is considered week-to-week and will miss Thursday night, per Ian Rapoport. He will not need surgery, and the hope is he is back for the playoffs.",
+   "src": "Ian Rapoport, Dec 27",
+   "url": "https://x.com/RapSheet/status/2137249038458347654"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals RB Jeremiyah Love (ankle) will take about half the snaps in Week 16 at New Orleans, per Jay Glazer via Underdog NFL. He was already expected to play on a snap count.",
+   "src": "Jay Glazer and Underdog NFL, Dec 27",
+   "url": "https://x.com/UnderdogNFL/status/2137245111813562503"
+  },
   {
    "team": "CHI",
    "tag": "Injury",
@@ -5650,6 +5667,15 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Shemar Stewart",
+   "team": "CIN",
+   "pos": "EDGE",
+   "game": "2026_16_CIN_IND",
+   "status": "Knee, week-to-week",
+   "note": "Week-to-week after leaving Saturday's game with a knee injury. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
+   "src": "Ian Rapoport, Dec 27"
+  },
+  {
    "player": "Creed Humphrey",
    "team": "KC",
    "pos": "C",
@@ -5762,9 +5788,9 @@
    "team": "ARI",
    "pos": "RB",
    "game": "2026_16_ARI_NO",
-   "status": "Full Friday, playing on a snap count",
-   "note": "Full participant Friday, first time since his Week 8 ankle injury. Still expected to play Sunday at New Orleans on a snap count.",
-   "src": "Theo Mackie, Dec 25"
+   "status": "Ankle, about half the snaps",
+   "note": "Expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
+   "src": "Jay Glazer and Underdog NFL, Dec 27"
   },
   {
    "player": "Wan'Dale Robinson",
