@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 2:16 PM ET",
+ "asof": "Sun, Dec 27, 3:16 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -165,7 +165,9 @@
   "LeQuint Allen",
   "Zach Durfee",
   "Camden Brown",
-  "Shemar Stewart"
+  "Shemar Stewart",
+  "Maxx Crosby",
+  "Geno Smith"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -288,7 +290,7 @@
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; ruled out Sunday at the Jets.",
-  "Maxx Crosby": "Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.",
+  "Maxx Crosby": "Shoulder; inactive Sunday vs the Titans.",
   "Darnell Mooney": "Knee; did not practice Thursday.",
   "Deonte Banks": "Concussion; did not practice Thursday.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
@@ -298,7 +300,7 @@
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
   "Travis Hunter": "Thumb; questionable Sunday at Dallas after an estimated limited Friday.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
-  "Kyle Hamilton": "Groin; questionable Sunday vs the Browns.",
+  "Kyle Hamilton": "Groin; questionable to return Sunday vs the Browns.",
   "Marlon Humphrey": "Concussion; questionable Sunday vs the Browns.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
@@ -413,10 +415,47 @@
   "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
-  "Geno Smith": "Knee; questionable to return Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
-  "Bud Dupree": "Signed to the Bengals practice squad."
+  "Geno Smith": "Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
+  "Bud Dupree": "Signed to the Bengals practice squad.",
+  "Ronnie Stanley": "Ankle; questionable to return Sunday vs the Browns.",
+  "Jamel Dean": "Quad; questionable to return Sunday vs the Panthers."
  },
  "items": [
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens S Kyle Hamilton (groin) is questionable to return Sunday vs the Browns, per the team.",
+   "src": "Baltimore Ravens, Dec 27",
+   "url": "https://x.com/Ravens/status/2137279872217059364"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers CB Jamel Dean has a quad injury and is questionable to return Sunday vs the Panthers, per Alan Saunders. Asante Samuel Jr. has been in.",
+   "src": "Alan Saunders, Dec 27",
+   "url": "https://x.com/ASaunders_PGH/status/2137279311690248196"
+  },
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens LT Ronnie Stanley is questionable to return Sunday vs the Browns with an ankle injury, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 27",
+   "url": "https://x.com/MikeGarafolo/status/2137275135543431561"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets QB Geno Smith has been downgraded to out Sunday vs the Patriots, per Adam Schefter. He had been questionable to return with a knee injury, and rookie Cade Klubnik replaced him.",
+   "src": "Adam Schefter, Dec 27",
+   "url": "https://x.com/AdamSchefter/status/2137273786147750397"
+  },
+  {
+   "team": "LV",
+   "tag": "Inactive",
+   "text": "Raiders DE Maxx Crosby is inactive Sunday vs the Titans, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 27",
+   "url": "https://x.com/AdamSchefter/status/2137271270798487837"
+  },
   {
    "team": "NYJ",
    "tag": "Injury",
@@ -5690,6 +5729,24 @@
  "injury_week": 16,
  "watch": [
   {
+   "player": "Ronnie Stanley",
+   "team": "BAL",
+   "pos": "LT",
+   "game": "2026_16_CLE_BAL",
+   "status": "Ankle, questionable to return",
+   "note": "Questionable to return Sunday vs the Browns with an ankle injury.",
+   "src": "Mike Garafolo, Dec 27"
+  },
+  {
+   "player": "Jamel Dean",
+   "team": "PIT",
+   "pos": "CB",
+   "game": "2026_16_CAR_PIT",
+   "status": "Quad, questionable to return",
+   "note": "Questionable to return Sunday vs the Panthers with a quad injury. Asante Samuel Jr. has been in.",
+   "src": "Alan Saunders, Dec 27"
+  },
+  {
    "player": "Damien Lewis",
    "team": "CAR",
    "pos": "LG",
@@ -5703,9 +5760,9 @@
    "team": "NYJ",
    "pos": "QB",
    "game": "2026_16_NE_NYJ",
-   "status": "Knee, questionable to return",
-   "note": "Questionable to return Sunday vs the Patriots with a knee injury. Rookie Cade Klubnik replaced him and is 8-for-9 for 96 yards and a touchdown.",
-   "src": "Adam Schefter and Mike Garafolo, Dec 27"
+   "status": "Knee, out",
+   "note": "Downgraded to out Sunday vs the Patriots after a knee injury. Rookie Cade Klubnik replaced him.",
+   "src": "Adam Schefter, Dec 27"
   },
   {
    "player": "Creed Humphrey",
@@ -5757,18 +5814,18 @@
    "team": "LV",
    "pos": "DE",
    "game": "2026_16_TEN_LV",
-   "status": "Shoulder, questionable",
-   "note": "Questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.",
-   "src": "Levi Edwards and Sam Gordon, Dec 25"
+   "status": "Shoulder, inactive",
+   "note": "Inactive Sunday vs the Titans.",
+   "src": "Adam Schefter, Dec 27"
   },
   {
    "player": "Kyle Hamilton",
    "team": "BAL",
    "pos": "S",
    "game": "2026_16_CLE_BAL",
-   "status": "Groin, questionable",
-   "note": "Questionable Sunday vs the Browns.",
-   "src": "Ravens, Jonas Shaffer and Jeff Zrebiec, Dec 25"
+   "status": "Groin, questionable to return",
+   "note": "Questionable to return Sunday vs the Browns with a groin injury.",
+   "src": "Baltimore Ravens, Dec 27"
   },
   {
    "player": "Tre' Harris",
