@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 27, 5:13 PM ET)
+# Model briefing (updated Sun, Dec 27, 6:14 PM ET)
 
 - Picking winners this season: 164-70. Betting favorites on the same games: 160-74.
 - Prop test vs. Kalshi (since Week 9): 154-152, -0.95 units at one contract each.
@@ -7,8 +7,8 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 55% | 56% | +1.8 | -2.5 | 47.5 | 52.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 47% | +1.5 | +1.5 | 48.3 | 47.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 52% | 56% | +0.6 | -2.5 | 47.5 | 52.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 47% | +1.5 | +1.5 | 47.9 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 39% | -3.1 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
@@ -271,9 +271,15 @@
 - Drew Allar: Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
 - Taron Johnson: Concussion; out Sunday vs the Titans.
+- Mike Washington Jr.: Concussion; out Sunday vs the Titans.
+- Tyler Linderbaum: Elbow; out Sunday vs the Titans.
+- Ian Thomas: Head; out Sunday vs the Titans.
 
 ## Recent headlines
 
+- LV: Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
+- LV: Raiders C Tyler Linderbaum (elbow) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
+- LV: Raiders RB Mike Washington Jr. (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 - PIT: Steelers rookie QB Drew Allar will start next week at Tennessee, coach Mike McCarthy announced, per Tom Pelissero and Ian Rapoport. Allar relieved Will Howard, who threw four interceptions in his first NFL start. Rapoport noted the fourth quarterback Pittsburgh began the season with will now get a start. (Tom Pelissero and Ian Rapoport, Dec 27)
 - CLE: Browns DT Maliek Collins has an Achilles injury, coach Todd Monken said, and the team does not know the severity yet, per Mike Garafolo. (Mike Garafolo, Dec 27)
 - LV: Raiders CB Taron Johnson (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
@@ -283,9 +289,6 @@
 - BAL: Ravens LB Kaimon Rucker is being evaluated for a concussion Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
 - LAC: Chargers DT Teair Tart (hamstring) is questionable to return Sunday at Miami, per the team. (Los Angeles Chargers, Dec 27)
 - BAL: Ravens S Kyle Hamilton (groin) is questionable to return Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
-- PIT: Steelers CB Jamel Dean has a quad injury and is questionable to return Sunday vs the Panthers, per Alan Saunders. Asante Samuel Jr. has been in. (Alan Saunders, Dec 27)
-- BAL: Ravens LT Ronnie Stanley is questionable to return Sunday vs the Browns with an ankle injury, per Mike Garafolo. (Mike Garafolo, Dec 27)
-- NYJ: Jets QB Geno Smith has been downgraded to out Sunday vs the Patriots, per Adam Schefter. He had been questionable to return with a knee injury, and rookie Cade Klubnik replaced him. (Adam Schefter, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
