@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 27, 1:18 PM ET)
+# Model briefing (updated Sun, Dec 27, 2:16 PM ET)
 
 - Picking winners this season: 158-70. Betting favorites on the same games: 154-74.
 - Prop test vs. Kalshi (since Week 9): 142-147, -4.67 units at one contract each.
@@ -8,13 +8,13 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 72% | 76% | +7.5 | -7.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 39% | -3.0 | +3.0 | 42.2 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 58% | +5.8 | -3.0 | 39.6 | 42.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 43.7 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.1 | 41.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 39% | -3.0 | +3.0 | 42.0 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 58% | +5.8 | -3.0 | 39.5 | 42.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 44.0 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.2 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 40.5 |
 | TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 59% | +3.0 | -3.0 | 47.5 | 52.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 48.0 | 47.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 47.8 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
@@ -321,7 +321,7 @@
 - Rhamondre Stevenson: Knee; active Sunday at the Jets after being listed questionable.
 - TreVeyon Henderson: Illness; ruled out Sunday at the Jets.
 - Darren Waller: Knee; doubtful Sunday at Pittsburgh.
-- Damien Lewis: Ankle; no designation and will play Sunday at Pittsburgh.
+- Damien Lewis: Knee; questionable to return Sunday at Pittsburgh.
 - Jalen Coker: Quad; questionable Sunday at Pittsburgh.
 - Akeem Davis-Gaither: Knee; activated from injured reserve ahead of Saturday vs the Bengals.
 - Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
@@ -416,9 +416,14 @@
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
+- Geno Smith: Knee; questionable to return Sunday vs the Patriots. Rookie Cade Klubnik replaced him.
+- Bud Dupree: Signed to the Bengals practice squad.
 
 ## Recent headlines
 
+- NYJ: Jets QB Geno Smith is questionable to return Sunday vs the Patriots with a knee injury, and rookie QB Cade Klubnik replaced him, per Adam Schefter. Klubnik is 8-for-9 for 96 yards and a touchdown in relief, per Mike Garafolo. (Adam Schefter and Mike Garafolo, Dec 27)
+- CAR: Panthers LG Damien Lewis is questionable to return Sunday at Pittsburgh with a knee injury, per Mike Kaye. (Mike Kaye, Dec 27)
+- CIN: Bengals signed veteran DE Bud Dupree to the practice squad, per Adam Schefter. (Adam Schefter, Dec 27)
 - CIN: Bengals EDGE Shemar Stewart, who left Saturday's game with a knee injury, is considered week-to-week and will miss Thursday night, per Ian Rapoport. He will not need surgery, and the hope is he is back for the playoffs. (Ian Rapoport, Dec 27)
 - ARI: Cardinals RB Jeremiyah Love (ankle) will take about half the snaps in Week 16 at New Orleans, per Jay Glazer via Underdog NFL. He was already expected to play on a snap count. (Jay Glazer and Underdog NFL, Dec 27)
 - CHI: Bears RB Kyle Monangai and the team are expecting him to miss 2-4 weeks with the knee injury, and the playoffs are in sight if he is on the early side of that timeline, per Jeremy Fowler. Earlier reporting said his ACL is intact and he has an MCL sprain. (Jeremy Fowler, Dec 27)
@@ -428,9 +433,6 @@
 - SEA: Seahawks RB Emanuel Wilson will be Seattle's feature back Christmas night vs the Rams, with Joe Mixon expected to be worked in alongside him, per Jay Glazer on FOX pregame via Adam Levitan and Underdog NFL. Separately on Seattle Sports pregame, GM John Schneider said Mixon's foot injury is similar to the avascular necrosis former 49ers RB Garrison Hearst dealt with, per Brady Henderson. (Jay Glazer, Adam Levitan and Brady Henderson, Dec 25)
 - SEA: Seahawks announced CB Nehemiah Pritchett will start at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive, per Corbin Smith. (Corbin Smith, Dec 25)
 - BUF: Bills TE Dawson Knox appeared to roll his right ankle late at Denver, had it taped up, and returned shortly after, per Banged Up Bills. No official injury designation has been issued. (Banged Up Bills, Dec 25)
-- LV: Raiders final Week 16 report vs the Titans: EDGE Maxx Crosby (shoulder) is questionable, and coach Klint Kubiak said they have another 48 hours to get him ready and that he has made strides. TE Michael Mayer (knee) and S Jeremy Chinn (back) will not play Sunday, per Levi Edwards and Sam Gordon. (Levi Edwards and Sam Gordon, Dec 25)
-- JAX: Jaguars final Week 16 report at Dallas: CB/WR Travis Hunter (thumb) is questionable after an estimated limited Friday, his first practice listing since missing Wednesday and Thursday. RB LeQuint Allen (shoulder) and DE Zach Durfee (oblique) are out, and G Daniel Faalele (ankle) is questionable, per Michael DiRocco and Mia O'Brien. Friday's practice report is an estimate because the team did not practice. (Michael DiRocco and Mia O'Brien, Dec 25)
-- DAL: Cowboys final Week 16 report vs the Jaguars: WR Camden Brown (collarbone) is out. RB Tyler Goodson (knee) and DT Otito Ogbonnia (ankle) are questionable. CBs Cobie Durant (concussion) and Shavon Revel (finger, ribs) have no game status designation, per Tommy Yarrish and the official report. (Tommy Yarrish, Dec 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
