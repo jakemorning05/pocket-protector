@@ -3400,5 +3400,167 @@
   "name": "Cory Durden",
   "why": "game-status note; NE has played since (2026_16_NE_NYJ)",
   "source": "Chest; questionable to return Sunday at the Jets."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "PIT",
+  "name": "Drew Allar",
+  "why": "2026_16_CAR_PIT is final",
+  "source": "Tom Pelissero and Ian Rapoport, Dec 27"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "CLE",
+  "name": "Maliek Collins",
+  "why": "2026_16_CLE_BAL is final",
+  "source": "Mike Garafolo, Dec 27"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Kaimon Rucker",
+  "why": "2026_16_CLE_BAL is final",
+  "source": "Baltimore Ravens, Dec 27"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Ronnie Stanley",
+  "why": "2026_16_CLE_BAL is final",
+  "source": "Mike Garafolo, Dec 27"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "BAL",
+  "name": "Kyle Hamilton",
+  "why": "2026_16_CLE_BAL is final",
+  "source": "Baltimore Ravens, Dec 27"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "CLE",
+  "name": "Quinshon Judkins",
+  "why": "2026_16_CLE_BAL is final",
+  "source": "Sleeper NFL and Underdog NFL, Dec 25"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Quinshon Judkins",
+  "why": "game-status note; CLE has played since (2026_16_CLE_BAL)",
+  "source": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Roger Rosengarten",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Out of the concussion protocol and at practice."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Kyle Hamilton",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Groin; questionable to return Sunday vs the Browns."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Marlon Humphrey",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Concussion; questionable Sunday vs the Browns."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Nate Wiggins",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Concussion; doubtful Sunday vs the Browns."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Keondre Jackson",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Foot; downgraded from limited to did not practice Thursday."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Jaylinn Hawkins",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Back; downgraded from full to limited Thursday."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Tyson Campbell",
+  "why": "game-status note; CLE has played since (2026_16_CLE_BAL)",
+  "source": "Ruled out Sunday at Baltimore."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Mike Hall Jr.",
+  "why": "game-status note; CLE has played since (2026_16_CLE_BAL)",
+  "source": "Ruled out Sunday at Baltimore."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Tytus Howard",
+  "why": "game-status note; CLE has played since (2026_16_CLE_BAL)",
+  "source": "Knee; questionable Sunday at Baltimore."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "CLE",
+  "name": "Quincy Williams",
+  "why": "game-status note; CLE has played since (2026_16_CLE_BAL)",
+  "source": "Concussion; questionable Sunday at Baltimore."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "BAL",
+  "name": "Ronnie Stanley",
+  "why": "game-status note; BAL has played since (2026_16_CLE_BAL)",
+  "source": "Ankle; questionable to return Sunday vs the Browns."
  }
 ]

@@ -263,7 +263,6 @@
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
-  "Quinshon Judkins": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
   "Carnell Tate": "Ruled out Sunday at the Raiders.",
   "Trevor Lawrence": "Cleared the concussion protocol; will start Sunday night at Dallas.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
@@ -277,7 +276,6 @@
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Creed Humphrey": "Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.",
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
-  "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Maxx Crosby": "Shoulder; inactive Sunday vs the Titans.",
   "Darnell Mooney": "Knee; did not practice Thursday.",
   "Deonte Banks": "Concussion; did not practice Thursday.",
@@ -288,8 +286,6 @@
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
   "Travis Hunter": "Thumb; questionable Sunday at Dallas after an estimated limited Friday.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
-  "Kyle Hamilton": "Groin; questionable to return Sunday vs the Browns.",
-  "Marlon Humphrey": "Concussion; questionable Sunday vs the Browns.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "L'Jarius Sneed": "Limited in practice Thursday.",
@@ -320,10 +316,7 @@
   "Michael Mayer": "Knee; ruled out Sunday vs the Titans.",
   "Jeremy Chinn": "Back; ruled out Sunday vs the Titans.",
   "Adam Butler": "Illness; added to Thursday's report as a did not practice.",
-  "Nate Wiggins": "Concussion; doubtful Sunday vs the Browns.",
   "Mike Green": "Foot; out Sunday vs the Browns.",
-  "Keondre Jackson": "Foot; downgraded from limited to did not practice Thursday.",
-  "Jaylinn Hawkins": "Back; downgraded from full to limited Thursday.",
   "Sione Vaki": "Concussion; full participant in practice Thursday.",
   "Devin Cochran": "Knee (partial meniscus tear); limited in practice Thursday.",
   "Aaron Brewer": "Illness; added to Thursday's report as a full participant.",
@@ -343,10 +336,6 @@
   "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
   "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
   "Malcolm Roach": "Illness; active Christmas Day vs Buffalo.",
-  "Tyson Campbell": "Ruled out Sunday at Baltimore.",
-  "Mike Hall Jr.": "Ruled out Sunday at Baltimore.",
-  "Tytus Howard": "Knee; questionable Sunday at Baltimore.",
-  "Quincy Williams": "Concussion; questionable Sunday at Baltimore.",
   "Truman Jones": "Ruled out Sunday at the Raiders.",
   "Deommodore Lenoir": "Knee; ruled out Sunday at Kansas City.",
   "Dom Puni": "Knee; ruled out Sunday at Kansas City.",
@@ -375,7 +364,6 @@
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
   "Bud Dupree": "Signed to the Bengals practice squad.",
-  "Ronnie Stanley": "Ankle; questionable to return Sunday vs the Browns.",
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
   "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
@@ -5746,24 +5734,6 @@
  "injury_week": 16,
  "watch": [
   {
-   "player": "Drew Allar",
-   "team": "PIT",
-   "pos": "QB",
-   "game": "2026_16_CAR_PIT",
-   "status": "Will start next week at Tennessee",
-   "note": "Will start next week at Tennessee, coach Mike McCarthy announced. Relieved Will Howard on Sunday.",
-   "src": "Tom Pelissero and Ian Rapoport, Dec 27"
-  },
-  {
-   "player": "Maliek Collins",
-   "team": "CLE",
-   "pos": "DT",
-   "game": "2026_16_CLE_BAL",
-   "status": "Achilles, severity TBD",
-   "note": "Has an Achilles injury, per Todd Monken. Severity unknown.",
-   "src": "Mike Garafolo, Dec 27"
-  },
-  {
    "player": "Taron Johnson",
    "team": "LV",
    "pos": "CB",
@@ -5771,24 +5741,6 @@
    "status": "Concussion, out",
    "note": "Out Sunday vs the Titans with a concussion.",
    "src": "Las Vegas Raiders, Dec 27"
-  },
-  {
-   "player": "Kaimon Rucker",
-   "team": "BAL",
-   "pos": "LB",
-   "game": "2026_16_CLE_BAL",
-   "status": "Concussion evaluation",
-   "note": "Being evaluated for a concussion Sunday vs the Browns.",
-   "src": "Baltimore Ravens, Dec 27"
-  },
-  {
-   "player": "Ronnie Stanley",
-   "team": "BAL",
-   "pos": "LT",
-   "game": "2026_16_CLE_BAL",
-   "status": "Ankle, questionable to return",
-   "note": "Questionable to return Sunday vs the Browns with an ankle injury.",
-   "src": "Mike Garafolo, Dec 27"
   },
   {
    "player": "Creed Humphrey",
@@ -5827,15 +5779,6 @@
    "src": "Adam Schefter, Dec 27"
   },
   {
-   "player": "Kyle Hamilton",
-   "team": "BAL",
-   "pos": "S",
-   "game": "2026_16_CLE_BAL",
-   "status": "Groin, questionable to return",
-   "note": "Questionable to return Sunday vs the Browns with a groin injury.",
-   "src": "Baltimore Ravens, Dec 27"
-  },
-  {
    "player": "Darnell Mooney",
    "team": "NYG",
    "pos": "WR",
@@ -5861,15 +5804,6 @@
    "status": "Rib, limited Friday",
    "note": "Limited participant Friday ahead of Monday night vs the Giants.",
    "src": "Underdog NFL, Dec 25"
-  },
-  {
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "pos": "RB",
-   "game": "2026_16_CLE_BAL",
-   "status": "Cleared, will play Sunday",
-   "note": "Cleared the concussion protocol and will play Sunday at Baltimore.",
-   "src": "Sleeper NFL and Underdog NFL, Dec 25"
   },
   {
    "player": "Carnell Tate",

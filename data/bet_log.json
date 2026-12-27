@@ -3224,9 +3224,9 @@
   "p": 0.617,
   "ev": 0.178,
   "logged": "Dec 15, 6:29 PM ET",
-  "close": null,
-  "clv": null,
-  "result": null,
+  "close": 3.0,
+  "clv": 0.5,
+  "result": "win",
   "conf": 0.518
  },
  {

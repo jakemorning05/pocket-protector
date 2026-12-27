@@ -364,10 +364,6 @@
    "note": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
    "seen": "2026-12-22"
   },
-  "Quinshon Judkins": {
-   "note": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
-   "seen": "2026-12-25"
-  },
   "Carnell Tate": {
    "note": "Ruled out Sunday at the Raiders.",
    "seen": "2026-12-25"
@@ -420,10 +416,6 @@
    "note": "Quad; no injury designation Friday vs the Bears, good to go.",
    "seen": "2026-12-24"
   },
-  "Roger Rosengarten": {
-   "note": "Out of the concussion protocol and at practice.",
-   "seen": "2026-12-23"
-  },
   "Maxx Crosby": {
    "note": "Shoulder; inactive Sunday vs the Titans.",
    "seen": "2026-12-27"
@@ -463,14 +455,6 @@
   "Josh Jacobs": {
    "note": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
    "seen": "2026-12-24"
-  },
-  "Kyle Hamilton": {
-   "note": "Groin; questionable to return Sunday vs the Browns.",
-   "seen": "2026-12-27"
-  },
-  "Marlon Humphrey": {
-   "note": "Concussion; questionable Sunday vs the Browns.",
-   "seen": "2026-12-25"
   },
   "Cade Mays": {
    "note": "Ankle, on IR; Campbell does not expect him to play again this season.",
@@ -592,21 +576,9 @@
    "note": "Illness; added to Thursday's report as a did not practice.",
    "seen": "2026-12-24"
   },
-  "Nate Wiggins": {
-   "note": "Concussion; doubtful Sunday vs the Browns.",
-   "seen": "2026-12-25"
-  },
   "Mike Green": {
    "note": "Foot; out Sunday vs the Browns.",
    "seen": "2026-12-25"
-  },
-  "Keondre Jackson": {
-   "note": "Foot; downgraded from limited to did not practice Thursday.",
-   "seen": "2026-12-24"
-  },
-  "Jaylinn Hawkins": {
-   "note": "Back; downgraded from full to limited Thursday.",
-   "seen": "2026-12-24"
   },
   "Sione Vaki": {
    "note": "Concussion; full participant in practice Thursday.",
@@ -682,22 +654,6 @@
   },
   "Malcolm Roach": {
    "note": "Illness; active Christmas Day vs Buffalo.",
-   "seen": "2026-12-25"
-  },
-  "Tyson Campbell": {
-   "note": "Ruled out Sunday at Baltimore.",
-   "seen": "2026-12-25"
-  },
-  "Mike Hall Jr.": {
-   "note": "Ruled out Sunday at Baltimore.",
-   "seen": "2026-12-25"
-  },
-  "Tytus Howard": {
-   "note": "Knee; questionable Sunday at Baltimore.",
-   "seen": "2026-12-25"
-  },
-  "Quincy Williams": {
-   "note": "Concussion; questionable Sunday at Baltimore.",
    "seen": "2026-12-25"
   },
   "Truman Jones": {
@@ -812,12 +768,20 @@
    "note": "Signed to the Bengals practice squad.",
    "seen": "2026-12-27"
   },
-  "Ronnie Stanley": {
-   "note": "Ankle; questionable to return Sunday vs the Browns.",
-   "seen": "2026-12-27"
-  },
   "Kaimon Rucker": {
    "note": "Being evaluated for a concussion Sunday vs the Browns.",
+   "seen": "2026-12-27"
+  },
+  "Drew Allar": {
+   "note": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
+   "seen": "2026-12-27"
+  },
+  "Maliek Collins": {
+   "note": "Achilles; severity unknown, per Todd Monken.",
+   "seen": "2026-12-27"
+  },
+  "Taron Johnson": {
+   "note": "Concussion; out Sunday vs the Titans.",
    "seen": "2026-12-27"
   }
  }
