@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Dec 25, 8:18 PM ET)
+# Model briefing (updated Sun, Dec 27, 12:15 PM ET)
 
 - Picking winners this season: 158-70. Betting favorites on the same games: 154-74.
 - Prop test vs. Kalshi (since Week 9): 142-147, -4.67 units at one contract each.
@@ -7,15 +7,15 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 71% | 74% | +7.0 | -7.0 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 42% | 42% | -2.5 | +2.5 | 42.2 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 59% | +5.8 | -3.0 | 39.7 | 42.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 34% | -4.7 | +4.5 | 42.6 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 56% | +3.5 | -2.5 | 42.7 | 40.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 38% | -3.3 | +3.5 | 47.7 | 40.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 58% | +3.0 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 48.1 | 46.5 |
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 55.5 |
+| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 72% | 75% | +7.5 | -7.5 | 44.4 | 44.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 39% | -3.0 | +3.0 | 42.1 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 59% | +5.8 | -3.0 | 39.4 | 42.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 34% | -4.7 | +4.5 | 43.3 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 56% | +3.5 | -2.5 | 43.2 | 41.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 40.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 59% | +3.0 | -3.0 | 47.5 | 51.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 42% | +1.5 | +2.5 | 47.9 | 47.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 39% | -3.1 | +3.0 | 52.9 | 55.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -246,7 +246,7 @@
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
 - Ollie Gordon II: Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
-- Tommy DeVito: Chest; questionable Sunday at the Jets, though Tom Pelissero said earlier Friday he is expected to start.
+- Tommy DeVito: Chest; active Sunday at the Jets.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
@@ -318,7 +318,7 @@
 - Omarr Norman-Lott: Knee, illness; ruled out Sunday vs the 49ers.
 - Chris Boswell: Back; questionable Sunday vs the Panthers.
 - Warren Brinson: Groin; officially active Friday at Chicago for his 2026 season debut.
-- Rhamondre Stevenson: Knee; questionable Sunday at the Jets.
+- Rhamondre Stevenson: Knee; active Sunday at the Jets after being listed questionable.
 - TreVeyon Henderson: Illness; ruled out Sunday at the Jets.
 - Darren Waller: Knee; doubtful Sunday at Pittsburgh.
 - Damien Lewis: Ankle; no designation and will play Sunday at Pittsburgh.
@@ -402,7 +402,7 @@
 - Wydett Williams Jr.: Knee; questionable Sunday at New Orleans.
 - Andrew Wingard: Elbow; questionable Sunday at New Orleans.
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
-- Kyle Monangai: Knee; preliminary tests suggest the ACL is intact, with concern about the meniscus and MCL. MRI Saturday morning.
+- Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - LeQuint Allen: Shoulder; ruled out Sunday at Dallas.
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
@@ -417,6 +417,8 @@
 
 ## Recent headlines
 
+- CHI: Bears RB Kyle Monangai and the team are expecting him to miss 2-4 weeks with the knee injury, and the playoffs are in sight if he is on the early side of that timeline, per Jeremy Fowler. Earlier reporting said his ACL is intact and he has an MCL sprain. (Jeremy Fowler, Dec 27)
+- NE: Patriots RB Rhamondre Stevenson is active Sunday at the Jets despite a knee injury after being listed questionable, and QB Tommy DeVito is active too, per Ian Rapoport and Adam Schefter. RB TreVeyon Henderson is out. (Ian Rapoport and Adam Schefter, Dec 27)
 - BUF: Bills TE Dalton Kincaid limped off the field with 1:25 left in the fourth quarter at Denver favoring his right leg and briefly motioning to his hip, and did not have a chance to return, per Jay Skurski, Underdog NFL and Banged Up Bills. No official severity update yet. (Jay Skurski, Underdog NFL and Banged Up Bills, Dec 25)
 - BUF: Bills WR DJ Moore told Netflix Sports after Buffalo's win at Denver that "the leg is holding up" and "tomorrow's going to be the test of what it is" following his in-game knee scare, per Netflix Sports and Tyler Dunne. (Netflix Sports and Tyler Dunne, Dec 25)
 - SEA: Seahawks RB Emanuel Wilson will be Seattle's feature back Christmas night vs the Rams, with Joe Mixon expected to be worked in alongside him, per Jay Glazer on FOX pregame via Adam Levitan and Underdog NFL. Separately on Seattle Sports pregame, GM John Schneider said Mixon's foot injury is similar to the avascular necrosis former 49ers RB Garrison Hearst dealt with, per Brady Henderson. (Jay Glazer, Adam Levitan and Brady Henderson, Dec 25)
@@ -427,8 +429,6 @@
 - DAL: Cowboys final Week 16 report vs the Jaguars: WR Camden Brown (collarbone) is out. RB Tyler Goodson (knee) and DT Otito Ogbonnia (ankle) are questionable. CBs Cobie Durant (concussion) and Shavon Revel (finger, ribs) have no game status designation, per Tommy Yarrish and the official report. (Tommy Yarrish, Dec 25)
 - SEA: Seahawks inactives for Christmas night vs the Rams: RB Zach Charbonnet (concussion), CB Josh Jobe (knee), WR Irvin Charles (ribs), OT Bobby Hart, OT Chase Lundt, DT Deven Eastern and QB Nick Mullens, who is the emergency third quarterback. RB Joe Mixon is active. In early warmups, Emanuel Wilson led the running back rotation ahead of Mixon and Velus Jones Jr., per Seahawks PR, Brady Henderson and Bob Condotta. (Seahawks PR, Brady Henderson and Bob Condotta, Dec 25)
 - LA: Rams inactives for Christmas night at Seattle: QB Ty Simpson (emergency third quarterback), S Maximus Pulley, ILB Omar Speights, DE Larrell Murchison, WR Brennan Presley and OLB Desjuan Johnson. EDGE Myles Garrett (knee) is active, per the team and ProFootballTalk. (Los Angeles Rams and ProFootballTalk, Dec 25)
-- BUF: Bills WR DJ Moore (knee) went down Christmas Day at Denver, was in the medical tent, and later returned to the game. The Bills listed him as probable to return, and he was back on the field afterward, per Underdog NFL, Buffalo Bills PR and Sal Capaccio. Albert Breer said Moore had trouble putting weight on his left ankle or leg. (Underdog NFL, Buffalo Bills PR and Sal Capaccio, Dec 25)
-- DEN: Broncos DL Zach Allen went back to the bench area guided by team medical personnel late Christmas Day vs Buffalo after losing a shoe on the play. No official injury designation yet, per Andrew Mason. (Andrew Mason, Dec 25)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
