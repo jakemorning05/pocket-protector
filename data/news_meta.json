@@ -32,10 +32,6 @@
    "note": "Activated from IR; first game since Week 3",
    "seen": "2026-12-01"
   },
-  "Mason Rudolph": {
-   "note": "Hamstring; ruled out Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
   "Shedeur Sanders": {
    "note": "Browns starting QB with Deshaun Watson out for the season (knee).",
    "seen": "2026-12-11"
@@ -59,14 +55,6 @@
   "Tee Higgins": {
    "note": "Hamstring; no game designation for Kansas City.",
    "seen": "2026-12-11"
-  },
-  "Carson Beck": {
-   "note": "Starts Sunday at New Orleans.",
-   "seen": "2026-12-22"
-  },
-  "David Bailey": {
-   "note": "Hamstring; questionable Sunday vs the Patriots.",
-   "seen": "2026-12-25"
   },
   "Jonathon Brooks": {
    "note": "Back vs Minnesota after nine games on IR.",
@@ -111,10 +99,6 @@
   "Dallas Goedert": {
    "note": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
    "seen": "2026-12-06"
-  },
-  "Kedon Slovis": {
-   "note": "Abdomen (Thursday's report listed chest); ruled out Sunday at New Orleans.",
-   "seen": "2026-12-25"
   },
   "J.K. Dobbins": {
    "note": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
@@ -256,10 +240,6 @@
    "note": "Suspension lifted, but still out with the knee injury.",
    "seen": "2026-12-14"
   },
-  "Kyle Pitts": {
-   "note": "Foot; limited in practice again Thursday.",
-   "seen": "2026-12-24"
-  },
   "Woody Marks": {
    "note": "Lead back for Houston with David Montgomery out (foot).",
    "seen": "2026-12-11"
@@ -295,10 +275,6 @@
   "Sam LaPorta": {
    "note": "Signed a four-year, $76M extension with Detroit on Dec 11.",
    "seen": "2026-12-12"
-  },
-  "Ollie Gordon II": {
-   "note": "Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.",
-   "seen": "2026-12-24"
   },
   "Tommy DeVito": {
    "note": "Chest; active Sunday at the Jets.",
@@ -364,10 +340,6 @@
    "note": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
    "seen": "2026-12-14"
   },
-  "Daniel Jones": {
-   "note": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-   "seen": "2026-12-22"
-  },
   "Amon-Ra St. Brown": {
    "note": "Rib; limited Friday ahead of Monday night vs the Giants.",
    "seen": "2026-12-25"
@@ -384,14 +356,6 @@
    "note": "Neck; placed on season-ending IR, out Thursday vs Houston.",
    "seen": "2026-12-23"
   },
-  "Bijan Robinson": {
-   "note": "Knee; ruled out Sunday vs the Buccaneers.",
-   "seen": "2026-12-25"
-  },
-  "Drake London": {
-   "note": "Concussion; ruled out Sunday vs the Buccaneers.",
-   "seen": "2026-12-25"
-  },
   "Will Howard": {
    "note": "Starts moving forward with Mason Rudolph out multiple weeks.",
    "seen": "2026-12-22"
@@ -399,10 +363,6 @@
   "Cole Van Lanen": {
    "note": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
    "seen": "2026-12-22"
-  },
-  "Tyler Shough": {
-   "note": "Right shoulder; ruled out Sunday vs the Cardinals.",
-   "seen": "2026-12-25"
   },
   "Quinshon Judkins": {
    "note": "Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.",
@@ -428,24 +388,12 @@
    "note": "Left knee cleanup surgery Wednesday; season over.",
    "seen": "2026-12-23"
   },
-  "Bucky Irving": {
-   "note": "Personal, ankle; ruled out Sunday at Atlanta.",
-   "seen": "2026-12-25"
-  },
   "Malik Willis": {
    "note": "Core/groin injury, but starting Sunday vs the Chargers.",
    "seen": "2026-12-23"
   },
   "Colston Loveland": {
    "note": "Knee; officially active Friday vs the Packers.",
-   "seen": "2026-12-25"
-  },
-  "Antoine Winfield Jr.": {
-   "note": "Ruled out Sunday at Atlanta.",
-   "seen": "2026-12-25"
-  },
-  "Alex Anzalone": {
-   "note": "Questionable Sunday at Atlanta.",
    "seen": "2026-12-25"
   },
   "Shavon Revel": {
@@ -475,10 +423,6 @@
   "Roger Rosengarten": {
    "note": "Out of the concussion protocol and at practice.",
    "seen": "2026-12-23"
-  },
-  "Reggie Gilliam": {
-   "note": "Wrist; ruled out Sunday at the Jets.",
-   "seen": "2026-12-25"
   },
   "Maxx Crosby": {
    "note": "Shoulder; inactive Sunday vs the Titans.",
@@ -540,14 +484,6 @@
    "note": "Limited in practice Thursday.",
    "seen": "2026-12-24"
   },
-  "Pat Freiermuth": {
-   "note": "Knee and hamstring; questionable Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
-  "Nick Herbig": {
-   "note": "Ribs; questionable Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
   "Alex Singleton": {
    "note": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
    "seen": "2026-12-24"
@@ -580,33 +516,13 @@
    "note": "Knee, illness; ruled out Sunday vs the 49ers.",
    "seen": "2026-12-25"
   },
-  "Chris Boswell": {
-   "note": "Back; questionable Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
   "Warren Brinson": {
    "note": "Groin; officially active Friday at Chicago for his 2026 season debut.",
-   "seen": "2026-12-25"
-  },
-  "Rhamondre Stevenson": {
-   "note": "Knee; active Sunday at the Jets after being listed questionable.",
-   "seen": "2026-12-27"
-  },
-  "TreVeyon Henderson": {
-   "note": "Illness; ruled out Sunday at the Jets.",
-   "seen": "2026-12-25"
-  },
-  "Darren Waller": {
-   "note": "Knee; doubtful Sunday at Pittsburgh.",
    "seen": "2026-12-25"
   },
   "Damien Lewis": {
    "note": "Knee; questionable to return Sunday at Pittsburgh.",
    "seen": "2026-12-27"
-  },
-  "Jalen Coker": {
-   "note": "Quad; questionable Sunday at Pittsburgh.",
-   "seen": "2026-12-25"
   },
   "Akeem Davis-Gaither": {
    "note": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
@@ -700,18 +616,6 @@
    "note": "Knee (partial meniscus tear); limited in practice Thursday.",
    "seen": "2026-12-24"
   },
-  "Tre' Harris": {
-   "note": "Back; ruled out Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
-  "David Njoku": {
-   "note": "Foot; questionable Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
-  "RJ Mickens": {
-   "note": "Shin; questionable Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
   "Aaron Brewer": {
    "note": "Illness; added to Thursday's report as a full participant.",
    "seen": "2026-12-24"
@@ -719,10 +623,6 @@
   "JuJu Brents": {
    "note": "Knee; questionable Sunday vs the Chargers.",
    "seen": "2026-12-25"
-  },
-  "Andy Borregales": {
-   "note": "Personal (not injury related); added to Thursday's official report as limited.",
-   "seen": "2026-12-24"
   },
   "Dillon Thieneman": {
    "note": "Concussion; officially active Friday vs the Packers.",
@@ -738,10 +638,6 @@
   },
   "Chris Rodriguez Jr.": {
    "note": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
-   "seen": "2026-12-24"
-  },
-  "Harrison Phillips": {
-   "note": "Ankle; upgraded from limited Wednesday to a full participant Thursday.",
    "seen": "2026-12-24"
   },
   "Kayshon Boutte": {
@@ -768,10 +664,6 @@
    "note": "Ankle; officially active Friday vs the Packers.",
    "seen": "2026-12-25"
   },
-  "Drake Maye": {
-   "note": "Fibula; ruled out Sunday at the Jets.",
-   "seen": "2026-12-25"
-  },
   "Kaleb Johnson": {
    "note": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
    "seen": "2026-12-25"
@@ -786,10 +678,6 @@
   },
   "Mazi Smith": {
    "note": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
-   "seen": "2026-12-25"
-  },
-  "Karson Sharar": {
-   "note": "Concussion; ruled out Sunday at New Orleans.",
    "seen": "2026-12-25"
   },
   "Malcolm Roach": {
@@ -828,28 +716,8 @@
    "note": "Questionable Sunday at Atlanta.",
    "seen": "2026-12-25"
   },
-  "Daiyan Henley": {
-   "note": "Knee; ruled out Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
   "Isaiah World": {
    "note": "Knee; ruled out Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
-  "Kimani Vidal": {
-   "note": "Knee; questionable Sunday at Miami.",
-   "seen": "2026-12-25"
-  },
-  "Zayne Anderson": {
-   "note": "Neck; ruled out Sunday vs the Chargers.",
-   "seen": "2026-12-25"
-  },
-  "Jalen Reagor": {
-   "note": "Groin; ruled out Sunday vs the Chargers.",
-   "seen": "2026-12-25"
-  },
-  "Jonah Savaiinaea": {
-   "note": "Ankle; ruled out Sunday vs the Chargers.",
    "seen": "2026-12-25"
   },
   "Trey Moore": {
@@ -864,18 +732,6 @@
    "note": "Knee/PUP; questionable Sunday at Pittsburgh.",
    "seen": "2026-12-25"
   },
-  "Patrick Jones": {
-   "note": "Ankle; ruled out Sunday at Pittsburgh.",
-   "seen": "2026-12-25"
-  },
-  "Dylan Parham": {
-   "note": "Knee; questionable Sunday vs the Patriots.",
-   "seen": "2026-12-25"
-  },
-  "Jeremy Ruckert": {
-   "note": "Elbow; questionable Sunday vs the Patriots.",
-   "seen": "2026-12-25"
-  },
   "Oren Burks": {
    "note": "Activated from injured reserve.",
    "seen": "2026-12-25"
@@ -888,36 +744,8 @@
    "note": "Pectoral; questionable Sunday at Kansas City.",
    "seen": "2026-12-25"
   },
-  "Sean Murphy-Bunting": {
-   "note": "Quad; ruled out Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
   "Donte Kent": {
    "note": "Knee, injured reserve; ruled out Sunday vs the Panthers.",
-   "seen": "2026-12-25"
-  },
-  "Martin Emerson Jr.": {
-   "note": "Shin; ruled out Sunday vs the Cardinals.",
-   "seen": "2026-12-25"
-  },
-  "Anfernee Jennings": {
-   "note": "Hamstring; ruled out Sunday vs the Cardinals.",
-   "seen": "2026-12-25"
-  },
-  "Barion Brown": {
-   "note": "Knee; ruled out Sunday vs the Cardinals.",
-   "seen": "2026-12-25"
-  },
-  "Ke'Shawn Williams": {
-   "note": "Knee; questionable Sunday at New Orleans.",
-   "seen": "2026-12-25"
-  },
-  "Wydett Williams Jr.": {
-   "note": "Knee; questionable Sunday at New Orleans.",
-   "seen": "2026-12-25"
-  },
-  "Andrew Wingard": {
-   "note": "Elbow; questionable Sunday at New Orleans.",
    "seen": "2026-12-25"
   },
   "Michael Dansby": {
@@ -980,10 +808,6 @@
    "note": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
    "seen": "2026-12-27"
   },
-  "Geno Smith": {
-   "note": "Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
-   "seen": "2026-12-27"
-  },
   "Bud Dupree": {
    "note": "Signed to the Bengals practice squad.",
    "seen": "2026-12-27"
@@ -992,8 +816,8 @@
    "note": "Ankle; questionable to return Sunday vs the Browns.",
    "seen": "2026-12-27"
   },
-  "Jamel Dean": {
-   "note": "Quad; questionable to return Sunday vs the Panthers.",
+  "Kaimon Rucker": {
+   "note": "Being evaluated for a concussion Sunday vs the Browns.",
    "seen": "2026-12-27"
   }
  }

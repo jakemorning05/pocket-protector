@@ -1,60 +1,22 @@
-# Model briefing (updated Sun, Dec 27, 3:16 PM ET)
+# Model briefing (updated Sun, Dec 27, 4:19 PM ET)
 
-- Picking winners this season: 158-70. Betting favorites on the same games: 154-74.
+- Picking winners this season: 163-70. Betting favorites on the same games: 159-74.
 - Prop test vs. Kalshi (since Week 9): 142-147, -4.67 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 72% | 76% | +7.5 | -7.5 | 44.4 | 44.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 39% | -3.0 | +3.0 | 42.0 | 42.5 |
 | CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 58% | +5.8 | -3.0 | 39.9 | 42.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 42.9 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.0 | 41.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 40.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 57% | 58% | +2.4 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 45% | +1.5 | +2.5 | 48.3 | 47.5 |
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 56.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 57% | 56% | +2.4 | -2.5 | 47.5 | 52.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 47% | +1.5 | +1.5 | 48.1 | 47.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 39% | -3.1 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| ARI @ NO | Jeremiyah Love | 40+ rush yds | 44% | 60% | YES |
-| ARI @ NO | Devaughn Vele | 25+ rec yds | 52% | 64% | PASS |
-| ARI @ NO | Reggie Virgil | 30+ rec yds | 54% | 64% | PASS |
-| ARI @ NO | Carson Beck | 200+ pass yds | 57% | 68% | PASS |
-| ARI @ NO | Spencer Rattler | 250+ pass yds | 46% | 39% | PASS |
-| ARI @ NO | Chris Olave | 70+ rec yds | 50% | 56% | PASS |
-| ARI @ NO | Spencer Rattler | 20+ rush yds | 46% | 50% | PASS |
-| ARI @ NO | Harrison Wallace III | 50+ rec yds | 53% | 56% | PASS |
-| ARI @ NO | Travis Etienne | 15+ rec yds | 44% | 46% | PASS |
-| ARI @ NO | Audric Estime | 30+ rush yds | 53% | 55% | PASS |
-| ARI @ NO | Juwan Johnson | 30+ rec yds | 57% | 55% | PASS |
-| ARI @ NO | Trey McBride | 60+ rec yds | 51% | 50% | PASS |
-| ARI @ NO | Travis Etienne | 50+ rush yds | 52% | 50% | PASS |
-| ARI @ NO | Carson Beck | 5+ rush yds | 50% | 50% | PASS |
-| ARI @ NO | Jordyn Tyson | 40+ rec yds | 46% | 47% | PASS |
-| CAR @ PIT | Will Howard | 175+ pass yds | 48% | 69% | YES |
-| CAR @ PIT | Michael Pittman | 10+ rec yds | 48% | 62% | YES |
-| CAR @ PIT | Rico Dowdle | 40+ rush yds | 48% | 36% | NO |
-| CAR @ PIT | Jaylen Warren | 50+ rush yds | 56% | 66% | PASS |
-| CAR @ PIT | Tetairoa McMillan | 70+ rec yds | 50% | 40% | PASS |
-| CAR @ PIT | DK Metcalf | 40+ rec yds | 55% | 46% | PASS |
-| CAR @ PIT | Bryce Young | 225+ pass yds | 52% | 60% | PASS |
-| CAR @ PIT | Tommy Tremble | 40+ rec yds | 47% | 40% | PASS |
-| CAR @ PIT | Chuba Hubbard | 80+ rush yds | 51% | 45% | PASS |
-| CAR @ PIT | Pat Freiermuth | 25+ rec yds | 51% | 46% | PASS |
-| CAR @ PIT | Jonathon Brooks | 15+ rush yds | 54% | 58% | PASS |
-| CAR @ PIT | Will Howard | 20+ rush yds | 46% | 50% | PASS |
-| CAR @ PIT | Chuba Hubbard | 20+ rec yds | 50% | 53% | PASS |
-| CAR @ PIT | Jalen Coker | 40+ rec yds | 56% | 52% | PASS |
-| CAR @ PIT | Germie Bernard | 30+ rec yds | 48% | 51% | PASS |
-| CAR @ PIT | Rico Dowdle | 10+ rec yds | 47% | 50% | PASS |
-| CAR @ PIT | Jaylen Warren | 20+ rec yds | 45% | 42% | PASS |
-| CAR @ PIT | Bryce Young | 5+ rush yds | 48% | 50% | PASS |
 | CLE @ BAL | Quinshon Judkins | 10+ rec yds | 38% | 59% | YES |
 | CLE @ BAL | Raheim Sanders | 10+ rush yds | 55% | 73% | YES |
 | CLE @ BAL | Shedeur Sanders | 25+ rush yds | 54% | 37% | NO |
@@ -88,35 +50,6 @@
 | JAX @ DAL | Javonte Williams | 60+ rush yds | 49% | 51% | PASS |
 | JAX @ DAL | Trevor Lawrence | 250+ pass yds | 52% | 52% | PASS |
 | JAX @ DAL | Brenton Strange | 30+ rec yds | 46% | 46% | PASS |
-| LAC @ MIA | Omarion Hampton | 70+ rush yds | 53% | 30% | NO |
-| LAC @ MIA | Omarion Hampton | 10+ rec yds | 50% | 67% | YES |
-| LAC @ MIA | Malik Willis | 200+ pass yds | 42% | 57% | YES |
-| LAC @ MIA | Greg Dulcich | 30+ rec yds | 48% | 60% | PASS |
-| LAC @ MIA | Malik Willis | 25+ rush yds | 55% | 44% | PASS |
-| LAC @ MIA | Ladd McConkey | 60+ rec yds | 52% | 42% | PASS |
-| LAC @ MIA | Ollie Gordon II | 10+ rec yds | 50% | 58% | PASS |
-| LAC @ MIA | Justin Herbert | 25+ rush yds | 52% | 45% | PASS |
-| LAC @ MIA | Charlie Kolar | 15+ rec yds | 50% | 56% | PASS |
-| LAC @ MIA | Justin Herbert | 225+ pass yds | 50% | 52% | PASS |
-| LAC @ MIA | Ollie Gordon II | 60+ rush yds | 46% | 47% | PASS |
-| LAC @ MIA | Chris Bell | 30+ rec yds | 50% | 48% | PASS |
-| LAC @ MIA | Quentin Johnston | 40+ rec yds | 50% | 51% | PASS |
-| NE @ NYJ | Eli Raridon | 25+ rec yds | 46% | 63% | YES |
-| NE @ NYJ | Braelon Allen | 10+ rec yds | 44% | 60% | YES |
-| NE @ NYJ | Breece Hall | 40+ rush yds | 50% | 64% | YES |
-| NE @ NYJ | Garrett Wilson | 50+ rec yds | 52% | 66% | YES |
-| NE @ NYJ | Adonai Mitchell | 30+ rec yds | 50% | 63% | PASS |
-| NE @ NYJ | Romeo Doubs | 25+ rec yds | 50% | 62% | PASS |
-| NE @ NYJ | Braelon Allen | 60+ rush yds | 46% | 57% | PASS |
-| NE @ NYJ | Tommy DeVito | 200+ pass yds | 43% | 54% | PASS |
-| NE @ NYJ | Breece Hall | 15+ rec yds | 54% | 63% | PASS |
-| NE @ NYJ | Kenyon Sadiq | 20+ rec yds | 52% | 46% | PASS |
-| NE @ NYJ | Mack Hollins | 30+ rec yds | 55% | 61% | PASS |
-| NE @ NYJ | Geno Smith | 200+ pass yds | 58% | 64% | PASS |
-| NE @ NYJ | Hunter Henry | 30+ rec yds | 55% | 59% | PASS |
-| NE @ NYJ | Tommy DeVito | 10+ rush yds | 55% | 50% | PASS |
-| NE @ NYJ | Mason Taylor | 25+ rec yds | 46% | 41% | PASS |
-| NE @ NYJ | Geno Smith | 5+ rush yds | 50% | 50% | PASS |
 | NYG @ DET | Tyrone Tracy Jr. | 25+ rush yds | 46% | 25% | NO |
 | NYG @ DET | Cam Skattebo | 50+ rush yds | 50% | 66% | YES |
 | NYG @ DET | Jared Goff | 250+ pass yds | 55% | 47% | PASS |
@@ -144,17 +77,6 @@
 | SF @ KC | Josh Downs | 40+ rec yds | 44% | 44% | PASS |
 | SF @ KC | Kenneth Walker III | 80+ rush yds | 48% | 49% | PASS |
 | SF @ KC | Kenneth Walker III | 15+ rec yds | 56% | 56% | PASS |
-| TB @ ATL | Sean Tucker | 70+ rush yds | 56% | 4% | NO |
-| TB @ ATL | Brian Robinson | 60+ rush yds | 52% | 17% | NO |
-| TB @ ATL | Zachariah Branch | 40+ rec yds | 43% | 17% | NO |
-| TB @ ATL | Kyle Pitts | 45+ rec yds | 49% | 35% | NO |
-| TB @ ATL | Baker Mayfield | 15+ rush yds | 51% | 38% | PASS |
-| TB @ ATL | Cade Otton | 25+ rec yds | 52% | 61% | PASS |
-| TB @ ATL | Baker Mayfield | 225+ pass yds | 42% | 51% | PASS |
-| TB @ ATL | Jalen McMillan | 25+ rec yds | 52% | 46% | PASS |
-| TB @ ATL | Ted Hurst III | 40+ rec yds | 48% | 41% | PASS |
-| TB @ ATL | Emeka Egbuka | 40+ rec yds | 46% | 50% | PASS |
-| TB @ ATL | Jahan Dotson | 40+ rec yds | 52% | 48% | PASS |
 | TEN @ LV | Elic Ayomanor | 50+ rec yds | 55% | 35% | NO |
 | TEN @ LV | Brock Bowers | 80+ rec yds | 50% | 32% | NO |
 | TEN @ LV | Xavier Restrepo | 50+ rec yds | 51% | 34% | NO |
@@ -179,15 +101,12 @@
 - Devin Singletary: Led the Giants backfield with Cam Skattebo (calf) out and Tyrone Tracy Jr. on IR. Harbaugh is pretty optimistic both are back soon, maybe this week at Seattle.
 - Alvin Kamara: Fewer carries with Travis Etienne back
 - Travis Etienne: Activated from IR; first game since Week 3
-- Mason Rudolph: Hamstring; ruled out Sunday vs the Panthers.
 - Shedeur Sanders: Browns starting QB with Deshaun Watson out for the season (knee).
 - Deshaun Watson: Season-ending left knee: tibial plateau fracture, ligament damage, and a torn ACL; another surgery expected in the coming months; chance to play at some point in 2027, per Pelissero
 - Mac Jones: Ankle. The backup behind Brock Purdy, who did not travel to the Giants for a personal matter.
 - Malik Washington: Torn ACL; out for the season
 - Antonio Williams: Quinn says recovery is weeks and not months, per Rapoport, which indicates a meniscus trim rather than a repair. ACL intact.
 - Tee Higgins: Hamstring; no game designation for Kansas City.
-- Carson Beck: Starts Sunday at New Orleans.
-- David Bailey: Hamstring; questionable Sunday vs the Patriots.
 - Jonathon Brooks: Back vs Minnesota after nine games on IR.
 - Jaycee Horn: Quad/IR; questionable Sunday at Pittsburgh.
 - Derrick Harmon: Placed on IR (foot)
@@ -199,7 +118,6 @@
 - Isiah Pacheco: Ankle; limited in practice Thursday.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
-- Kedon Slovis: Abdomen (Thursday's report listed chest); ruled out Sunday at New Orleans.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
 - Jauan Jennings: Waived by the Vikings, per Garafolo.
@@ -235,7 +153,6 @@
 - Jalen Hurts: Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.
 - Jadarian Price: Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)
 - Puka Nacua: Suspension lifted, but still out with the knee injury.
-- Kyle Pitts: Foot; limited in practice again Thursday.
 - Woody Marks: Lead back for Houston with David Montgomery out (foot).
 - Brock Bowers: Ankle; upgraded to a full participant Thursday for the first time since Nov. 15.
 - Dylan Sampson: Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).
@@ -245,7 +162,6 @@
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
-- Ollie Gordon II: Ankle; limited Thursday, Hafley hopeful he plays Sunday vs the Chargers.
 - Tommy DeVito: Chest; active Sunday at the Jets.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
@@ -262,27 +178,20 @@
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
 - Amon-Ra St. Brown: Rib; limited Friday ahead of Monday night vs the Giants.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
-- Bijan Robinson: Knee; ruled out Sunday vs the Buccaneers.
-- Drake London: Concussion; ruled out Sunday vs the Buccaneers.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
-- Tyler Shough: Right shoulder; ruled out Sunday vs the Cardinals.
 - Quinshon Judkins: Concussion; cleared protocol, not listed on the Week 16 report, and will play Sunday at Baltimore.
 - Carnell Tate: Ruled out Sunday at the Raiders.
 - Trevor Lawrence: Cleared the concussion protocol; will start Sunday night at Dallas.
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Bucky Irving: Personal, ankle; ruled out Sunday at Atlanta.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
-- Antoine Winfield Jr.: Ruled out Sunday at Atlanta.
-- Alex Anzalone: Questionable Sunday at Atlanta.
 - Shavon Revel: Finger, ribs; full Friday, no game status Sunday vs the Jaguars.
 - John Franklin-Myers: Ruled out Sunday at the Raiders.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -290,7 +199,6 @@
 - Creed Humphrey: Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
-- Reggie Gilliam: Wrist; ruled out Sunday at the Jets.
 - Maxx Crosby: Shoulder; inactive Sunday vs the Titans.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
@@ -306,8 +214,6 @@
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - L'Jarius Sneed: Limited in practice Thursday.
-- Pat Freiermuth: Knee and hamstring; questionable Sunday vs the Panthers.
-- Nick Herbig: Ribs; questionable Sunday vs the Panthers.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
 - Myles Garrett: Knee; active Christmas night at Seattle.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
@@ -316,13 +222,8 @@
 - Boye Mafe: Ankle; good to go vs the Colts.
 - Kyle Dugger: Placed on injured reserve.
 - Omarr Norman-Lott: Knee, illness; ruled out Sunday vs the 49ers.
-- Chris Boswell: Back; questionable Sunday vs the Panthers.
 - Warren Brinson: Groin; officially active Friday at Chicago for his 2026 season debut.
-- Rhamondre Stevenson: Knee; active Sunday at the Jets after being listed questionable.
-- TreVeyon Henderson: Illness; ruled out Sunday at the Jets.
-- Darren Waller: Knee; doubtful Sunday at Pittsburgh.
 - Damien Lewis: Knee; questionable to return Sunday at Pittsburgh.
-- Jalen Coker: Quad; questionable Sunday at Pittsburgh.
 - Akeem Davis-Gaither: Knee; activated from injured reserve ahead of Saturday vs the Bengals.
 - Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
 - Jordyn Tyson: Knee; upgraded to a full participant Thursday.
@@ -346,29 +247,22 @@
 - Jaylinn Hawkins: Back; downgraded from full to limited Thursday.
 - Sione Vaki: Concussion; full participant in practice Thursday.
 - Devin Cochran: Knee (partial meniscus tear); limited in practice Thursday.
-- Tre' Harris: Back; ruled out Sunday at Miami.
-- David Njoku: Foot; questionable Sunday at Miami.
-- RJ Mickens: Shin; questionable Sunday at Miami.
 - Aaron Brewer: Illness; added to Thursday's report as a full participant.
 - JuJu Brents: Knee; questionable Sunday vs the Chargers.
-- Andy Borregales: Personal (not injury related); added to Thursday's official report as limited.
 - Dillon Thieneman: Concussion; officially active Friday vs the Packers.
 - Cobie Durant: Concussion; full Friday, no game status Sunday vs the Jaguars.
 - Camden Brown: Collarbone; ruled out Sunday vs the Jaguars.
 - Chris Rodriguez Jr.: Neck; upgraded from limited Wednesday to a full participant Thursday.
-- Harrison Phillips: Ankle; upgraded from limited Wednesday to a full participant Thursday.
 - Kayshon Boutte: Active Thursday night at Philadelphia.
 - Wyatt Teller: Inactive Thursday night at Philadelphia.
 - Ajani Cornelius: Inactive Thursday night vs Houston.
 - Joe Mixon: Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson; GM John Schneider said Mixon's foot issue is similar to Garrison Hearst's avascular necrosis.
 - Emanuel Wilson: Confirmed as Seattle's feature back Christmas night vs the Rams, with Joe Mixon worked in alongside him, per Jay Glazer.
 - Cam Lewis: Ankle; officially active Friday vs the Packers.
-- Drake Maye: Fibula; ruled out Sunday at the Jets.
 - Kaleb Johnson: Healthy scratch Friday at Chicago; MarShawn Lloyd is active.
 - Logan Jones: Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.
 - Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
 - Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
-- Karson Sharar: Concussion; ruled out Sunday at New Orleans.
 - Malcolm Roach: Illness; active Christmas Day vs Buffalo.
 - Tyson Campbell: Ruled out Sunday at Baltimore.
 - Mike Hall Jr.: Ruled out Sunday at Baltimore.
@@ -378,29 +272,14 @@
 - Deommodore Lenoir: Knee; ruled out Sunday at Kansas City.
 - Dom Puni: Knee; ruled out Sunday at Kansas City.
 - Justin Skule: Questionable Sunday at Atlanta.
-- Daiyan Henley: Knee; ruled out Sunday at Miami.
 - Isaiah World: Knee; ruled out Sunday at Miami.
-- Kimani Vidal: Knee; questionable Sunday at Miami.
-- Zayne Anderson: Neck; ruled out Sunday vs the Chargers.
-- Jalen Reagor: Groin; ruled out Sunday vs the Chargers.
-- Jonah Savaiinaea: Ankle; ruled out Sunday vs the Chargers.
 - Trey Moore: Ankle; questionable Sunday vs the Chargers.
 - Ollie Gordon: Ankle; no game status Sunday vs the Chargers.
 - Ickey Ekwonu: Knee/PUP; questionable Sunday at Pittsburgh.
-- Patrick Jones: Ankle; ruled out Sunday at Pittsburgh.
-- Dylan Parham: Knee; questionable Sunday vs the Patriots.
-- Jeremy Ruckert: Elbow; questionable Sunday vs the Patriots.
 - Oren Burks: Activated from injured reserve.
 - Felix Anudike-Uzomah: Elbow; ruled out Sunday vs the 49ers.
 - Isaac Guerendo: Pectoral; questionable Sunday at Kansas City.
-- Sean Murphy-Bunting: Quad; ruled out Sunday vs the Panthers.
 - Donte Kent: Knee, injured reserve; ruled out Sunday vs the Panthers.
-- Martin Emerson Jr.: Shin; ruled out Sunday vs the Cardinals.
-- Anfernee Jennings: Hamstring; ruled out Sunday vs the Cardinals.
-- Barion Brown: Knee; ruled out Sunday vs the Cardinals.
-- Ke'Shawn Williams: Knee; questionable Sunday at New Orleans.
-- Wydett Williams Jr.: Knee; questionable Sunday at New Orleans.
-- Andrew Wingard: Elbow; questionable Sunday at New Orleans.
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
@@ -416,13 +295,17 @@
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
-- Geno Smith: Knee; downgraded to out Sunday vs the Patriots. Rookie Cade Klubnik replaced him.
 - Bud Dupree: Signed to the Bengals practice squad.
 - Ronnie Stanley: Ankle; questionable to return Sunday vs the Browns.
-- Jamel Dean: Quad; questionable to return Sunday vs the Panthers.
+- Kaimon Rucker: Being evaluated for a concussion Sunday vs the Browns.
 
 ## Recent headlines
 
+- NYJ: Jets QB Geno Smith's injury is likely an MCL, coach Aaron Glenn said, but the team will wait to see more, per Zack Rosenblatt and Rich Cimini. Geno was ruled out Sunday vs the Patriots, and rookie Cade Klubnik replaced him. (Zack Rosenblatt and Rich Cimini, Dec 27)
+- ARI: Cardinals OLB Josh Sweat (foot) has been ruled out Sunday at the Saints, per the team. (Arizona Cardinals, Dec 27)
+- NE: Patriots DT Cory Durden (chest) is questionable to return Sunday at the Jets, per Doug Kyed. (Doug Kyed, Dec 27)
+- BAL: Ravens LB Kaimon Rucker is being evaluated for a concussion Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
+- LAC: Chargers DT Teair Tart (hamstring) is questionable to return Sunday at Miami, per the team. (Los Angeles Chargers, Dec 27)
 - BAL: Ravens S Kyle Hamilton (groin) is questionable to return Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
 - PIT: Steelers CB Jamel Dean has a quad injury and is questionable to return Sunday vs the Panthers, per Alan Saunders. Asante Samuel Jr. has been in. (Alan Saunders, Dec 27)
 - BAL: Ravens LT Ronnie Stanley is questionable to return Sunday vs the Browns with an ankle injury, per Mike Garafolo. (Mike Garafolo, Dec 27)
@@ -430,11 +313,6 @@
 - LV: Raiders DE Maxx Crosby is inactive Sunday vs the Titans, per Adam Schefter. (Adam Schefter, Dec 27)
 - NYJ: Jets QB Geno Smith is questionable to return Sunday vs the Patriots with a knee injury, and rookie QB Cade Klubnik replaced him, per Adam Schefter. Klubnik is 8-for-9 for 96 yards and a touchdown in relief, per Mike Garafolo. (Adam Schefter and Mike Garafolo, Dec 27)
 - CAR: Panthers LG Damien Lewis is questionable to return Sunday at Pittsburgh with a knee injury, per Mike Kaye. (Mike Kaye, Dec 27)
-- CIN: Bengals signed veteran DE Bud Dupree to the practice squad, per Adam Schefter. (Adam Schefter, Dec 27)
-- CIN: Bengals EDGE Shemar Stewart, who left Saturday's game with a knee injury, is considered week-to-week and will miss Thursday night, per Ian Rapoport. He will not need surgery, and the hope is he is back for the playoffs. (Ian Rapoport, Dec 27)
-- ARI: Cardinals RB Jeremiyah Love (ankle) will take about half the snaps in Week 16 at New Orleans, per Jay Glazer via Underdog NFL. He was already expected to play on a snap count. (Jay Glazer and Underdog NFL, Dec 27)
-- CHI: Bears RB Kyle Monangai and the team are expecting him to miss 2-4 weeks with the knee injury, and the playoffs are in sight if he is on the early side of that timeline, per Jeremy Fowler. Earlier reporting said his ACL is intact and he has an MCL sprain. (Jeremy Fowler, Dec 27)
-- NE: Patriots RB Rhamondre Stevenson is active Sunday at the Jets despite a knee injury after being listed questionable, and QB Tommy DeVito is active too, per Ian Rapoport and Adam Schefter. RB TreVeyon Henderson is out. (Ian Rapoport and Adam Schefter, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
