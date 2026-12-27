@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 1:18 PM ET",
+ "asof": "Sun, Dec 27, 2:16 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -318,7 +318,7 @@
   "Rhamondre Stevenson": "Knee; active Sunday at the Jets after being listed questionable.",
   "TreVeyon Henderson": "Illness; ruled out Sunday at the Jets.",
   "Darren Waller": "Knee; doubtful Sunday at Pittsburgh.",
-  "Damien Lewis": "Ankle; no designation and will play Sunday at Pittsburgh.",
+  "Damien Lewis": "Knee; questionable to return Sunday at Pittsburgh.",
   "Jalen Coker": "Quad; questionable Sunday at Pittsburgh.",
   "Akeem Davis-Gaither": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
   "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
@@ -412,9 +412,32 @@
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
   "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
-  "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer."
+  "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
+  "Geno Smith": "Knee; questionable to return Sunday vs the Patriots. Rookie Cade Klubnik replaced him.",
+  "Bud Dupree": "Signed to the Bengals practice squad."
  },
  "items": [
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets QB Geno Smith is questionable to return Sunday vs the Patriots with a knee injury, and rookie QB Cade Klubnik replaced him, per Adam Schefter. Klubnik is 8-for-9 for 96 yards and a touchdown in relief, per Mike Garafolo.",
+   "src": "Adam Schefter and Mike Garafolo, Dec 27",
+   "url": "https://x.com/AdamSchefter/status/2137257527423143958"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers LG Damien Lewis is questionable to return Sunday at Pittsburgh with a knee injury, per Mike Kaye.",
+   "src": "Mike Kaye, Dec 27",
+   "url": "https://x.com/mike_e_kaye/status/2137263896511885743"
+  },
+  {
+   "team": "CIN",
+   "tag": "Roster",
+   "text": "Bengals signed veteran DE Bud Dupree to the practice squad, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 27",
+   "url": "https://x.com/AdamSchefter/status/2137254346005852537"
+  },
   {
    "team": "CIN",
    "tag": "Injury",
@@ -5666,6 +5689,24 @@
  ],
  "injury_week": 16,
  "watch": [
+  {
+   "player": "Damien Lewis",
+   "team": "CAR",
+   "pos": "LG",
+   "game": "2026_16_CAR_PIT",
+   "status": "Knee, questionable to return",
+   "note": "Questionable to return Sunday at Pittsburgh with a knee injury.",
+   "src": "Mike Kaye, Dec 27"
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "pos": "QB",
+   "game": "2026_16_NE_NYJ",
+   "status": "Knee, questionable to return",
+   "note": "Questionable to return Sunday vs the Patriots with a knee injury. Rookie Cade Klubnik replaced him and is 8-for-9 for 96 yards and a touchdown.",
+   "src": "Adam Schefter and Mike Garafolo, Dec 27"
+  },
   {
    "player": "Creed Humphrey",
    "team": "KC",
