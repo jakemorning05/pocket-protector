@@ -2759,7 +2759,11 @@
   "p": 0.627,
   "pick": "Northwestern",
   "line": -2.5,
-  "logged": "Wed Dec 23, 12:22 PM ET"
+  "logged": "Wed Dec 23, 12:22 PM ET",
+  "as": 14,
+  "hs": 20,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874418,
@@ -2771,7 +2775,11 @@
   "p": 0.332,
   "pick": "James Madison",
   "line": 4.5,
-  "logged": "Wed Dec 23, 12:22 PM ET"
+  "logged": "Wed Dec 23, 12:22 PM ET",
+  "as": 31,
+  "hs": 17,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874419,
@@ -2783,7 +2791,11 @@
   "p": 0.456,
   "pick": "Illinois",
   "line": -6.5,
-  "logged": "Wed Dec 23, 12:22 PM ET"
+  "logged": "Wed Dec 23, 12:22 PM ET",
+  "as": 35,
+  "hs": 14,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874420,
@@ -2795,7 +2807,11 @@
   "p": 0.547,
   "pick": "Central Michigan",
   "line": 3.5,
-  "logged": "Wed Dec 23, 12:22 PM ET"
+  "logged": "Wed Dec 23, 12:22 PM ET",
+  "as": 41,
+  "hs": 24,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874422,
@@ -2807,7 +2823,11 @@
   "p": 0.556,
   "pick": "UCF",
   "line": -3.0,
-  "logged": "Wed Dec 23, 12:22 PM ET"
+  "logged": "Wed Dec 23, 12:22 PM ET",
+  "as": 3,
+  "hs": 24,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874423,
@@ -2868,5 +2888,41 @@
   "pick": "Oregon",
   "line": -3.0,
   "logged": "Sat Dec 26, 3:00 PM ET"
+ },
+ {
+  "id": 401874427,
+  "wk": 21,
+  "day": "2026-12-30",
+  "a": "Louisville",
+  "h": "Auburn",
+  "m": -2.5,
+  "p": 0.435,
+  "pick": "Louisville",
+  "line": -7.5,
+  "logged": "Sun Dec 27, 8:38 AM ET"
+ },
+ {
+  "id": 401874428,
+  "wk": 21,
+  "day": "2026-12-30",
+  "a": "Penn State",
+  "h": "Kentucky",
+  "m": -2.7,
+  "p": 0.43,
+  "pick": "Penn State",
+  "line": -3.5,
+  "logged": "Sun Dec 27, 8:38 AM ET"
+ },
+ {
+  "id": 401874299,
+  "wk": 21,
+  "day": "2026-12-30",
+  "a": "Miami",
+  "h": "Utah",
+  "m": -0.8,
+  "p": 0.48,
+  "pick": "Miami",
+  "line": 1.5,
+  "logged": "Sun Dec 27, 8:38 AM ET"
  }
 ]

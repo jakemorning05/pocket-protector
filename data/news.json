@@ -259,7 +259,6 @@
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
   "Daniel Jones": "Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.",
-  "Chase Brown": "Left ankle; full participant Thursday, questionable at the Colts.",
   "Amon-Ra St. Brown": "Rib; limited Friday ahead of Monday night vs the Giants.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
@@ -288,7 +287,6 @@
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
   "Roger Rosengarten": "Out of the concussion protocol and at practice.",
   "Reggie Gilliam": "Wrist; ruled out Sunday at the Jets.",
-  "Joe Burrow": "Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.",
   "Maxx Crosby": "Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.",
   "Darnell Mooney": "Knee; did not practice Thursday.",
   "Deonte Banks": "Concussion; did not practice Thursday.",
@@ -303,22 +301,16 @@
   "Marlon Humphrey": "Concussion; questionable Sunday vs the Browns.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
-  "Stefon Diggs": "Knee/foot; limited Thursday, no game status Saturday at Minnesota.",
   "L'Jarius Sneed": "Limited in practice Thursday.",
   "Pat Freiermuth": "Knee and hamstring; questionable Sunday vs the Panthers.",
   "Nick Herbig": "Ribs; questionable Sunday vs the Panthers.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
-  "Justin Walley": "Concussion; ruled out Saturday vs the Bengals.",
-  "Josh Oliver": "Biceps; in his 21-day return window, ruled out Saturday vs the Commanders.",
   "Myles Garrett": "Knee; active Christmas night at Seattle.",
-  "Treylon Burks": "Quad; ruled out for Saturday at Minnesota.",
   "Greg Newsome II": "Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said \"we shall see Monday\" vs the Lions.",
   "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day.",
   "Jaylen Wright": "Shoulder; no game status Sunday vs the Chargers.",
   "Boye Mafe": "Ankle; good to go vs the Colts.",
   "Kyle Dugger": "Placed on injured reserve.",
-  "Charles Omenihu": "Calf; ruled out for Saturday at Minnesota.",
-  "Quan Martin": "Groin; ruled out for Saturday at Minnesota.",
   "Omarr Norman-Lott": "Knee, illness; ruled out Sunday vs the 49ers.",
   "Chris Boswell": "Back; questionable Sunday vs the Panthers.",
   "Warren Brinson": "Groin; officially active Friday at Chicago for his 2026 season debut.",
@@ -327,9 +319,6 @@
   "Darren Waller": "Knee; doubtful Sunday at Pittsburgh.",
   "Damien Lewis": "Ankle; no designation and will play Sunday at Pittsburgh.",
   "Jalen Coker": "Quad; questionable Sunday at Pittsburgh.",
-  "Jonathan Allen": "Rest; questionable Saturday at the Colts.",
-  "Swayze Bozeman": "Neck; ruled out Saturday at the Colts.",
-  "Cedric Johnson": "Shoulder; ruled out Saturday at the Colts.",
   "Akeem Davis-Gaither": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
   "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
   "Jordyn Tyson": "Knee; upgraded to a full participant Thursday.",
@@ -339,10 +328,7 @@
   "Greg Gaines": "Ankle; placed on injured reserve and ruled out Christmas Day at Denver.",
   "Zane Durant": "Neck; on injured reserve, ruled out and not activated yet for Christmas Day at Denver.",
   "Mike McGlinchey": "Ankle; active Christmas Day vs Buffalo.",
-  "Kyle Van Noy": "Hamstring; ruled out Saturday vs the Commanders.",
-  "James Pierre": "Concussion; full Thursday, questionable Saturday vs the Commanders.",
   "Aaron Jones": "Knee; full Thursday, no game status Saturday vs the Commanders.",
-  "Frankie Luvu": "Ankle/hand; questionable Saturday at Minnesota.",
   "Fred Warner": "Ankle; back at practice Thursday.",
   "Dre Greenlaw": "Neck, rest; questionable Sunday at Kansas City.",
   "DeMario Douglas": "Ankle/hip; full participant Thursday.",
@@ -4968,6 +4954,14 @@
   },
   {
    "team": "BAL",
+   "name": "Jaylinn Hawkins",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Back",
+   "snap": 0.79
+  },
+  {
+   "team": "BAL",
    "name": "Marlon Humphrey",
    "pos": "CB",
    "status": "Questionable",
@@ -5079,14 +5073,6 @@
    "snap": 0.84
   },
   {
-   "team": "CLE",
-   "name": "Quincy Williams",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Concussion",
-   "snap": 0.84
-  },
-  {
    "team": "DEN",
    "name": "Mike McGlinchey",
    "pos": "T",
@@ -5109,6 +5095,30 @@
    "status": "Questionable",
    "injury": "Illness",
    "snap": 0.54
+  },
+  {
+   "team": "DET",
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Ribs",
+   "snap": 0.71
+  },
+  {
+   "team": "DET",
+   "name": "Blake Miller",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.69
+  },
+  {
+   "team": "DET",
+   "name": "Thomas Harper",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.53
   },
   {
    "team": "GB",
@@ -5328,6 +5338,14 @@
   },
   {
    "team": "NE",
+   "name": "Christian Gonzalez",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Illness",
+   "snap": 0.99
+  },
+  {
+   "team": "NE",
    "name": "Rhamondre Stevenson",
    "pos": "RB",
    "status": "Questionable",
@@ -5359,6 +5377,46 @@
    "snap": 0.79
   },
   {
+   "team": "NO",
+   "name": "Vernon Broughton",
+   "pos": "DT",
+   "status": "Questionable",
+   "injury": "Illness",
+   "snap": 0.58
+  },
+  {
+   "team": "NYG",
+   "name": "Paulson Adebo",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.98
+  },
+  {
+   "team": "NYG",
+   "name": "Jon Runyan",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.95
+  },
+  {
+   "team": "NYG",
+   "name": "Deonte Banks",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.79
+  },
+  {
+   "team": "NYG",
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.52
+  },
+  {
    "team": "NYJ",
    "name": "David Bailey",
    "pos": "DE",
@@ -5370,7 +5428,7 @@
    "team": "NYJ",
    "name": "Dylan Parham",
    "pos": "G",
-   "status": "Questionable",
+   "status": "Doubtful",
    "injury": "Knee",
    "snap": 0.69
   },
@@ -5442,17 +5500,9 @@
    "team": "PIT",
    "name": "Pat Freiermuth",
    "pos": "TE",
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Knee",
    "snap": 0.74
-  },
-  {
-   "team": "PIT",
-   "name": "Nick Herbig",
-   "pos": "LB",
-   "status": "Questionable",
-   "injury": "Ribs",
-   "snap": 0.55
   },
   {
    "team": "SEA",
@@ -5667,15 +5717,6 @@
    "src": "Patriots and Mike Garafolo, Dec 25"
   },
   {
-   "player": "Stefon Diggs",
-   "team": "WAS",
-   "pos": "WR",
-   "game": "2026_16_WAS_MIN",
-   "status": "Knee/foot, limited Thursday, no designation",
-   "note": "Limited Thursday but has no game status for Saturday at Minnesota.",
-   "src": "John Keim, Dec 24"
-  },
-  {
    "player": "Darnell Mooney",
    "team": "NYG",
    "pos": "WR",
@@ -5683,15 +5724,6 @@
    "status": "Knee, DNP Thursday",
    "note": "Did not practice Thursday ahead of Sunday vs the Lions.",
    "src": "Doug Rush, Dec 24"
-  },
-  {
-   "player": "Aaron Jones",
-   "team": "MIN",
-   "pos": "RB",
-   "game": "2026_16_WAS_MIN",
-   "status": "Knee, full Thursday, no designation",
-   "note": "Full participant Thursday and no game status for Saturday vs the Commanders.",
-   "src": "Underdog NFL and Minnesota Vikings, Dec 24"
   },
   {
    "player": "Jalen Coker",
@@ -5746,15 +5778,6 @@
    "status": "Core/groin, starting Sunday",
    "note": "Core injury affecting the groin, but set to start Sunday vs the Chargers.",
    "src": "Omar Kelly, Dec 23"
-  },
-  {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "pos": "RB",
-   "game": "2026_16_CIN_IND",
-   "status": "Ankle, questionable, dinged",
-   "note": "Questionable for Saturday at the Colts; Bengals elevated RB Kendall Milton with Chase Brown dinged.",
-   "src": "Paul Dehner Jr., Dec 25"
   },
   {
    "player": "Amon-Ra St. Brown",

@@ -1,24 +1,22 @@
 # Model briefing (updated Fri, Dec 25, 8:18 PM ET)
 
-- Picking winners this season: 157-69. Betting favorites on the same games: 153-73.
-- Prop test vs. Kalshi (since Week 9): 138-144, -5.22 units at one contract each.
+- Picking winners this season: 158-70. Betting favorites on the same games: 154-74.
+- Prop test vs. Kalshi (since Week 9): 142-147, -4.67 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| CIN @ IND | 2026-12-26 16:30 | Joe Burrow / Anthony Richardson | 31% | 21% | -6.3 | +9.5 | 52.3 | 53.5 |
-| WAS @ MIN | 2026-12-26 20:00 | Jayden Daniels / Kirk Cousins | 70% | 74% | +6.7 | -7.0 | 44.2 | 41.5 |
-| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 69% | 70% | +6.5 | -6.5 | 44.4 | 45.5 |
-| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 41% | 42% | -3.0 | +3.0 | 42.0 | 42.5 |
-| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 69% | 59% | +6.4 | -3.0 | 39.4 | 41.5 |
-| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 35% | -4.7 | +4.5 | 43.3 | 42.5 |
-| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 62% | 56% | +3.9 | -2.5 | 42.3 | 40.5 |
-| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.5 | 47.7 | 41.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 59% | +3.0 | -3.0 | 47.5 | 51.5 |
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 42% | +1.5 | +2.5 | 48.0 | 46.5 |
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 35% | -3.1 | +3.5 | 52.9 | 55.5 |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 80% | 70% | +10.7 | -6.0 | 52.0 | 50.5 |
+| ARI @ NO | 2026-12-27 13:00 | Carson Beck / Spencer Rattler | 71% | 74% | +7.0 | -7.0 | 44.4 | 44.5 |
+| CAR @ PIT | 2026-12-27 13:00 | Bryce Young / Will Howard | 42% | 42% | -2.5 | +2.5 | 42.2 | 42.5 |
+| CLE @ BAL | 2026-12-27 13:00 | Shedeur Sanders / Jacoby Brissett | 67% | 59% | +5.8 | -3.0 | 39.7 | 42.5 |
+| LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 34% | -4.7 | +4.5 | 42.6 | 42.5 |
+| NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 56% | +3.5 | -2.5 | 42.7 | 40.5 |
+| TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 38% | -3.3 | +3.5 | 47.7 | 40.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 58% | +3.0 | -3.0 | 47.5 | 51.5 |
+| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 48.1 | 46.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 55.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -57,21 +55,6 @@
 | CAR @ PIT | Rico Dowdle | 10+ rec yds | 47% | 50% | PASS |
 | CAR @ PIT | Jaylen Warren | 20+ rec yds | 45% | 42% | PASS |
 | CAR @ PIT | Bryce Young | 5+ rush yds | 48% | 50% | PASS |
-| CIN @ IND | Anthony Richardson | 50+ rush yds | 52% | 27% | NO |
-| CIN @ IND | Jonathan Taylor | 60+ rush yds | 46% | 64% | YES |
-| CIN @ IND | Anthony Gould | 30+ rec yds | 52% | 36% | NO |
-| CIN @ IND | Samaje Perine | 10+ rec yds | 44% | 30% | NO |
-| CIN @ IND | Joe Burrow | 300+ pass yds | 50% | 40% | PASS |
-| CIN @ IND | Seth McGowan | 25+ rush yds | 46% | 55% | PASS |
-| CIN @ IND | Joe Burrow | 10+ rush yds | 42% | 50% | PASS |
-| CIN @ IND | Ja'Marr Chase | 100+ rec yds | 48% | 41% | PASS |
-| CIN @ IND | Anthony Richardson | 200+ pass yds | 50% | 42% | PASS |
-| CIN @ IND | Laquon Treadwell | 30+ rec yds | 48% | 41% | PASS |
-| CIN @ IND | Tee Higgins | 80+ rec yds | 46% | 39% | PASS |
-| CIN @ IND | Tyler Warren | 50+ rec yds | 44% | 39% | PASS |
-| CIN @ IND | Jonathan Taylor | 25+ rec yds | 48% | 44% | PASS |
-| CIN @ IND | Samaje Perine | 25+ rush yds | 52% | 48% | PASS |
-| CIN @ IND | Mike Gesicki | 20+ rec yds | 54% | 51% | PASS |
 | CLE @ BAL | Quinshon Judkins | 10+ rec yds | 38% | 59% | YES |
 | CLE @ BAL | Raheim Sanders | 10+ rush yds | 55% | 73% | YES |
 | CLE @ BAL | Shedeur Sanders | 25+ rush yds | 54% | 37% | NO |
@@ -185,21 +168,6 @@
 | TEN @ LV | Cam Ward | 225+ pass yds | 56% | 61% | PASS |
 | TEN @ LV | Tony Pollard | 15+ rec yds | 52% | 55% | PASS |
 | TEN @ LV | Fernando Mendoza | 225+ pass yds | 52% | 53% | PASS |
-| WAS @ MIN | Austin Ekeler | 10+ rec yds | 42% | 67% | YES |
-| WAS @ MIN | Jordan Addison | 50+ rec yds | 50% | 37% | NO |
-| WAS @ MIN | Justin Jefferson | 80+ rec yds | 52% | 40% | NO |
-| WAS @ MIN | Aaron Jones | 15+ rec yds | 53% | 43% | PASS |
-| WAS @ MIN | Jordan Mason | 45+ rush yds | 50% | 40% | PASS |
-| WAS @ MIN | Jayden Daniels | 200+ pass yds | 42% | 50% | PASS |
-| WAS @ MIN | Austin Ekeler | 15+ rush yds | 52% | 59% | PASS |
-| WAS @ MIN | Antonio Williams | 40+ rec yds | 54% | 48% | PASS |
-| WAS @ MIN | Aaron Jones | 40+ rush yds | 42% | 48% | PASS |
-| WAS @ MIN | T.J. Hockenson | 50+ rec yds | 48% | 43% | PASS |
-| WAS @ MIN | Chig Okonkwo | 30+ rec yds | 48% | 51% | PASS |
-| WAS @ MIN | Jayden Daniels | 30+ rush yds | 46% | 47% | PASS |
-| WAS @ MIN | Jacory Croskey-Merritt | 50+ rush yds | 49% | 50% | PASS |
-| WAS @ MIN | Stefon Diggs | 40+ rec yds | 52% | 51% | PASS |
-| WAS @ MIN | Kirk Cousins | 250+ pass yds | 48% | 48% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -295,7 +263,6 @@
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
 - Daniel Jones: Planning to start Sunday vs Tampa Bay; Andy Dalton returns to the bench.
-- Chase Brown: Left ankle; full participant Thursday, questionable at the Colts.
 - Amon-Ra St. Brown: Rib; limited Friday ahead of Monday night vs the Giants.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
@@ -324,7 +291,6 @@
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Roger Rosengarten: Out of the concussion protocol and at practice.
 - Reggie Gilliam: Wrist; ruled out Sunday at the Jets.
-- Joe Burrow: Ribs; limited all week, no game status, told Ben Baby he feels he will be good Saturday.
 - Maxx Crosby: Shoulder; questionable Sunday vs the Titans. Klint Kubiak said they have another 48 hours to get him ready.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
@@ -339,22 +305,16 @@
 - Marlon Humphrey: Concussion; questionable Sunday vs the Browns.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
-- Stefon Diggs: Knee/foot; limited Thursday, no game status Saturday at Minnesota.
 - L'Jarius Sneed: Limited in practice Thursday.
 - Pat Freiermuth: Knee and hamstring; questionable Sunday vs the Panthers.
 - Nick Herbig: Ribs; questionable Sunday vs the Panthers.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
-- Justin Walley: Concussion; ruled out Saturday vs the Bengals.
-- Josh Oliver: Biceps; in his 21-day return window, ruled out Saturday vs the Commanders.
 - Myles Garrett: Knee; active Christmas night at Seattle.
-- Treylon Burks: Quad; ruled out for Saturday at Minnesota.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
 - Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
 - Jaylen Wright: Shoulder; no game status Sunday vs the Chargers.
 - Boye Mafe: Ankle; good to go vs the Colts.
 - Kyle Dugger: Placed on injured reserve.
-- Charles Omenihu: Calf; ruled out for Saturday at Minnesota.
-- Quan Martin: Groin; ruled out for Saturday at Minnesota.
 - Omarr Norman-Lott: Knee, illness; ruled out Sunday vs the 49ers.
 - Chris Boswell: Back; questionable Sunday vs the Panthers.
 - Warren Brinson: Groin; officially active Friday at Chicago for his 2026 season debut.
@@ -363,9 +323,6 @@
 - Darren Waller: Knee; doubtful Sunday at Pittsburgh.
 - Damien Lewis: Ankle; no designation and will play Sunday at Pittsburgh.
 - Jalen Coker: Quad; questionable Sunday at Pittsburgh.
-- Jonathan Allen: Rest; questionable Saturday at the Colts.
-- Swayze Bozeman: Neck; ruled out Saturday at the Colts.
-- Cedric Johnson: Shoulder; ruled out Saturday at the Colts.
 - Akeem Davis-Gaither: Knee; activated from injured reserve ahead of Saturday vs the Bengals.
 - Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
 - Jordyn Tyson: Knee; upgraded to a full participant Thursday.
@@ -375,10 +332,7 @@
 - Greg Gaines: Ankle; placed on injured reserve and ruled out Christmas Day at Denver.
 - Zane Durant: Neck; on injured reserve, ruled out and not activated yet for Christmas Day at Denver.
 - Mike McGlinchey: Ankle; active Christmas Day vs Buffalo.
-- Kyle Van Noy: Hamstring; ruled out Saturday vs the Commanders.
-- James Pierre: Concussion; full Thursday, questionable Saturday vs the Commanders.
 - Aaron Jones: Knee; full Thursday, no game status Saturday vs the Commanders.
-- Frankie Luvu: Ankle/hand; questionable Saturday at Minnesota.
 - Fred Warner: Ankle; back at practice Thursday.
 - Dre Greenlaw: Neck, rest; questionable Sunday at Kansas City.
 - DeMario Douglas: Ankle/hip; full participant Thursday.
