@@ -1,36 +1,35 @@
 # Sunday, Week 16: injury locks and a survivor pick
 
-*Your last check before lineups lock at 1 PM ET. From the Pocket Protector model; live at [pocketprotector.live](https://pocketprotector.live/).*
+*Your last check before lineups lock at 4:05 PM ET. From the Pocket Protector model; live at [pocketprotector.live](https://pocketprotector.live/).*
 
 ## Injury locks: ruled out
 
-- **Drake Maye** (QB, NE) out, fibula. Tommy DeVito steps in. Fantasy: a downgrade for the passing game.
-- **Deshaun Watson** (QB, CLE) out, feared torn ACL. Shedeur Sanders steps in. Fantasy: a downgrade for the passing game.
-- **Tyler Shough** (QB, NO) out, shoulder. Spencer Rattler steps in. Fantasy: a downgrade for the passing game.
 - **Paulson Adebo** (DB, NYG) out, shoulder. Colton Hood steps in. Fantasy: Amon-Ra St. Brown (matchup boost: NYG secondary is down a starter).
 - **Deommodore Lenoir** (DB, SF) out, knee. Nate Hobbs steps in. Fantasy: Josh Downs (matchup boost: SF secondary is down a starter).
 - **Dominick Puni** (OL, SF) out, knee. Austen Pleasants steps in. Fantasy: KC D/ST (facing a backup lineman).
-- **Tyson Campbell** (DB, CLE) out, knee. Mekhi Blackmon steps in. Fantasy: Zay Flowers (matchup boost: CLE secondary is down a starter).
 - **Jon Runyan** (OL, NYG) out, knee. Aaron Stinnie steps in. Fantasy: DET D/ST (facing a backup lineman).
 - **Deonte Banks** (DB, NYG) out, concussion. Colton Hood steps in. Fantasy: Amon-Ra St. Brown (matchup boost: NYG secondary is down a starter).
 - **Jeremy Chinn** (DB, LV) out, back. Tristin McCollum steps in. Fantasy: Carnell Tate (matchup boost: LV secondary is down a starter).
+- **Michael Mayer** (TE, LV) out, knee. Ian Thomas steps in. Fantasy: Brock Bowers (next in line for his ~5.5 targets a game).
+- **Carnell Tate** (WR, TEN) out, ankle. Calvin Ridley steps in. Fantasy: Elic Ayomanor (+4.2 targets a game in the 2 games without him).
+- **Mike Evans** (WR, SF) out, achilles. Jordan Watkins steps in. Fantasy: George Kittle (+3.0 targets a game in the 3 games without him).
+- **Blake Miller** (OL, DET) out, knee. Penei Sewell steps in. Fantasy: NYG D/ST (facing a backup lineman).
 
 ## Game-time decisions
 
 - **Travis Hunter** (DB, JAX) questionable, thumb. Caleb Ransaw steps in. Fantasy: George Pickens (matchup boost: JAX secondary is down a starter). Have a backup plan.
-- **Julius Brents** (DB, MIA) questionable, knee. Kyle Louis steps in. Fantasy: Quentin Johnston (matchup boost: MIA secondary is down a starter). Have a backup plan.
-- **Kyle Hamilton** (DB, BAL) questionable, groin. Chandler Rivers steps in. Fantasy: KC Concepcion (matchup boost: BAL secondary is down a starter). Have a backup plan.
-- **Christian Gonzalez** (DB, NE) questionable, illness. Charles Woods steps in. Fantasy: Garrett Wilson (matchup boost: NE secondary is down a starter). Have a backup plan.
-- **Alex Anzalone** (LB, TB) questionable, ankle. Al-Quadin Muhammad steps in. Fantasy: Bijan Robinson (matchup boost: TB front seven is down a starter). Have a backup plan.
-- **Wydett Williams Jr.** (DB, ARI) questionable, knee. Garrett Williams steps in. Fantasy: Chris Olave (matchup boost: ARI secondary is down a starter). Have a backup plan.
-- **Marlon Humphrey** (DB, BAL) questionable, concussion. Chandler Rivers steps in. Fantasy: KC Concepcion (matchup boost: BAL secondary is down a starter). Have a backup plan.
 - **Creed Humphrey** (OL, KC) questionable, knee. Hunter Nourzad steps in. Fantasy: SF D/ST (facing a backup lineman). Have a backup plan.
+- **Devin Cochran** (OL, DET) questionable, knee. Penei Sewell steps in. Fantasy: NYG D/ST (facing a backup lineman). Have a backup plan.
+- **Maxx Crosby** (DL, LV) questionable, shoulder. Folorunso Fatukasi steps in. Fantasy: Tony Pollard (matchup boost: LV front seven is down a starter). Have a backup plan.
+- **Dre Greenlaw** (LB, SF) questionable, neck. Jaden Dugger steps in. Fantasy: Kenneth Walker III (matchup boost: SF front seven is down a starter). Have a backup plan.
+- **Daniel Faalele** (OL, JAX) questionable, ankle. Robert Hainsey steps in. Fantasy: DAL D/ST (facing a backup lineman). Have a backup plan.
+- **Amon-Ra St. Brown** (WR, DET) questionable, ribs. Cedrick Wilson Jr. steps in. Fantasy: Jameson Williams (next in line for his ~8.3 targets a game). Have a backup plan.
 
 ## Survivor pick
 
 **Lions** (84% to beat the Giants) is the model’s safest pick of the week. Teams the model gives 79% or better are 17-6 this season.
 
-Also safe: Saints (71%), Ravens (67%). Already used them? Plan the rest of your season in [Pools](https://pocketprotector.live/#pools).
+Also safe: Jaguars (60%), Raiders (59%). Already used them? Plan the rest of your season in [Pools](https://pocketprotector.live/#pools).
 
 ---
 

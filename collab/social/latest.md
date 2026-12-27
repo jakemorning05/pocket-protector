@@ -1,4 +1,4 @@
-# Latest social pack: Sunday, Week 16 (Sun Dec 27, 8:40 AM ET)
+# Latest social pack: Sunday, Week 16 (Sun Dec 27, 3:22 PM ET)
 
 **When to post:** Substack as soon as the pack lands (around 11:30 AM), X card and TikTok lineup check before 1 PM ET.
 
@@ -15,9 +15,9 @@ In collab/substack/sunday-week-16.md, ready to paste into Substack.
 Caption:
 
 ```
-Lineups lock at 1 PM ET 🔒
+Lineups lock at 4:05 PM ET 🔒
 
-Ruled out: Drake Maye, Deshaun Watson, Tyler Shough and more
+Ruled out: Paulson Adebo, Deommodore Lenoir, Dominick Puni and more
 Survivor: the model’s safest pick is the Lions (84%)
 
 Every injury swing and projection: https://pocketprotector.live/#injuries

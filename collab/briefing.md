@@ -13,7 +13,7 @@
 | LAC @ MIA | 2026-12-27 13:00 | Justin Herbert / Malik Willis | 36% | 33% | -4.7 | +4.5 | 44.0 | 42.5 |
 | NE @ NYJ | 2026-12-27 13:00 | Tommy DeVito / Geno Smith | 61% | 54% | +3.5 | -2.5 | 43.2 | 41.5 |
 | TB @ ATL | 2026-12-27 13:00 | Baker Mayfield / Daniel Jones | 40% | 39% | -3.3 | +3.0 | 47.7 | 40.5 |
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 59% | +3.0 | -3.0 | 47.5 | 52.5 |
+| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 59% | 58% | +3.0 | -3.0 | 47.5 | 52.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 43% | +1.5 | +2.5 | 47.8 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 38% | -3.1 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
