@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 6:14 PM ET",
+ "asof": "Sun, Dec 27, 7:27 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -172,7 +172,9 @@
   "Taron Johnson",
   "Mike Washington Jr.",
   "Tyler Linderbaum",
-  "Ian Thomas"
+  "Ian Thomas",
+  "Travis Hunter",
+  "Malik Hooker"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -284,7 +286,7 @@
   "Deebo Samuel": "Shoulder; ruled out Sunday at Kansas City.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
-  "Travis Hunter": "Thumb; questionable Sunday at Dallas after an estimated limited Friday.",
+  "Travis Hunter": "Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
@@ -366,9 +368,24 @@
   "Taron Johnson": "Concussion; out Sunday vs the Titans.",
   "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
   "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
-  "Ian Thomas": "Head; out Sunday vs the Titans."
+  "Ian Thomas": "Head; out Sunday vs the Titans.",
+  "Malik Hooker": "Inactive Sunday night vs the Jaguars, per ProFootballTalk."
  },
  "items": [
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys S Malik Hooker is inactive Sunday night vs the Jaguars, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 27",
+   "url": "https://x.com/ProFootballTalk/status/2137340577951953235"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 27",
+   "url": "https://x.com/AdamSchefter/status/2137334192010609051"
+  },
   {
    "team": "LV",
    "tag": "Injury",
@@ -5767,9 +5784,9 @@
    "team": "JAX",
    "pos": "CB/WR",
    "game": "2026_16_JAX_DAL",
-   "status": "Thumb, questionable",
-   "note": "Questionable Sunday at Dallas after an estimated limited Friday.",
-   "src": "Michael DiRocco, Dec 25"
+   "status": "Thumb, inactive",
+   "note": "Inactive Sunday night at Dallas. He was limited this week with a thumb injury.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 27"
   },
   {
    "player": "Darnell Mooney",
@@ -5797,6 +5814,15 @@
    "status": "Cleared concussion protocol, starting",
    "note": "Cleared the concussion protocol and will start Sunday night at Dallas.",
    "src": "Jacksonville Jaguars and Mike Garafolo, Dec 24"
+  },
+  {
+   "player": "Malik Hooker",
+   "team": "DAL",
+   "pos": "S",
+   "game": "2026_16_JAX_DAL",
+   "status": "Inactive",
+   "note": "Inactive Sunday night vs the Jaguars.",
+   "src": "ProFootballTalk, Dec 27"
   }
  ]
 }
