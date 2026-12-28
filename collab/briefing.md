@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 2:19 PM ET)
+# Model briefing (updated Mon, Dec 28, 3:10 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -201,16 +201,21 @@
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
 - Taron Johnson: Concussion; out Sunday vs the Titans.
 - Mike Washington Jr.: Concussion; out Sunday vs the Titans.
-- Tyler Linderbaum: Elbow; out Sunday vs the Titans.
+- Tyler Linderbaum: Bicep; season-ending surgery, out for the rest of the year.
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
 - Josiah Trotter: Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.
 - Bijan Robinson: Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
+- Tyler Shough: Shoulder; ruled out for Week 17.
+- Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
 
 ## Recent headlines
 
+- LV: Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report. (Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28)
+- NO: Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. (Underdog NFL, Dec 28)
+- IND: Colts coach Shane Steichen said Anthony Richardson will remain the starting quarterback for the rest of the season, per Underdog NFL. (Underdog NFL, Dec 28)
 - LA: Rams WR Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said, per Adam Schefter. (Adam Schefter, Dec 28)
 - CAR: Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe. (Cameron Wolfe and Ian Rapoport, Dec 28)
 - BUF: Bills coach Joe Brady said the team received all good news on WR DJ Moore (knee) and TE Dalton Kincaid (hip). Brady said they will see what it looks like for Wednesday practice, per Cameron Wolfe and Underdog NFL. (Cameron Wolfe and Underdog NFL, Dec 28)
@@ -220,9 +225,6 @@
 - MIA: Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe. (Adam Schefter and Cameron Wolfe, Dec 28)
 - MIA: The Dolphins are waiving tight end Justin Joly and signing tight end Tre Watson to the 53-man roster, per Jeremy Fowler. (Jeremy Fowler, Dec 28)
 - TB: Buccaneers rookie LB Josiah Trotter is undergoing an MRI on his knee, coach Todd Bowles told reporters, per Mike Garafolo. (Mike Garafolo, Dec 28)
-- PHI: Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday's loss to the Texans, sources say, per Mike Garafolo. He seized a starting role and registered 97 tackles and 1.5 sacks in 14 games. (Mike Garafolo, Dec 28)
-- DAL: Cowboys CB Shavon Revel Jr. suffered a dislocated ankle that led to him being carted off with an air cast against the Jaguars, per owner Jerry Jones. His season is over, per Ian Rapoport. (Ian Rapoport, Dec 28)
-- ATL: Falcons QB Daniel Jones is expected to start again next week, coach Kevin Stefanski said after Atlanta's 26-9 loss to the Buccaneers. Jones went 20-of-31 for 196 yards with an interception in his Falcons debut, without Bijan Robinson and Drake London, per ProFootballTalk. (ProFootballTalk, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
