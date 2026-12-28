@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 4:09 PM ET",
+ "asof": "Mon, Dec 28, 5:09 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -176,7 +176,8 @@
   "Travis Hunter",
   "Malik Hooker",
   "Jeremiah Trotter Jr.",
-  "Shavon Revel Jr."
+  "Shavon Revel Jr.",
+  "Malik Willis"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -273,7 +274,7 @@
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
-  "Malik Willis": "Groin/core injury; Dolphins discussing whether to shut him down for the season, and he will need surgery once his season is over, per Schefter and Cameron Wolfe.",
+  "Malik Willis": "Core muscle surgery; out for the remainder of the season, per Ian Rapoport.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
   "Shavon Revel": "Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
@@ -362,9 +363,31 @@
   "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
   "Tyler Shough": "Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.",
-  "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season."
+  "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
+  "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk."
  },
  "items": [
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Carson Beck will start at quarterback for the Cardinals in Week 17, per Pro Football Talk.",
+   "src": "Pro Football Talk, Dec 28",
+   "url": "https://x.com/ProFootballTalk/status/2137670362695368874"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, per Ian Rapoport. Willis returned after rehab, but surgery was always on the table and is now necessary.",
+   "src": "Ian Rapoport, Dec 28",
+   "url": "https://x.com/RapSheet/status/2137668833385295944"
+  },
+  {
+   "team": "DET",
+   "tag": "Roster",
+   "text": "The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137657156472336800"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -5897,7 +5920,7 @@
    "pos": "WR",
    "game": "2026_16_NYG_DET",
    "status": "Rib, status unsettled",
-   "note": "Lisa Salters says the Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level.",
+   "note": "Lisa Salters says the Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level. Detroit also elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad for the game.",
    "src": "NFL on ESPN and Adam Schefter, Dec 28"
   }
  ]
