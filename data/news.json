@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 2:19 PM ET",
+ "asof": "Mon, Dec 28, 3:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -354,15 +354,38 @@
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
   "Taron Johnson": "Concussion; out Sunday vs the Titans.",
   "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
-  "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
+  "Tyler Linderbaum": "Bicep; season-ending surgery, out for the rest of the year.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
   "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.",
   "Bijan Robinson": "Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
-  "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter."
+  "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
+  "Tyler Shough": "Shoulder; ruled out for Week 17.",
+  "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season."
  },
  "items": [
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report.",
+   "src": "Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137639937965002883"
+  },
+  {
+   "team": "NO",
+   "tag": "Injury",
+   "text": "Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 28",
+   "url": "https://x.com/UnderdogNFL/status/2137636550863122917"
+  },
+  {
+   "team": "IND",
+   "tag": "QB",
+   "text": "Colts coach Shane Steichen said Anthony Richardson will remain the starting quarterback for the rest of the season, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 28",
+   "url": "https://x.com/UnderdogNFL/status/2137631938278277600"
+  },
   {
    "team": "LA",
    "tag": "Injury",
