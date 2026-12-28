@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 8:13 PM ET",
+ "asof": "Mon, Dec 28, 12:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -174,7 +174,9 @@
   "Tyler Linderbaum",
   "Ian Thomas",
   "Travis Hunter",
-  "Malik Hooker"
+  "Malik Hooker",
+  "Jeremiah Trotter Jr.",
+  "Shavon Revel Jr."
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -273,7 +275,7 @@
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
-  "Shavon Revel": "Finger, ribs; full Friday, no game status Sunday vs the Jaguars.",
+  "Shavon Revel": "Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
@@ -353,9 +355,39 @@
   "Taron Johnson": "Concussion; out Sunday vs the Titans.",
   "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
   "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
-  "Ian Thomas": "Head; out Sunday vs the Titans."
+  "Ian Thomas": "Head; out Sunday vs the Titans.",
+  "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
+  "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo."
  },
  "items": [
+  {
+   "team": "MIA",
+   "tag": "Roster",
+   "text": "The Dolphins are waiving tight end Justin Joly and signing tight end Tre Watson to the 53-man roster, per Jeremy Fowler.",
+   "src": "Jeremy Fowler, Dec 28",
+   "url": "https://x.com/JFowlerESPN/status/2137597206303551511"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers rookie LB Josiah Trotter is undergoing an MRI on his knee, coach Todd Bowles told reporters, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 28",
+   "url": "https://x.com/MikeGarafolo/status/2137584042992181585"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday's loss to the Texans, sources say, per Mike Garafolo. He seized a starting role and registered 97 tackles and 1.5 sacks in 14 games.",
+   "src": "Mike Garafolo, Dec 28",
+   "url": "https://x.com/MikeGarafolo/status/2137583356921446626"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys CB Shavon Revel Jr. suffered a dislocated ankle that led to him being carted off with an air cast against the Jaguars, per owner Jerry Jones. His season is over, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 28",
+   "url": "https://x.com/RapSheet/status/2137510278359372124"
+  },
   {
    "team": "ATL",
    "tag": "QB",
