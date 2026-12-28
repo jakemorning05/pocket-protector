@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 1:14 PM ET",
+ "asof": "Mon, Dec 28, 2:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -264,7 +264,7 @@
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
-  "Amon-Ra St. Brown": "Rib; limited Friday ahead of Monday night vs the Giants.",
+  "Amon-Ra St. Brown": "Rib; determined to play and planning to play Monday night vs the Giants, but his status could go either way, per Schefter.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -296,7 +296,7 @@
   "Kyle Dugger": "Placed on injured reserve.",
   "Omarr Norman-Lott": "Knee, illness; ruled out Sunday vs the 49ers.",
   "Warren Brinson": "Groin; officially active Friday at Chicago for his 2026 season debut.",
-  "Damien Lewis": "Knee; questionable to return Sunday at Pittsburgh.",
+  "Damien Lewis": "Knee; Grade 2 sprain, week-to-week. Best-case scenario, and a playoff return is in play, per Cameron Wolfe and Ian Rapoport.",
   "Akeem Davis-Gaither": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
   "Xavier Hutchinson": "Hip; not on the final injury report, will play Thursday night at Philadelphia.",
   "Jordyn Tyson": "Knee; upgraded to a full participant Thursday.",
@@ -341,9 +341,9 @@
   "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
   "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
-  "DJ Moore": "Knee; went to the medical tent Christmas Day at Denver and returned, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'",
+  "DJ Moore": "Knee; Bills received all good news, coach Joe Brady said. More at Wednesday practice.",
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
-  "Dalton Kincaid": "Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.",
+  "Dalton Kincaid": "Hip; Bills received all good news, coach Joe Brady said, per Underdog NFL.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
   "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
@@ -359,9 +359,38 @@
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
   "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.",
   "Bijan Robinson": "Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
-  "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi."
+  "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
+  "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter."
  },
  "items": [
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams WR Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137625372615401672"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe.",
+   "src": "Cameron Wolfe and Ian Rapoport, Dec 28",
+   "url": "https://x.com/CameronWolfe/status/2137618963614040346"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills coach Joe Brady said the team received all good news on WR DJ Moore (knee) and TE Dalton Kincaid (hip). Brady said they will see what it looks like for Wednesday practice, per Cameron Wolfe and Underdog NFL.",
+   "src": "Cameron Wolfe and Underdog NFL, Dec 28",
+   "url": "https://x.com/CameronWolfe/status/2137614518176153957"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown (rib) is determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way, per Adam Schefter.",
+   "src": "Underdog NFL citing Adam Schefter, Dec 28",
+   "url": "https://x.com/UnderdogNFL/status/2137614034882945066"
+  },
   {
    "team": "WAS",
    "tag": "Roster",
@@ -5830,9 +5859,9 @@
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Rib, limited Friday",
-   "note": "Limited participant Friday ahead of Monday night vs the Giants.",
-   "src": "Underdog NFL, Dec 25"
+   "status": "Rib, status unsettled",
+   "note": "Determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way.",
+   "src": "Underdog NFL citing Adam Schefter, Dec 28"
   }
  ]
 }
