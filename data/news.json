@@ -268,7 +268,6 @@
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
-  "Trevor Lawrence": "Cleared the concussion protocol; will start Sunday night at Dallas.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
@@ -283,7 +282,6 @@
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
-  "Travis Hunter": "Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport.",
   "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
@@ -317,8 +315,6 @@
   "JuJu Brents": "Knee; questionable Sunday vs the Chargers.",
   "Dillon Thieneman": "Concussion; officially active Friday vs the Packers.",
   "Cobie Durant": "Concussion; full Friday, no game status Sunday vs the Jaguars.",
-  "Camden Brown": "Collarbone; ruled out Sunday vs the Jaguars.",
-  "Chris Rodriguez Jr.": "Neck; upgraded from limited Wednesday to a full participant Thursday.",
   "Kayshon Boutte": "Active Thursday night at Philadelphia.",
   "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
   "Ajani Cornelius": "Inactive Thursday night vs Houston.",
@@ -342,11 +338,7 @@
   "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
   "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
-  "LeQuint Allen": "Shoulder; ruled out Sunday at Dallas.",
   "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
-  "Daniel Faalele": "Ankle; questionable Sunday at Dallas.",
-  "Tyler Goodson": "Knee; questionable Sunday vs the Jaguars.",
-  "Otito Ogbonnia": "Ankle; questionable Sunday vs the Jaguars.",
   "DJ Moore": "Knee; went to the medical tent Christmas Day at Denver and returned, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'",
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
   "Dalton Kincaid": "Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.",
@@ -361,8 +353,7 @@
   "Taron Johnson": "Concussion; out Sunday vs the Titans.",
   "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
   "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
-  "Ian Thomas": "Head; out Sunday vs the Titans.",
-  "Malik Hooker": "Inactive Sunday night vs the Jaguars, per ProFootballTalk."
+  "Ian Thomas": "Head; out Sunday vs the Titans."
  },
  "items": [
   {
@@ -5771,15 +5762,6 @@
  "injury_week": 16,
  "watch": [
   {
-   "player": "Travis Hunter",
-   "team": "JAX",
-   "pos": "CB/WR",
-   "game": "2026_16_JAX_DAL",
-   "status": "Thumb, inactive",
-   "note": "Inactive Sunday night at Dallas. He was limited this week with a thumb injury.",
-   "src": "Adam Schefter and Ian Rapoport, Dec 27"
-  },
-  {
    "player": "Darnell Mooney",
    "team": "NYG",
    "pos": "WR",
@@ -5796,24 +5778,6 @@
    "status": "Rib, limited Friday",
    "note": "Limited participant Friday ahead of Monday night vs the Giants.",
    "src": "Underdog NFL, Dec 25"
-  },
-  {
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "pos": "QB",
-   "game": "2026_16_JAX_DAL",
-   "status": "Cleared concussion protocol, starting",
-   "note": "Cleared the concussion protocol and will start Sunday night at Dallas.",
-   "src": "Jacksonville Jaguars and Mike Garafolo, Dec 24"
-  },
-  {
-   "player": "Malik Hooker",
-   "team": "DAL",
-   "pos": "S",
-   "game": "2026_16_JAX_DAL",
-   "status": "Inactive",
-   "note": "Inactive Sunday night vs the Jaguars.",
-   "src": "ProFootballTalk, Dec 27"
   }
  ]
 }

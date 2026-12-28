@@ -3778,5 +3778,113 @@
   "name": "Daniel Jones",
   "why": "game-status note; ATL has played since (2026_16_TB_ATL)",
   "source": "Expected to start again next week after his Falcons debut, coach Kevin Stefanski said, per ProFootballTalk."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "watch",
+  "team": "JAX",
+  "name": "Travis Hunter",
+  "why": "2026_16_JAX_DAL is final",
+  "source": "Adam Schefter and Ian Rapoport, Dec 27"
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "watch",
+  "team": "JAX",
+  "name": "Trevor Lawrence",
+  "why": "2026_16_JAX_DAL is final",
+  "source": "Jacksonville Jaguars and Mike Garafolo, Dec 24"
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "watch",
+  "team": "DAL",
+  "name": "Malik Hooker",
+  "why": "2026_16_JAX_DAL is final",
+  "source": "ProFootballTalk, Dec 27"
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "JAX",
+  "name": "Trevor Lawrence",
+  "why": "game-status note; JAX has played since (2026_16_JAX_DAL)",
+  "source": "Cleared the concussion protocol; will start Sunday night at Dallas."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "JAX",
+  "name": "Travis Hunter",
+  "why": "game-status note; JAX has played since (2026_16_JAX_DAL)",
+  "source": "Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Camden Brown",
+  "why": "game-status note; DAL has played since (2026_16_JAX_DAL)",
+  "source": "Collarbone; ruled out Sunday vs the Jaguars."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "JAX",
+  "name": "Chris Rodriguez Jr.",
+  "why": "game-status note; JAX has played since (2026_16_JAX_DAL)",
+  "source": "Neck; upgraded from limited Wednesday to a full participant Thursday."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "JAX",
+  "name": "LeQuint Allen",
+  "why": "game-status note; JAX has played since (2026_16_JAX_DAL)",
+  "source": "Shoulder; ruled out Sunday at Dallas."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "JAX",
+  "name": "Daniel Faalele",
+  "why": "game-status note; JAX has played since (2026_16_JAX_DAL)",
+  "source": "Ankle; questionable Sunday at Dallas."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Tyler Goodson",
+  "why": "game-status note; DAL has played since (2026_16_JAX_DAL)",
+  "source": "Knee; questionable Sunday vs the Jaguars."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Otito Ogbonnia",
+  "why": "game-status note; DAL has played since (2026_16_JAX_DAL)",
+  "source": "Ankle; questionable Sunday vs the Jaguars."
+ },
+ {
+  "date": "2026-12-28",
+  "week": 16,
+  "what": "flag",
+  "team": "DAL",
+  "name": "Malik Hooker",
+  "why": "game-status note; DAL has played since (2026_16_JAX_DAL)",
+  "source": "Inactive Sunday night vs the Jaguars, per ProFootballTalk."
  }
 ]

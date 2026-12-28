@@ -1,35 +1,18 @@
 # Model briefing (updated Sun, Dec 27, 8:13 PM ET)
 
-- Picking winners this season: 166-70. Betting favorites on the same games: 161-75.
-- Prop test vs. Kalshi (since Week 9): 158-155, -0.60 units at one contract each.
+- Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
+- Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 42% | 0% | -2.5 | n/a | 52.9 | n/a |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 72% | +12.8 | -6.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 73% | +12.8 | -6.5 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| JAX @ DAL | Josh Cameron | 15+ rec yds | 52% | 76% | YES |
-| JAX @ DAL | Jakobi Meyers | 50+ rec yds | 47% | 61% | PASS |
-| JAX @ DAL | Dak Prescott | 250+ pass yds | 57% | 46% | NO |
-| JAX @ DAL | Ryan Flournoy | 30+ rec yds | 51% | 61% | PASS |
-| JAX @ DAL | CeeDee Lamb | 90+ rec yds | 48% | 41% | PASS |
-| JAX @ DAL | Brian Thomas Jr. | 15+ rec yds | 48% | 55% | PASS |
-| JAX @ DAL | Bhayshul Tuten | 70+ rush yds | 46% | 52% | PASS |
-| JAX @ DAL | J.K. Dobbins | 30+ rush yds | 56% | 61% | PASS |
-| JAX @ DAL | Javonte Williams | 15+ rec yds | 44% | 50% | PASS |
-| JAX @ DAL | Dak Prescott | 15+ rush yds | 44% | 50% | PASS |
-| JAX @ DAL | Bhayshul Tuten | 15+ rec yds | 46% | 51% | PASS |
-| JAX @ DAL | Trevor Lawrence | 10+ rush yds | 54% | 58% | PASS |
-| JAX @ DAL | George Pickens | 70+ rec yds | 52% | 48% | PASS |
-| JAX @ DAL | Javonte Williams | 60+ rush yds | 49% | 51% | PASS |
-| JAX @ DAL | Trevor Lawrence | 250+ pass yds | 52% | 52% | PASS |
-| JAX @ DAL | Brenton Strange | 30+ rec yds | 46% | 46% | PASS |
 | NYG @ DET | Tyrone Tracy Jr. | 25+ rush yds | 46% | 25% | NO |
 | NYG @ DET | Cam Skattebo | 50+ rush yds | 50% | 66% | YES |
 | NYG @ DET | Jared Goff | 250+ pass yds | 55% | 47% | PASS |
@@ -134,7 +117,6 @@
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
-- Trevor Lawrence: Cleared the concussion protocol; will start Sunday night at Dallas.
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
@@ -149,7 +131,6 @@
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
-- Travis Hunter: Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
@@ -183,8 +164,6 @@
 - JuJu Brents: Knee; questionable Sunday vs the Chargers.
 - Dillon Thieneman: Concussion; officially active Friday vs the Packers.
 - Cobie Durant: Concussion; full Friday, no game status Sunday vs the Jaguars.
-- Camden Brown: Collarbone; ruled out Sunday vs the Jaguars.
-- Chris Rodriguez Jr.: Neck; upgraded from limited Wednesday to a full participant Thursday.
 - Kayshon Boutte: Active Thursday night at Philadelphia.
 - Wyatt Teller: Inactive Thursday night at Philadelphia.
 - Ajani Cornelius: Inactive Thursday night vs Houston.
@@ -208,11 +187,7 @@
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
-- LeQuint Allen: Shoulder; ruled out Sunday at Dallas.
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
-- Daniel Faalele: Ankle; questionable Sunday at Dallas.
-- Tyler Goodson: Knee; questionable Sunday vs the Jaguars.
-- Otito Ogbonnia: Ankle; questionable Sunday vs the Jaguars.
 - DJ Moore: Knee; went to the medical tent Christmas Day at Denver and returned, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
 - Dalton Kincaid: Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.
@@ -228,7 +203,6 @@
 - Mike Washington Jr.: Concussion; out Sunday vs the Titans.
 - Tyler Linderbaum: Elbow; out Sunday vs the Titans.
 - Ian Thomas: Head; out Sunday vs the Titans.
-- Malik Hooker: Inactive Sunday night vs the Jaguars, per ProFootballTalk.
 
 ## Recent headlines
 

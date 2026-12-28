@@ -2924,5 +2924,29 @@
   "pick": "Miami",
   "line": 1.5,
   "logged": "Sun Dec 27, 8:38 AM ET"
+ },
+ {
+  "id": 401874429,
+  "wk": 21,
+  "day": "2026-12-31",
+  "a": "Florida",
+  "h": "Nebraska",
+  "m": 2.1,
+  "p": 0.554,
+  "pick": "Nebraska",
+  "line": 2.5,
+  "logged": "Mon Dec 28, 2:12 AM ET"
+ },
+ {
+  "id": 401874396,
+  "wk": 21,
+  "day": "2026-12-31",
+  "a": "SMU",
+  "h": "UCLA",
+  "m": 4.5,
+  "p": 0.613,
+  "pick": "UCLA",
+  "line": -6.5,
+  "logged": "Mon Dec 28, 2:12 AM ET"
  }
 ]
