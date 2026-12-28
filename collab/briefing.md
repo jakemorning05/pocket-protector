@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 3:10 PM ET)
+# Model briefing (updated Mon, Dec 28, 4:09 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -111,7 +111,7 @@
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Amon-Ra St. Brown: Rib; determined to play and planning to play Monday night vs the Giants, but his status could go either way, per Schefter.
+- Amon-Ra St. Brown: Rib; Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level, per Lisa Salters.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -208,13 +208,15 @@
 - Bijan Robinson: Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
-- Tyler Shough: Shoulder; ruled out for Week 17.
+- Tyler Shough: Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
 
 ## Recent headlines
 
+- DET: ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter. (NFL on ESPN and Adam Schefter, Dec 28)
+- PIT: Steelers coach Mike McCarthy said he'll continue to call plays because he feels like "it's in the best interest of the team," per Underdog NFL. (Underdog NFL, Dec 28)
 - LV: Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report. (Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28)
-- NO: Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. (Underdog NFL, Dec 28)
+- NO: Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. Pro Football Talk says he has not been ruled out for the season finale. (Underdog NFL and Pro Football Talk, Dec 28)
 - IND: Colts coach Shane Steichen said Anthony Richardson will remain the starting quarterback for the rest of the season, per Underdog NFL. (Underdog NFL, Dec 28)
 - LA: Rams WR Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said, per Adam Schefter. (Adam Schefter, Dec 28)
 - CAR: Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe. (Cameron Wolfe and Ian Rapoport, Dec 28)
@@ -223,8 +225,6 @@
 - WAS: Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. He will rejoin former 49ers WR Brandon Aiyuk and Commanders GM Adam Peters, per Adam Schefter. (Adam Schefter, Dec 28)
 - ATL: Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are both day-to-day, coach Kevin Stefanski said, with a better update coming Wednesday. If they are healthy this week, they will play Sunday against the Saints, per Marc Raimondi. (Marc Raimondi, Dec 28)
 - MIA: Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe. (Adam Schefter and Cameron Wolfe, Dec 28)
-- MIA: The Dolphins are waiving tight end Justin Joly and signing tight end Tre Watson to the 53-man roster, per Jeremy Fowler. (Jeremy Fowler, Dec 28)
-- TB: Buccaneers rookie LB Josiah Trotter is undergoing an MRI on his knee, coach Todd Bowles told reporters, per Mike Garafolo. (Mike Garafolo, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
