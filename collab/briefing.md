@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 5:09 PM ET)
+# Model briefing (updated Mon, Dec 28, 6:12 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -111,7 +111,7 @@
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Amon-Ra St. Brown: Rib; Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level, per Lisa Salters.
+- Amon-Ra St. Brown: Rib; trending toward playing Monday night vs the Giants, per Tom Pelissero. Dan Campbell expressed optimism that he'll play, per Adam Schefter.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -211,9 +211,15 @@
 - Tyler Shough: Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
+- Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
+- Luke Schoonmaker: High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.
 
 ## Recent headlines
 
+- DET: Lions WR Amon-Ra St. Brown (rib) is trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, "He says he's going, he's going," per Adam Schefter. (Adam Schefter and Tom Pelissero, Dec 28)
+- MIA: Kyle McCord is in line to start at quarterback for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe. (Cameron Wolfe, Dec 28)
+- DAL: Cowboys TE Luke Schoonmaker suffered a high-ankle sprain and is out for the final two games, per Ian Rapoport, who said Schoonmaker will presumably be placed on injured reserve. (Ian Rapoport, Dec 28)
+- GB: Packers LB Zaire Franklin is not expected to be suspended for twisting Bears RB Kyle Monangai's knee, but he is expected to be fined, per Adam Schefter. (Adam Schefter, Dec 28)
 - ARI: Carson Beck will start at quarterback for the Cardinals in Week 17, per Pro Football Talk. (Pro Football Talk, Dec 28)
 - MIA: Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, per Ian Rapoport. Willis returned after rehab, but surgery was always on the table and is now necessary. (Ian Rapoport, Dec 28)
 - DET: The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
@@ -222,10 +228,6 @@
 - LV: Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report. (Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28)
 - NO: Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. Pro Football Talk says he has not been ruled out for the season finale. (Underdog NFL and Pro Football Talk, Dec 28)
 - IND: Colts coach Shane Steichen said Anthony Richardson will remain the starting quarterback for the rest of the season, per Underdog NFL. (Underdog NFL, Dec 28)
-- LA: Rams WR Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said, per Adam Schefter. (Adam Schefter, Dec 28)
-- CAR: Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe. (Cameron Wolfe and Ian Rapoport, Dec 28)
-- BUF: Bills coach Joe Brady said the team received all good news on WR DJ Moore (knee) and TE Dalton Kincaid (hip). Brady said they will see what it looks like for Wednesday practice, per Cameron Wolfe and Underdog NFL. (Cameron Wolfe and Underdog NFL, Dec 28)
-- DET: Lions WR Amon-Ra St. Brown (rib) is determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way, per Adam Schefter. (Underdog NFL citing Adam Schefter, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
