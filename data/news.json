@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 12:14 PM ET",
+ "asof": "Mon, Dec 28, 1:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -206,7 +206,7 @@
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
-  "Jauan Jennings": "Waived by the Vikings, per Garafolo.",
+  "Jauan Jennings": "Signing with the Commanders practice squad, per Adam Schefter.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
@@ -273,7 +273,7 @@
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
-  "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
+  "Malik Willis": "Groin/core injury; Dolphins discussing whether to shut him down for the season, and he will need surgery once his season is over, per Schefter and Cameron Wolfe.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
   "Shavon Revel": "Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
@@ -357,9 +357,32 @@
   "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
-  "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo."
+  "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.",
+  "Bijan Robinson": "Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
+  "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi."
  },
  "items": [
+  {
+   "team": "WAS",
+   "tag": "Roster",
+   "text": "Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. He will rejoin former 49ers WR Brandon Aiyuk and Commanders GM Adam Peters, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137604445982826571"
+  },
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are both day-to-day, coach Kevin Stefanski said, with a better update coming Wednesday. If they are healthy this week, they will play Sunday against the Saints, per Marc Raimondi.",
+   "src": "Marc Raimondi, Dec 28",
+   "url": "https://x.com/marcraimondi/status/2137609626526847280"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe.",
+   "src": "Adam Schefter and Cameron Wolfe, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137602357055951265"
+  },
   {
    "team": "MIA",
    "tag": "Roster",
