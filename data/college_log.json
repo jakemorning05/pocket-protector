@@ -2948,5 +2948,29 @@
   "pick": "UCLA",
   "line": -6.5,
   "logged": "Mon Dec 28, 2:12 AM ET"
+ },
+ {
+  "id": 401874430,
+  "wk": 21,
+  "day": "2026-12-31",
+  "a": "USC",
+  "h": "Ole Miss",
+  "m": 1.8,
+  "p": 0.545,
+  "pick": "Ole Miss",
+  "line": 1.5,
+  "logged": "Mon Dec 28, 12:08 PM ET"
+ },
+ {
+  "id": 401874431,
+  "wk": 21,
+  "day": "2026-12-31",
+  "a": "Baylor",
+  "h": "Missouri",
+  "m": 2.3,
+  "p": 0.559,
+  "pick": "Missouri",
+  "line": -3.0,
+  "logged": "Mon Dec 28, 12:08 PM ET"
  }
 ]
