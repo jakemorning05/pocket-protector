@@ -2991,14 +2991,17 @@
 "mk_total": 47.5,
 "first": "Nov 9, 6:23 PM ET",
 "stamp": "Dec 27, 4:23 PM ET",
-"kick": "2026-12-27T16:25:00-05:00"
+"kick": "2026-12-27T16:25:00-05:00",
+"hs": 20,
+"as": 9,
+"won": true
 },
 "2026_16_JAX_DAL": {
 "wk": 16,
 "a": "JAX",
 "h": "DAL",
-"p": 0.4037,
-"m": -3.14,
+"p": 0.424,
+"m": -2.47,
 "tot": 52.9,
 "c": {
 "Home field": 2.63,
@@ -3009,14 +3012,14 @@
 "Special teams": 0.02,
 "Rest & travel": -0.62,
 "Division game": 0.0,
-"Injuries": -0.25,
+"Injuries": 0.42,
 "Past betting lines": -1.43
 },
 "pick": "JAX",
 "mk_spread": -3.0,
 "mk_total": 56.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2026-12-27T20:20:00-05:00"
 },
 "2026_16_NYG_DET": {
@@ -3042,15 +3045,15 @@
 "mk_spread": 6.0,
 "mk_total": 50.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2026-12-28T20:15:00-05:00"
 },
 "2026_17_BAL_CIN": {
 "wk": 17,
 "a": "BAL",
 "h": "CIN",
-"p": 0.72,
-"m": 8.76,
+"p": 0.7195,
+"m": 8.74,
 "tot": 49.4,
 "c": {
 "Home field": 2.63,
@@ -3062,21 +3065,21 @@
 "Rest & travel": 0.17,
 "Division game": -0.87,
 "Injuries": 1.2,
-"Past betting lines": 2.27
+"Past betting lines": 2.25
 },
 "pick": "CIN",
 "mk_spread": 7.0,
 "mk_total": 50.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2026-12-31T20:15:00-05:00"
 },
 "2026_17_BUF_MIA": {
 "wk": 17,
 "a": "BUF",
 "h": "MIA",
-"p": 0.1508,
-"m": -15.53,
+"p": 0.1511,
+"m": -15.51,
 "tot": 47.6,
 "c": {
 "Home field": 2.63,
@@ -3088,21 +3091,21 @@
 "Rest & travel": -0.45,
 "Division game": -0.87,
 "Injuries": -1.55,
-"Past betting lines": -8.23
+"Past betting lines": -8.22
 },
 "pick": "BUF",
 "mk_spread": -15.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_DEN_NE": {
 "wk": 17,
 "a": "DEN",
 "h": "NE",
-"p": 0.331,
-"m": -6.57,
+"p": 0.3306,
+"m": -6.59,
 "tot": 40.0,
 "c": {
 "Home field": 2.63,
@@ -3114,22 +3117,22 @@
 "Rest & travel": -1.63,
 "Division game": 0.0,
 "Injuries": 0.84,
-"Past betting lines": -2.56
+"Past betting lines": -2.58
 },
 "pick": "DEN",
 "mk_spread": -3.5,
 "mk_total": 38.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T20:20:00-05:00"
 },
 "2026_17_IND_CLE": {
 "wk": 17,
 "a": "IND",
 "h": "CLE",
-"p": 0.5741,
+"p": 0.5742,
 "m": 2.81,
-"tot": 38.7,
+"tot": 38.6,
 "c": {
 "Home field": 2.63,
 "Quarterbacks": -2.54,
@@ -3146,15 +3149,15 @@
 "mk_spread": 6.0,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_KC_LAC": {
 "wk": 17,
 "a": "KC",
 "h": "LAC",
-"p": 0.2388,
-"m": -10.68,
+"p": 0.2515,
+"m": -10.07,
 "tot": 45.3,
 "c": {
 "Home field": 2.63,
@@ -3165,22 +3168,22 @@
 "Special teams": 0.04,
 "Rest & travel": -1.22,
 "Division game": -0.87,
-"Injuries": -0.65,
-"Past betting lines": -4.37
+"Injuries": -0.25,
+"Past betting lines": -4.16
 },
 "pick": "KC",
 "mk_spread": -7.5,
 "mk_total": 45.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-02T20:00:00-05:00"
 },
 "2026_17_LA_TB": {
 "wk": 17,
 "a": "LA",
 "h": "TB",
-"p": 0.4121,
-"m": -3.34,
+"p": 0.4118,
+"m": -3.35,
 "tot": 43.2,
 "c": {
 "Home field": 2.63,
@@ -3192,21 +3195,21 @@
 "Rest & travel": -2.44,
 "Division game": 0.0,
 "Injuries": 0.12,
-"Past betting lines": -1.96
+"Past betting lines": -1.97
 },
 "pick": "LA",
 "mk_spread": -3.5,
 "mk_total": 40.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_MIN_NYJ": {
 "wk": 17,
 "a": "MIN",
 "h": "NYJ",
-"p": 0.415,
-"m": -3.23,
+"p": 0.4141,
+"m": -3.26,
 "tot": 42.3,
 "c": {
 "Home field": 2.63,
@@ -3218,13 +3221,13 @@
 "Rest & travel": -0.82,
 "Division game": 0.0,
 "Injuries": -0.09,
-"Past betting lines": -2.72
+"Past betting lines": -2.76
 },
 "pick": "MIN",
 "mk_spread": -4.5,
 "mk_total": 39.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_NO_ATL": {
@@ -3250,15 +3253,15 @@
 "mk_spread": -2.5,
 "mk_total": 44.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_NYG_DAL": {
 "wk": 17,
 "a": "NYG",
 "h": "DAL",
-"p": 0.6296,
-"m": 4.97,
+"p": 0.6294,
+"m": 4.96,
 "tot": 53.4,
 "c": {
 "Home field": 2.63,
@@ -3270,13 +3273,13 @@
 "Rest & travel": -0.46,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 2.22
+"Past betting lines": 2.21
 },
 "pick": "DAL",
 "mk_spread": 2.5,
 "mk_total": 52.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_PIT_TEN": {
@@ -3303,7 +3306,7 @@
 "mk_spread": -2.5,
 "mk_total": 38.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00",
 "vegas": "backup QB",
 "p_raw": 0.5171,
@@ -3313,9 +3316,9 @@
 "wk": 17,
 "a": "SEA",
 "h": "CAR",
-"p": 0.3434,
-"m": -6.06,
-"tot": 45.0,
+"p": 0.3427,
+"m": -6.09,
+"tot": 44.9,
 "c": {
 "Home field": 2.63,
 "Quarterbacks": -0.47,
@@ -3326,21 +3329,21 @@
 "Rest & travel": -2.45,
 "Division game": 0.0,
 "Injuries": 0.99,
-"Past betting lines": -3.16
+"Past betting lines": -3.19
 },
 "pick": "SEA",
 "mk_spread": -3.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T13:00:00-05:00"
 },
 "2026_17_WAS_JAX": {
 "wk": 17,
 "a": "WAS",
 "h": "JAX",
-"p": 0.7187,
-"m": 8.71,
+"p": 0.7184,
+"m": 8.69,
 "tot": 46.3,
 "c": {
 "Home field": 2.63,
@@ -3352,13 +3355,13 @@
 "Rest & travel": -0.23,
 "Division game": 0.0,
 "Injuries": 0.93,
-"Past betting lines": 3.12
+"Past betting lines": 3.1
 },
 "pick": "JAX",
 "mk_spread": 7.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-02T16:30:00-05:00"
 },
 "2026_17_LV_ARI": {
@@ -3378,17 +3381,17 @@
 "Rest & travel": -0.01,
 "Division game": 0.0,
 "Injuries": 0.58,
-"Past betting lines": -1.41,
-"Vegas line (backup QB)": -3.14
+"Past betting lines": -1.42,
+"Vegas line (backup QB)": -3.13
 },
 "pick": "LV",
 "mk_spread": -4.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T16:05:00-05:00",
 "vegas": "backup QB",
-"p_raw": 0.464,
+"p_raw": 0.4638,
 "pick_raw": "LV"
 },
 "2026_17_DET_CHI": {
@@ -3408,26 +3411,26 @@
 "Rest & travel": -0.0,
 "Division game": -0.87,
 "Injuries": -1.35,
-"Past betting lines": 1.1,
+"Past betting lines": 1.09,
 "Vegas line (coin flip)": 2.87
 },
 "pick": "CHI",
 "mk_spread": 3.5,
 "mk_total": 51.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T16:25:00-05:00",
 "vegas": "coin flip",
-"p_raw": 0.5167,
+"p_raw": 0.5166,
 "pick_raw": "CHI"
 },
 "2026_17_PHI_SF": {
 "wk": 17,
 "a": "PHI",
 "h": "SF",
-"p": 0.8754,
-"m": 17.32,
-"tot": 43.4,
+"p": 0.8344,
+"m": 14.61,
+"tot": 43.5,
 "c": {
 "Home field": 2.63,
 "Quarterbacks": 4.61,
@@ -3437,22 +3440,22 @@
 "Special teams": -0.33,
 "Rest & travel": -2.43,
 "Division game": 0.0,
-"Injuries": 1.92,
-"Past betting lines": 4.65
+"Injuries": -0.98,
+"Past betting lines": 4.84
 },
 "pick": "SF",
 "mk_spread": 17.5,
 "mk_total": 46.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-03T16:25:00-05:00"
 },
 "2026_17_HOU_GB": {
 "wk": 17,
 "a": "HOU",
 "h": "GB",
-"p": 0.6305,
-"m": 5.01,
+"p": 0.6303,
+"m": 5.0,
 "tot": 40.1,
 "c": {
 "Home field": 2.63,
@@ -3470,7 +3473,7 @@
 "mk_spread": 4.5,
 "mk_total": 45.5,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-04T20:15:00-05:00"
 },
 "2026_18_ATL_CAR": {
@@ -3496,15 +3499,15 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_CHI_MIN": {
 "wk": 18,
 "a": "CHI",
 "h": "MIN",
-"p": 0.4947,
-"m": -0.23,
+"p": 0.4951,
+"m": -0.21,
 "tot": 46.9,
 "c": {
 "Home field": 2.63,
@@ -3516,21 +3519,21 @@
 "Rest & travel": -0.02,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": -0.92
+"Past betting lines": -0.9
 },
 "pick": "CHI",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_CLE_CIN": {
 "wk": 18,
 "a": "CLE",
 "h": "CIN",
-"p": 0.7611,
-"m": 12.2,
+"p": 0.7607,
+"m": 12.18,
 "tot": 43.1,
 "c": {
 "Home field": 2.63,
@@ -3542,21 +3545,21 @@
 "Rest & travel": 0.57,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 3.67
+"Past betting lines": 3.64
 },
 "pick": "CIN",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_DAL_WAS": {
 "wk": 18,
 "a": "DAL",
 "h": "WAS",
-"p": 0.5199,
-"m": 0.86,
+"p": 0.5197,
+"m": 0.85,
 "tot": 49.5,
 "c": {
 "Home field": 2.63,
@@ -3568,20 +3571,20 @@
 "Rest & travel": -0.44,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": -1.66
+"Past betting lines": -1.67
 },
 "pick": "WAS",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_DET_GB": {
 "wk": 18,
 "a": "DET",
 "h": "GB",
-"p": 0.4611,
+"p": 0.461,
 "m": -1.68,
 "tot": 46.5,
 "c": {
@@ -3600,7 +3603,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_JAX_IND": {
@@ -3609,7 +3612,7 @@
 "h": "IND",
 "p": 0.286,
 "m": -9.71,
-"tot": 47.2,
+"tot": 47.1,
 "c": {
 "Home field": 2.63,
 "Quarterbacks": -1.58,
@@ -3626,15 +3629,15 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_LAC_DEN": {
 "wk": 18,
 "a": "LAC",
 "h": "DEN",
-"p": 0.6912,
-"m": 8.58,
+"p": 0.6908,
+"m": 8.56,
 "tot": 42.3,
 "c": {
 "Home field": 2.63,
@@ -3646,21 +3649,21 @@
 "Rest & travel": -0.81,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 3.71
+"Past betting lines": 3.69
 },
 "pick": "DEN",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_LV_KC": {
 "wk": 18,
 "a": "LV",
 "h": "KC",
-"p": 0.7686,
-"m": 12.62,
+"p": 0.7649,
+"m": 12.41,
 "tot": 42.6,
 "c": {
 "Home field": 2.63,
@@ -3672,21 +3675,21 @@
 "Rest & travel": -1.01,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 4.79
+"Past betting lines": 4.59
 },
 "pick": "KC",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_MIA_NE": {
 "wk": 18,
 "a": "MIA",
 "h": "NE",
-"p": 0.6148,
-"m": 5.01,
+"p": 0.6143,
+"m": 4.99,
 "tot": 38.0,
 "c": {
 "Home field": 2.63,
@@ -3698,20 +3701,20 @@
 "Rest & travel": -0.07,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 4.33
+"Past betting lines": 4.31
 },
 "pick": "NE",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_NYJ_BUF": {
 "wk": 18,
 "a": "NYJ",
 "h": "BUF",
-"p": 0.7232,
+"p": 0.7231,
 "m": 10.18,
 "tot": 49.3,
 "c": {
@@ -3730,15 +3733,15 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_PHI_NYG": {
 "wk": 18,
 "a": "PHI",
 "h": "NYG",
-"p": 0.6326,
-"m": 5.82,
+"p": 0.6329,
+"m": 5.84,
 "tot": 37.4,
 "c": {
 "Home field": 2.63,
@@ -3750,20 +3753,20 @@
 "Rest & travel": -0.0,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": 0.57
+"Past betting lines": 0.59
 },
 "pick": "NYG",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_PIT_BAL": {
 "wk": 18,
 "a": "PIT",
 "h": "BAL",
-"p": 0.6516,
+"p": 0.6515,
 "m": 6.69,
 "tot": 36.2,
 "c": {
@@ -3782,16 +3785,16 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_SEA_LA": {
 "wk": 18,
 "a": "SEA",
 "h": "LA",
-"p": 0.4768,
-"m": -1.0,
-"tot": 44.5,
+"p": 0.4765,
+"m": -1.01,
+"tot": 44.4,
 "c": {
 "Home field": 2.63,
 "Quarterbacks": 0.25,
@@ -3802,21 +3805,21 @@
 "Rest & travel": -0.06,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": -1.07
+"Past betting lines": -1.08
 },
 "pick": "SEA",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_SF_ARI": {
 "wk": 18,
 "a": "SF",
 "h": "ARI",
-"p": 0.1696,
-"m": -16.43,
+"p": 0.1666,
+"m": -16.63,
 "tot": 49.3,
 "c": {
 "Home field": 2.63,
@@ -3828,13 +3831,13 @@
 "Rest & travel": -0.04,
 "Division game": -0.87,
 "Injuries": 0.0,
-"Past betting lines": -6.2
+"Past betting lines": -6.41
 },
 "pick": "SF",
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_TB_NO": {
@@ -3842,7 +3845,7 @@
 "a": "TB",
 "h": "NO",
 "p": 0.3599,
-"m": -6.16,
+"m": -6.17,
 "tot": 45.8,
 "c": {
 "Home field": 2.63,
@@ -3860,7 +3863,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 },
 "2026_18_TEN_HOU": {
@@ -3886,7 +3889,7 @@
 "mk_spread": null,
 "mk_total": null,
 "first": "Nov 9, 6:23 PM ET",
-"stamp": "Dec 27, 7:09 PM ET",
+"stamp": "Dec 27, 7:29 PM ET",
 "kick": "2027-01-10T13:00:00-05:00"
 }
 }

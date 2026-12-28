@@ -400,10 +400,6 @@
    "note": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
    "seen": "2026-12-23"
   },
-  "Creed Humphrey": {
-   "note": "Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.",
-   "seen": "2026-12-25"
-  },
   "Christian Watson": {
    "note": "Quad; no injury designation Friday vs the Bears, good to go.",
    "seen": "2026-12-24"
@@ -420,14 +416,6 @@
    "note": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
    "seen": "2026-12-23"
   },
-  "Mike Evans": {
-   "note": "Achilles; ruled out Sunday at Kansas City.",
-   "seen": "2026-12-25"
-  },
-  "Deebo Samuel": {
-   "note": "Shoulder; ruled out Sunday at Kansas City.",
-   "seen": "2026-12-25"
-  },
   "Keeanu Benton": {
    "note": "Placed on IR; out until at least the second round of the playoffs.",
    "seen": "2026-12-23"
@@ -437,8 +425,8 @@
    "seen": "2026-12-25"
   },
   "Travis Hunter": {
-   "note": "Thumb; questionable Sunday at Dallas after an estimated limited Friday.",
-   "seen": "2026-12-25"
+   "note": "Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport.",
+   "seen": "2026-12-27"
   },
   "Josh Jacobs": {
    "note": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
@@ -451,10 +439,6 @@
   "T.J. Hockenson": {
    "note": "Chest; upgraded to a full participant Wednesday.",
    "seen": "2026-12-23"
-  },
-  "L'Jarius Sneed": {
-   "note": "Limited in practice Thursday.",
-   "seen": "2026-12-24"
   },
   "Alex Singleton": {
    "note": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
@@ -539,10 +523,6 @@
   "Fred Warner": {
    "note": "Ankle; back at practice Thursday.",
    "seen": "2026-12-24"
-  },
-  "Dre Greenlaw": {
-   "note": "Neck, rest; questionable Sunday at Kansas City.",
-   "seen": "2026-12-25"
   },
   "DeMario Douglas": {
    "note": "Ankle/hip; full participant Thursday.",
@@ -632,10 +612,6 @@
    "note": "Illness; active Christmas Day vs Buffalo.",
    "seen": "2026-12-25"
   },
-  "Deommodore Lenoir": {
-   "note": "Knee; ruled out Sunday at Kansas City.",
-   "seen": "2026-12-25"
-  },
   "Dom Puni": {
    "note": "Knee; ruled out Sunday at Kansas City.",
    "seen": "2026-12-25"
@@ -662,10 +638,6 @@
   },
   "Oren Burks": {
    "note": "Activated from injured reserve.",
-   "seen": "2026-12-25"
-  },
-  "Felix Anudike-Uzomah": {
-   "note": "Elbow; ruled out Sunday vs the 49ers.",
    "seen": "2026-12-25"
   },
   "Isaac Guerendo": {
@@ -766,6 +738,10 @@
   },
   "Ian Thomas": {
    "note": "Head; out Sunday vs the Titans.",
+   "seen": "2026-12-27"
+  },
+  "Malik Hooker": {
+   "note": "Inactive Sunday night vs the Jaguars, per ProFootballTalk.",
    "seen": "2026-12-27"
   }
  }

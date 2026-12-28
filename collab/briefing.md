@@ -1,14 +1,13 @@
-# Model briefing (updated Sun, Dec 27, 6:14 PM ET)
+# Model briefing (updated Sun, Dec 27, 7:27 PM ET)
 
-- Picking winners this season: 165-70. Betting favorites on the same games: 161-74.
+- Picking winners this season: 166-70. Betting favorites on the same games: 161-75.
 - Prop test vs. Kalshi (since Week 9): 154-152, -0.95 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 47% | +1.5 | +1.5 | 47.9 | 47.5 |
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 39% | -3.1 | +3.0 | 52.9 | 56.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 42% | 39% | -2.5 | +3.0 | 52.9 | 56.5 |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 72% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -41,23 +40,6 @@
 | NYG @ DET | Tyrone Tracy Jr. | 10+ rec yds | 44% | 50% | PASS |
 | NYG @ DET | Malachi Fields | 40+ rec yds | 46% | 41% | PASS |
 | NYG @ DET | Isaiah Likely | 50+ rec yds | 55% | 50% | PASS |
-| SF @ KC | Emmett Johnson | 10+ rush yds | 52% | 75% | YES |
-| SF @ KC | George Kittle | 70+ rec yds | 46% | 28% | NO |
-| SF @ KC | Emmett Johnson | 10+ rec yds | 49% | 67% | YES |
-| SF @ KC | Keenan Allen | 40+ rec yds | 54% | 41% | PASS |
-| SF @ KC | Brock Purdy | 15+ rush yds | 56% | 46% | PASS |
-| SF @ KC | Brock Purdy | 250+ pass yds | 55% | 45% | PASS |
-| SF @ KC | Travis Kelce | 60+ rec yds | 47% | 38% | PASS |
-| SF @ KC | Noah Gray | 15+ rec yds | 48% | 56% | PASS |
-| SF @ KC | Patrick Mahomes | 10+ rush yds | 56% | 50% | PASS |
-| SF @ KC | Kaelon Black | 30+ rush yds | 46% | 43% | PASS |
-| SF @ KC | Christian McCaffrey | 40+ rec yds | 54% | 52% | PASS |
-| SF @ KC | Patrick Mahomes | 250+ pass yds | 46% | 45% | PASS |
-| SF @ KC | Rashee Rice | 40+ rec yds | 48% | 49% | PASS |
-| SF @ KC | Christian McCaffrey | 60+ rush yds | 46% | 45% | PASS |
-| SF @ KC | Josh Downs | 40+ rec yds | 44% | 44% | PASS |
-| SF @ KC | Kenneth Walker III | 80+ rush yds | 48% | 49% | PASS |
-| SF @ KC | Kenneth Walker III | 15+ rec yds | 56% | 56% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -161,20 +143,16 @@
 - Shavon Revel: Finger, ribs; full Friday, no game status Sunday vs the Jaguars.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
-- Creed Humphrey: Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
-- Mike Evans: Achilles; ruled out Sunday at Kansas City.
-- Deebo Samuel: Shoulder; ruled out Sunday at Kansas City.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
-- Travis Hunter: Thumb; questionable Sunday at Dallas after an estimated limited Friday.
+- Travis Hunter: Thumb; inactive Sunday night at Dallas, per Schefter and Rapoport.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
-- L'Jarius Sneed: Limited in practice Thursday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
 - Myles Garrett: Knee; active Christmas night at Seattle.
 - Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
@@ -196,7 +174,6 @@
 - Mike McGlinchey: Ankle; active Christmas Day vs Buffalo.
 - Aaron Jones: Knee; full Thursday, no game status Saturday vs the Commanders.
 - Fred Warner: Ankle; back at practice Thursday.
-- Dre Greenlaw: Neck, rest; questionable Sunday at Kansas City.
 - DeMario Douglas: Ankle/hip; full participant Thursday.
 - KC Concepcion: Knee; off the Week 16 injury report ahead of Sunday at Baltimore.
 - Mike Green: Foot; out Sunday vs the Browns.
@@ -219,7 +196,6 @@
 - Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
 - Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
 - Malcolm Roach: Illness; active Christmas Day vs Buffalo.
-- Deommodore Lenoir: Knee; ruled out Sunday at Kansas City.
 - Dom Puni: Knee; ruled out Sunday at Kansas City.
 - Justin Skule: Questionable Sunday at Atlanta.
 - Isaiah World: Knee; ruled out Sunday at Miami.
@@ -227,7 +203,6 @@
 - Ollie Gordon: Ankle; no game status Sunday vs the Chargers.
 - Ickey Ekwonu: Knee/PUP; questionable Sunday at Pittsburgh.
 - Oren Burks: Activated from injured reserve.
-- Felix Anudike-Uzomah: Elbow; ruled out Sunday vs the 49ers.
 - Isaac Guerendo: Pectoral; questionable Sunday at Kansas City.
 - Donte Kent: Knee, injured reserve; ruled out Sunday vs the Panthers.
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
@@ -253,9 +228,12 @@
 - Mike Washington Jr.: Concussion; out Sunday vs the Titans.
 - Tyler Linderbaum: Elbow; out Sunday vs the Titans.
 - Ian Thomas: Head; out Sunday vs the Titans.
+- Malik Hooker: Inactive Sunday night vs the Jaguars, per ProFootballTalk.
 
 ## Recent headlines
 
+- DAL: Cowboys S Malik Hooker is inactive Sunday night vs the Jaguars, per ProFootballTalk. (ProFootballTalk, Dec 27)
+- JAX: Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 27)
 - LV: Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 - LV: Raiders C Tyler Linderbaum (elbow) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 - LV: Raiders RB Mike Washington Jr. (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
@@ -266,8 +244,6 @@
 - ARI: Cardinals OLB Josh Sweat (foot) has been ruled out Sunday at the Saints, per the team. (Arizona Cardinals, Dec 27)
 - NE: Patriots DT Cory Durden (chest) is questionable to return Sunday at the Jets, per Doug Kyed. (Doug Kyed, Dec 27)
 - BAL: Ravens LB Kaimon Rucker is being evaluated for a concussion Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
-- LAC: Chargers DT Teair Tart (hamstring) is questionable to return Sunday at Miami, per the team. (Los Angeles Chargers, Dec 27)
-- BAL: Ravens S Kyle Hamilton (groin) is questionable to return Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

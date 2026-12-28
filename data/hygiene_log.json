@@ -3697,5 +3697,77 @@
   "name": "Truman Jones",
   "why": "game-status note; TEN has played since (2026_16_TEN_LV)",
   "source": "Ruled out Sunday at the Raiders."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "watch",
+  "team": "KC",
+  "name": "Creed Humphrey",
+  "why": "2026_16_SF_KC is final",
+  "source": "Kansas City Chiefs and Matt Derrick, Dec 25"
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "KC",
+  "name": "Creed Humphrey",
+  "why": "game-status note; KC has played since (2026_16_SF_KC)",
+  "source": "Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "SF",
+  "name": "Mike Evans",
+  "why": "game-status note; SF has played since (2026_16_SF_KC)",
+  "source": "Achilles; ruled out Sunday at Kansas City."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "SF",
+  "name": "Deebo Samuel",
+  "why": "game-status note; SF has played since (2026_16_SF_KC)",
+  "source": "Shoulder; ruled out Sunday at Kansas City."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "KC",
+  "name": "L'Jarius Sneed",
+  "why": "game-status note; KC has played since (2026_16_SF_KC)",
+  "source": "Limited in practice Thursday."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "SF",
+  "name": "Dre Greenlaw",
+  "why": "game-status note; SF has played since (2026_16_SF_KC)",
+  "source": "Neck, rest; questionable Sunday at Kansas City."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "SF",
+  "name": "Deommodore Lenoir",
+  "why": "game-status note; SF has played since (2026_16_SF_KC)",
+  "source": "Knee; ruled out Sunday at Kansas City."
+ },
+ {
+  "date": "2026-12-27",
+  "week": 16,
+  "what": "flag",
+  "team": "KC",
+  "name": "Felix Anudike-Uzomah",
+  "why": "game-status note; KC has played since (2026_16_SF_KC)",
+  "source": "Elbow; ruled out Sunday vs the 49ers."
  }
 ]
