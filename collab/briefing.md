@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 4:09 PM ET)
+# Model briefing (updated Mon, Dec 28, 5:09 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 74% | +12.8 | -7.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 73% | +12.8 | -7.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -120,7 +120,7 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Malik Willis: Groin/core injury; Dolphins discussing whether to shut him down for the season, and he will need surgery once his season is over, per Schefter and Cameron Wolfe.
+- Malik Willis: Core muscle surgery; out for the remainder of the season, per Ian Rapoport.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
 - Shavon Revel: Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -210,9 +210,13 @@
 - Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
 - Tyler Shough: Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
+- Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
 
 ## Recent headlines
 
+- ARI: Carson Beck will start at quarterback for the Cardinals in Week 17, per Pro Football Talk. (Pro Football Talk, Dec 28)
+- MIA: Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, per Ian Rapoport. Willis returned after rehab, but surgery was always on the table and is now necessary. (Ian Rapoport, Dec 28)
+- DET: The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
 - DET: ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter. (NFL on ESPN and Adam Schefter, Dec 28)
 - PIT: Steelers coach Mike McCarthy said he'll continue to call plays because he feels like "it's in the best interest of the team," per Underdog NFL. (Underdog NFL, Dec 28)
 - LV: Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report. (Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28)
@@ -222,9 +226,6 @@
 - CAR: Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe. (Cameron Wolfe and Ian Rapoport, Dec 28)
 - BUF: Bills coach Joe Brady said the team received all good news on WR DJ Moore (knee) and TE Dalton Kincaid (hip). Brady said they will see what it looks like for Wednesday practice, per Cameron Wolfe and Underdog NFL. (Cameron Wolfe and Underdog NFL, Dec 28)
 - DET: Lions WR Amon-Ra St. Brown (rib) is determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way, per Adam Schefter. (Underdog NFL citing Adam Schefter, Dec 28)
-- WAS: Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. He will rejoin former 49ers WR Brandon Aiyuk and Commanders GM Adam Peters, per Adam Schefter. (Adam Schefter, Dec 28)
-- ATL: Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are both day-to-day, coach Kevin Stefanski said, with a better update coming Wednesday. If they are healthy this week, they will play Sunday against the Saints, per Marc Raimondi. (Marc Raimondi, Dec 28)
-- MIA: Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe. (Adam Schefter and Cameron Wolfe, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
