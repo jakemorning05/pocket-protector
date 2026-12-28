@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 5:09 PM ET",
+ "asof": "Mon, Dec 28, 6:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -177,7 +177,8 @@
   "Malik Hooker",
   "Jeremiah Trotter Jr.",
   "Shavon Revel Jr.",
-  "Malik Willis"
+  "Malik Willis",
+  "Luke Schoonmaker"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -265,7 +266,7 @@
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
-  "Amon-Ra St. Brown": "Rib; Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level, per Lisa Salters.",
+  "Amon-Ra St. Brown": "Rib; trending toward playing Monday night vs the Giants, per Tom Pelissero. Dan Campbell expressed optimism that he'll play, per Adam Schefter.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -364,9 +365,39 @@
   "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
   "Tyler Shough": "Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.",
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
-  "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk."
+  "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
+  "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
+  "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions WR Amon-Ra St. Brown (rib) is trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, \"He says he's going, he's going,\" per Adam Schefter.",
+   "src": "Adam Schefter and Tom Pelissero, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137687801474810194"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Kyle McCord is in line to start at quarterback for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
+   "src": "Cameron Wolfe, Dec 28",
+   "url": "https://x.com/CameronWolfe/status/2137677554165412315"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys TE Luke Schoonmaker suffered a high-ankle sprain and is out for the final two games, per Ian Rapoport, who said Schoonmaker will presumably be placed on injured reserve.",
+   "src": "Ian Rapoport, Dec 28",
+   "url": "https://x.com/RapSheet/status/2137674044518563857"
+  },
+  {
+   "team": "GB",
+   "tag": "Status",
+   "text": "Packers LB Zaire Franklin is not expected to be suspended for twisting Bears RB Kyle Monangai's knee, but he is expected to be fined, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137679827981254809"
+  },
   {
    "team": "ARI",
    "tag": "QB",
@@ -5919,9 +5950,9 @@
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Rib, status unsettled",
-   "note": "Lisa Salters says the Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level. Detroit also elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad for the game.",
-   "src": "NFL on ESPN and Adam Schefter, Dec 28"
+   "status": "Rib, expected to play",
+   "note": "Trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, \"He says he's going, he's going,\" per Adam Schefter.",
+   "src": "Adam Schefter and Tom Pelissero, Dec 28"
   }
  ]
 }
