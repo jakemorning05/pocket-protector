@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 3:10 PM ET",
+ "asof": "Mon, Dec 28, 4:09 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -264,7 +264,7 @@
   "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
-  "Amon-Ra St. Brown": "Rib; determined to play and planning to play Monday night vs the Giants, but his status could go either way, per Schefter.",
+  "Amon-Ra St. Brown": "Rib; Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level, per Lisa Salters.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -361,10 +361,24 @@
   "Bijan Robinson": "Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
-  "Tyler Shough": "Shoulder; ruled out for Week 17.",
+  "Tyler Shough": "Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.",
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter.",
+   "src": "NFL on ESPN and Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137649716296847377"
+  },
+  {
+   "team": "PIT",
+   "tag": "Coach",
+   "text": "Steelers coach Mike McCarthy said he'll continue to call plays because he feels like \"it's in the best interest of the team,\" per Underdog NFL.",
+   "src": "Underdog NFL, Dec 28",
+   "url": "https://x.com/UnderdogNFL/status/2137643809303380467"
+  },
   {
    "team": "LV",
    "tag": "Injury",
@@ -375,8 +389,8 @@
   {
    "team": "NO",
    "tag": "Injury",
-   "text": "Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL.",
-   "src": "Underdog NFL, Dec 28",
+   "text": "Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. Pro Football Talk says he has not been ruled out for the season finale.",
+   "src": "Underdog NFL and Pro Football Talk, Dec 28",
    "url": "https://x.com/UnderdogNFL/status/2137636550863122917"
   },
   {
@@ -5883,8 +5897,8 @@
    "pos": "WR",
    "game": "2026_16_NYG_DET",
    "status": "Rib, status unsettled",
-   "note": "Determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way.",
-   "src": "Underdog NFL citing Adam Schefter, Dec 28"
+   "note": "Lisa Salters says the Lions will probably play him Monday night vs the Giants if Dan Campbell is convinced he can still play at a high level.",
+   "src": "NFL on ESPN and Adam Schefter, Dec 28"
   }
  ]
 }
