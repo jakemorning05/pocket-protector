@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 12:14 PM ET)
+# Model briefing (updated Mon, Dec 28, 1:14 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 73% | +12.8 | -7.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 74% | +12.8 | -7.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -53,7 +53,7 @@
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
-- Jauan Jennings: Waived by the Vikings, per Garafolo.
+- Jauan Jennings: Signing with the Commanders practice squad, per Adam Schefter.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
@@ -120,7 +120,7 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
+- Malik Willis: Groin/core injury; Dolphins discussing whether to shut him down for the season, and he will need surgery once his season is over, per Schefter and Cameron Wolfe.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
 - Shavon Revel: Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -205,9 +205,14 @@
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
 - Josiah Trotter: Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.
+- Bijan Robinson: Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
+- Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 
 ## Recent headlines
 
+- WAS: Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. He will rejoin former 49ers WR Brandon Aiyuk and Commanders GM Adam Peters, per Adam Schefter. (Adam Schefter, Dec 28)
+- ATL: Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are both day-to-day, coach Kevin Stefanski said, with a better update coming Wednesday. If they are healthy this week, they will play Sunday against the Saints, per Marc Raimondi. (Marc Raimondi, Dec 28)
+- MIA: Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe. (Adam Schefter and Cameron Wolfe, Dec 28)
 - MIA: The Dolphins are waiving tight end Justin Joly and signing tight end Tre Watson to the 53-man roster, per Jeremy Fowler. (Jeremy Fowler, Dec 28)
 - TB: Buccaneers rookie LB Josiah Trotter is undergoing an MRI on his knee, coach Todd Bowles told reporters, per Mike Garafolo. (Mike Garafolo, Dec 28)
 - PHI: Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday's loss to the Texans, sources say, per Mike Garafolo. He seized a starting role and registered 97 tackles and 1.5 sacks in 14 games. (Mike Garafolo, Dec 28)
@@ -217,9 +222,6 @@
 - JAX: Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 27)
 - LV: Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 - LV: Raiders C Tyler Linderbaum (elbow) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
-- LV: Raiders RB Mike Washington Jr. (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
-- PIT: Steelers rookie QB Drew Allar will start next week at Tennessee, coach Mike McCarthy announced, per Tom Pelissero and Ian Rapoport. Allar relieved Will Howard, who threw four interceptions in his first NFL start. Rapoport noted the fourth quarterback Pittsburgh began the season with will now get a start. (Tom Pelissero and Ian Rapoport, Dec 27)
-- CLE: Browns DT Maliek Collins has an Achilles injury, coach Todd Monken said, and the team does not know the severity yet, per Mike Garafolo. (Mike Garafolo, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
