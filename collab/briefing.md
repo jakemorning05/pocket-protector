@@ -1,13 +1,13 @@
-# Model briefing (updated Sun, Dec 27, 7:27 PM ET)
+# Model briefing (updated Sun, Dec 27, 8:13 PM ET)
 
 - Picking winners this season: 166-70. Betting favorites on the same games: 161-75.
-- Prop test vs. Kalshi (since Week 9): 154-152, -0.95 units at one contract each.
+- Prop test vs. Kalshi (since Week 9): 158-155, -0.60 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 42% | 39% | -2.5 | +3.0 | 52.9 | 56.5 |
+| JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 42% | 0% | -2.5 | n/a | 52.9 | n/a |
 | NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 72% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -232,6 +232,7 @@
 
 ## Recent headlines
 
+- ATL: Falcons QB Daniel Jones is expected to start again next week, coach Kevin Stefanski said after Atlanta's 26-9 loss to the Buccaneers. Jones went 20-of-31 for 196 yards with an interception in his Falcons debut, without Bijan Robinson and Drake London, per ProFootballTalk. (ProFootballTalk, Dec 27)
 - DAL: Cowboys S Malik Hooker is inactive Sunday night vs the Jaguars, per ProFootballTalk. (ProFootballTalk, Dec 27)
 - JAX: Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 27)
 - LV: Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
@@ -243,7 +244,6 @@
 - NYJ: Jets QB Geno Smith's injury is likely an MCL, coach Aaron Glenn said, but the team will wait to see more, per Zack Rosenblatt and Rich Cimini. Geno was ruled out Sunday vs the Patriots, and rookie Cade Klubnik replaced him. (Zack Rosenblatt and Rich Cimini, Dec 27)
 - ARI: Cardinals OLB Josh Sweat (foot) has been ruled out Sunday at the Saints, per the team. (Arizona Cardinals, Dec 27)
 - NE: Patriots DT Cory Durden (chest) is questionable to return Sunday at the Jets, per Doug Kyed. (Doug Kyed, Dec 27)
-- BAL: Ravens LB Kaimon Rucker is being evaluated for a concussion Sunday vs the Browns, per the team. (Baltimore Ravens, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
