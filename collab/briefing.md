@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 1:14 PM ET)
+# Model briefing (updated Mon, Dec 28, 2:19 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -111,7 +111,7 @@
 - Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Amon-Ra St. Brown: Rib; limited Friday ahead of Monday night vs the Giants.
+- Amon-Ra St. Brown: Rib; determined to play and planning to play Monday night vs the Giants, but his status could go either way, per Schefter.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -143,7 +143,7 @@
 - Kyle Dugger: Placed on injured reserve.
 - Omarr Norman-Lott: Knee, illness; ruled out Sunday vs the 49ers.
 - Warren Brinson: Groin; officially active Friday at Chicago for his 2026 season debut.
-- Damien Lewis: Knee; questionable to return Sunday at Pittsburgh.
+- Damien Lewis: Knee; Grade 2 sprain, week-to-week. Best-case scenario, and a playoff return is in play, per Cameron Wolfe and Ian Rapoport.
 - Akeem Davis-Gaither: Knee; activated from injured reserve ahead of Saturday vs the Bengals.
 - Xavier Hutchinson: Hip; not on the final injury report, will play Thursday night at Philadelphia.
 - Jordyn Tyson: Knee; upgraded to a full participant Thursday.
@@ -188,9 +188,9 @@
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
-- DJ Moore: Knee; went to the medical tent Christmas Day at Denver and returned, then said postgame 'The leg is holding up. Tomorrow's going to be the test of what it is.'
+- DJ Moore: Knee; Bills received all good news, coach Joe Brady said. More at Wednesday practice.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
-- Dalton Kincaid: Right leg/hip; limped off with 1:25 left in the 4th quarter Christmas Day at Denver and did not have a chance to return. No official severity update yet.
+- Dalton Kincaid: Hip; Bills received all good news, coach Joe Brady said, per Underdog NFL.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
@@ -207,9 +207,14 @@
 - Josiah Trotter: Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.
 - Bijan Robinson: Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
+- Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
 
 ## Recent headlines
 
+- LA: Rams WR Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said, per Adam Schefter. (Adam Schefter, Dec 28)
+- CAR: Panthers LG Damien Lewis is week-to-week with the knee injury he suffered Sunday, and coach Dave Canales called it a best-case scenario. Ian Rapoport said it is a Grade 2 sprain. Lewis may miss regular-season time, but there is hope he can return for the playoffs, per Cameron Wolfe. (Cameron Wolfe and Ian Rapoport, Dec 28)
+- BUF: Bills coach Joe Brady said the team received all good news on WR DJ Moore (knee) and TE Dalton Kincaid (hip). Brady said they will see what it looks like for Wednesday practice, per Cameron Wolfe and Underdog NFL. (Cameron Wolfe and Underdog NFL, Dec 28)
+- DET: Lions WR Amon-Ra St. Brown (rib) is determined to play and planning to play Monday night vs the Giants, but Detroit still has to figure out his status and it could go either way, per Adam Schefter. (Underdog NFL citing Adam Schefter, Dec 28)
 - WAS: Former 49ers and Vikings WR Jauan Jennings is signing with the Commanders practice squad. He will rejoin former 49ers WR Brandon Aiyuk and Commanders GM Adam Peters, per Adam Schefter. (Adam Schefter, Dec 28)
 - ATL: Falcons RB Bijan Robinson (knee) and WR Drake London (concussion) are both day-to-day, coach Kevin Stefanski said, with a better update coming Wednesday. If they are healthy this week, they will play Sunday against the Saints, per Marc Raimondi. (Marc Raimondi, Dec 28)
 - MIA: Dolphins QB Malik Willis could be done for the season. Miami will have discussions today on whether to shut him down with a groin/core injury, and he will need surgery once his season is over, per Adam Schefter and Cameron Wolfe. (Adam Schefter and Cameron Wolfe, Dec 28)
@@ -218,10 +223,6 @@
 - PHI: Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday's loss to the Texans, sources say, per Mike Garafolo. He seized a starting role and registered 97 tackles and 1.5 sacks in 14 games. (Mike Garafolo, Dec 28)
 - DAL: Cowboys CB Shavon Revel Jr. suffered a dislocated ankle that led to him being carted off with an air cast against the Jaguars, per owner Jerry Jones. His season is over, per Ian Rapoport. (Ian Rapoport, Dec 28)
 - ATL: Falcons QB Daniel Jones is expected to start again next week, coach Kevin Stefanski said after Atlanta's 26-9 loss to the Buccaneers. Jones went 20-of-31 for 196 yards with an interception in his Falcons debut, without Bijan Robinson and Drake London, per ProFootballTalk. (ProFootballTalk, Dec 27)
-- DAL: Cowboys S Malik Hooker is inactive Sunday night vs the Jaguars, per ProFootballTalk. (ProFootballTalk, Dec 27)
-- JAX: Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 27)
-- LV: Raiders TE Ian Thomas (head) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
-- LV: Raiders C Tyler Linderbaum (elbow) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
