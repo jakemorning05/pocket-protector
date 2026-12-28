@@ -1,4 +1,4 @@
-# Model briefing (updated Sun, Dec 27, 8:13 PM ET)
+# Model briefing (updated Mon, Dec 28, 12:14 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -122,7 +122,7 @@
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
-- Shavon Revel: Finger, ribs; full Friday, no game status Sunday vs the Jaguars.
+- Shavon Revel: Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
@@ -203,9 +203,15 @@
 - Mike Washington Jr.: Concussion; out Sunday vs the Titans.
 - Tyler Linderbaum: Elbow; out Sunday vs the Titans.
 - Ian Thomas: Head; out Sunday vs the Titans.
+- Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
+- Josiah Trotter: Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.
 
 ## Recent headlines
 
+- MIA: The Dolphins are waiving tight end Justin Joly and signing tight end Tre Watson to the 53-man roster, per Jeremy Fowler. (Jeremy Fowler, Dec 28)
+- TB: Buccaneers rookie LB Josiah Trotter is undergoing an MRI on his knee, coach Todd Bowles told reporters, per Mike Garafolo. (Mike Garafolo, Dec 28)
+- PHI: Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday's loss to the Texans, sources say, per Mike Garafolo. He seized a starting role and registered 97 tackles and 1.5 sacks in 14 games. (Mike Garafolo, Dec 28)
+- DAL: Cowboys CB Shavon Revel Jr. suffered a dislocated ankle that led to him being carted off with an air cast against the Jaguars, per owner Jerry Jones. His season is over, per Ian Rapoport. (Ian Rapoport, Dec 28)
 - ATL: Falcons QB Daniel Jones is expected to start again next week, coach Kevin Stefanski said after Atlanta's 26-9 loss to the Buccaneers. Jones went 20-of-31 for 196 yards with an interception in his Falcons debut, without Bijan Robinson and Drake London, per ProFootballTalk. (ProFootballTalk, Dec 27)
 - DAL: Cowboys S Malik Hooker is inactive Sunday night vs the Jaguars, per ProFootballTalk. (ProFootballTalk, Dec 27)
 - JAX: Jaguars CB/WR Travis Hunter is inactive Sunday night vs the Cowboys. He was limited this week with a thumb injury, per Adam Schefter and Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 27)
@@ -214,10 +220,6 @@
 - LV: Raiders RB Mike Washington Jr. (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
 - PIT: Steelers rookie QB Drew Allar will start next week at Tennessee, coach Mike McCarthy announced, per Tom Pelissero and Ian Rapoport. Allar relieved Will Howard, who threw four interceptions in his first NFL start. Rapoport noted the fourth quarterback Pittsburgh began the season with will now get a start. (Tom Pelissero and Ian Rapoport, Dec 27)
 - CLE: Browns DT Maliek Collins has an Achilles injury, coach Todd Monken said, and the team does not know the severity yet, per Mike Garafolo. (Mike Garafolo, Dec 27)
-- LV: Raiders CB Taron Johnson (concussion) is out Sunday vs the Titans, per the team. (Las Vegas Raiders, Dec 27)
-- NYJ: Jets QB Geno Smith's injury is likely an MCL, coach Aaron Glenn said, but the team will wait to see more, per Zack Rosenblatt and Rich Cimini. Geno was ruled out Sunday vs the Patriots, and rookie Cade Klubnik replaced him. (Zack Rosenblatt and Rich Cimini, Dec 27)
-- ARI: Cardinals OLB Josh Sweat (foot) has been ruled out Sunday at the Saints, per the team. (Arizona Cardinals, Dec 27)
-- NE: Patriots DT Cory Durden (chest) is questionable to return Sunday at the Jets, per Doug Kyed. (Doug Kyed, Dec 27)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
