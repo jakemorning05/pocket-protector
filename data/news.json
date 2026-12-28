@@ -1,5 +1,5 @@
 {
- "asof": "Sun, Dec 27, 7:27 PM ET",
+ "asof": "Sun, Dec 27, 8:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -362,9 +362,17 @@
   "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
   "Tyler Linderbaum": "Elbow; out Sunday vs the Titans.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
-  "Malik Hooker": "Inactive Sunday night vs the Jaguars, per ProFootballTalk."
+  "Malik Hooker": "Inactive Sunday night vs the Jaguars, per ProFootballTalk.",
+  "Daniel Jones": "Expected to start again next week after his Falcons debut, coach Kevin Stefanski said, per ProFootballTalk."
  },
  "items": [
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "Falcons QB Daniel Jones is expected to start again next week, coach Kevin Stefanski said after Atlanta's 26-9 loss to the Buccaneers. Jones went 20-of-31 for 196 yards with an interception in his Falcons debut, without Bijan Robinson and Drake London, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 27",
+   "url": "https://x.com/ProFootballTalk/status/2137349251076358183"
+  },
   {
    "team": "DAL",
    "tag": "Injury",
