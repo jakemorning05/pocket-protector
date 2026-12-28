@@ -266,7 +266,6 @@
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
   "Will Howard": "Starts moving forward with Mason Rudolph out multiple weeks.",
   "Cole Van Lanen": "Fractured ankle; having surgery, hopes of returning in the playoffs.",
-  "Carnell Tate": "Ruled out Sunday at the Raiders.",
   "Trevor Lawrence": "Cleared the concussion protocol; will start Sunday night at Dallas.",
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
@@ -274,12 +273,10 @@
   "Malik Willis": "Core/groin injury, but starting Sunday vs the Chargers.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
   "Shavon Revel": "Finger, ribs; full Friday, no game status Sunday vs the Jaguars.",
-  "John Franklin-Myers": "Ruled out Sunday at the Raiders.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Creed Humphrey": "Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.",
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
-  "Maxx Crosby": "Shoulder; inactive Sunday vs the Titans.",
   "Darnell Mooney": "Knee; did not practice Thursday.",
   "Deonte Banks": "Concussion; did not practice Thursday.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
@@ -316,9 +313,6 @@
   "Dre Greenlaw": "Neck, rest; questionable Sunday at Kansas City.",
   "DeMario Douglas": "Ankle/hip; full participant Thursday.",
   "KC Concepcion": "Knee; off the Week 16 injury report ahead of Sunday at Baltimore.",
-  "Michael Mayer": "Knee; ruled out Sunday vs the Titans.",
-  "Jeremy Chinn": "Back; ruled out Sunday vs the Titans.",
-  "Adam Butler": "Illness; added to Thursday's report as a did not practice.",
   "Mike Green": "Foot; out Sunday vs the Browns.",
   "Sione Vaki": "Concussion; full participant in practice Thursday.",
   "Devin Cochran": "Knee (partial meniscus tear); limited in practice Thursday.",
@@ -339,7 +333,6 @@
   "Garrett Bradbury": "Benched at center Friday vs the Packers; rookie Logan Jones starts.",
   "Mazi Smith": "Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.",
   "Malcolm Roach": "Illness; active Christmas Day vs Buffalo.",
-  "Truman Jones": "Ruled out Sunday at the Raiders.",
   "Deommodore Lenoir": "Knee; ruled out Sunday at Kansas City.",
   "Dom Puni": "Knee; ruled out Sunday at Kansas City.",
   "Justin Skule": "Questionable Sunday at Atlanta.",
@@ -5761,42 +5754,6 @@
  "injury_week": 16,
  "watch": [
   {
-   "player": "Ian Thomas",
-   "team": "LV",
-   "pos": "TE",
-   "game": "2026_16_TEN_LV",
-   "status": "Head, out",
-   "note": "Out Sunday vs the Titans with a head injury.",
-   "src": "Las Vegas Raiders, Dec 27"
-  },
-  {
-   "player": "Tyler Linderbaum",
-   "team": "LV",
-   "pos": "C",
-   "game": "2026_16_TEN_LV",
-   "status": "Elbow, out",
-   "note": "Out Sunday vs the Titans with an elbow injury.",
-   "src": "Las Vegas Raiders, Dec 27"
-  },
-  {
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "pos": "RB",
-   "game": "2026_16_TEN_LV",
-   "status": "Concussion, out",
-   "note": "Out Sunday vs the Titans with a concussion.",
-   "src": "Las Vegas Raiders, Dec 27"
-  },
-  {
-   "player": "Taron Johnson",
-   "team": "LV",
-   "pos": "CB",
-   "game": "2026_16_TEN_LV",
-   "status": "Concussion, out",
-   "note": "Out Sunday vs the Titans with a concussion.",
-   "src": "Las Vegas Raiders, Dec 27"
-  },
-  {
    "player": "Creed Humphrey",
    "team": "KC",
    "pos": "C",
@@ -5815,24 +5772,6 @@
    "src": "Michael DiRocco, Dec 25"
   },
   {
-   "player": "Brock Bowers",
-   "team": "LV",
-   "pos": "TE",
-   "game": "2026_16_TEN_LV",
-   "status": "Ankle, full Thursday",
-   "note": "Upgraded to a full participant Thursday for the first time since his Nov. 15 ankle injury.",
-   "src": "Paul Gutierrez and Sam Warren, Dec 24"
-  },
-  {
-   "player": "Maxx Crosby",
-   "team": "LV",
-   "pos": "DE",
-   "game": "2026_16_TEN_LV",
-   "status": "Shoulder, inactive",
-   "note": "Inactive Sunday vs the Titans.",
-   "src": "Adam Schefter, Dec 27"
-  },
-  {
    "player": "Darnell Mooney",
    "team": "NYG",
    "pos": "WR",
@@ -5842,15 +5781,6 @@
    "src": "Doug Rush, Dec 24"
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "TEN",
-   "pos": "WR",
-   "game": "2026_16_TEN_LV",
-   "status": "Ankle in a boot, scooter",
-   "note": "Right ankle in a boot; rode a scooter through the locker room Wednesday.",
-   "src": "Turron Davenport, Dec 23"
-  },
-  {
    "player": "Amon-Ra St. Brown",
    "team": "DET",
    "pos": "WR",
@@ -5858,15 +5788,6 @@
    "status": "Rib, limited Friday",
    "note": "Limited participant Friday ahead of Monday night vs the Giants.",
    "src": "Underdog NFL, Dec 25"
-  },
-  {
-   "player": "Carnell Tate",
-   "team": "TEN",
-   "pos": "WR",
-   "game": "2026_16_TEN_LV",
-   "status": "Out Sunday at Raiders",
-   "note": "Ruled out Sunday at the Raiders.",
-   "src": "Jim Wyatt and Turron Davenport, Dec 25"
   },
   {
    "player": "Trevor Lawrence",

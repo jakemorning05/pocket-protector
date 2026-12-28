@@ -1,16 +1,15 @@
 # Model briefing (updated Sun, Dec 27, 6:14 PM ET)
 
-- Picking winners this season: 164-70. Betting favorites on the same games: 160-74.
+- Picking winners this season: 165-70. Betting favorites on the same games: 161-74.
 - Prop test vs. Kalshi (since Week 9): 154-152, -0.95 units at one contract each.
 
 ## Week 16 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| TEN @ LV | 2026-12-27 16:05 | Cam Ward / Fernando Mendoza | 52% | 56% | +0.6 | -2.5 | 47.5 | 52.5 |
 | SF @ KC | 2026-12-27 16:25 | Brock Purdy / Patrick Mahomes | 55% | 47% | +1.5 | +1.5 | 47.9 | 47.5 |
 | JAX @ DAL | 2026-12-27 20:20 | Trevor Lawrence / Dak Prescott | 40% | 39% | -3.1 | +3.0 | 52.9 | 56.5 |
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 71% | +12.8 | -6.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 72% | +12.8 | -6.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -59,19 +58,6 @@
 | SF @ KC | Josh Downs | 40+ rec yds | 44% | 44% | PASS |
 | SF @ KC | Kenneth Walker III | 80+ rush yds | 48% | 49% | PASS |
 | SF @ KC | Kenneth Walker III | 15+ rec yds | 56% | 56% | PASS |
-| TEN @ LV | Elic Ayomanor | 50+ rec yds | 55% | 35% | NO |
-| TEN @ LV | Brock Bowers | 80+ rec yds | 50% | 32% | NO |
-| TEN @ LV | Xavier Restrepo | 50+ rec yds | 51% | 34% | NO |
-| TEN @ LV | Tre Tucker | 30+ rec yds | 56% | 69% | YES |
-| TEN @ LV | Ashton Jeanty | 40+ rec yds | 46% | 55% | PASS |
-| TEN @ LV | Ashton Jeanty | 45+ rush yds | 50% | 40% | PASS |
-| TEN @ LV | Mike Washington Jr. | 40+ rush yds | 48% | 39% | PASS |
-| TEN @ LV | Tony Pollard | 90+ rush yds | 50% | 46% | PASS |
-| TEN @ LV | Cam Ward | 15+ rush yds | 50% | 55% | PASS |
-| TEN @ LV | Fernando Mendoza | 20+ rush yds | 51% | 47% | PASS |
-| TEN @ LV | Cam Ward | 225+ pass yds | 56% | 61% | PASS |
-| TEN @ LV | Tony Pollard | 15+ rec yds | 52% | 55% | PASS |
-| TEN @ LV | Fernando Mendoza | 225+ pass yds | 52% | 53% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -166,7 +152,6 @@
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
 - Will Howard: Starts moving forward with Mason Rudolph out multiple weeks.
 - Cole Van Lanen: Fractured ankle; having surgery, hopes of returning in the playoffs.
-- Carnell Tate: Ruled out Sunday at the Raiders.
 - Trevor Lawrence: Cleared the concussion protocol; will start Sunday night at Dallas.
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
@@ -174,12 +159,10 @@
 - Malik Willis: Core/groin injury, but starting Sunday vs the Chargers.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
 - Shavon Revel: Finger, ribs; full Friday, no game status Sunday vs the Jaguars.
-- John Franklin-Myers: Ruled out Sunday at the Raiders.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
 - Creed Humphrey: Knee; questionable Sunday vs the 49ers after a limited practice Friday. Andy Reid sounded optimistic he plays.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
-- Maxx Crosby: Shoulder; inactive Sunday vs the Titans.
 - Darnell Mooney: Knee; did not practice Thursday.
 - Deonte Banks: Concussion; did not practice Thursday.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
@@ -216,9 +199,6 @@
 - Dre Greenlaw: Neck, rest; questionable Sunday at Kansas City.
 - DeMario Douglas: Ankle/hip; full participant Thursday.
 - KC Concepcion: Knee; off the Week 16 injury report ahead of Sunday at Baltimore.
-- Michael Mayer: Knee; ruled out Sunday vs the Titans.
-- Jeremy Chinn: Back; ruled out Sunday vs the Titans.
-- Adam Butler: Illness; added to Thursday's report as a did not practice.
 - Mike Green: Foot; out Sunday vs the Browns.
 - Sione Vaki: Concussion; full participant in practice Thursday.
 - Devin Cochran: Knee (partial meniscus tear); limited in practice Thursday.
@@ -239,7 +219,6 @@
 - Garrett Bradbury: Benched at center Friday vs the Packers; rookie Logan Jones starts.
 - Mazi Smith: Getting his first NFL start since the 2024 season Friday at Chicago, per Wes Hodkiewicz.
 - Malcolm Roach: Illness; active Christmas Day vs Buffalo.
-- Truman Jones: Ruled out Sunday at the Raiders.
 - Deommodore Lenoir: Knee; ruled out Sunday at Kansas City.
 - Dom Puni: Knee; ruled out Sunday at Kansas City.
 - Justin Skule: Questionable Sunday at Atlanta.
