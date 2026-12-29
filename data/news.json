@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 6:12 PM ET",
+ "asof": "Mon, Dec 28, 7:19 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -178,7 +178,8 @@
   "Jeremiah Trotter Jr.",
   "Shavon Revel Jr.",
   "Malik Willis",
-  "Luke Schoonmaker"
+  "Luke Schoonmaker",
+  "Lamar Jackson"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -263,10 +264,10 @@
   "Chuck Clark": "Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.",
   "Devin Lloyd": "Groin; no designation and will play Sunday at Pittsburgh.",
   "Sauce Gardner": "Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.",
-  "Lamar Jackson": "Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.",
+  "Lamar Jackson": "Thumb; season over. Jesse Minter confirmed he will not play in Baltimore's final two games, per Adam Schefter.",
   "Denzel Perryman": "Placed on injured reserve.",
   "Warren McClendon Jr.": "Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.",
-  "Amon-Ra St. Brown": "Rib; trending toward playing Monday night vs the Giants, per Tom Pelissero. Dan Campbell expressed optimism that he'll play, per Adam Schefter.",
+  "Amon-Ra St. Brown": "Rib; officially active for Monday night vs the Giants, per Adam Schefter.",
   "Grover Stewart": "Placed on injured reserve.",
   "CJ Allen": "Placed on injured reserve.",
   "Saquon Barkley": "Neck; placed on season-ending IR, out Thursday vs Houston.",
@@ -367,9 +368,31 @@
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
-  "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport."
+  "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.",
+  "Geno Smith": "Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport."
  },
  "items": [
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens coach Jesse Minter confirmed QB Lamar Jackson (thumb) will not play in Baltimore's final two games. Jackson's season is over, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137696122626044196"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets QB Geno Smith suffered a low-grade MCL sprain, according to a source after his tests Monday, per Ian Rapoport. His status will be determined later this week, but he is not ruled out vs the Vikings.",
+   "src": "Ian Rapoport, Dec 28",
+   "url": "https://x.com/RapSheet/status/2137697811517055295"
+  },
+  {
+   "team": "DET",
+   "tag": "Status",
+   "text": "Lions WR Amon-Ra St. Brown (rib) is officially active for Monday night's game against the Giants, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137696807748788273"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -5950,9 +5973,18 @@
    "team": "DET",
    "pos": "WR",
    "game": "2026_16_NYG_DET",
-   "status": "Rib, expected to play",
-   "note": "Trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, \"He says he's going, he's going,\" per Adam Schefter.",
-   "src": "Adam Schefter and Tom Pelissero, Dec 28"
+   "status": "Rib, active",
+   "note": "Officially active for Monday night vs the Giants despite the rib injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 28"
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "pos": "QB",
+   "game": "2026_17_MIN_NYJ",
+   "status": "Low-grade MCL sprain, undecided",
+   "note": "Tests Monday showed a low-grade MCL sprain. Status will be determined later this week, but he is not ruled out vs the Vikings, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 28"
   }
  ]
 }
