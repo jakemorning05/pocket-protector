@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 7:19 PM ET)
+# Model briefing (updated Mon, Dec 28, 8:10 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 74% | +12.8 | -7.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 0% | +12.8 | n/a | 52.0 | n/a |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -204,7 +204,7 @@
 - Tyler Linderbaum: Bicep; season-ending surgery, out for the rest of the year.
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
-- Josiah Trotter: Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.
+- Josiah Trotter: Torn ACL in Sunday's win at Atlanta; out for the rest of the season, per Adam Schefter.
 - Bijan Robinson: Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
@@ -217,6 +217,7 @@
 
 ## Recent headlines
 
+- TB: Tests Monday revealed that Buccaneers rookie LB Josiah Trotter tore his ACL during Sunday's win at Atlanta, per league sources and Adam Schefter. His brother, Eagles LB Jeremiah Trotter Jr., also tore his ACL in Week 16. (Adam Schefter, Dec 28)
 - BAL: Ravens coach Jesse Minter confirmed QB Lamar Jackson (thumb) will not play in Baltimore's final two games. Jackson's season is over, per Adam Schefter. (Adam Schefter, Dec 28)
 - NYJ: Jets QB Geno Smith suffered a low-grade MCL sprain, according to a source after his tests Monday, per Ian Rapoport. His status will be determined later this week, but he is not ruled out vs the Vikings. (Ian Rapoport, Dec 28)
 - DET: Lions WR Amon-Ra St. Brown (rib) is officially active for Monday night's game against the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
@@ -228,7 +229,6 @@
 - MIA: Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, per Ian Rapoport. Willis returned after rehab, but surgery was always on the table and is now necessary. (Ian Rapoport, Dec 28)
 - DET: The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
 - DET: ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter. (NFL on ESPN and Adam Schefter, Dec 28)
-- PIT: Steelers coach Mike McCarthy said he'll continue to call plays because he feels like "it's in the best interest of the team," per Underdog NFL. (Underdog NFL, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
