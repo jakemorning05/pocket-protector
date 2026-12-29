@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 6:12 PM ET)
+# Model briefing (updated Mon, Dec 28, 7:19 PM ET)
 
 - Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
 - Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
@@ -108,10 +108,10 @@
 - Chuck Clark: Suspended one game without pay for returning to the field after his ejection; appealing. If it holds, he misses Sunday night vs the Vikings, per Schefter.
 - Devin Lloyd: Groin; no designation and will play Sunday at Pittsburgh.
 - Sauce Gardner: Neck injury; season is over, but nothing alarming long-term and a full recovery is expected in a few months, per Rapoport.
-- Lamar Jackson: Minter says nothing is ruled out for a return this season from the thumb; still rehabbing.
+- Lamar Jackson: Thumb; season over. Jesse Minter confirmed he will not play in Baltimore's final two games, per Adam Schefter.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Amon-Ra St. Brown: Rib; trending toward playing Monday night vs the Giants, per Tom Pelissero. Dan Campbell expressed optimism that he'll play, per Adam Schefter.
+- Amon-Ra St. Brown: Rib; officially active for Monday night vs the Giants, per Adam Schefter.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -213,9 +213,13 @@
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
 - Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
 - Luke Schoonmaker: High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.
+- Geno Smith: Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport.
 
 ## Recent headlines
 
+- BAL: Ravens coach Jesse Minter confirmed QB Lamar Jackson (thumb) will not play in Baltimore's final two games. Jackson's season is over, per Adam Schefter. (Adam Schefter, Dec 28)
+- NYJ: Jets QB Geno Smith suffered a low-grade MCL sprain, according to a source after his tests Monday, per Ian Rapoport. His status will be determined later this week, but he is not ruled out vs the Vikings. (Ian Rapoport, Dec 28)
+- DET: Lions WR Amon-Ra St. Brown (rib) is officially active for Monday night's game against the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
 - DET: Lions WR Amon-Ra St. Brown (rib) is trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, "He says he's going, he's going," per Adam Schefter. (Adam Schefter and Tom Pelissero, Dec 28)
 - MIA: Kyle McCord is in line to start at quarterback for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe. (Cameron Wolfe, Dec 28)
 - DAL: Cowboys TE Luke Schoonmaker suffered a high-ankle sprain and is out for the final two games, per Ian Rapoport, who said Schoonmaker will presumably be placed on injured reserve. (Ian Rapoport, Dec 28)
@@ -225,9 +229,6 @@
 - DET: The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
 - DET: ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter. (NFL on ESPN and Adam Schefter, Dec 28)
 - PIT: Steelers coach Mike McCarthy said he'll continue to call plays because he feels like "it's in the best interest of the team," per Underdog NFL. (Underdog NFL, Dec 28)
-- LV: Raiders C Tyler Linderbaum will have season-ending surgery on his bicep, per Ryan McFadden, with Adam Schefter and Ian Rapoport confirming the report. (Ryan McFadden, Adam Schefter and Ian Rapoport, Dec 28)
-- NO: Saints QB Tyler Shough (shoulder) has been ruled out for Week 17, per Underdog NFL. Pro Football Talk says he has not been ruled out for the season finale. (Underdog NFL and Pro Football Talk, Dec 28)
-- IND: Colts coach Shane Steichen said Anthony Richardson will remain the starting quarterback for the rest of the season, per Underdog NFL. (Underdog NFL, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
