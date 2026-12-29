@@ -8,21 +8,21 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 75% | 79% | +8.8 | -8.5 | 49.0 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 75% | 72% | +8.7 | -7.0 | 45.9 | 45.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 26% | -10.4 | +7.0 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +17.5 | 48.2 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 67% | +2.8 | -4.5 | 40.1 | 40.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.9 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 35% | -3.2 | +4.5 | 40.2 | 37.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 75% | 71% | +8.7 | -6.5 | 45.6 | 45.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 24% | -10.4 | +7.5 | 45.1 | 43.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +16.5 | 48.3 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 68% | +2.8 | -4.5 | 40.2 | 40.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.2 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 35% | -3.2 | +4.5 | 39.1 | 37.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 58% | 41% | +2.6 | +3.0 | 46.3 | 44.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 45% | 47% | -1.5 | +1.5 | 39.2 | 37.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 39% | -6.1 | +3.0 | 45.3 | 45.5 |
-| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 64% | 65% | +4.5 | -4.5 | 51.7 | 51.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 90% | +14.1 | -17.5 | 41.5 | 41.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 42% | -6.6 | +3.0 | 38.1 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 62% | +5.0 | -3.5 | 39.2 | 42.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 62% | +7.2 | -3.5 | 53.5 | 53.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 45% | 47% | -1.5 | +1.5 | 38.9 | 37.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 39% | -6.1 | +3.0 | 45.2 | 45.5 |
+| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 29% | -5.5 | +5.5 | 46.2 | 46.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 64% | 65% | +4.5 | -4.5 | 51.6 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 41.7 | 40.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 42% | -6.6 | +3.0 | 37.5 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 60% | +5.0 | -3.5 | 40.2 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
