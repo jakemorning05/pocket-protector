@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 7:19 PM ET",
+ "asof": "Mon, Dec 28, 8:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -179,7 +179,8 @@
   "Shavon Revel Jr.",
   "Malik Willis",
   "Luke Schoonmaker",
-  "Lamar Jackson"
+  "Lamar Jackson",
+  "Josiah Trotter"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -360,7 +361,7 @@
   "Tyler Linderbaum": "Bicep; season-ending surgery, out for the rest of the year.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
-  "Josiah Trotter": "Knee; undergoing an MRI, coach Todd Bowles said, per Mike Garafolo.",
+  "Josiah Trotter": "Torn ACL in Sunday's win at Atlanta; out for the rest of the season, per Adam Schefter.",
   "Bijan Robinson": "Knee; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
@@ -372,6 +373,13 @@
   "Geno Smith": "Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport."
  },
  "items": [
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Tests Monday revealed that Buccaneers rookie LB Josiah Trotter tore his ACL during Sunday's win at Atlanta, per league sources and Adam Schefter. His brother, Eagles LB Jeremiah Trotter Jr., also tore his ACL in Week 16.",
+   "src": "Adam Schefter, Dec 28",
+   "url": "https://x.com/AdamSchefter/status/2137717032586235959"
+  },
   {
    "team": "BAL",
    "tag": "Injury",
