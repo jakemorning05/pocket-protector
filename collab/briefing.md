@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 73% | +12.8 | -7.0 | 52.0 | 50.5 |
+| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 74% | +12.8 | -7.0 | 52.0 | 50.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 

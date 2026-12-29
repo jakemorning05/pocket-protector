@@ -1,4 +1,4 @@
-# Latest social pack: Monday, Week 16 (Mon Dec 28, 12:10 PM ET)
+# Latest social pack: Monday, Week 16 (Mon Dec 28, 7:07 PM ET)
 
 **When to post:** X card around noon, TikTok at 7 PM ET.
 
