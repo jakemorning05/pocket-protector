@@ -3895,5 +3895,59 @@
   "name": "Tyler Goodson",
   "why": "played in Week 16 after this note",
   "source": "A to Z Sports, Nov 9: out multiple weeks"
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "watch",
+  "team": "NYG",
+  "name": "Darnell Mooney",
+  "why": "2026_16_NYG_DET is final",
+  "source": "Doug Rush, Dec 24"
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "watch",
+  "team": "DET",
+  "name": "Amon-Ra St. Brown",
+  "why": "2026_16_NYG_DET is final",
+  "source": "Adam Schefter, Dec 28"
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "flag",
+  "team": "DET",
+  "name": "Isiah Pacheco",
+  "why": "game-status note; DET has played since (2026_16_NYG_DET)",
+  "source": "Ankle; limited in practice Thursday."
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "flag",
+  "team": "NYG",
+  "name": "Darnell Mooney",
+  "why": "game-status note; NYG has played since (2026_16_NYG_DET)",
+  "source": "Knee; did not practice Thursday."
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "flag",
+  "team": "NYG",
+  "name": "Deonte Banks",
+  "why": "game-status note; NYG has played since (2026_16_NYG_DET)",
+  "source": "Concussion; did not practice Thursday."
+ },
+ {
+  "date": "2026-12-29",
+  "week": 17,
+  "what": "flag",
+  "team": "DET",
+  "name": "Devin Cochran",
+  "why": "game-status note; DET has played since (2026_16_NYG_DET)",
+  "source": "Knee (partial meniscus tear); limited in practice Thursday."
  }
 ]

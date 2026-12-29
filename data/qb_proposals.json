@@ -1,5 +1,39 @@
 {
- "asof": "Mon, Dec 28, 8:14 PM ET",
- "week": 16,
- "proposals": []
+ "asof": "Tue, Dec 29, 2:35 AM ET",
+ "week": 17,
+ "proposals": [
+  {
+   "team": "MIA",
+   "week": 17,
+   "game": "2026_17_BUF_MIA",
+   "out": "Malik Willis",
+   "qb": "K.McCord",
+   "name": "Kyle McCord",
+   "through_week": 18,
+   "why": [
+    "news flag: Core muscle surgery; out for the remainder of the season, per Ian Rapoport.",
+    "news: listed out — Kyle McCord is in line to start at quarterback for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe. (Cameron Wolfe, Dec 28)"
+   ],
+   "how": "named as the starter in the team news on file",
+   "source": "Auto-proposal Dec 29: Malik Willis — news flag: Core muscle surgery; out for the remainder of the season, per Ian Rapoport.; Kyle McCord is named as the starter in the team news on file (long-term)",
+   "branch": "qb/mia-wk17-kyle-mccord"
+  },
+  {
+   "team": "NYJ",
+   "week": 17,
+   "game": "2026_17_MIN_NYJ",
+   "out": "Geno Smith",
+   "qb": "C.Klubnik",
+   "name": "Cade Klubnik",
+   "through_week": 17,
+   "why": [
+    "news watch: Low-grade MCL sprain, undecided — Tests Monday showed a low-grade MCL sprain. Status will be determined later this week, but he is not ruled out vs the Vikings, per Ian Rapoport. (Ian Rapoport, Dec 28)",
+    "news flag: Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport.",
+    "news: listed out — Jets QB Geno Smith suffered a low-grade MCL sprain, according to a source after his tests Monday, per Ian Rapoport. His status will be determined later this week, but he is not ruled out vs the Vikings. (Ian Rapoport, Dec 28)"
+   ],
+   "how": "the other QB with the most pass attempts this season (49)",
+   "source": "Auto-proposal Dec 29: Geno Smith — news watch: Low-grade MCL sprain, undecided — Tests Monday showed a low-grade MCL sprain. Status will be determined later this week, but he is not ruled out vs the Vikings, per Ian Rapoport. (Ian Rapoport, Dec 28); Cade Klubnik is the other QB with the most pass attempts this season (49)",
+   "branch": "qb/nyj-wk17-cade-klubnik"
+  }
+ ]
 }

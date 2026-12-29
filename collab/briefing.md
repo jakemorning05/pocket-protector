@@ -1,28 +1,33 @@
 # Model briefing (updated Mon, Dec 28, 8:10 PM ET)
 
-- Picking winners this season: 167-70. Betting favorites on the same games: 162-75.
-- Prop test vs. Kalshi (since Week 9): 158-157, -1.57 units at one contract each.
+- Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
+- Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
 
-## Week 16 games still to play
+## Week 17 games still to play
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| NYG @ DET | 2026-12-28 20:15 | J.J. McCarthy / Jared Goff | 84% | 0% | +12.8 | n/a | 52.0 | n/a |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 75% | 79% | +8.8 | -8.5 | 49.3 | 51.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 75% | 72% | +8.7 | -7.0 | 45.6 | 45.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 26% | -10.4 | +7.0 | 45.1 | 43.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +17.5 | 47.9 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 67% | +2.8 | -4.5 | 40.3 | 40.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.3 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 35% | -3.2 | +4.5 | 41.2 | 37.5 |
+| NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 58% | 41% | +2.6 | +3.0 | 46.3 | 44.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 45% | 47% | -1.5 | +1.5 | 38.4 | 37.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 39% | -6.1 | +3.0 | 45.3 | 45.5 |
+| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 64% | 66% | +4.5 | -4.5 | 51.3 | 51.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 90% | +14.1 | -17.5 | 41.5 | 41.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 42% | -6.6 | +3.0 | 38.4 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 62% | +5.0 | -3.5 | 38.5 | 43.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
 | Game | Player | Line | Price | Model | Model side |
 |---|---|---|---|---|---|
-| NYG @ DET | Tyrone Tracy Jr. | 25+ rush yds | 46% | 25% | NO |
-| NYG @ DET | Cam Skattebo | 50+ rush yds | 50% | 66% | YES |
-| NYG @ DET | Jared Goff | 250+ pass yds | 55% | 47% | PASS |
-| NYG @ DET | J.J. McCarthy | 15+ rush yds | 46% | 38% | PASS |
-| NYG @ DET | Malik Nabers | 70+ rec yds | 46% | 39% | PASS |
-| NYG @ DET | Cam Skattebo | 10+ rec yds | 48% | 54% | PASS |
-| NYG @ DET | J.J. McCarthy | 225+ pass yds | 48% | 43% | PASS |
-| NYG @ DET | Tyrone Tracy Jr. | 10+ rec yds | 44% | 50% | PASS |
-| NYG @ DET | Malachi Fields | 40+ rec yds | 46% | 41% | PASS |
-| NYG @ DET | Isaiah Likely | 50+ rec yds | 55% | 50% | PASS |
 
 ## Injury and role notes the model is using
 
@@ -48,7 +53,6 @@
 - Jake Haener: Waived by the Giants to make room for Von Miller, per Pelissero.
 - T.J. Bass: Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.
 - Xavier Legette: IR (knee); expected out the rest of the regular season, per Garafolo.
-- Isiah Pacheco: Ankle; limited in practice Thursday.
 - DeShon Elliott: Officially placed on injured reserve (Schefter, Dec 3)
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
@@ -126,8 +130,6 @@
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
-- Darnell Mooney: Knee; did not practice Thursday.
-- Deonte Banks: Concussion; did not practice Thursday.
 - Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
@@ -159,7 +161,6 @@
 - KC Concepcion: Knee; off the Week 16 injury report ahead of Sunday at Baltimore.
 - Mike Green: Foot; out Sunday vs the Browns.
 - Sione Vaki: Concussion; full participant in practice Thursday.
-- Devin Cochran: Knee (partial meniscus tear); limited in practice Thursday.
 - Aaron Brewer: Illness; added to Thursday's report as a full participant.
 - JuJu Brents: Knee; questionable Sunday vs the Chargers.
 - Dillon Thieneman: Concussion; officially active Friday vs the Packers.

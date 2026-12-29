@@ -205,7 +205,6 @@
   "Jake Haener": "Waived by the Giants to make room for Von Miller, per Pelissero.",
   "T.J. Bass": "Placed on injured reserve (knee) before Monday night at Seattle, per Schefter and Pelissero. Official IR.",
   "Xavier Legette": "IR (knee); expected out the rest of the regular season, per Garafolo.",
-  "Isiah Pacheco": "Ankle; limited in practice Thursday.",
   "DeShon Elliott": "Officially placed on injured reserve (Schefter, Dec 3)",
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
@@ -283,8 +282,6 @@
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
-  "Darnell Mooney": "Knee; did not practice Thursday.",
-  "Deonte Banks": "Concussion; did not practice Thursday.",
   "Jaxson Dart": "Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
@@ -316,7 +313,6 @@
   "KC Concepcion": "Knee; off the Week 16 injury report ahead of Sunday at Baltimore.",
   "Mike Green": "Foot; out Sunday vs the Browns.",
   "Sione Vaki": "Concussion; full participant in practice Thursday.",
-  "Devin Cochran": "Knee (partial meniscus tear); limited in practice Thursday.",
   "Aaron Brewer": "Illness; added to Thursday's report as a full participant.",
   "JuJu Brents": "Knee; questionable Sunday vs the Chargers.",
   "Dillon Thieneman": "Concussion; officially active Friday vs the Packers.",
@@ -5967,24 +5963,6 @@
  ],
  "injury_week": 16,
  "watch": [
-  {
-   "player": "Darnell Mooney",
-   "team": "NYG",
-   "pos": "WR",
-   "game": "2026_16_NYG_DET",
-   "status": "Knee, DNP Thursday",
-   "note": "Did not practice Thursday ahead of Sunday vs the Lions.",
-   "src": "Doug Rush, Dec 24"
-  },
-  {
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
-   "pos": "WR",
-   "game": "2026_16_NYG_DET",
-   "status": "Rib, active",
-   "note": "Officially active for Monday night vs the Giants despite the rib injury, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 28"
-  },
   {
    "player": "Geno Smith",
    "team": "NYJ",
