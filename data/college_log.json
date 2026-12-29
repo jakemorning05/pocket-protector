@@ -2839,7 +2839,11 @@
   "p": 0.507,
   "pick": "Virginia Tech",
   "line": -1.5,
-  "logged": "Fri Dec 25, 11:28 AM ET"
+  "logged": "Fri Dec 25, 11:28 AM ET",
+  "as": 34,
+  "hs": 18,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401915453,
@@ -2851,7 +2855,11 @@
   "p": 0.577,
   "pick": "Arizona",
   "line": -5.5,
-  "logged": "Fri Dec 25, 11:28 AM ET"
+  "logged": "Fri Dec 25, 11:28 AM ET",
+  "as": 14,
+  "hs": 24,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874424,
@@ -2984,5 +2992,29 @@
   "pick": "Notre Dame",
   "line": -10.0,
   "logged": "Tue Dec 29, 2:34 AM ET"
+ },
+ {
+  "id": 401874342,
+  "wk": 21,
+  "day": "2027-01-01",
+  "a": "BYU",
+  "h": "Georgia",
+  "m": 13.7,
+  "p": 0.812,
+  "pick": "Georgia",
+  "line": -17.5,
+  "logged": "Tue Dec 29, 8:37 AM ET"
+ },
+ {
+  "id": 401874321,
+  "wk": 21,
+  "day": "2027-01-01",
+  "a": "Texas",
+  "h": "Wake Forest",
+  "m": 0.0,
+  "p": 0.501,
+  "pick": "Texas",
+  "line": 3.5,
+  "logged": "Tue Dec 29, 8:37 AM ET"
  }
 ]
