@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 2:15 PM ET)
+# Model briefing (updated Wed, Dec 30, 3:15 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -227,9 +227,21 @@
 - CeeDee Lamb: Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.
 - Drake Maye: Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.
 - TreVeyon Henderson: Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.
+- Kyle Hamilton: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
+- Marlon Humphrey: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
+- Ronnie Stanley: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
+- Chase Brown: No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.
+- Mike Evans: Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
+- Deebo Samuel: Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
+- Tyson Campbell: Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.
 
 ## Recent headlines
 
+- BAL: Ravens S Kyle Hamilton, CB Marlon Humphrey and OT Ronnie Stanley are ruled out for Thursday night at Cincinnati, per Mike Garafolo and the Ravens. (Mike Garafolo and Ian Rapoport, Dec 30)
+- CIN: Bengals RB Chase Brown has no injury designation for Thursday night's game against the Ravens and is good to go, per Adam Schefter. (Adam Schefter, Dec 30)
+- SF: 49ers coach Kyle Shanahan said the team isn't ruling out WRs Mike Evans and Deebo Samuel for the Eagles game and will evaluate them day by day this week, but he'd be very surprised if they play, per Mike Garafolo. (Mike Garafolo, Dec 30)
+- SF: 49ers are opening the 21-day practice window for rookie WR De'Zhaun Stribling, who has been out since Week 1 following ankle surgery, per Ian Rapoport. (Ian Rapoport, Dec 30)
+- CLE: Browns coach Todd Monken anticipates CB Tyson Campbell won't play in Week 17 vs the Colts, per ProFootballTalk. (ProFootballTalk, Dec 30)
 - DAL: Cowboys coach Brian Schottenheimer told reporters that WR CeeDee Lamb remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 30)
 - NE: Patriots QB Drake Maye won't be at Wednesday's practice and RB TreVeyon Henderson won't practice Wednesday, ahead of the game against the Broncos, per Mike Vrabel via Mike Garafolo. (Mike Garafolo, Dec 30)
 - TB: Buccaneers placed LB Josiah Trotter and S Antoine Winfield Jr. on injured reserve, per Adam Schefter. (Adam Schefter, Dec 30)
@@ -237,11 +249,6 @@
 - IND: Colts LT Bernhard Raimann has a torn labrum in his hip and is out for the season, per Joel A. Erickson. Coach Shane Steichen said Raimann will miss the final two games and is facing surgery, and Steichen estimated a six-month rehab, per Stephen Holder. (Stephen Holder and Joel A. Erickson, Dec 30)
 - SEA: Seahawks are planning to designate RB George Holani to return to practice this week, per Adam Schefter. (Adam Schefter, Dec 30)
 - NYG: Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29)
-- NYJ: Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter. (Adam Schefter, Dec 30)
-- ATL: Falcons signed QB Daniel Jones to the active roster after he ran out of practice squad elevations, per Ian Rapoport. (Ian Rapoport, Dec 30)
-- DET: Lions LT Chris Hubbard suffered an MCL injury on Monday night after getting rolled up on. He is out for the rest of the year, per Dan Campbell via Jeremy Fowler. (Jeremy Fowler, Dec 29)
-- ARI: Cardinals fired GM Monti Ossenfort after going 19-47 with him as general manager. Arizona had fired head coach Jonathan Gannon at the end of last season, per Adam Schefter. (Adam Schefter and Ian Rapoport, Dec 29)
-- MIA: Dolphins officially placed QB Malik Willis on injured reserve, per Adam Schefter. Willis is having core muscle surgery and will miss the rest of the season. (Adam Schefter, Dec 29)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
