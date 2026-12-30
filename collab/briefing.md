@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 4:15 PM ET)
+# Model briefing (updated Wed, Dec 30, 5:19 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -11,10 +11,10 @@
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 72% | +7.9 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.3 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -5.5 | 40.0 | 40.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -6.0 | 40.0 | 40.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.4 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.9 | 38.5 |
-| NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 58% | 43% | +2.6 | +2.5 | 46.3 | 44.5 |
+| NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 59% | 44% | +3.0 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 38.8 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.0 | 45.5 |
@@ -78,7 +78,7 @@
 - Jayden Daniels: Left elbow/right finger; full participant Wednesday.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.
 - Penei Sewell: MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.
-- Jahmyr Gibbs: Ankle; officially out vs Tennessee. Sione Vaki and Isiah Pacheco (active) carry the backfield, per Schefter.
+- Jahmyr Gibbs: Hip contusion Monday night; not listed on Wednesday's injury report, signaling he'll be good to go Sunday vs the Bears, per Adam Schefter.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -115,7 +115,7 @@
 - Lamar Jackson: Thumb; season over. Jesse Minter confirmed he will not play in Baltimore's final two games, per Adam Schefter.
 - Denzel Perryman: Placed on injured reserve.
 - Warren McClendon Jr.: Out for the season with a ruptured triceps; David Quessenberry takes over at right tackle.
-- Amon-Ra St. Brown: Rib; officially active for Monday night vs the Giants, per Adam Schefter.
+- Amon-Ra St. Brown: Full participant in Wednesday's practice ahead of the Bears, per Ian Rapoport.
 - Grover Stewart: Placed on injured reserve.
 - CJ Allen: Placed on injured reserve.
 - Saquon Barkley: Neck; placed on season-ending IR, out Thursday vs Houston.
@@ -130,14 +130,14 @@
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
 - Wan'Dale Robinson: Right ankle in a boot; rode a scooter in the locker room Wednesday.
 - Christian Watson: Quad; no injury designation Friday vs the Bears, good to go.
-- Jaxson Dart: Rehabbing on the field Wednesday; Harbaugh says a return this season is still a stretch.
+- Jaxson Dart: Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
 - Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
-- Myles Garrett: Knee; active Christmas night at Seattle.
+- Myles Garrett: Knee; sat out Wednesday's Rams practice, per Around the NFL.
 - Greg Newsome II: Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.
 - Jon Runyan Jr.: Knee; returned to practice Wednesday, per Jordan Raanan.
 - Jaylen Wright: Shoulder; no game status Sunday vs the Chargers.
@@ -180,7 +180,7 @@
 - Justin Skule: Questionable Sunday at Atlanta.
 - Isaiah World: Knee; ruled out Sunday at Miami.
 - Trey Moore: Ankle; questionable Sunday vs the Chargers.
-- Ollie Gordon: Ankle; no game status Sunday vs the Chargers.
+- Ollie Gordon: Ankle; limited on Wednesday's injury report, per RotoWire.
 - Ickey Ekwonu: Knee/PUP; questionable Sunday at Pittsburgh.
 - Oren Burks: Activated from injured reserve.
 - Isaac Guerendo: Pectoral; questionable Sunday at Kansas City.
@@ -191,7 +191,7 @@
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
 - DJ Moore: Knee; Bills received all good news, coach Joe Brady said. More at Wednesday practice.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
-- Dalton Kincaid: Hip; Bills received all good news, coach Joe Brady said, per Underdog NFL.
+- Dalton Kincaid: Hip; limited in practice Wednesday, per Underdog NFL.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
@@ -202,13 +202,13 @@
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
 - Taron Johnson: Concussion; out Sunday vs the Titans.
 - Mike Washington Jr.: Concussion; out Sunday vs the Titans.
-- Tyler Linderbaum: Bicep; season-ending surgery, out for the rest of the year.
+- Tyler Linderbaum: Bicep; placed on injured reserve after season-ending surgery, out for the rest of the year.
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
 - Josiah Trotter: Torn ACL in Sunday's win at Atlanta; out for the rest of the season and placed on injured reserve, per Adam Schefter.
-- Bijan Robinson: Knee; Robinson says he expects to play this weekend vs the Saints, per Tori McElhaney.
-- Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
-- Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
+- Bijan Robinson: Knee; full participant at Wednesday's Falcons practice, per Around the NFL.
+- Drake London: Concussion; limited at Wednesday's Falcons practice, per Around the NFL.
+- Davante Adams: Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.
 - Tyler Shough: Shoulder; being placed on season-ending injured reserve, per Adam Schefter.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
@@ -241,21 +241,38 @@
 - Paulson Adebo: Shoulder; remained out of Wednesday's practice, per Jordan Raanan.
 - Darnell Mooney: Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.
 - Jon Gaines II: Placed on injured reserve Wednesday, per ProFootballTalk.
+- Cam Skattebo: John Harbaugh says he is the Giants' starting running back and they plan on leaning on him a ton, per Jordan Raanan.
+- Xavier Worthy: Remained out of Chiefs practice on Wednesday, per ProFootballTalk.
+- Kyle Pitts: Limited at Wednesday's Falcons practice, per Around the NFL.
+- Bucky Irving: Did not practice again Wednesday, per Around the NFL.
+- Brian Thomas Jr.: Did not participate in Wednesday's practice, per Around the NFL.
+- Treylon Burks: Did not participate in Wednesday's practice, per Around the NFL.
+- Stefon Diggs: Did not participate in Wednesday's practice, per Around the NFL.
+- Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
+- Pat Freiermuth: Knee, hamstring; limited in practice Wednesday, per Underdog NFL.
+- Tre Harris: Back; limited in practice Wednesday, per Underdog NFL.
+- Mason Rudolph: Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.
+- Chris Boswell: Illness; did not participate in Wednesday's walkthrough, per Steelers Depot.
+- Jamel Dean: Quad; did not participate in Wednesday's walkthrough, per Steelers Depot.
+- Aaron Banks: Placed on injured reserve by the Packers, per Around the NFL.
+- Collin Oliver: Activated from injured reserve by the Packers, per Around the NFL.
+- Michael Mayer: Placed on injured reserve by the Raiders, per Aaron Wilson.
+- Tim Keenan: Designated for return by the Raiders, per Aaron Wilson.
 
 ## Recent headlines
 
-- NO: Saints are placing QB Tyler Shough (shoulder) on season-ending injured reserve, per Adam Schefter. Spencer Rattler will start the last two games, per Nick Underhill. (Adam Schefter and Nick Underhill, Dec 30)
-- LA: NFL suspended Rams QB Stetson Bennett for two games for violating the performance-enhancing substances policy, ending his regular season. Ty Simpson is now the backup, per Ian Rapoport. Sean McVay called it an honest mistake and a mix-up with a medication, per Adam Grosbard. (Ian Rapoport and Adam Grosbard, Dec 30)
-- TEN: Titans listed WR Carnell Tate as a nonparticipant in Wednesday's practice, per Adam Schefter. (Adam Schefter, Dec 30)
-- NYG: Giants CBs Deonte Banks (concussion) and Greg Newsome (ankle) and LG Jon Runyan Jr. (knee) returned to Wednesday's practice. Newsome, still on injured reserve, had his practice window opened. CB Paulson Adebo (shoulder) remained out, G Sisi Mauigoa (knee) didn't appear to be practicing, DT D.J. Reader was on the field with a large brace on his left arm, and WR Darnell Mooney (knee) practiced after missing Monday's game, per Jordan Raanan. (Jordan Raanan, Dec 30)
-- ARI: Cardinals placed C Jon Gaines II on injured reserve Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
-- BAL: Ravens S Kyle Hamilton, CB Marlon Humphrey and OT Ronnie Stanley are ruled out for Thursday night at Cincinnati, per Mike Garafolo and the Ravens. (Mike Garafolo and Ian Rapoport, Dec 30)
-- CIN: Bengals RB Chase Brown has no injury designation for Thursday night's game against the Ravens and is good to go, per Adam Schefter. (Adam Schefter, Dec 30)
-- SF: 49ers coach Kyle Shanahan said the team isn't ruling out WRs Mike Evans and Deebo Samuel for the Eagles game and will evaluate them day by day this week, but he'd be very surprised if they play, per Mike Garafolo. (Mike Garafolo, Dec 30)
-- SF: 49ers are opening the 21-day practice window for rookie WR De'Zhaun Stribling, who has been out since Week 1 following ankle surgery, per Ian Rapoport. (Ian Rapoport, Dec 30)
-- CLE: Browns coach Todd Monken anticipates CB Tyson Campbell won't play in Week 17 vs the Colts, per ProFootballTalk. (ProFootballTalk, Dec 30)
-- DAL: Cowboys coach Brian Schottenheimer told reporters that WR CeeDee Lamb remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 30)
-- NE: Patriots QB Drake Maye won't be at Wednesday's practice and RB TreVeyon Henderson won't practice Wednesday, ahead of the game against the Broncos, per Mike Vrabel via Mike Garafolo. (Mike Garafolo, Dec 30)
+- DET: Lions RB Jahmyr Gibbs, who had a hip contusion on Monday night, was not listed on Wednesday's injury report, signaling he'll be good to go for Sunday vs the Bears, per Adam Schefter. WR Amon-Ra St. Brown and LB Malcolm Rodriguez were full participants, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 30)
+- DAL: Cowboys WR George Pickens was fined $100,000 for violating the NFL's media policy by not speaking with reporters, per Adam Schefter, citing Nick Harris. Pickens hasn't spoken with the media since October. (Adam Schefter, Dec 30)
+- NYG: Giants coach John Harbaugh said QB Jaxson Dart (knee) is "not close" to returning this season, per Underdog NFL. (Underdog NFL, Dec 30)
+- NYG: Giants coach John Harbaugh said of RB Cam Skattebo, "He's our starting running back. We plan on leaning on him a ton," per Jordan Raanan. (Jordan Raanan, Dec 30)
+- LA: Rams WR Davante Adams (hamstring) will not practice this week, per ProFootballTalk. Adams and EDGE Myles Garrett (knee) sat out Wednesday's practice, per Around the NFL. Adams is not expected to play in Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter. (ProFootballTalk and Around the NFL, Dec 30)
+- KC: Chiefs WR Xavier Worthy remained out of practice on Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
+- ATL: Falcons RB Bijan Robinson (knee) was a full participant at Wednesday's practice, while WR Drake London and TE Kyle Pitts were limited, per Around the NFL. (Around the NFL, Dec 30)
+- TB: Buccaneers RB Bucky Irving did not practice again Wednesday, per Around the NFL. (Around the NFL, Dec 30)
+- JAX: Brian Thomas Jr. and Nate Boerkircher were among the Jaguars who did not participate in Wednesday's practice, per Around the NFL. (Around the NFL, Dec 30)
+- WAS: Commanders Treylon Burks and Stefon Diggs did not participate in Wednesday's practice, per Around the NFL. (Around the NFL, Dec 30)
+- NO: Saints RB Audric Estime (illness) did not participate in Wednesday's practice, per Underdog NFL. (Underdog NFL, Dec 30)
+- BUF: Bills TE Dalton Kincaid (hip) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
