@@ -2871,7 +2871,11 @@
   "p": 0.817,
   "pick": "South Carolina",
   "line": -15.5,
-  "logged": "Sat Dec 26, 8:37 AM ET"
+  "logged": "Sat Dec 26, 8:37 AM ET",
+  "as": 27,
+  "hs": 35,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874425,
@@ -2883,7 +2887,11 @@
   "p": 0.421,
   "pick": "Oklahoma State",
   "line": -2.5,
-  "logged": "Sat Dec 26, 8:37 AM ET"
+  "logged": "Sat Dec 26, 8:37 AM ET",
+  "as": 44,
+  "hs": 21,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874426,
@@ -2895,7 +2903,11 @@
   "p": 0.732,
   "pick": "Oregon",
   "line": -3.0,
-  "logged": "Sat Dec 26, 3:00 PM ET"
+  "logged": "Sat Dec 26, 3:00 PM ET",
+  "as": 16,
+  "hs": 38,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874427,
@@ -3016,5 +3028,53 @@
   "pick": "Texas",
   "line": 3.5,
   "logged": "Tue Dec 29, 8:37 AM ET"
+ },
+ {
+  "id": 401874432,
+  "wk": 21,
+  "day": "2027-01-02",
+  "a": "Oklahoma",
+  "h": "Wisconsin",
+  "m": -2.8,
+  "p": 0.428,
+  "pick": "Oklahoma",
+  "line": 2.5,
+  "logged": "Wed Dec 30, 12:18 PM ET"
+ },
+ {
+  "id": 401874433,
+  "wk": 21,
+  "day": "2027-01-02",
+  "a": "Memphis",
+  "h": "Louisiana Tech",
+  "m": -1.9,
+  "p": 0.451,
+  "pick": "Memphis",
+  "line": 10.5,
+  "logged": "Wed Dec 30, 12:18 PM ET"
+ },
+ {
+  "id": 401923399,
+  "wk": 21,
+  "day": "2027-01-02",
+  "a": "Ohio",
+  "h": "North Dakota State",
+  "m": 6.5,
+  "p": 0.663,
+  "pick": "North Dakota State",
+  "line": -10.0,
+  "logged": "Wed Dec 30, 12:18 PM ET"
+ },
+ {
+  "id": 401874395,
+  "wk": 21,
+  "day": "2027-01-02",
+  "a": "Iowa State",
+  "h": "LSU",
+  "m": 12.2,
+  "p": 0.785,
+  "pick": "LSU",
+  "line": -6.5,
+  "logged": "Wed Dec 30, 12:18 PM ET"
  }
 ]

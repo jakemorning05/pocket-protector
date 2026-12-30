@@ -1,4 +1,4 @@
-# Model briefing (updated Mon, Dec 28, 8:10 PM ET)
+# Model briefing (updated Wed, Dec 30, 12:14 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,22 +7,22 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 75% | 79% | +8.8 | -8.5 | 49.0 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 75% | 71% | +8.7 | -6.5 | 45.6 | 45.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 24% | -10.4 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +16.5 | 48.3 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 68% | +2.8 | -4.5 | 40.2 | 40.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.2 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 35% | -3.2 | +4.5 | 39.1 | 37.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 76% | 81% | +9.1 | -10.5 | 49.7 | 51.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 72% | +8.5 | -6.5 | 45.3 | 43.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 11% | -15.5 | +15.5 | 48.3 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 68% | +2.8 | -4.5 | 40.1 | 40.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.7 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 40.5 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 58% | 41% | +2.6 | +3.0 | 46.3 | 44.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 62% | +7.2 | -3.5 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 45% | 47% | -1.5 | +1.5 | 38.9 | 37.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 39% | -6.1 | +3.0 | 45.2 | 45.5 |
-| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 29% | -5.5 | +5.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 64% | 65% | +4.5 | -4.5 | 51.6 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 41.7 | 40.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 42% | -6.6 | +3.0 | 37.5 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 60% | +5.0 | -3.5 | 40.2 | 41.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 45% | -2.5 | +2.5 | 39.0 | 37.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.0 | 45.5 |
+| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 67% | 67% | +5.5 | -5.5 | 51.1 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 42.3 | 40.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 43% | -6.6 | +2.5 | 37.7 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.2 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -124,7 +124,7 @@
 - Vita Vea: On IR with a knee injury; Bowles says it should not affect next season.
 - Tristan Wirfs: Placed on injured reserve; season over.
 - Jake Ferguson: Left knee cleanup surgery Wednesday; season over.
-- Malik Willis: Core muscle surgery; out for the remainder of the season, per Ian Rapoport.
+- Malik Willis: Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.
 - Colston Loveland: Knee; officially active Friday vs the Packers.
 - Shavon Revel: Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.
 - DaRon Bland: Season over; Dallas used its final IR return spot on Tyler Goodson.
@@ -214,22 +214,28 @@
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
 - Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
 - Luke Schoonmaker: High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.
-- Geno Smith: Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport.
+- Geno Smith: Low-grade MCL sprain; Aaron Glenn said Wednesday he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.
+- J.J. McCarthy: Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.
+- Jameis Winston: Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.
+- Daniel Jones: Signed to the Falcons' active roster after running out of practice squad elevations, per Ian Rapoport.
+- Chris Hubbard: MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.
+- Brian Branch: Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.
+- Travis Hunter: Limited on Tuesday's projected injury report, per Mike Garafolo.
 
 ## Recent headlines
 
+- NYG: Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29)
+- NYJ: Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter. (Adam Schefter, Dec 30)
+- ATL: Falcons signed QB Daniel Jones to the active roster after he ran out of practice squad elevations, per Ian Rapoport. (Ian Rapoport, Dec 30)
+- DET: Lions LT Chris Hubbard suffered an MCL injury on Monday night after getting rolled up on. He is out for the rest of the year, per Dan Campbell via Jeremy Fowler. (Jeremy Fowler, Dec 29)
+- ARI: Cardinals fired GM Monti Ossenfort after going 19-47 with him as general manager. Arizona had fired head coach Jonathan Gannon at the end of last season, per Adam Schefter. (Adam Schefter and Ian Rapoport, Dec 29)
+- MIA: Dolphins officially placed QB Malik Willis on injured reserve, per Adam Schefter. Willis is having core muscle surgery and will miss the rest of the season. (Adam Schefter, Dec 29)
+- DET: Lions S Brian Branch is doing well after Monday night's collision, which sent him to the hospital. He has back soreness but no major injury, per Jeremy Fowler, and Dan Campbell said the tests came back negative, per Mike Garafolo. Branch is in the concussion protocol. (Jeremy Fowler and Mike Garafolo, Dec 29)
+- JAX: Jaguars WR/CB Travis Hunter was listed as limited on Tuesday's projected injury report, per Mike Garafolo. (Mike Garafolo, Dec 29)
+- CHI: Former All-Pro LB Matt Milano signed with the Bears practice squad, per a source and Adam Schefter. Milano had turned down multiple offers from other teams this season but was drawn to the Bears and their playoff chances. (Adam Schefter, Dec 29)
 - TB: Tests Monday revealed that Buccaneers rookie LB Josiah Trotter tore his ACL during Sunday's win at Atlanta, per league sources and Adam Schefter. His brother, Eagles LB Jeremiah Trotter Jr., also tore his ACL in Week 16. (Adam Schefter, Dec 28)
 - BAL: Ravens coach Jesse Minter confirmed QB Lamar Jackson (thumb) will not play in Baltimore's final two games. Jackson's season is over, per Adam Schefter. (Adam Schefter, Dec 28)
 - NYJ: Jets QB Geno Smith suffered a low-grade MCL sprain, according to a source after his tests Monday, per Ian Rapoport. His status will be determined later this week, but he is not ruled out vs the Vikings. (Ian Rapoport, Dec 28)
-- DET: Lions WR Amon-Ra St. Brown (rib) is officially active for Monday night's game against the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
-- DET: Lions WR Amon-Ra St. Brown (rib) is trending toward playing Monday night vs the Giants. Tom Pelissero reported he has a good chance to play and that it's headed that way, and Dan Campbell told Pat McAfee, "He says he's going, he's going," per Adam Schefter. (Adam Schefter and Tom Pelissero, Dec 28)
-- MIA: Kyle McCord is in line to start at quarterback for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe. (Cameron Wolfe, Dec 28)
-- DAL: Cowboys TE Luke Schoonmaker suffered a high-ankle sprain and is out for the final two games, per Ian Rapoport, who said Schoonmaker will presumably be placed on injured reserve. (Ian Rapoport, Dec 28)
-- GB: Packers LB Zaire Franklin is not expected to be suspended for twisting Bears RB Kyle Monangai's knee, but he is expected to be fined, per Adam Schefter. (Adam Schefter, Dec 28)
-- ARI: Carson Beck will start at quarterback for the Cardinals in Week 17, per Pro Football Talk. (Pro Football Talk, Dec 28)
-- MIA: Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, per Ian Rapoport. Willis returned after rehab, but surgery was always on the table and is now necessary. (Ian Rapoport, Dec 28)
-- DET: The Lions elevated WRs Lucky Jackson and Cedrick Wilson from the practice squad to the active roster for Monday night vs the Giants, per Adam Schefter. (Adam Schefter, Dec 28)
-- DET: ESPN's Lisa Salters said the Lions will probably play WR Amon-Ra St. Brown (rib) Monday night vs the Giants if coach Dan Campbell is convinced he can still play at a high level, per NFL on ESPN and Adam Schefter. (NFL on ESPN and Adam Schefter, Dec 28)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
