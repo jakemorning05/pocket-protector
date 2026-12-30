@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 3:15 PM ET",
+ "asof": "Wed, Dec 30, 4:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -186,7 +186,9 @@
   "Bernhard Raimann",
   "Kyle Hamilton",
   "Marlon Humphrey",
-  "Ronnie Stanley"
+  "Ronnie Stanley",
+  "Stetson Bennett",
+  "Jon Gaines II"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -296,8 +298,8 @@
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
   "Myles Garrett": "Knee; active Christmas night at Seattle.",
-  "Greg Newsome II": "Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said \"we shall see Monday\" vs the Lions.",
-  "Jon Runyan Jr.": "Ankle; worked on the side with trainers Wednesday, taking it day by day.",
+  "Greg Newsome II": "Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.",
+  "Jon Runyan Jr.": "Knee; returned to practice Wednesday, per Jordan Raanan.",
   "Jaylen Wright": "Shoulder; no game status Sunday vs the Chargers.",
   "Boye Mafe": "Ankle; good to go vs the Colts.",
   "Kyle Dugger": "Placed on injured reserve.",
@@ -367,7 +369,7 @@
   "Bijan Robinson": "Knee; Robinson says he expects to play this weekend vs the Saints, per Tori McElhaney.",
   "Drake London": "Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.",
   "Davante Adams": "Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.",
-  "Tyler Shough": "Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.",
+  "Tyler Shough": "Shoulder; being placed on season-ending injured reserve, per Adam Schefter.",
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
@@ -391,9 +393,51 @@
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
   "Mike Evans": "Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
   "Deebo Samuel": "Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-  "Tyson Campbell": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk."
+  "Tyson Campbell": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
+  "Spencer Rattler": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
+  "Stetson Bennett": "Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.",
+  "Carnell Tate": "Did not practice Wednesday, per Adam Schefter.",
+  "Deonte Banks": "Concussion; returned to practice Wednesday, per Jordan Raanan.",
+  "Paulson Adebo": "Shoulder; remained out of Wednesday's practice, per Jordan Raanan.",
+  "Darnell Mooney": "Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.",
+  "Jon Gaines II": "Placed on injured reserve Wednesday, per ProFootballTalk."
  },
  "items": [
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "Saints are placing QB Tyler Shough (shoulder) on season-ending injured reserve, per Adam Schefter. Spencer Rattler will start the last two games, per Nick Underhill.",
+   "src": "Adam Schefter and Nick Underhill, Dec 30",
+   "url": "https://x.com/AdamSchefter/status/2138379496327929870"
+  },
+  {
+   "team": "LA",
+   "tag": "QB",
+   "text": "NFL suspended Rams QB Stetson Bennett for two games for violating the performance-enhancing substances policy, ending his regular season. Ty Simpson is now the backup, per Ian Rapoport. Sean McVay called it an honest mistake and a mix-up with a medication, per Adam Grosbard.",
+   "src": "Ian Rapoport and Adam Grosbard, Dec 30",
+   "url": "https://x.com/RapSheet/status/2138377600989028713"
+  },
+  {
+   "team": "TEN",
+   "tag": "Injury",
+   "text": "Titans listed WR Carnell Tate as a nonparticipant in Wednesday's practice, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30",
+   "url": "https://x.com/AdamSchefter/status/2138380844859621444"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "Giants CBs Deonte Banks (concussion) and Greg Newsome (ankle) and LG Jon Runyan Jr. (knee) returned to Wednesday's practice. Newsome, still on injured reserve, had his practice window opened. CB Paulson Adebo (shoulder) remained out, G Sisi Mauigoa (knee) didn't appear to be practicing, DT D.J. Reader was on the field with a large brace on his left arm, and WR Darnell Mooney (knee) practiced after missing Monday's game, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 30",
+   "url": "https://x.com/JordanRaanan/status/2138378002446835837"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals placed C Jon Gaines II on injured reserve Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 30",
+   "url": "https://x.com/ProFootballTalk/status/2138372426589495751"
+  },
   {
    "team": "BAL",
    "tag": "Injury",
@@ -5546,6 +5590,42 @@
    "status": "Expected out",
    "note": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
    "src": "ProFootballTalk, Dec 30"
+  },
+  {
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "pos": "QB",
+   "game": "2026_17_NO_ATL",
+   "status": "Starting",
+   "note": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
+   "src": "Nick Underhill, Dec 30"
+  },
+  {
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "pos": "WR",
+   "game": "2026_17_PIT_TEN",
+   "status": "No practice Wednesday",
+   "note": "Did not practice Wednesday, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30"
+  },
+  {
+   "player": "Paulson Adebo",
+   "team": "NYG",
+   "pos": "CB",
+   "game": "2026_17_NYG_DAL",
+   "status": "Shoulder, no practice Wednesday",
+   "note": "Shoulder; remained out of Wednesday's practice, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 30"
+  },
+  {
+   "player": "Greg Newsome II",
+   "team": "NYG",
+   "pos": "CB",
+   "game": "2026_17_NYG_DAL",
+   "status": "Ankle, practice window opened",
+   "note": "Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.",
+   "src": "Jordan Raanan, Dec 30"
   }
  ]
 }
