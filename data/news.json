@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 5:19 PM ET",
+ "asof": "Wed, Dec 30, 6:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -259,7 +259,7 @@
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
-  "Tommy DeVito": "Chest; active Sunday at the Jets.",
+  "Tommy DeVito": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
@@ -361,7 +361,7 @@
   "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
   "Taron Johnson": "Concussion; out Sunday vs the Titans.",
-  "Mike Washington Jr.": "Concussion; out Sunday vs the Titans.",
+  "Mike Washington Jr.": "Concussion; did not practice Wednesday, per Underdog NFL.",
   "Tyler Linderbaum": "Bicep; placed on injured reserve after season-ending surgery, out for the rest of the year.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
@@ -417,9 +417,62 @@
   "Aaron Banks": "Placed on injured reserve by the Packers, per Around the NFL.",
   "Collin Oliver": "Activated from injured reserve by the Packers, per Around the NFL.",
   "Michael Mayer": "Placed on injured reserve by the Raiders, per Aaron Wilson.",
-  "Tim Keenan": "Designated for return by the Raiders, per Aaron Wilson."
+  "Tim Keenan": "Designated for return by the Raiders, per Aaron Wilson.",
+  "DeVonta Smith": "Calf; did not practice Wednesday, per Underdog NFL.",
+  "Trey McBride": "Knee; limited in practice Wednesday, per Underdog NFL.",
+  "Will Shipley": "Abdomen; did not practice Wednesday, per Underdog NFL.",
+  "Rhamondre Stevenson": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots."
  },
  "items": [
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles WR DeVonta Smith (calf) did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138406132733575535"
+  },
+  {
+   "team": "ARI",
+   "tag": "Injury",
+   "text": "Cardinals TE Trey McBride (knee) was limited in practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138399288262619209"
+  },
+  {
+   "team": "NYG",
+   "tag": "QB",
+   "text": "Giants coach John Harbaugh said \"a lot of things would have to fall into place\" to potentially add Aaron Rodgers, per Ian Rapoport. Harbaugh said that until it becomes a possibility, \"it's really just speculation,\" per Mike Garafolo. He also said he hasn't spoken to Rodgers and would like to add a third quarterback soon, preferably before the end of the week, per Jordan Raanan.",
+   "src": "Ian Rapoport, Mike Garafolo and Jordan Raanan, Dec 30",
+   "url": "https://x.com/RapSheet/status/2138403680957149633"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders RB Mike Washington Jr. (concussion) did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138399242615947597"
+  },
+  {
+   "team": "PHI",
+   "tag": "Injury",
+   "text": "Eagles RB Will Shipley (abdomen) did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138406179504312404"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots RB Rhamondre Stevenson (knee) was listed as a limited participant on Wednesday's injury report, per RotoWire and the Patriots.",
+   "src": "RotoWire and New England Patriots, Dec 30",
+   "url": "https://x.com/RotoWireNFL/status/2138406768522719396"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots QB Tommy DeVito (chest) was listed as a limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
+   "src": "RotoWire and New England Patriots, Dec 30",
+   "url": "https://x.com/RotoWireNFL/status/2138406346340835555"
+  },
   {
    "team": "DET",
    "tag": "Status",
@@ -5913,6 +5966,60 @@
    "status": "Back, limited Wednesday",
    "note": "Back; limited in practice Wednesday, per Underdog NFL.",
    "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "pos": "WR",
+   "game": "2026_17_PHI_SF",
+   "status": "Calf, no practice Wednesday",
+   "note": "Calf; did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "pos": "TE",
+   "game": "2026_17_LV_ARI",
+   "status": "Knee, limited Wednesday",
+   "note": "Knee; limited in practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "pos": "RB",
+   "game": "2026_17_LV_ARI",
+   "status": "Concussion, no practice Wednesday",
+   "note": "Concussion; did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Will Shipley",
+   "team": "PHI",
+   "pos": "RB",
+   "game": "2026_17_PHI_SF",
+   "status": "Abdomen, no practice Wednesday",
+   "note": "Abdomen; did not practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "pos": "RB",
+   "game": "2026_17_DEN_NE",
+   "status": "Knee, limited Wednesday",
+   "note": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.",
+   "src": "RotoWire, Dec 30"
+  },
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "pos": "QB",
+   "game": "2026_17_DEN_NE",
+   "status": "Chest, limited Wednesday",
+   "note": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
+   "src": "RotoWire, Dec 30"
   }
  ]
 }
