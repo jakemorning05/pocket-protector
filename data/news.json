@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 2:15 PM ET",
+ "asof": "Wed, Dec 30, 3:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -183,7 +183,10 @@
   "Josiah Trotter",
   "J.J. McCarthy",
   "Chris Hubbard",
-  "Bernhard Raimann"
+  "Bernhard Raimann",
+  "Kyle Hamilton",
+  "Marlon Humphrey",
+  "Ronnie Stanley"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -381,9 +384,52 @@
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
   "CeeDee Lamb": "Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.",
   "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
-  "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo."
+  "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
+  "Kyle Hamilton": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
+  "Marlon Humphrey": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
+  "Ronnie Stanley": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
+  "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
+  "Mike Evans": "Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+  "Deebo Samuel": "Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+  "De'Zhaun Stribling": "49ers are opening his 21-day practice window after he has been out since Week 1 following ankle surgery, per Ian Rapoport.",
+  "Tyson Campbell": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk."
  },
  "items": [
+  {
+   "team": "BAL",
+   "tag": "Injury",
+   "text": "Ravens S Kyle Hamilton, CB Marlon Humphrey and OT Ronnie Stanley are ruled out for Thursday night at Cincinnati, per Mike Garafolo and the Ravens.",
+   "src": "Mike Garafolo and Ian Rapoport, Dec 30",
+   "url": "https://x.com/MikeGarafolo/status/2138361982738731451"
+  },
+  {
+   "team": "CIN",
+   "tag": "Status",
+   "text": "Bengals RB Chase Brown has no injury designation for Thursday night's game against the Ravens and is good to go, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30",
+   "url": "https://x.com/AdamSchefter/status/2138361073082237064"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers coach Kyle Shanahan said the team isn't ruling out WRs Mike Evans and Deebo Samuel for the Eagles game and will evaluate them day by day this week, but he'd be very surprised if they play, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30",
+   "url": "https://x.com/MikeGarafolo/status/2138359018867580933"
+  },
+  {
+   "team": "SF",
+   "tag": "Roster",
+   "text": "49ers are opening the 21-day practice window for rookie WR De'Zhaun Stribling, who has been out since Week 1 following ankle surgery, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 30",
+   "url": "https://x.com/RapSheet/status/2138356140702376249"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns coach Todd Monken anticipates CB Tyson Campbell won't play in Week 17 vs the Colts, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 30",
+   "url": "https://x.com/ProFootballTalk/status/2138354501098860780"
+  },
   {
    "team": "DAL",
    "tag": "Injury",
@@ -5465,6 +5511,42 @@
    "status": "No practice Wednesday",
    "note": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
    "src": "Mike Garafolo, Dec 30"
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "pos": "RB",
+   "game": "2026_17_BAL_CIN",
+   "status": "Good to go",
+   "note": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30"
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_17_PHI_SF",
+   "status": "Achilles, very unlikely",
+   "note": "Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30"
+  },
+  {
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_17_PHI_SF",
+   "status": "Shoulder, very unlikely",
+   "note": "Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30"
+  },
+  {
+   "player": "Tyson Campbell",
+   "team": "CLE",
+   "pos": "CB",
+   "game": "2026_17_IND_CLE",
+   "status": "Expected out",
+   "note": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 30"
   }
  ]
 }
