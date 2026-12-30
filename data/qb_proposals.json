@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 3:22 PM ET",
+ "asof": "Wed, Dec 30, 4:22 PM ET",
  "week": 17,
  "proposals": [
   {
@@ -17,6 +17,21 @@
    "how": "named as the starter in the team news on file",
    "source": "Auto-proposal Dec 30: Malik Willis — news flag: Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.; Kyle McCord is named as the starter in the team news on file (long-term)",
    "branch": "qb/mia-wk17-kyle-mccord"
+  },
+  {
+   "team": "NO",
+   "week": 17,
+   "game": "2026_17_NO_ATL",
+   "out": "Spencer Rattler",
+   "qb": "T.Shough",
+   "name": "Tyler Shough",
+   "through_week": 18,
+   "why": [
+    "news watch: Starting — Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill. (Nick Underhill, Dec 30)"
+   ],
+   "how": "named as the starter in the team news on file",
+   "source": "Auto-proposal Dec 30: Spencer Rattler — news watch: Starting — Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill. (Nick Underhill, Dec 30); Tyler Shough is named as the starter in the team news on file (long-term)",
+   "branch": "qb/no-wk17-tyler-shough"
   },
   {
    "team": "NYG",

@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 3:15 PM ET)
+# Model briefing (updated Wed, Dec 30, 4:15 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 72% | 81% | +7.6 | -10.5 | 49.7 | 51.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 72% | 82% | +7.6 | -11.5 | 49.7 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 72% | +7.9 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.3 | 43.5 |
@@ -138,8 +138,8 @@
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
 - Myles Garrett: Knee; active Christmas night at Seattle.
-- Greg Newsome II: Ankle; worked on the side with trainers Wednesday, first day eligible off IR, said "we shall see Monday" vs the Lions.
-- Jon Runyan Jr.: Ankle; worked on the side with trainers Wednesday, taking it day by day.
+- Greg Newsome II: Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.
+- Jon Runyan Jr.: Knee; returned to practice Wednesday, per Jordan Raanan.
 - Jaylen Wright: Shoulder; no game status Sunday vs the Chargers.
 - Boye Mafe: Ankle; good to go vs the Colts.
 - Kyle Dugger: Placed on injured reserve.
@@ -209,7 +209,7 @@
 - Bijan Robinson: Knee; Robinson says he expects to play this weekend vs the Saints, per Tori McElhaney.
 - Drake London: Concussion; day-to-day with a better update Wednesday. If healthy this week, he will play Sunday vs the Saints, Stefanski said, per Marc Raimondi.
 - Davante Adams: Not expected to play Week 17 vs the Buccaneers, coach Sean McVay said, per Adam Schefter.
-- Tyler Shough: Shoulder; ruled out for Week 17, but not ruled out for the season finale, per Pro Football Talk.
+- Tyler Shough: Shoulder; being placed on season-ending injured reserve, per Adam Schefter.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
 - Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
@@ -234,9 +234,21 @@
 - Mike Evans: Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
 - Deebo Samuel: Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
 - Tyson Campbell: Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.
+- Spencer Rattler: Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.
+- Stetson Bennett: Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.
+- Carnell Tate: Did not practice Wednesday, per Adam Schefter.
+- Deonte Banks: Concussion; returned to practice Wednesday, per Jordan Raanan.
+- Paulson Adebo: Shoulder; remained out of Wednesday's practice, per Jordan Raanan.
+- Darnell Mooney: Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.
+- Jon Gaines II: Placed on injured reserve Wednesday, per ProFootballTalk.
 
 ## Recent headlines
 
+- NO: Saints are placing QB Tyler Shough (shoulder) on season-ending injured reserve, per Adam Schefter. Spencer Rattler will start the last two games, per Nick Underhill. (Adam Schefter and Nick Underhill, Dec 30)
+- LA: NFL suspended Rams QB Stetson Bennett for two games for violating the performance-enhancing substances policy, ending his regular season. Ty Simpson is now the backup, per Ian Rapoport. Sean McVay called it an honest mistake and a mix-up with a medication, per Adam Grosbard. (Ian Rapoport and Adam Grosbard, Dec 30)
+- TEN: Titans listed WR Carnell Tate as a nonparticipant in Wednesday's practice, per Adam Schefter. (Adam Schefter, Dec 30)
+- NYG: Giants CBs Deonte Banks (concussion) and Greg Newsome (ankle) and LG Jon Runyan Jr. (knee) returned to Wednesday's practice. Newsome, still on injured reserve, had his practice window opened. CB Paulson Adebo (shoulder) remained out, G Sisi Mauigoa (knee) didn't appear to be practicing, DT D.J. Reader was on the field with a large brace on his left arm, and WR Darnell Mooney (knee) practiced after missing Monday's game, per Jordan Raanan. (Jordan Raanan, Dec 30)
+- ARI: Cardinals placed C Jon Gaines II on injured reserve Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
 - BAL: Ravens S Kyle Hamilton, CB Marlon Humphrey and OT Ronnie Stanley are ruled out for Thursday night at Cincinnati, per Mike Garafolo and the Ravens. (Mike Garafolo and Ian Rapoport, Dec 30)
 - CIN: Bengals RB Chase Brown has no injury designation for Thursday night's game against the Ravens and is good to go, per Adam Schefter. (Adam Schefter, Dec 30)
 - SF: 49ers coach Kyle Shanahan said the team isn't ruling out WRs Mike Evans and Deebo Samuel for the Eagles game and will evaluate them day by day this week, but he'd be very surprised if they play, per Mike Garafolo. (Mike Garafolo, Dec 30)
@@ -244,11 +256,6 @@
 - CLE: Browns coach Todd Monken anticipates CB Tyson Campbell won't play in Week 17 vs the Colts, per ProFootballTalk. (ProFootballTalk, Dec 30)
 - DAL: Cowboys coach Brian Schottenheimer told reporters that WR CeeDee Lamb remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 30)
 - NE: Patriots QB Drake Maye won't be at Wednesday's practice and RB TreVeyon Henderson won't practice Wednesday, ahead of the game against the Broncos, per Mike Vrabel via Mike Garafolo. (Mike Garafolo, Dec 30)
-- TB: Buccaneers placed LB Josiah Trotter and S Antoine Winfield Jr. on injured reserve, per Adam Schefter. (Adam Schefter, Dec 30)
-- ATL: Falcons RB Bijan Robinson (knee) says he does expect to play this weekend vs the Saints, per Tori McElhaney. (Tori McElhaney, Dec 30)
-- IND: Colts LT Bernhard Raimann has a torn labrum in his hip and is out for the season, per Joel A. Erickson. Coach Shane Steichen said Raimann will miss the final two games and is facing surgery, and Steichen estimated a six-month rehab, per Stephen Holder. (Stephen Holder and Joel A. Erickson, Dec 30)
-- SEA: Seahawks are planning to designate RB George Holani to return to practice this week, per Adam Schefter. (Adam Schefter, Dec 30)
-- NYG: Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
