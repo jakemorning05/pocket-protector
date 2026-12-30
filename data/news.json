@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 1:17 PM ET",
+ "asof": "Wed, Dec 30, 2:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -378,9 +378,26 @@
   "Travis Hunter": "Limited on Tuesday's projected injury report, per Mike Garafolo.",
   "Antoine Winfield Jr.": "Placed on injured reserve, per Adam Schefter.",
   "Bernhard Raimann": "Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.",
-  "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter."
+  "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
+  "CeeDee Lamb": "Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.",
+  "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
+  "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo."
  },
  "items": [
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys coach Brian Schottenheimer told reporters that WR CeeDee Lamb remains in the concussion protocol, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30",
+   "url": "https://x.com/AdamSchefter/status/2138339148024959177"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots QB Drake Maye won't be at Wednesday's practice and RB TreVeyon Henderson won't practice Wednesday, ahead of the game against the Broncos, per Mike Vrabel via Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30",
+   "url": "https://x.com/MikeGarafolo/status/2138340064061190434"
+  },
   {
    "team": "TB",
    "tag": "Injury",
@@ -5421,6 +5438,33 @@
    "status": "Knee, expected to play",
    "note": "Robinson says he does expect to play this weekend vs the Saints, per Tori McElhaney.",
    "src": "Tori McElhaney, Dec 30"
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "pos": "WR",
+   "game": "2026_17_NYG_DAL",
+   "status": "Concussion protocol",
+   "note": "Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30"
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "pos": "QB",
+   "game": "2026_17_DEN_NE",
+   "status": "No practice Wednesday",
+   "note": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30"
+  },
+  {
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "pos": "RB",
+   "game": "2026_17_DEN_NE",
+   "status": "No practice Wednesday",
+   "note": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 30"
   }
  ]
 }
