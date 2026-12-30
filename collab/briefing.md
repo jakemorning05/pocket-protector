@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 5:19 PM ET)
+# Model briefing (updated Wed, Dec 30, 6:14 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -99,7 +99,7 @@
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
-- Tommy DeVito: Chest; active Sunday at the Jets.
+- Tommy DeVito: Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
@@ -201,7 +201,7 @@
 - Drew Allar: Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
 - Taron Johnson: Concussion; out Sunday vs the Titans.
-- Mike Washington Jr.: Concussion; out Sunday vs the Titans.
+- Mike Washington Jr.: Concussion; did not practice Wednesday, per Underdog NFL.
 - Tyler Linderbaum: Bicep; placed on injured reserve after season-ending surgery, out for the rest of the year.
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
@@ -258,21 +258,25 @@
 - Collin Oliver: Activated from injured reserve by the Packers, per Around the NFL.
 - Michael Mayer: Placed on injured reserve by the Raiders, per Aaron Wilson.
 - Tim Keenan: Designated for return by the Raiders, per Aaron Wilson.
+- DeVonta Smith: Calf; did not practice Wednesday, per Underdog NFL.
+- Trey McBride: Knee; limited in practice Wednesday, per Underdog NFL.
+- Will Shipley: Abdomen; did not practice Wednesday, per Underdog NFL.
+- Rhamondre Stevenson: Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.
 
 ## Recent headlines
 
+- PHI: Eagles WR DeVonta Smith (calf) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
+- ARI: Cardinals TE Trey McBride (knee) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
+- NYG: Giants coach John Harbaugh said "a lot of things would have to fall into place" to potentially add Aaron Rodgers, per Ian Rapoport. Harbaugh said that until it becomes a possibility, "it's really just speculation," per Mike Garafolo. He also said he hasn't spoken to Rodgers and would like to add a third quarterback soon, preferably before the end of the week, per Jordan Raanan. (Ian Rapoport, Mike Garafolo and Jordan Raanan, Dec 30)
+- LV: Raiders RB Mike Washington Jr. (concussion) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
+- PHI: Eagles RB Will Shipley (abdomen) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
+- NE: Patriots RB Rhamondre Stevenson (knee) was listed as a limited participant on Wednesday's injury report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
+- NE: Patriots QB Tommy DeVito (chest) was listed as a limited participant on Wednesday's practice report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
 - DET: Lions RB Jahmyr Gibbs, who had a hip contusion on Monday night, was not listed on Wednesday's injury report, signaling he'll be good to go for Sunday vs the Bears, per Adam Schefter. WR Amon-Ra St. Brown and LB Malcolm Rodriguez were full participants, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 30)
 - DAL: Cowboys WR George Pickens was fined $100,000 for violating the NFL's media policy by not speaking with reporters, per Adam Schefter, citing Nick Harris. Pickens hasn't spoken with the media since October. (Adam Schefter, Dec 30)
 - NYG: Giants coach John Harbaugh said QB Jaxson Dart (knee) is "not close" to returning this season, per Underdog NFL. (Underdog NFL, Dec 30)
 - NYG: Giants coach John Harbaugh said of RB Cam Skattebo, "He's our starting running back. We plan on leaning on him a ton," per Jordan Raanan. (Jordan Raanan, Dec 30)
 - LA: Rams WR Davante Adams (hamstring) will not practice this week, per ProFootballTalk. Adams and EDGE Myles Garrett (knee) sat out Wednesday's practice, per Around the NFL. Adams is not expected to play in Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter. (ProFootballTalk and Around the NFL, Dec 30)
-- KC: Chiefs WR Xavier Worthy remained out of practice on Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
-- ATL: Falcons RB Bijan Robinson (knee) was a full participant at Wednesday's practice, while WR Drake London and TE Kyle Pitts were limited, per Around the NFL. (Around the NFL, Dec 30)
-- TB: Buccaneers RB Bucky Irving did not practice again Wednesday, per Around the NFL. (Around the NFL, Dec 30)
-- JAX: Brian Thomas Jr. and Nate Boerkircher were among the Jaguars who did not participate in Wednesday's practice, per Around the NFL. (Around the NFL, Dec 30)
-- WAS: Commanders Treylon Burks and Stefon Diggs did not participate in Wednesday's practice, per Around the NFL. (Around the NFL, Dec 30)
-- NO: Saints RB Audric Estime (illness) did not participate in Wednesday's practice, per Underdog NFL. (Underdog NFL, Dec 30)
-- BUF: Bills TE Dalton Kincaid (hip) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
