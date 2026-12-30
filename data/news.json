@@ -1,5 +1,5 @@
 {
- "asof": "Mon, Dec 28, 8:10 PM ET",
+ "asof": "Wed, Dec 30, 12:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -180,7 +180,9 @@
   "Malik Willis",
   "Luke Schoonmaker",
   "Lamar Jackson",
-  "Josiah Trotter"
+  "Josiah Trotter",
+  "J.J. McCarthy",
+  "Chris Hubbard"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -276,7 +278,7 @@
   "Vita Vea": "On IR with a knee injury; Bowles says it should not affect next season.",
   "Tristan Wirfs": "Placed on injured reserve; season over.",
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
-  "Malik Willis": "Core muscle surgery; out for the remainder of the season, per Ian Rapoport.",
+  "Malik Willis": "Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
   "Shavon Revel": "Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
@@ -366,9 +368,78 @@
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
   "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.",
-  "Geno Smith": "Low-grade MCL sprain; status to be determined later this week, but not ruled out vs the Vikings, per Ian Rapoport."
+  "Geno Smith": "Low-grade MCL sprain; Aaron Glenn said Wednesday he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.",
+  "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
+  "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
+  "Daniel Jones": "Signed to the Falcons' active roster after running out of practice squad elevations, per Ian Rapoport.",
+  "Chris Hubbard": "MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.",
+  "Brian Branch": "Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.",
+  "Travis Hunter": "Limited on Tuesday's projected injury report, per Mike Garafolo."
  },
  "items": [
+  {
+   "team": "NYG",
+   "tag": "QB",
+   "text": "Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan.",
+   "src": "Adam Schefter and Jordan Raanan, Dec 29",
+   "url": "https://x.com/AdamSchefter/status/2138011366103351522"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30",
+   "url": "https://x.com/AdamSchefter/status/2138317220019159540"
+  },
+  {
+   "team": "ATL",
+   "tag": "Roster",
+   "text": "Falcons signed QB Daniel Jones to the active roster after he ran out of practice squad elevations, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 30",
+   "url": "https://x.com/RapSheet/status/2138316023937835027"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions LT Chris Hubbard suffered an MCL injury on Monday night after getting rolled up on. He is out for the rest of the year, per Dan Campbell via Jeremy Fowler.",
+   "src": "Jeremy Fowler, Dec 29",
+   "url": "https://x.com/JFowlerESPN/status/2138018916819435854"
+  },
+  {
+   "team": "ARI",
+   "tag": "Roster",
+   "text": "Cardinals fired GM Monti Ossenfort after going 19-47 with him as general manager. Arizona had fired head coach Jonathan Gannon at the end of last season, per Adam Schefter.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 29",
+   "url": "https://x.com/RapSheet/status/2138053169771151458"
+  },
+  {
+   "team": "MIA",
+   "tag": "Injury",
+   "text": "Dolphins officially placed QB Malik Willis on injured reserve, per Adam Schefter. Willis is having core muscle surgery and will miss the rest of the season.",
+   "src": "Adam Schefter, Dec 29",
+   "url": "https://x.com/AdamSchefter/status/2138008584034107628"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions S Brian Branch is doing well after Monday night's collision, which sent him to the hospital. He has back soreness but no major injury, per Jeremy Fowler, and Dan Campbell said the tests came back negative, per Mike Garafolo. Branch is in the concussion protocol.",
+   "src": "Jeremy Fowler and Mike Garafolo, Dec 29",
+   "url": "https://x.com/JFowlerESPN/status/2137964039300948346"
+  },
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars WR/CB Travis Hunter was listed as limited on Tuesday's projected injury report, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 29",
+   "url": "https://x.com/MikeGarafolo/status/2138068869705343139"
+  },
+  {
+   "team": "CHI",
+   "tag": "Roster",
+   "text": "Former All-Pro LB Matt Milano signed with the Bears practice squad, per a source and Adam Schefter. Milano had turned down multiple offers from other teams this season but was drawn to the Bears and their playoff chances.",
+   "src": "Adam Schefter, Dec 29",
+   "url": "https://x.com/AdamSchefter/status/2138019965106032974"
+  },
   {
    "team": "TB",
    "tag": "Injury",
@@ -5968,9 +6039,27 @@
    "team": "NYJ",
    "pos": "QB",
    "game": "2026_17_MIN_NYJ",
-   "status": "Low-grade MCL sprain, undecided",
-   "note": "Tests Monday showed a low-grade MCL sprain. Status will be determined later this week, but he is not ruled out vs the Vikings, per Ian Rapoport.",
-   "src": "Ian Rapoport, Dec 28"
+   "status": "Knee, limited Wednesday",
+   "note": "Low-grade MCL sprain. Aaron Glenn said he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 30"
+  },
+  {
+   "player": "Brian Branch",
+   "team": "DET",
+   "pos": "S",
+   "game": "2026_17_DET_CHI",
+   "status": "Back, concussion protocol",
+   "note": "Back soreness but no major injury after Monday night's collision, per Jeremy Fowler. Tests came back negative, according to Dan Campbell via Mike Garafolo. In the concussion protocol.",
+   "src": "Jeremy Fowler and Mike Garafolo, Dec 29"
+  },
+  {
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "pos": "WR/CB",
+   "game": "2026_17_WAS_JAX",
+   "status": "Limited, Tuesday projected report",
+   "note": "Listed as limited on Tuesday's projected injury report, per Mike Garafolo.",
+   "src": "Mike Garafolo, Dec 29"
   }
  ]
 }
