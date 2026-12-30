@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 1:17 PM ET)
+# Model briefing (updated Wed, Dec 30, 2:15 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -10,17 +10,17 @@
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 72% | 81% | +7.6 | -10.5 | 49.7 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 72% | +7.9 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 11% | -15.5 | +15.5 | 48.3 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 67% | +2.8 | -4.5 | 40.0 | 40.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.3 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -5.5 | 40.0 | 40.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.4 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.9 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 58% | 43% | +2.6 | +2.5 | 46.3 | 44.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 45% | -2.5 | +2.5 | 38.8 | 38.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 38.8 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
 | DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 67% | 67% | +5.5 | -5.5 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 42.4 | 40.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 42.4 | 41.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 43% | -6.6 | +2.5 | 37.8 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.2 | 41.5 |
 
@@ -224,9 +224,14 @@
 - Antoine Winfield Jr.: Placed on injured reserve, per Adam Schefter.
 - Bernhard Raimann: Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
+- CeeDee Lamb: Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.
+- Drake Maye: Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.
+- TreVeyon Henderson: Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.
 
 ## Recent headlines
 
+- DAL: Cowboys coach Brian Schottenheimer told reporters that WR CeeDee Lamb remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 30)
+- NE: Patriots QB Drake Maye won't be at Wednesday's practice and RB TreVeyon Henderson won't practice Wednesday, ahead of the game against the Broncos, per Mike Vrabel via Mike Garafolo. (Mike Garafolo, Dec 30)
 - TB: Buccaneers placed LB Josiah Trotter and S Antoine Winfield Jr. on injured reserve, per Adam Schefter. (Adam Schefter, Dec 30)
 - ATL: Falcons RB Bijan Robinson (knee) says he does expect to play this weekend vs the Saints, per Tori McElhaney. (Tori McElhaney, Dec 30)
 - IND: Colts LT Bernhard Raimann has a torn labrum in his hip and is out for the season, per Joel A. Erickson. Coach Shane Steichen said Raimann will miss the final two games and is facing surgery, and Steichen estimated a six-month rehab, per Stephen Holder. (Stephen Holder and Joel A. Erickson, Dec 30)
@@ -237,8 +242,6 @@
 - DET: Lions LT Chris Hubbard suffered an MCL injury on Monday night after getting rolled up on. He is out for the rest of the year, per Dan Campbell via Jeremy Fowler. (Jeremy Fowler, Dec 29)
 - ARI: Cardinals fired GM Monti Ossenfort after going 19-47 with him as general manager. Arizona had fired head coach Jonathan Gannon at the end of last season, per Adam Schefter. (Adam Schefter and Ian Rapoport, Dec 29)
 - MIA: Dolphins officially placed QB Malik Willis on injured reserve, per Adam Schefter. Willis is having core muscle surgery and will miss the rest of the season. (Adam Schefter, Dec 29)
-- DET: Lions S Brian Branch is doing well after Monday night's collision, which sent him to the hospital. He has back soreness but no major injury, per Jeremy Fowler, and Dan Campbell said the tests came back negative, per Mike Garafolo. Branch is in the concussion protocol. (Jeremy Fowler and Mike Garafolo, Dec 29)
-- JAX: Jaguars WR/CB Travis Hunter was listed as limited on Tuesday's projected injury report, per Mike Garafolo. (Mike Garafolo, Dec 29)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
