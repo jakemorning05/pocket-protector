@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 1:14 PM ET",
+ "asof": "Thu, Dec 31, 2:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -195,7 +195,7 @@
   "Percy Butler"
  ],
  "flags": {
-  "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
+  "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
   "Keenan Allen": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
   "Fernando Mendoza": "Rookie takes over in Las Vegas after the Cousins trade",
   "Joe Milton III": "Ankle; placed on season-ending IR.",
@@ -378,7 +378,7 @@
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
   "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.",
-  "Geno Smith": "Low-grade MCL sprain; Aaron Glenn said Wednesday he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.",
+  "Geno Smith": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
   "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
   "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
   "Daniel Jones": "Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.",
@@ -432,9 +432,30 @@
   "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
   "Quan Martin": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Percy Butler": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
-  "Za'Darius Smith": "Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick."
+  "Za'Darius Smith": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr."
  },
  "items": [
+  {
+   "team": "MIN",
+   "tag": "Roster",
+   "text": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
+   "src": "Ian Rapoport and Tom Pelissero, Dec 31",
+   "url": "https://x.com/TomPelissero/status/2138706918151717158"
+  },
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.",
+   "src": "Jordan Schultz, Dec 31",
+   "url": "https://x.com/Schultz_Report/status/2138712392716435615"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets QB Geno Smith (knee) is practicing Thursday for a second straight day, per Zack Blatt via RotoWire.",
+   "src": "Zack Blatt via RotoWire, Dec 31",
+   "url": "https://x.com/RotoWireNFL/status/2138701164187140225"
+  },
   {
    "team": "ATL",
    "tag": "Roster",
@@ -5821,9 +5842,9 @@
    "team": "NYJ",
    "pos": "QB",
    "game": "2026_17_MIN_NYJ",
-   "status": "Knee, limited Wednesday",
-   "note": "Low-grade MCL sprain. Aaron Glenn said he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 30"
+   "status": "Knee, practicing Thursday",
+   "note": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
+   "src": "Zack Blatt via RotoWire, Dec 31"
   },
   {
    "player": "Brian Branch",
@@ -6208,9 +6229,9 @@
    "team": "ATL",
    "pos": "EDGE",
    "game": "2026_17_NO_ATL",
-   "status": "Injured, status in question",
-   "note": "Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick.",
-   "src": "Adam Schefter and Daniel Flick, Dec 31"
+   "status": "Reportedly fine",
+   "note": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.",
+   "src": "Jordan Schultz, Dec 31"
   },
   {
    "player": "Jauan Jennings",
@@ -6220,6 +6241,15 @@
    "status": "Could play, decision Friday",
    "note": "Dan Quinn says there is a chance he plays Saturday at Jacksonville and he is physically ready; decision to be finalized Friday, per John Keim.",
    "src": "John Keim, Dec 31"
+  },
+  {
+   "player": "Carson Wentz",
+   "team": "MIN",
+   "pos": "QB",
+   "game": "2026_17_MIN_NYJ",
+   "status": "Waived",
+   "note": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
+   "src": "Ian Rapoport and Tom Pelissero, Dec 31"
   }
  ]
 }
