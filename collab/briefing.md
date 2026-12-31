@@ -22,7 +22,7 @@
 | DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.4 | 49.5 |
 | PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 91% | +14.7 | -16.5 | 42.2 | 41.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 38.7 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 41.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 40.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
