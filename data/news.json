@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 12:13 PM ET",
+ "asof": "Thu, Dec 31, 1:14 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -191,7 +191,8 @@
   "Jon Gaines II",
   "Brandon Aiyuk",
   "James Pearce Jr.",
-  "Dalton Risner"
+  "Dalton Risner",
+  "Percy Butler"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -220,7 +221,7 @@
   "Dallas Goedert": "Shoulder from Thanksgiving; week to week after missing the Cardinals game.",
   "J.K. Dobbins": "Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.",
   "Nick Mullens": "Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.",
-  "Jauan Jennings": "Signing with the Commanders practice squad, per Adam Schefter.",
+  "Jauan Jennings": "Dan Quinn says there is a chance he plays Saturday at Jacksonville and he is physically ready; decision to be finalized Friday, per John Keim.",
   "AJ Dillon": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
   "Kenny Gainwell": "IR with a shoulder injury; out at least four weeks, per Schefter.",
   "Craig Reynolds": "Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.",
@@ -409,7 +410,7 @@
   "Kyle Pitts": "Limited at Wednesday's Falcons practice, per Around the NFL.",
   "Bucky Irving": "Did not practice again Wednesday, per Around the NFL.",
   "Brian Thomas Jr.": "Did not participate in Wednesday's practice, per Around the NFL.",
-  "Treylon Burks": "Longshot for Saturday at Jacksonville, per Commanders GM Adam Peters via John Keim.",
+  "Treylon Burks": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Stefon Diggs": "Did not participate in Wednesday's practice, per Around the NFL.",
   "Audric Estime": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
   "Pat Freiermuth": "Knee, hamstring; limited in practice Wednesday, per Underdog NFL.",
@@ -427,10 +428,27 @@
   "Rhamondre Stevenson": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.",
   "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
   "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
-  "James Pearce Jr.": "Won't play Sunday, per Kevin Stefanski via Daniel Flick, following a disciplinary absence from Wednesday's practice.",
-  "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens."
+  "James Pearce Jr.": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
+  "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
+  "Quan Martin": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
+  "Percy Butler": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
+  "Za'Darius Smith": "Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick."
  },
  "items": [
+  {
+   "team": "ATL",
+   "tag": "Roster",
+   "text": "Falcons announced they released EDGE James Pearce Jr., per the team and Adam Schefter. Schefter reported that after an on-field fight, Pearce fought fellow pass-rusher Za'Darius Smith a second time in the locker room and injured Smith, putting Smith's status for Sunday against the Saints in question. Smith was at Thursday's practice, per Daniel Flick.",
+   "src": "Adam Schefter and Daniel Flick, Dec 31",
+   "url": "https://x.com/AdamSchefter/status/2138695647905611867"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders coach Dan Quinn ruled out WR Treylon Burks, S Quan Martin and S Percy Butler for Saturday at Jacksonville, per John Keim. Quinn said there is a chance WR Jauan Jennings plays Saturday and that Jennings is physically ready; the team will finalize that decision Friday.",
+   "src": "John Keim, Dec 31",
+   "url": "https://x.com/john_keim/status/2138692697544446036"
+  },
   {
    "team": "WAS",
    "tag": "Status",
@@ -6028,8 +6046,8 @@
    "team": "WAS",
    "pos": "WR",
    "game": "2026_17_WAS_JAX",
-   "status": "Longshot for Saturday",
-   "note": "Longshot for Saturday at Jacksonville, per Commanders GM Adam Peters via John Keim.",
+   "status": "Out",
+   "note": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
    "src": "John Keim, Dec 31"
   },
   {
@@ -6170,11 +6188,11 @@
   {
    "player": "James Pearce Jr.",
    "team": "ATL",
-   "pos": "DE",
+   "pos": "EDGE",
    "game": "2026_17_NO_ATL",
-   "status": "Out Sunday",
-   "note": "Won't play Sunday, per Kevin Stefanski via Daniel Flick, following a disciplinary absence from Wednesday's practice.",
-   "src": "Daniel Flick, Dec 31"
+   "status": "Released",
+   "note": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "Dalton Risner",
@@ -6184,6 +6202,24 @@
    "status": "Knee, out tonight",
    "note": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
    "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Za'Darius Smith",
+   "team": "ATL",
+   "pos": "EDGE",
+   "game": "2026_17_NO_ATL",
+   "status": "Injured, status in question",
+   "note": "Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick.",
+   "src": "Adam Schefter and Daniel Flick, Dec 31"
+  },
+  {
+   "player": "Jauan Jennings",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_17_WAS_JAX",
+   "status": "Could play, decision Friday",
+   "note": "Dan Quinn says there is a chance he plays Saturday at Jacksonville and he is physically ready; decision to be finalized Friday, per John Keim.",
+   "src": "John Keim, Dec 31"
   }
  ]
 }
