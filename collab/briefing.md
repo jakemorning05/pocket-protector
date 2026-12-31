@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 1:14 PM ET)
+# Model briefing (updated Thu, Dec 31, 2:12 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,13 +7,13 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 48.9 | 51.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.3 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 44.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.4 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.1 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +4.5 | 39.4 | 38.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +3.5 | 39.4 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 45% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 65% | 60% | +4.8 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
@@ -31,7 +31,7 @@
 
 ## Injury and role notes the model is using
 
-- Carson Wentz: Now Minnesota’s backup after the Kirk Cousins trade
+- Carson Wentz: Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.
 - Keenan Allen: Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now
 - Fernando Mendoza: Rookie takes over in Las Vegas after the Cousins trade
 - Joe Milton III: Ankle; placed on season-ending IR.
@@ -214,7 +214,7 @@
 - Carson Beck: Starting at QB for the Cardinals in Week 17, per Pro Football Talk.
 - Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
 - Luke Schoonmaker: High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.
-- Geno Smith: Low-grade MCL sprain; Aaron Glenn said Wednesday he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.
+- Geno Smith: Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.
 - J.J. McCarthy: Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.
 - Jameis Winston: Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.
 - Daniel Jones: Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.
@@ -268,10 +268,13 @@
 - Dalton Risner: Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.
 - Quan Martin: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Percy Butler: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
-- Za'Darius Smith: Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick.
+- Za'Darius Smith: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.
 
 ## Recent headlines
 
+- MIN: Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers. (Ian Rapoport and Tom Pelissero, Dec 31)
+- ATL: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr. (Jordan Schultz, Dec 31)
+- NYJ: Jets QB Geno Smith (knee) is practicing Thursday for a second straight day, per Zack Blatt via RotoWire. (Zack Blatt via RotoWire, Dec 31)
 - ATL: Falcons announced they released EDGE James Pearce Jr., per the team and Adam Schefter. Schefter reported that after an on-field fight, Pearce fought fellow pass-rusher Za'Darius Smith a second time in the locker room and injured Smith, putting Smith's status for Sunday against the Saints in question. Smith was at Thursday's practice, per Daniel Flick. (Adam Schefter and Daniel Flick, Dec 31)
 - WAS: Commanders coach Dan Quinn ruled out WR Treylon Burks, S Quan Martin and S Percy Butler for Saturday at Jacksonville, per John Keim. Quinn said there is a chance WR Jauan Jennings plays Saturday and that Jennings is physically ready; the team will finalize that decision Friday. (John Keim, Dec 31)
 - WAS: Commanders GM Adam Peters said WR Brandon Aiyuk still isn't ready and WR Treylon Burks is a longshot for Saturday at Jacksonville, per John Keim. Adam Schefter reported that Aiyuk will sit out another week. (John Keim and Adam Schefter, Dec 31)
@@ -281,9 +284,6 @@
 - DAL: Cowboys QB Dak Prescott said he isn't lifting his no-trade clause and told The Dallas Morning News, "I'm chilling. I'm good. I ain't going nowhere. I'm a Cowboy, man," per Calvin Watkins. (Calvin Watkins, Dec 30)
 - SEA: Seahawks RB Zach Charbonnet (concussion) fully practiced Wednesday after missing Christmas night vs the Rams, per Underdog NFL. Earlier Wednesday, coach Mike Macdonald said he was hopeful Charbonnet could play in Week 17. (Underdog NFL, Dec 30)
 - CAR: Panthers TE Darren Waller returned to practice Wednesday on a limited basis after missing the previous two weeks with a knee injury, per the Panthers. (Carolina Panthers, Dec 30)
-- SF: 49ers WRs Mike Evans and Deebo Samuel did not practice Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
-- SEA: Seahawks RB Emanuel Wilson (shoulder) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
-- PHI: Eagles WR DeVonta Smith (calf) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
