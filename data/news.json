@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 4:15 PM ET",
+ "asof": "Thu, Dec 31, 5:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -243,7 +243,7 @@
   "Jayden Daniels": "Left elbow/right finger; full participant Wednesday.",
   "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
   "Penei Sewell": "MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.",
-  "Jahmyr Gibbs": "Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire.",
+  "Jahmyr Gibbs": "Did not practice Thursday due to what the Lions called an ankle injury, per Adam Schefter.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)",
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
@@ -298,7 +298,7 @@
   "Jaxson Dart": "Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
-  "Josh Jacobs": "Finger, illness; no injury designation Friday vs the Bears, good to go.",
+  "Josh Jacobs": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
@@ -354,11 +354,11 @@
   "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
   "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
-  "DJ Moore": "DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire.",
+  "DJ Moore": "Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.",
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
-  "Dalton Kincaid": "Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld.",
+  "Dalton Kincaid": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
-  "Dawson Knox": "Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.",
+  "Dawson Knox": "Did not participate in Thursday's Bills practice, per Around the NFL.",
   "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
   "Bud Dupree": "Signed to the Bengals practice squad.",
@@ -389,7 +389,7 @@
   "Antoine Winfield Jr.": "Placed on injured reserve, per Adam Schefter.",
   "Bernhard Raimann": "Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.",
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
-  "CeeDee Lamb": "Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.",
+  "CeeDee Lamb": "Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
   "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
   "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
   "Kyle Hamilton": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
@@ -441,6 +441,34 @@
   "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Jahmyr Gibbs did not practice Thursday due to what the team called an ankle injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31",
+   "url": "https://x.com/AdamSchefter/status/2138758486443819417"
+  },
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs (quadriceps) was listed as an estimated did-not-participate at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
+   "src": "Rob Demovsky, Dec 31",
+   "url": "https://x.com/RobDemovsky/status/2138757322411491441"
+  },
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys WR CeeDee Lamb did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31",
+   "url": "https://x.com/AdamSchefter/status/2138748567947026844"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "WR DJ Moore, TE Dalton Kincaid and TE Dawson Knox were among the Bills who did not participate in Thursday's practice, per Around the NFL.",
+   "src": "Around the NFL, Dec 31",
+   "url": "https://x.com/AroundTheNFL/status/2138754785457451154"
+  },
   {
    "team": "KC",
    "tag": "Injury",
@@ -5947,9 +5975,9 @@
    "team": "DAL",
    "pos": "WR",
    "game": "2026_17_NYG_DAL",
-   "status": "Concussion protocol",
-   "note": "Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 30"
+   "status": "Concussion protocol, no practice Thursday",
+   "note": "Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "Drake Maye",
@@ -6046,9 +6074,9 @@
    "team": "DET",
    "pos": "RB",
    "game": "2026_17_DET_CHI",
-   "status": "Not seen in Thursday media window",
-   "note": "Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire.",
-   "src": "DetroitOnLion via RotoWire, Dec 31"
+   "status": "Ankle, no practice Thursday",
+   "note": "Did not practice Thursday due to what the Lions called an ankle injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -6154,9 +6182,9 @@
    "team": "BUF",
    "pos": "TE",
    "game": "2026_17_BUF_MIA",
-   "status": "Hip, not seen practicing Thursday",
-   "note": "Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld.",
-   "src": "Rotoworld, Dec 31"
+   "status": "Hip, no practice Thursday",
+   "note": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
+   "src": "Around the NFL, Dec 31"
   },
   {
    "player": "Pat Freiermuth",
@@ -6325,9 +6353,9 @@
    "team": "BUF",
    "pos": "WR",
    "game": "2026_17_BUF_MIA",
-   "status": "Knee, not seen in Thursday media window",
-   "note": "DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire.",
-   "src": "Joe Buscaglia via RotoWire, Dec 31"
+   "status": "Knee, no practice Thursday",
+   "note": "Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.",
+   "src": "Around the NFL, Dec 31"
   },
   {
    "player": "Maxx Crosby",
@@ -6373,6 +6401,24 @@
    "status": "Out",
    "note": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
    "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "pos": "RB",
+   "game": "2026_17_HOU_GB",
+   "status": "Quad, estimated no practice Thursday",
+   "note": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
+   "src": "Rob Demovsky, Dec 31"
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "pos": "TE",
+   "game": "2026_17_BUF_MIA",
+   "status": "No practice Thursday",
+   "note": "Did not participate in Thursday's Bills practice, per Around the NFL.",
+   "src": "Around the NFL, Dec 31"
   }
  ]
 }
