@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 3:16 PM ET",
+ "asof": "Thu, Dec 31, 4:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -192,7 +192,8 @@
   "Brandon Aiyuk",
   "James Pearce Jr.",
   "Dalton Risner",
-  "Percy Butler"
+  "Percy Butler",
+  "Xavier Worthy"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -370,8 +371,8 @@
   "Ian Thomas": "Head; out Sunday vs the Titans.",
   "Jeremiah Trotter Jr.": "Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.",
   "Josiah Trotter": "Torn ACL in Sunday's win at Atlanta; out for the rest of the season and placed on injured reserve, per Adam Schefter.",
-  "Bijan Robinson": "Knee; full participant at Wednesday's Falcons practice, per Around the NFL.",
-  "Drake London": "Concussion; limited at Wednesday's Falcons practice, per Around the NFL.",
+  "Bijan Robinson": "Knee; full participant in Thursday's practice, per Adam Schefter.",
+  "Drake London": "Concussion; full participant in Thursday's practice, upgraded from limited Wednesday, per Adam Schefter.",
   "Davante Adams": "Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.",
   "Tyler Shough": "Shoulder; being placed on season-ending injured reserve, per Adam Schefter.",
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
@@ -406,12 +407,12 @@
   "Darnell Mooney": "Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.",
   "Jon Gaines II": "Placed on injured reserve Wednesday, per ProFootballTalk.",
   "Cam Skattebo": "John Harbaugh says he is the Giants' starting running back and they plan on leaning on him a ton, per Jordan Raanan.",
-  "Xavier Worthy": "Remained out of Chiefs practice on Wednesday, per ProFootballTalk.",
+  "Xavier Worthy": "Ruled out for Saturday night at the Chargers, per Ian Rapoport.",
   "Kyle Pitts": "Limited at Wednesday's Falcons practice, per Around the NFL.",
   "Bucky Irving": "Did not practice again Wednesday, per Around the NFL.",
   "Brian Thomas Jr.": "Did not participate in Wednesday's practice, per Around the NFL.",
   "Treylon Burks": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
-  "Stefon Diggs": "Did not participate in Wednesday's practice, per Around the NFL.",
+  "Stefon Diggs": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
   "Audric Estime": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
   "Pat Freiermuth": "Knee, hamstring; limited in practice Wednesday, per Underdog NFL.",
   "Tre Harris": "Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.",
@@ -432,10 +433,35 @@
   "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
   "Quan Martin": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Percy Butler": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
-  "Za'Darius Smith": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.",
-  "Maxx Crosby": "Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld."
+  "Za'Darius Smith": "Limited at Thursday's practice due to a knee injury, per Adam Schefter.",
+  "Maxx Crosby": "Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld.",
+  "R Mason Thomas": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+  "L'Jarius Sneed": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+  "Deane Leonard": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
+  "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport."
  },
  "items": [
+  {
+   "team": "KC",
+   "tag": "Injury",
+   "text": "Chiefs ruled out WR Xavier Worthy for Saturday night at the Chargers, while R Mason Thomas and L'Jarius Sneed are questionable. Chargers WR Tre Harris and CB Deane Leonard are questionable, and LB Daiyan Henley is out, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138734154846294050"
+  },
+  {
+   "team": "WAS",
+   "tag": "Injury",
+   "text": "Commanders WR Stefon Diggs (illness) is questionable for Saturday at the Jaguars, one of four Commanders listed as questionable, per Around the NFL and NFL.com.",
+   "src": "Around the NFL and NFL.com, Dec 31",
+   "url": "https://x.com/AroundTheNFL/status/2138743771546472954"
+  },
+  {
+   "team": "ATL",
+   "tag": "Injury",
+   "text": "Falcons listed WR Drake London and RB Bijan Robinson as full participants in Thursday's practice. Za'Darius Smith was limited due to a knee injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31",
+   "url": "https://x.com/AdamSchefter/status/2138741340825653523"
+  },
   {
    "team": "DET",
    "tag": "Status",
@@ -5912,9 +5938,9 @@
    "team": "ATL",
    "pos": "RB",
    "game": "2026_17_NO_ATL",
-   "status": "Full practice Wednesday",
-   "note": "Knee; full participant at Wednesday's Falcons practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Full practice Thursday",
+   "note": "Knee; full participant in Thursday's practice, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "CeeDee Lamb",
@@ -6056,18 +6082,18 @@
    "team": "KC",
    "pos": "WR",
    "game": "2026_17_KC_LAC",
-   "status": "No practice Wednesday",
-   "note": "Remained out of Chiefs practice on Wednesday, per ProFootballTalk.",
-   "src": "ProFootballTalk, Dec 30"
+   "status": "Out",
+   "note": "Ruled out for Saturday night at the Chargers, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
   },
   {
    "player": "Drake London",
    "team": "ATL",
    "pos": "WR",
    "game": "2026_17_NO_ATL",
-   "status": "Concussion, limited Wednesday",
-   "note": "Concussion; limited at Wednesday's Falcons practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Full practice Thursday",
+   "note": "Concussion; full participant in Thursday's practice, upgraded from limited Wednesday, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "Kyle Pitts",
@@ -6101,9 +6127,9 @@
    "team": "WAS",
    "pos": "WR",
    "game": "2026_17_WAS_JAX",
-   "status": "No practice Wednesday",
-   "note": "Did not participate in Wednesday's practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Illness, questionable",
+   "note": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
+   "src": "Around the NFL and NFL.com, Dec 31"
   },
   {
    "player": "Treylon Burks",
@@ -6272,9 +6298,9 @@
    "team": "ATL",
    "pos": "EDGE",
    "game": "2026_17_NO_ATL",
-   "status": "Reportedly fine",
-   "note": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.",
-   "src": "Jordan Schultz, Dec 31"
+   "status": "Knee, limited Thursday",
+   "note": "Limited at Thursday's practice due to a knee injury, per Adam Schefter.",
+   "src": "Adam Schefter, Dec 31"
   },
   {
    "player": "Jauan Jennings",
@@ -6311,6 +6337,42 @@
    "status": "Shoulder, resumed practicing Thursday",
    "note": "Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld.",
    "src": "Rotoworld, Dec 31"
+  },
+  {
+   "player": "R Mason Thomas",
+   "team": "KC",
+   "pos": "DE",
+   "game": "2026_17_KC_LAC",
+   "status": "Questionable",
+   "note": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "L'Jarius Sneed",
+   "team": "KC",
+   "pos": "CB",
+   "game": "2026_17_KC_LAC",
+   "status": "Questionable",
+   "note": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Deane Leonard",
+   "team": "LAC",
+   "pos": "CB",
+   "game": "2026_17_KC_LAC",
+   "status": "Questionable",
+   "note": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Daiyan Henley",
+   "team": "LAC",
+   "pos": "LB",
+   "game": "2026_17_KC_LAC",
+   "status": "Out",
+   "note": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
   }
  ]
 }
