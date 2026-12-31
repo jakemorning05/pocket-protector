@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 8:14 PM ET",
+ "asof": "Thu, Dec 31, 12:13 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -188,7 +188,10 @@
   "Marlon Humphrey",
   "Ronnie Stanley",
   "Stetson Bennett",
-  "Jon Gaines II"
+  "Jon Gaines II",
+  "Brandon Aiyuk",
+  "James Pearce Jr.",
+  "Dalton Risner"
  ],
  "flags": {
   "Carson Wentz": "Now Minnesota\u2019s backup after the Kirk Cousins trade",
@@ -231,7 +234,7 @@
   "Monroe Freeling": "Knee; missed Thursday practice for a second straight day (PFT, Dec 3)",
   "James Cook": "Illness; missed Thursday practice after not appearing on Wednesday\u2019s report, Friday update still ahead (PFT, Dec 3)",
   "Chimere Dike": "Season-ending shoulder surgery.",
-  "Brandon Aiyuk": "Nearing a return, per Rapoport.",
+  "Brandon Aiyuk": "Still not ready, per Commanders GM Adam Peters via John Keim; missing another week, per Adam Schefter.",
   "Matthew Golden": "Ankle injury in the Saints game after he was active; his return was in doubt. Next week vs Buffalo is open.",
   "Marcus Mariota": "Finished vs Tennessee after Jayden Daniels left with an ankle injury.",
   "Andy Dalton": "Starts at QB while Michael Penix Jr. is on injured reserve (Week 14 on).",
@@ -377,7 +380,7 @@
   "Geno Smith": "Low-grade MCL sprain; Aaron Glenn said Wednesday he will be a limited participant at Wednesday's walkthrough practice, per Adam Schefter.",
   "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
   "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
-  "Daniel Jones": "Signed to the Falcons' active roster after running out of practice squad elevations, per Ian Rapoport.",
+  "Daniel Jones": "Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.",
   "Chris Hubbard": "MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.",
   "Brian Branch": "Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.",
   "Travis Hunter": "Limited on Tuesday's projected injury report, per Mike Garafolo.",
@@ -406,7 +409,7 @@
   "Kyle Pitts": "Limited at Wednesday's Falcons practice, per Around the NFL.",
   "Bucky Irving": "Did not practice again Wednesday, per Around the NFL.",
   "Brian Thomas Jr.": "Did not participate in Wednesday's practice, per Around the NFL.",
-  "Treylon Burks": "Did not participate in Wednesday's practice, per Around the NFL.",
+  "Treylon Burks": "Longshot for Saturday at Jacksonville, per Commanders GM Adam Peters via John Keim.",
   "Stefon Diggs": "Did not participate in Wednesday's practice, per Around the NFL.",
   "Audric Estime": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
   "Pat Freiermuth": "Knee, hamstring; limited in practice Wednesday, per Underdog NFL.",
@@ -423,9 +426,39 @@
   "Will Shipley": "Abdomen; did not practice Wednesday, per Underdog NFL.",
   "Rhamondre Stevenson": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.",
   "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
-  "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers."
+  "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
+  "James Pearce Jr.": "Won't play Sunday, per Kevin Stefanski via Daniel Flick, following a disciplinary absence from Wednesday's practice.",
+  "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens."
  },
  "items": [
+  {
+   "team": "WAS",
+   "tag": "Status",
+   "text": "Commanders GM Adam Peters said WR Brandon Aiyuk still isn't ready and WR Treylon Burks is a longshot for Saturday at Jacksonville, per John Keim. Adam Schefter reported that Aiyuk will sit out another week.",
+   "src": "John Keim and Adam Schefter, Dec 31",
+   "url": "https://x.com/john_keim/status/2138665858255692212"
+  },
+  {
+   "team": "ATL",
+   "tag": "Status",
+   "text": "Falcons' James Pearce Jr. won't play Sunday, coach Kevin Stefanski said on 92.9 The Game, per Daniel Flick. Stefanski said, \"There's a standard that we have. When the standard's not met, there are consequences.\" Pearce had missed Wednesday's practice for a disciplinary reason, per Flick.",
+   "src": "Daniel Flick, Dec 31",
+   "url": "https://x.com/ByDanielFlick/status/2138684493796135000"
+  },
+  {
+   "team": "NYG",
+   "tag": "QB",
+   "text": "Giants explored bringing back QB Daniel Jones, with extensive discussions about a potential return over the past 48 hours, per Ian Rapoport. Jones signed to the Falcons' 53-man roster and will start Sunday; he would have been a backup with the Giants.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138606084743205162"
+  },
+  {
+   "team": "CIN",
+   "tag": "Injury",
+   "text": "Bengals G Dalton Risner spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, according to his wife, per Ian Rapoport. He was already ruled out for Thursday night against the Ravens.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138643878282711166"
+  },
   {
    "team": "DAL",
    "tag": "QB",
@@ -5955,9 +5988,9 @@
    "team": "WAS",
    "pos": "WR",
    "game": "2026_17_WAS_JAX",
-   "status": "No practice Wednesday",
-   "note": "Did not participate in Wednesday's practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Longshot for Saturday",
+   "note": "Longshot for Saturday at Jacksonville, per Commanders GM Adam Peters via John Keim.",
+   "src": "John Keim, Dec 31"
   },
   {
    "player": "Audric Estime",
@@ -6084,6 +6117,33 @@
    "status": "Shoulder, limited Wednesday",
    "note": "Shoulder; limited in practice Wednesday, per Underdog NFL.",
    "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "pos": "WR",
+   "game": "2026_17_WAS_JAX",
+   "status": "Not ready, missing another week",
+   "note": "Still not ready, per Commanders GM Adam Peters via John Keim; missing another week, per Adam Schefter.",
+   "src": "John Keim and Adam Schefter, Dec 31"
+  },
+  {
+   "player": "James Pearce Jr.",
+   "team": "ATL",
+   "pos": "DE",
+   "game": "2026_17_NO_ATL",
+   "status": "Out Sunday",
+   "note": "Won't play Sunday, per Kevin Stefanski via Daniel Flick, following a disciplinary absence from Wednesday's practice.",
+   "src": "Daniel Flick, Dec 31"
+  },
+  {
+   "player": "Dalton Risner",
+   "team": "CIN",
+   "pos": "G",
+   "game": "2026_17_BAL_CIN",
+   "status": "Knee, out tonight",
+   "note": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
+   "src": "Ian Rapoport, Dec 31"
   }
  ]
 }
