@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 12:13 PM ET)
+# Model briefing (updated Thu, Dec 31, 1:14 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,22 +7,22 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 48.5 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 73% | +7.9 | -6.5 | 45.5 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 10% | -14.6 | +15.5 | 48.3 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.0 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.6 | 38.5 |
-| NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 59% | 45% | +2.9 | +2.5 | 46.3 | 45.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 65% | 59% | +4.8 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 39.0 | 38.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.1 | 45.5 |
-| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 91% | +14.7 | -16.5 | 43.5 | 41.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 38.4 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.1 | 41.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 48.9 | 51.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 44.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.4 | 41.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.1 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +4.5 | 39.4 | 38.5 |
+| NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 45% | +3.2 | +2.5 | 46.3 | 45.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 65% | 60% | +4.8 | -3.0 | 53.5 | 53.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.0 | 45.5 |
+| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 31% | -5.5 | +5.5 | 46.2 | 46.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.4 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 91% | +14.7 | -16.5 | 42.2 | 41.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 38.7 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -57,7 +57,7 @@
 - Dallas Goedert: Shoulder from Thanksgiving; week to week after missing the Cardinals game.
 - J.K. Dobbins: Making his Jaguars debut Monday night vs Pittsburgh, per Liam Coen. Ameer Abdullah led the backfield last game.
 - Nick Mullens: Signed off Jacksonville's practice squad; now in the mix behind Sam Darnold with Drew Lock on IR, per Pelissero.
-- Jauan Jennings: Signing with the Commanders practice squad, per Adam Schefter.
+- Jauan Jennings: Dan Quinn says there is a chance he plays Saturday at Jacksonville and he is physically ready; decision to be finalized Friday, per John Keim.
 - AJ Dillon: Signing to the Eagles' practice squad today, per Jordan Schultz.
 - Kenny Gainwell: IR with a shoulder injury; out at least four weeks, per Schefter.
 - Craig Reynolds: Signed to the Bucs' practice squad, per Rapoport, after Gainwell went on IR.
@@ -246,7 +246,7 @@
 - Kyle Pitts: Limited at Wednesday's Falcons practice, per Around the NFL.
 - Bucky Irving: Did not practice again Wednesday, per Around the NFL.
 - Brian Thomas Jr.: Did not participate in Wednesday's practice, per Around the NFL.
-- Treylon Burks: Longshot for Saturday at Jacksonville, per Commanders GM Adam Peters via John Keim.
+- Treylon Burks: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Stefon Diggs: Did not participate in Wednesday's practice, per Around the NFL.
 - Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
 - Pat Freiermuth: Knee, hamstring; limited in practice Wednesday, per Underdog NFL.
@@ -264,11 +264,16 @@
 - Rhamondre Stevenson: Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.
 - Zach Charbonnet: Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.
 - Darren Waller: Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.
-- James Pearce Jr.: Won't play Sunday, per Kevin Stefanski via Daniel Flick, following a disciplinary absence from Wednesday's practice.
+- James Pearce Jr.: Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.
 - Dalton Risner: Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.
+- Quan Martin: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
+- Percy Butler: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
+- Za'Darius Smith: Injured in a locker room fight with James Pearce Jr.; status for Sunday against the Saints in question, per Adam Schefter. He was at Thursday's practice, per Daniel Flick.
 
 ## Recent headlines
 
+- ATL: Falcons announced they released EDGE James Pearce Jr., per the team and Adam Schefter. Schefter reported that after an on-field fight, Pearce fought fellow pass-rusher Za'Darius Smith a second time in the locker room and injured Smith, putting Smith's status for Sunday against the Saints in question. Smith was at Thursday's practice, per Daniel Flick. (Adam Schefter and Daniel Flick, Dec 31)
+- WAS: Commanders coach Dan Quinn ruled out WR Treylon Burks, S Quan Martin and S Percy Butler for Saturday at Jacksonville, per John Keim. Quinn said there is a chance WR Jauan Jennings plays Saturday and that Jennings is physically ready; the team will finalize that decision Friday. (John Keim, Dec 31)
 - WAS: Commanders GM Adam Peters said WR Brandon Aiyuk still isn't ready and WR Treylon Burks is a longshot for Saturday at Jacksonville, per John Keim. Adam Schefter reported that Aiyuk will sit out another week. (John Keim and Adam Schefter, Dec 31)
 - ATL: Falcons' James Pearce Jr. won't play Sunday, coach Kevin Stefanski said on 92.9 The Game, per Daniel Flick. Stefanski said, "There's a standard that we have. When the standard's not met, there are consequences." Pearce had missed Wednesday's practice for a disciplinary reason, per Flick. (Daniel Flick, Dec 31)
 - NYG: Giants explored bringing back QB Daniel Jones, with extensive discussions about a potential return over the past 48 hours, per Ian Rapoport. Jones signed to the Falcons' 53-man roster and will start Sunday; he would have been a backup with the Giants. (Ian Rapoport, Dec 31)
@@ -279,8 +284,6 @@
 - SF: 49ers WRs Mike Evans and Deebo Samuel did not practice Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
 - SEA: Seahawks RB Emanuel Wilson (shoulder) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 - PHI: Eagles WR DeVonta Smith (calf) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
-- ARI: Cardinals TE Trey McBride (knee) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
-- NYG: Giants coach John Harbaugh said "a lot of things would have to fall into place" to potentially add Aaron Rodgers, per Ian Rapoport. Harbaugh said that until it becomes a possibility, "it's really just speculation," per Mike Garafolo. He also said he hasn't spoken to Rodgers and would like to add a third quarterback soon, preferably before the end of the week, per Jordan Raanan. (Ian Rapoport, Mike Garafolo and Jordan Raanan, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
