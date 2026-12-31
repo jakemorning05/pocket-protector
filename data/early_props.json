@@ -1,6 +1,6 @@
 {
  "week": 17,
- "asof": "Wed, Dec 30, 9:10 PM ET",
+ "asof": "Thu, Dec 31, 12:16 PM ET",
  "games": [
   {
    "id": "2026_17_BAL_CIN",
@@ -74,9 +74,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 46.5,
-     "proj": 44.5,
-     "p_over": 0.398,
-     "conf": 0.551,
+     "proj": 44.4,
+     "p_over": 0.399,
+     "conf": 0.55,
      "side": "Under",
      "games": 14
     }
@@ -144,7 +144,7 @@
      "stat": "rec_yds",
      "line": 70.5,
      "proj": 66.6,
-     "p_over": 0.381,
+     "p_over": 0.382,
      "conf": 0.559,
      "side": "Under",
      "games": 13
@@ -225,7 +225,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 26.5,
-     "proj": 45.1,
+     "proj": 45.2,
      "p_over": 0.65,
      "conf": 0.575,
      "side": "Over",
@@ -234,16 +234,16 @@
    ],
    "td": [
     {
+     "player": "Bucky Irving",
+     "team": "TB",
+     "pos": "RB",
+     "p": 0.603
+    },
+    {
      "player": "Blake Corum",
      "team": "LA",
      "pos": "RB",
      "p": 0.486
-    },
-    {
-     "player": "Sean Tucker",
-     "team": "TB",
-     "pos": "RB",
-     "p": 0.423
     }
    ]
   },
@@ -272,9 +272,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 58.5,
-     "proj": 48.3,
-     "p_over": 0.337,
-     "conf": 0.582,
+     "proj": 48.4,
+     "p_over": 0.34,
+     "conf": 0.58,
      "side": "Under",
      "games": 7
     },
@@ -331,9 +331,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 173.5,
-     "proj": 201.8,
-     "p_over": 0.693,
-     "conf": 0.597,
+     "proj": 201.9,
+     "p_over": 0.692,
+     "conf": 0.596,
      "side": "Over",
      "games": 12
     },
@@ -343,9 +343,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 54.5,
-     "proj": 45.4,
-     "p_over": 0.341,
-     "conf": 0.579,
+     "proj": 45.3,
+     "p_over": 0.339,
+     "conf": 0.581,
      "side": "Under",
      "games": 13
     }
@@ -402,9 +402,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 25.5,
-     "proj": 40.0,
-     "p_over": 0.626,
-     "conf": 0.563,
+     "proj": 40.2,
+     "p_over": 0.63,
+     "conf": 0.565,
      "side": "Over",
      "games": 15
     }
@@ -432,6 +432,18 @@
    "time": "13:00",
    "leans": [
     {
+     "player": "Pat Freiermuth",
+     "team": "PIT",
+     "pos": "TE",
+     "stat": "rec_yds",
+     "line": 33.5,
+     "proj": 24.2,
+     "p_over": 0.305,
+     "conf": 0.597,
+     "side": "Under",
+     "games": 14
+    },
+    {
      "player": "Jaylen Warren",
      "team": "PIT",
      "pos": "RB",
@@ -442,18 +454,6 @@
      "conf": 0.582,
      "side": "Over",
      "games": 15
-    },
-    {
-     "player": "Roman Wilson",
-     "team": "PIT",
-     "pos": "WR",
-     "stat": "rec_yds",
-     "line": 28.5,
-     "proj": 24.8,
-     "p_over": 0.398,
-     "conf": 0.551,
-     "side": "Under",
-     "games": 11
     }
    ],
    "td": [
@@ -509,8 +509,8 @@
      "stat": "rec_yds",
      "line": 75.5,
      "proj": 70.6,
-     "p_over": 0.354,
-     "conf": 0.573,
+     "p_over": 0.352,
+     "conf": 0.574,
      "side": "Under",
      "games": 15
     }
@@ -543,9 +543,9 @@
      "pos": "TE",
      "stat": "rec_yds",
      "line": 92.5,
-     "proj": 85.4,
-     "p_over": 0.297,
-     "conf": 0.601,
+     "proj": 85.3,
+     "p_over": 0.3,
+     "conf": 0.6,
      "side": "Under",
      "games": 11
     },
@@ -585,7 +585,7 @@
      "player": "Brock Bowers",
      "team": "LV",
      "pos": "TE",
-     "p": 0.393
+     "p": 0.392
     }
    ]
   },
@@ -615,7 +615,7 @@
      "stat": "rec_yds",
      "line": 60.5,
      "proj": 55.1,
-     "p_over": 0.388,
+     "p_over": 0.389,
      "conf": 0.556,
      "side": "Under",
      "games": 15
@@ -661,9 +661,9 @@
      "pos": "TE",
      "stat": "rec_yds",
      "line": 58.5,
-     "proj": 52.6,
-     "p_over": 0.379,
-     "conf": 0.56,
+     "proj": 52.2,
+     "p_over": 0.376,
+     "conf": 0.562,
      "side": "Under",
      "games": 15
     }
@@ -696,9 +696,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 47.5,
-     "proj": 72.9,
-     "p_over": 0.675,
-     "conf": 0.588,
+     "proj": 72.7,
+     "p_over": 0.674,
+     "conf": 0.587,
      "side": "Over",
      "games": 11
     },
@@ -755,9 +755,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 79.5,
-     "proj": 77.1,
-     "p_over": 0.351,
-     "conf": 0.575,
+     "proj": 77.2,
+     "p_over": 0.348,
+     "conf": 0.576,
      "side": "Under",
      "games": 15
     },
@@ -780,8 +780,8 @@
      "stat": "rec_yds",
      "line": 58.5,
      "proj": 53.9,
-     "p_over": 0.393,
-     "conf": 0.553,
+     "p_over": 0.392,
+     "conf": 0.554,
      "side": "Under",
      "games": 13
     }

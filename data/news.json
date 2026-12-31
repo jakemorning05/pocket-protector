@@ -5692,12 +5692,52 @@
    "snap": 0.9
   },
   {
+   "team": "BAL",
+   "name": "Ronnie Stanley",
+   "pos": "T",
+   "status": "Out",
+   "injury": "Ankle",
+   "snap": 0.82
+  },
+  {
+   "team": "BAL",
+   "name": "Kyle Hamilton",
+   "pos": "S",
+   "status": "Out",
+   "injury": "Groin",
+   "snap": 0.82
+  },
+  {
+   "team": "BAL",
+   "name": "Marlon Humphrey",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Stinger",
+   "snap": 0.8
+  },
+  {
    "team": "CHI",
    "name": "Cole Kmet",
    "pos": "TE",
    "status": "Out",
    "injury": "Knee (late news)",
    "snap": 0.74
+  },
+  {
+   "team": "CIN",
+   "name": "Dalton Risner",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Illness",
+   "snap": 0.93
+  },
+  {
+   "team": "CIN",
+   "name": "Daxton Hill",
+   "pos": "CB",
+   "status": "Out",
+   "injury": "Concussion",
+   "snap": 0.75
   },
   {
    "team": "IND",

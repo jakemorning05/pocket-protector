@@ -2919,7 +2919,11 @@
   "p": 0.435,
   "pick": "Louisville",
   "line": -7.5,
-  "logged": "Sun Dec 27, 8:38 AM ET"
+  "logged": "Sun Dec 27, 8:38 AM ET",
+  "as": 17,
+  "hs": 61,
+  "result": "loss",
+  "ats": "loss"
  },
  {
   "id": 401874428,
@@ -2931,7 +2935,11 @@
   "p": 0.43,
   "pick": "Penn State",
   "line": -3.5,
-  "logged": "Sun Dec 27, 8:38 AM ET"
+  "logged": "Sun Dec 27, 8:38 AM ET",
+  "as": 27,
+  "hs": 20,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874299,
@@ -2943,7 +2951,11 @@
   "p": 0.48,
   "pick": "Miami",
   "line": 1.5,
-  "logged": "Sun Dec 27, 8:38 AM ET"
+  "logged": "Sun Dec 27, 8:38 AM ET",
+  "as": 18,
+  "hs": 35,
+  "result": "loss",
+  "ats": "win"
  },
  {
   "id": 401874429,

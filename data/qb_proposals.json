@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 9:12 PM ET",
+ "asof": "Thu, Dec 31, 12:18 PM ET",
  "week": 17,
  "proposals": [
   {
@@ -15,7 +15,7 @@
     "news: listed out — Dolphins officially placed QB Malik Willis on injured reserve, per Adam Schefter. Willis is having core muscle surgery and will miss the rest of the season. (Adam Schefter, Dec 29)"
    ],
    "how": "named as the starter in the team news on file",
-   "source": "Auto-proposal Dec 30: Malik Willis — news flag: Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.; Kyle McCord is named as the starter in the team news on file (long-term)",
+   "source": "Auto-proposal Dec 31: Malik Willis — news flag: Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.; Kyle McCord is named as the starter in the team news on file (long-term)",
    "branch": "qb/mia-wk17-kyle-mccord"
   },
   {
@@ -30,7 +30,7 @@
     "news watch: Starting — Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill. (Nick Underhill, Dec 30)"
    ],
    "how": "named as the starter in the team news on file",
-   "source": "Auto-proposal Dec 30: Spencer Rattler — news watch: Starting — Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill. (Nick Underhill, Dec 30); Tyler Shough is named as the starter in the team news on file (long-term)",
+   "source": "Auto-proposal Dec 31: Spencer Rattler — news watch: Starting — Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill. (Nick Underhill, Dec 30); Tyler Shough is named as the starter in the team news on file (long-term)",
    "branch": "qb/no-wk17-tyler-shough"
   },
   {
@@ -45,7 +45,7 @@
     "news: listed out — Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29)"
    ],
    "how": "the other QB with the most pass attempts this season (171)",
-   "source": "Auto-proposal Dec 30: J.J. McCarthy — news: listed out — Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29); Jameis Winston is the other QB with the most pass attempts this season (171)",
+   "source": "Auto-proposal Dec 31: J.J. McCarthy — news: listed out — Giants coach John Harbaugh confirmed QB J.J. McCarthy fractured his thumb. The team does not believe he will need surgery, and he is expected to miss a few weeks, per Adam Schefter. Jameis Winston will be the Giants' quarterback for the rest of the regular season, and McCarthy could return if the Giants reach the playoffs, per Jordan Raanan. (Adam Schefter and Jordan Raanan, Dec 29); Jameis Winston is the other QB with the most pass attempts this season (171)",
    "branch": "qb/nyg-wk17-jameis-winston"
   },
   {
@@ -60,7 +60,7 @@
     "news: listed out — Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter. (Adam Schefter, Dec 30)"
    ],
    "how": "the other QB with the most pass attempts this season (49)",
-   "source": "Auto-proposal Dec 30: Geno Smith — news: listed out — Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter. (Adam Schefter, Dec 30); Cade Klubnik is the other QB with the most pass attempts this season (49)",
+   "source": "Auto-proposal Dec 31: Geno Smith — news: listed out — Jets coach Aaron Glenn said QB Geno Smith will be a limited participant at Wednesday's walkthrough practice due to his knee injury, per Adam Schefter. (Adam Schefter, Dec 30); Cade Klubnik is the other QB with the most pass attempts this season (49)",
    "branch": "qb/nyj-wk17-cade-klubnik"
   }
  ]
