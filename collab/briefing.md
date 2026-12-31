@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 72% | 82% | +7.6 | -11.5 | 49.7 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 73% | +7.9 | -6.5 | 45.5 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 24% | -10.4 | +7.5 | 45.1 | 43.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.7 | 43.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -6.0 | 39.9 | 40.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.4 | 40.5 |
