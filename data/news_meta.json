@@ -701,12 +701,12 @@
    "seen": "2026-12-30"
   },
   "Bijan Robinson": {
-   "note": "Knee; full participant at Wednesday's Falcons practice, per Around the NFL.",
-   "seen": "2026-12-30"
+   "note": "Knee; full participant in Thursday's practice, per Adam Schefter.",
+   "seen": "2026-12-31"
   },
   "Drake London": {
-   "note": "Concussion; limited at Wednesday's Falcons practice, per Around the NFL.",
-   "seen": "2026-12-30"
+   "note": "Concussion; full participant in Thursday's practice, upgraded from limited Wednesday, per Adam Schefter.",
+   "seen": "2026-12-31"
   },
   "Davante Adams": {
    "note": "Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.",
@@ -845,8 +845,8 @@
    "seen": "2026-12-30"
   },
   "Xavier Worthy": {
-   "note": "Remained out of Chiefs practice on Wednesday, per ProFootballTalk.",
-   "seen": "2026-12-30"
+   "note": "Ruled out for Saturday night at the Chargers, per Ian Rapoport.",
+   "seen": "2026-12-31"
   },
   "Kyle Pitts": {
    "note": "Limited at Wednesday's Falcons practice, per Around the NFL.",
@@ -865,8 +865,8 @@
    "seen": "2026-12-31"
   },
   "Stefon Diggs": {
-   "note": "Did not participate in Wednesday's practice, per Around the NFL.",
-   "seen": "2026-12-30"
+   "note": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
+   "seen": "2026-12-31"
   },
   "Audric Estime": {
    "note": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
@@ -949,11 +949,27 @@
    "seen": "2026-12-31"
   },
   "Za'Darius Smith": {
-   "note": "Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.",
+   "note": "Limited at Thursday's practice due to a knee injury, per Adam Schefter.",
    "seen": "2026-12-31"
   },
   "Maxx Crosby": {
    "note": "Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld.",
+   "seen": "2026-12-31"
+  },
+  "R Mason Thomas": {
+   "note": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+   "seen": "2026-12-31"
+  },
+  "L'Jarius Sneed": {
+   "note": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
+   "seen": "2026-12-31"
+  },
+  "Deane Leonard": {
+   "note": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
+   "seen": "2026-12-31"
+  },
+  "Daiyan Henley": {
+   "note": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
    "seen": "2026-12-31"
   }
  }

@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 3:16 PM ET)
+# Model briefing (updated Thu, Dec 31, 4:15 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.0 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 44.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 44.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.4 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.1 | 40.5 |
@@ -19,7 +19,7 @@
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 31% | -5.5 | +5.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.4 | 49.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -6.0 | 51.4 | 49.5 |
 | PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 91% | +14.7 | -16.5 | 42.2 | 41.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 38.7 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 40.5 |
@@ -206,8 +206,8 @@
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
 - Josiah Trotter: Torn ACL in Sunday's win at Atlanta; out for the rest of the season and placed on injured reserve, per Adam Schefter.
-- Bijan Robinson: Knee; full participant at Wednesday's Falcons practice, per Around the NFL.
-- Drake London: Concussion; limited at Wednesday's Falcons practice, per Around the NFL.
+- Bijan Robinson: Knee; full participant in Thursday's practice, per Adam Schefter.
+- Drake London: Concussion; full participant in Thursday's practice, upgraded from limited Wednesday, per Adam Schefter.
 - Davante Adams: Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.
 - Tyler Shough: Shoulder; being placed on season-ending injured reserve, per Adam Schefter.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
@@ -242,12 +242,12 @@
 - Darnell Mooney: Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.
 - Jon Gaines II: Placed on injured reserve Wednesday, per ProFootballTalk.
 - Cam Skattebo: John Harbaugh says he is the Giants' starting running back and they plan on leaning on him a ton, per Jordan Raanan.
-- Xavier Worthy: Remained out of Chiefs practice on Wednesday, per ProFootballTalk.
+- Xavier Worthy: Ruled out for Saturday night at the Chargers, per Ian Rapoport.
 - Kyle Pitts: Limited at Wednesday's Falcons practice, per Around the NFL.
 - Bucky Irving: Did not practice again Wednesday, per Around the NFL.
 - Brian Thomas Jr.: Did not participate in Wednesday's practice, per Around the NFL.
 - Treylon Burks: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
-- Stefon Diggs: Did not participate in Wednesday's practice, per Around the NFL.
+- Stefon Diggs: Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.
 - Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
 - Pat Freiermuth: Knee, hamstring; limited in practice Wednesday, per Underdog NFL.
 - Tre Harris: Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.
@@ -268,11 +268,18 @@
 - Dalton Risner: Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.
 - Quan Martin: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Percy Butler: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
-- Za'Darius Smith: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.
+- Za'Darius Smith: Limited at Thursday's practice due to a knee injury, per Adam Schefter.
 - Maxx Crosby: Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld.
+- R Mason Thomas: Questionable for Saturday night at the Chargers, per Ian Rapoport.
+- L'Jarius Sneed: Questionable for Saturday night at the Chargers, per Ian Rapoport.
+- Deane Leonard: Questionable for Saturday night against the Chiefs, per Ian Rapoport.
+- Daiyan Henley: Out for Saturday night against the Chiefs, per Ian Rapoport.
 
 ## Recent headlines
 
+- KC: Chiefs ruled out WR Xavier Worthy for Saturday night at the Chargers, while R Mason Thomas and L'Jarius Sneed are questionable. Chargers WR Tre Harris and CB Deane Leonard are questionable, and LB Daiyan Henley is out, per Ian Rapoport. (Ian Rapoport, Dec 31)
+- WAS: Commanders WR Stefon Diggs (illness) is questionable for Saturday at the Jaguars, one of four Commanders listed as questionable, per Around the NFL and NFL.com. (Around the NFL and NFL.com, Dec 31)
+- ATL: Falcons listed WR Drake London and RB Bijan Robinson as full participants in Thursday's practice. Za'Darius Smith was limited due to a knee injury, per Adam Schefter. (Adam Schefter, Dec 31)
 - DET: Lions RB Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire. (DetroitOnLion via RotoWire, Dec 31)
 - BUF: Bills WR DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire. (Joe Buscaglia via RotoWire, Dec 31)
 - NE: Patriots RB Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire. (Doug Kyed via RotoWire, Dec 31)
@@ -282,9 +289,6 @@
 - MIN: Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers. (Ian Rapoport and Tom Pelissero, Dec 31)
 - ATL: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr. (Jordan Schultz, Dec 31)
 - NYJ: Jets QB Geno Smith (knee) is practicing Thursday for a second straight day, per Zack Blatt via RotoWire. (Zack Blatt via RotoWire, Dec 31)
-- ATL: Falcons announced they released EDGE James Pearce Jr., per the team and Adam Schefter. Schefter reported that after an on-field fight, Pearce fought fellow pass-rusher Za'Darius Smith a second time in the locker room and injured Smith, putting Smith's status for Sunday against the Saints in question. Smith was at Thursday's practice, per Daniel Flick. (Adam Schefter and Daniel Flick, Dec 31)
-- WAS: Commanders coach Dan Quinn ruled out WR Treylon Burks, S Quan Martin and S Percy Butler for Saturday at Jacksonville, per John Keim. Quinn said there is a chance WR Jauan Jennings plays Saturday and that Jennings is physically ready; the team will finalize that decision Friday. (John Keim, Dec 31)
-- WAS: Commanders GM Adam Peters said WR Brandon Aiyuk still isn't ready and WR Treylon Burks is a longshot for Saturday at Jacksonville, per John Keim. Adam Schefter reported that Aiyuk will sit out another week. (John Keim and Adam Schefter, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
