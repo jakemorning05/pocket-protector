@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 6:14 PM ET)
+# Model briefing (updated Wed, Dec 30, 7:10 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -8,21 +8,21 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 72% | 82% | +7.6 | -11.5 | 49.7 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 72% | +7.9 | -6.5 | 45.5 | 43.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 73% | +7.9 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.3 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -6.0 | 40.0 | 40.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 11% | 10% | -15.5 | +15.5 | 48.7 | 43.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 59% | 70% | +2.8 | -6.0 | 39.9 | 40.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.4 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.9 | 38.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.5 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 59% | 44% | +3.0 | +2.5 | 46.3 | 45.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 38.8 | 38.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.0 | 45.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 58% | +7.2 | -2.5 | 53.5 | 53.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 38.4 | 38.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.1 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 67% | 67% | +5.5 | -5.5 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 42.4 | 41.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 43% | -6.6 | +2.5 | 37.8 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.2 | 41.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 67% | 67% | +5.5 | -5.5 | 51.3 | 50.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 86% | 91% | +14.1 | -16.5 | 43.9 | 41.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 30% | 43% | -6.6 | +2.5 | 38.0 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.5 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -169,7 +169,7 @@
 - Wyatt Teller: Inactive Thursday night at Philadelphia.
 - Ajani Cornelius: Inactive Thursday night vs Houston.
 - Joe Mixon: Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson; GM John Schneider said Mixon's foot issue is similar to Garrison Hearst's avascular necrosis.
-- Emanuel Wilson: Confirmed as Seattle's feature back Christmas night vs the Rams, with Joe Mixon worked in alongside him, per Jay Glazer.
+- Emanuel Wilson: Shoulder; limited in practice Wednesday, per Underdog NFL.
 - Cam Lewis: Ankle; officially active Friday vs the Packers.
 - Kaleb Johnson: Healthy scratch Friday at Chicago; MarShawn Lloyd is active.
 - Logan Jones: Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.
@@ -231,8 +231,8 @@
 - Marlon Humphrey: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
 - Ronnie Stanley: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
 - Chase Brown: No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.
-- Mike Evans: Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
-- Deebo Samuel: Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
+- Mike Evans: Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
+- Deebo Samuel: Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
 - Tyson Campbell: Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.
 - Spencer Rattler: Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.
 - Stetson Bennett: Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.
@@ -262,9 +262,15 @@
 - Trey McBride: Knee; limited in practice Wednesday, per Underdog NFL.
 - Will Shipley: Abdomen; did not practice Wednesday, per Underdog NFL.
 - Rhamondre Stevenson: Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.
+- Zach Charbonnet: Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.
+- Darren Waller: Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.
 
 ## Recent headlines
 
+- SEA: Seahawks RB Zach Charbonnet (concussion) fully practiced Wednesday after missing Christmas night vs the Rams, per Underdog NFL. Earlier Wednesday, coach Mike Macdonald said he was hopeful Charbonnet could play in Week 17. (Underdog NFL, Dec 30)
+- CAR: Panthers TE Darren Waller returned to practice Wednesday on a limited basis after missing the previous two weeks with a knee injury, per the Panthers. (Carolina Panthers, Dec 30)
+- SF: 49ers WRs Mike Evans and Deebo Samuel did not practice Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
+- SEA: Seahawks RB Emanuel Wilson (shoulder) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 - PHI: Eagles WR DeVonta Smith (calf) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 - ARI: Cardinals TE Trey McBride (knee) was limited in practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 - NYG: Giants coach John Harbaugh said "a lot of things would have to fall into place" to potentially add Aaron Rodgers, per Ian Rapoport. Harbaugh said that until it becomes a possibility, "it's really just speculation," per Mike Garafolo. He also said he hasn't spoken to Rodgers and would like to add a third quarterback soon, preferably before the end of the week, per Jordan Raanan. (Ian Rapoport, Mike Garafolo and Jordan Raanan, Dec 30)
@@ -273,10 +279,6 @@
 - NE: Patriots RB Rhamondre Stevenson (knee) was listed as a limited participant on Wednesday's injury report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
 - NE: Patriots QB Tommy DeVito (chest) was listed as a limited participant on Wednesday's practice report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
 - DET: Lions RB Jahmyr Gibbs, who had a hip contusion on Monday night, was not listed on Wednesday's injury report, signaling he'll be good to go for Sunday vs the Bears, per Adam Schefter. WR Amon-Ra St. Brown and LB Malcolm Rodriguez were full participants, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 30)
-- DAL: Cowboys WR George Pickens was fined $100,000 for violating the NFL's media policy by not speaking with reporters, per Adam Schefter, citing Nick Harris. Pickens hasn't spoken with the media since October. (Adam Schefter, Dec 30)
-- NYG: Giants coach John Harbaugh said QB Jaxson Dart (knee) is "not close" to returning this season, per Underdog NFL. (Underdog NFL, Dec 30)
-- NYG: Giants coach John Harbaugh said of RB Cam Skattebo, "He's our starting running back. We plan on leaning on him a ton," per Jordan Raanan. (Jordan Raanan, Dec 30)
-- LA: Rams WR Davante Adams (hamstring) will not practice this week, per ProFootballTalk. Adams and EDGE Myles Garrett (knee) sat out Wednesday's practice, per Around the NFL. Adams is not expected to play in Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter. (ProFootballTalk and Around the NFL, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
