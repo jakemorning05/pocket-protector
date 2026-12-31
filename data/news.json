@@ -1,5 +1,5 @@
 {
- "asof": "Wed, Dec 30, 6:14 PM ET",
+ "asof": "Wed, Dec 30, 7:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -329,7 +329,7 @@
   "Wyatt Teller": "Inactive Thursday night at Philadelphia.",
   "Ajani Cornelius": "Inactive Thursday night vs Houston.",
   "Joe Mixon": "Active Christmas night vs the Rams to be worked in behind feature back Emanuel Wilson; GM John Schneider said Mixon's foot issue is similar to Garrison Hearst's avascular necrosis.",
-  "Emanuel Wilson": "Confirmed as Seattle's feature back Christmas night vs the Rams, with Joe Mixon worked in alongside him, per Jay Glazer.",
+  "Emanuel Wilson": "Shoulder; limited in practice Wednesday, per Underdog NFL.",
   "Cam Lewis": "Ankle; officially active Friday vs the Packers.",
   "Kaleb Johnson": "Healthy scratch Friday at Chicago; MarShawn Lloyd is active.",
   "Logan Jones": "Rookie center starting Friday vs the Packers in place of Garrett Bradbury, his first NFL start, per Ben Johnson.",
@@ -391,8 +391,8 @@
   "Marlon Humphrey": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
   "Ronnie Stanley": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
-  "Mike Evans": "Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-  "Deebo Samuel": "Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+  "Mike Evans": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+  "Deebo Samuel": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
   "Tyson Campbell": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
   "Spencer Rattler": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
   "Stetson Bennett": "Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.",
@@ -421,9 +421,39 @@
   "DeVonta Smith": "Calf; did not practice Wednesday, per Underdog NFL.",
   "Trey McBride": "Knee; limited in practice Wednesday, per Underdog NFL.",
   "Will Shipley": "Abdomen; did not practice Wednesday, per Underdog NFL.",
-  "Rhamondre Stevenson": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots."
+  "Rhamondre Stevenson": "Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.",
+  "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
+  "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers."
  },
  "items": [
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks RB Zach Charbonnet (concussion) fully practiced Wednesday after missing Christmas night vs the Rams, per Underdog NFL. Earlier Wednesday, coach Mike Macdonald said he was hopeful Charbonnet could play in Week 17.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138419936946966986"
+  },
+  {
+   "team": "CAR",
+   "tag": "Injury",
+   "text": "Panthers TE Darren Waller returned to practice Wednesday on a limited basis after missing the previous two weeks with a knee injury, per the Panthers.",
+   "src": "Carolina Panthers, Dec 30",
+   "url": "https://x.com/Panthers/status/2138419359383167456"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers WRs Mike Evans and Deebo Samuel did not practice Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 30",
+   "url": "https://x.com/ProFootballTalk/status/2138414667617931344"
+  },
+  {
+   "team": "SEA",
+   "tag": "Injury",
+   "text": "Seahawks RB Emanuel Wilson (shoulder) was limited in practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30",
+   "url": "https://x.com/UnderdogNFL/status/2138420029679173635"
+  },
   {
    "team": "PHI",
    "tag": "Injury",
@@ -5766,8 +5796,8 @@
    "pos": "WR",
    "game": "2026_17_PHI_SF",
    "status": "Achilles, very unlikely",
-   "note": "Achilles; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "src": "Mike Garafolo, Dec 30"
+   "note": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+   "src": "Mike Garafolo and ProFootballTalk, Dec 30"
   },
   {
    "player": "Deebo Samuel",
@@ -5775,8 +5805,8 @@
    "pos": "WR",
    "game": "2026_17_PHI_SF",
    "status": "Shoulder, very unlikely",
-   "note": "Shoulder; not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "src": "Mike Garafolo, Dec 30"
+   "note": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+   "src": "Mike Garafolo and ProFootballTalk, Dec 30"
   },
   {
    "player": "Tyson Campbell",
@@ -6020,6 +6050,33 @@
    "status": "Chest, limited Wednesday",
    "note": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
    "src": "RotoWire, Dec 30"
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "pos": "RB",
+   "game": "2026_17_SEA_CAR",
+   "status": "Concussion, full practice Wednesday",
+   "note": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
+  },
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "pos": "TE",
+   "game": "2026_17_SEA_CAR",
+   "status": "Knee, limited Wednesday",
+   "note": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
+   "src": "Carolina Panthers, Dec 30"
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "pos": "RB",
+   "game": "2026_17_SEA_CAR",
+   "status": "Shoulder, limited Wednesday",
+   "note": "Shoulder; limited in practice Wednesday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 30"
   }
  ]
 }
