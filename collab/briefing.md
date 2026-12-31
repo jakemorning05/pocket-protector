@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 2:12 PM ET)
+# Model briefing (updated Thu, Dec 31, 3:16 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,7 +7,7 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.3 | 51.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.0 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 21% | 23% | -10.4 | +7.5 | 45.1 | 44.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
@@ -78,7 +78,7 @@
 - Jayden Daniels: Left elbow/right finger; full participant Wednesday.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.
 - Penei Sewell: MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.
-- Jahmyr Gibbs: Hip contusion Monday night; not listed on Wednesday's injury report, signaling he'll be good to go Sunday vs the Bears, per Adam Schefter.
+- Jahmyr Gibbs: Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -189,9 +189,9 @@
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
-- DJ Moore: Knee; Bills received all good news, coach Joe Brady said. More at Wednesday practice.
+- DJ Moore: DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
-- Dalton Kincaid: Hip; limited in practice Wednesday, per Underdog NFL.
+- Dalton Kincaid: Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
 - Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
@@ -250,7 +250,7 @@
 - Stefon Diggs: Did not participate in Wednesday's practice, per Around the NFL.
 - Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
 - Pat Freiermuth: Knee, hamstring; limited in practice Wednesday, per Underdog NFL.
-- Tre Harris: Back; limited in practice Wednesday, per Underdog NFL.
+- Tre Harris: Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.
 - Mason Rudolph: Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.
 - Chris Boswell: Illness; did not participate in Wednesday's walkthrough, per Steelers Depot.
 - Jamel Dean: Quad; did not participate in Wednesday's walkthrough, per Steelers Depot.
@@ -261,7 +261,7 @@
 - DeVonta Smith: Calf; did not practice Wednesday, per Underdog NFL.
 - Trey McBride: Knee; limited in practice Wednesday, per Underdog NFL.
 - Will Shipley: Abdomen; did not practice Wednesday, per Underdog NFL.
-- Rhamondre Stevenson: Knee; limited participant on Wednesday's injury report, per RotoWire and the Patriots.
+- Rhamondre Stevenson: Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire.
 - Zach Charbonnet: Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.
 - Darren Waller: Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.
 - James Pearce Jr.: Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.
@@ -269,21 +269,22 @@
 - Quan Martin: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Percy Butler: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Za'Darius Smith: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr.
+- Maxx Crosby: Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld.
 
 ## Recent headlines
 
+- DET: Lions RB Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire. (DetroitOnLion via RotoWire, Dec 31)
+- BUF: Bills WR DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire. (Joe Buscaglia via RotoWire, Dec 31)
+- NE: Patriots RB Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire. (Doug Kyed via RotoWire, Dec 31)
+- BUF: Bills TE Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld. (Rotoworld, Dec 31)
+- LAC: Chargers WR Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL. (Underdog NFL, Dec 31)
+- LV: Raiders EDGE Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld. (Rotoworld, Dec 31)
 - MIN: Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers. (Ian Rapoport and Tom Pelissero, Dec 31)
 - ATL: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr. (Jordan Schultz, Dec 31)
 - NYJ: Jets QB Geno Smith (knee) is practicing Thursday for a second straight day, per Zack Blatt via RotoWire. (Zack Blatt via RotoWire, Dec 31)
 - ATL: Falcons announced they released EDGE James Pearce Jr., per the team and Adam Schefter. Schefter reported that after an on-field fight, Pearce fought fellow pass-rusher Za'Darius Smith a second time in the locker room and injured Smith, putting Smith's status for Sunday against the Saints in question. Smith was at Thursday's practice, per Daniel Flick. (Adam Schefter and Daniel Flick, Dec 31)
 - WAS: Commanders coach Dan Quinn ruled out WR Treylon Burks, S Quan Martin and S Percy Butler for Saturday at Jacksonville, per John Keim. Quinn said there is a chance WR Jauan Jennings plays Saturday and that Jennings is physically ready; the team will finalize that decision Friday. (John Keim, Dec 31)
 - WAS: Commanders GM Adam Peters said WR Brandon Aiyuk still isn't ready and WR Treylon Burks is a longshot for Saturday at Jacksonville, per John Keim. Adam Schefter reported that Aiyuk will sit out another week. (John Keim and Adam Schefter, Dec 31)
-- ATL: Falcons' James Pearce Jr. won't play Sunday, coach Kevin Stefanski said on 92.9 The Game, per Daniel Flick. Stefanski said, "There's a standard that we have. When the standard's not met, there are consequences." Pearce had missed Wednesday's practice for a disciplinary reason, per Flick. (Daniel Flick, Dec 31)
-- NYG: Giants explored bringing back QB Daniel Jones, with extensive discussions about a potential return over the past 48 hours, per Ian Rapoport. Jones signed to the Falcons' 53-man roster and will start Sunday; he would have been a backup with the Giants. (Ian Rapoport, Dec 31)
-- CIN: Bengals G Dalton Risner spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, according to his wife, per Ian Rapoport. He was already ruled out for Thursday night against the Ravens. (Ian Rapoport, Dec 31)
-- DAL: Cowboys QB Dak Prescott said he isn't lifting his no-trade clause and told The Dallas Morning News, "I'm chilling. I'm good. I ain't going nowhere. I'm a Cowboy, man," per Calvin Watkins. (Calvin Watkins, Dec 30)
-- SEA: Seahawks RB Zach Charbonnet (concussion) fully practiced Wednesday after missing Christmas night vs the Rams, per Underdog NFL. Earlier Wednesday, coach Mike Macdonald said he was hopeful Charbonnet could play in Week 17. (Underdog NFL, Dec 30)
-- CAR: Panthers TE Darren Waller returned to practice Wednesday on a limited basis after missing the previous two weeks with a knee injury, per the Panthers. (Carolina Panthers, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
