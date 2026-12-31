@@ -1,4 +1,4 @@
-# Model briefing (updated Wed, Dec 30, 7:10 PM ET)
+# Model briefing (updated Wed, Dec 30, 8:14 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -15,7 +15,7 @@
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 40% | 37% | -3.3 | +3.5 | 44.4 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +4.5 | 39.5 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 59% | 44% | +3.0 | +2.5 | 46.3 | 45.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 58% | +7.2 | -2.5 | 53.5 | 53.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 71% | 59% | +7.2 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 44% | -2.5 | +2.5 | 38.4 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 32% | 38% | -6.1 | +3.5 | 45.1 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 30% | -5.5 | +5.5 | 46.2 | 46.5 |
@@ -267,6 +267,7 @@
 
 ## Recent headlines
 
+- DAL: Cowboys QB Dak Prescott said he isn't lifting his no-trade clause and told The Dallas Morning News, "I'm chilling. I'm good. I ain't going nowhere. I'm a Cowboy, man," per Calvin Watkins. (Calvin Watkins, Dec 30)
 - SEA: Seahawks RB Zach Charbonnet (concussion) fully practiced Wednesday after missing Christmas night vs the Rams, per Underdog NFL. Earlier Wednesday, coach Mike Macdonald said he was hopeful Charbonnet could play in Week 17. (Underdog NFL, Dec 30)
 - CAR: Panthers TE Darren Waller returned to practice Wednesday on a limited basis after missing the previous two weeks with a knee injury, per the Panthers. (Carolina Panthers, Dec 30)
 - SF: 49ers WRs Mike Evans and Deebo Samuel did not practice Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 30)
@@ -278,7 +279,6 @@
 - PHI: Eagles RB Will Shipley (abdomen) did not practice Wednesday, per Underdog NFL. (Underdog NFL, Dec 30)
 - NE: Patriots RB Rhamondre Stevenson (knee) was listed as a limited participant on Wednesday's injury report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
 - NE: Patriots QB Tommy DeVito (chest) was listed as a limited participant on Wednesday's practice report, per RotoWire and the Patriots. (RotoWire and New England Patriots, Dec 30)
-- DET: Lions RB Jahmyr Gibbs, who had a hip contusion on Monday night, was not listed on Wednesday's injury report, signaling he'll be good to go for Sunday vs the Bears, per Adam Schefter. WR Amon-Ra St. Brown and LB Malcolm Rodriguez were full participants, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Dec 30)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
