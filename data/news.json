@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 5:12 PM ET",
+ "asof": "Thu, Dec 31, 6:12 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -193,7 +193,8 @@
   "James Pearce Jr.",
   "Dalton Risner",
   "Percy Butler",
-  "Xavier Worthy"
+  "Xavier Worthy",
+  "Jonathan Mingo"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -243,7 +244,7 @@
   "Jayden Daniels": "Left elbow/right finger; full participant Wednesday.",
   "Michael Penix Jr.": "Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.",
   "Penei Sewell": "MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.",
-  "Jahmyr Gibbs": "Did not practice Thursday due to what the Lions called an ankle injury, per Adam Schefter.",
+  "Jahmyr Gibbs": "Did not practice Thursday due to an ankle injury, per Adam Schefter. The belief is the injury has him day-to-day, not worse, per Ian Rapoport.",
   "Carson Schwesinger": "Broken tibia and fibula; out for the season, surgery tonight, per Schefter.",
   "Malik Mustapha": "Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)",
   "Caleb Williams": "Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.",
@@ -255,7 +256,7 @@
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
-  "Woody Marks": "Lead back for Houston with David Montgomery out (foot).",
+  "Woody Marks": "Did not practice Thursday due to an ankle injury, per Underdog NFL. Previously identified as Houston's lead back with David Montgomery out (foot).",
   "Brock Bowers": "Ankle; upgraded to a full participant Thursday for the first time since Nov. 15.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
@@ -291,7 +292,7 @@
   "Jake Ferguson": "Left knee cleanup surgery Wednesday; season over.",
   "Malik Willis": "Officially placed on injured reserve, per Adam Schefter. Core muscle surgery; out for the remainder of the season.",
   "Colston Loveland": "Knee; officially active Friday vs the Packers.",
-  "Shavon Revel": "Dislocated ankle vs the Jaguars; season is over, per Jerry Jones and Ian Rapoport.",
+  "Shavon Revel": "Dislocated ankle; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "DaRon Bland": "Season over; Dallas used its final IR return spot on Tyler Goodson.",
   "Wan'Dale Robinson": "Right ankle in a boot; rode a scooter in the locker room Wednesday.",
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
@@ -378,7 +379,7 @@
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
-  "Luke Schoonmaker": "High-ankle sprain; out for the final two games and presumably headed to injured reserve, per Ian Rapoport.",
+  "Luke Schoonmaker": "High-ankle sprain; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "Geno Smith": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
   "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
   "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
@@ -426,7 +427,7 @@
   "DeVonta Smith": "Calf; did not practice Wednesday, per Underdog NFL.",
   "Trey McBride": "Knee; limited in practice Wednesday, per Underdog NFL.",
   "Will Shipley": "Abdomen; did not practice Wednesday, per Underdog NFL.",
-  "Rhamondre Stevenson": "Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire.",
+  "Rhamondre Stevenson": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
   "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
   "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
   "James Pearce Jr.": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
@@ -438,9 +439,54 @@
   "R Mason Thomas": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
   "L'Jarius Sneed": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
   "Deane Leonard": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
-  "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport."
+  "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
+  "Christian McCaffrey": "Did not practice Thursday because of what the 49ers called a kidney issue, per Ian Rapoport.",
+  "Tank Dell": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
+  "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk."
  },
  "items": [
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers RB Christian McCaffrey did not practice Thursday because of what the team called a kidney issue, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138771332087021704"
+  },
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions RB Jahmyr Gibbs is believed to be day-to-day with his ankle injury, not worse, per Ian Rapoport. He did not practice Thursday.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138760862173208921"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans RB Woody Marks (ankle) did not practice Thursday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 31",
+   "url": "https://x.com/UnderdogNFL/status/2138768214586990775"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans WR Tank Dell (abdomen) did not practice Thursday, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 31",
+   "url": "https://x.com/UnderdogNFL/status/2138768183372972469"
+  },
+  {
+   "team": "DAL",
+   "tag": "Roster",
+   "text": "Cowboys placed CB Shavon Revel Jr., TE Luke Schoonmaker and WR Jonathan Mingo on season-ending injured reserve on Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31",
+   "url": "https://x.com/ProFootballTalk/status/2138768858697883875"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots RB Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31",
+   "url": "https://x.com/ProFootballTalk/status/2138765795245400123"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -6074,9 +6120,9 @@
    "team": "DET",
    "pos": "RB",
    "game": "2026_17_DET_CHI",
-   "status": "Ankle, no practice Thursday",
-   "note": "Did not practice Thursday due to what the Lions called an ankle injury, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 31"
+   "status": "Ankle, day-to-day",
+   "note": "Did not practice Thursday due to an ankle injury, per Adam Schefter. The belief is the injury has him day-to-day, not worse, per Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Dec 31"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -6254,9 +6300,9 @@
    "team": "NE",
    "pos": "RB",
    "game": "2026_17_DEN_NE",
-   "status": "Knee, not seen in Thursday media window",
-   "note": "Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire.",
-   "src": "Doug Kyed via RotoWire, Dec 31"
+   "status": "Knee, no practice Thursday",
+   "note": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31"
   },
   {
    "player": "Tommy DeVito",
@@ -6419,6 +6465,60 @@
    "status": "No practice Thursday",
    "note": "Did not participate in Thursday's Bills practice, per Around the NFL.",
    "src": "Around the NFL, Dec 31"
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "pos": "RB",
+   "game": "2026_17_PHI_SF",
+   "status": "Kidney issue, no practice Thursday",
+   "note": "Did not practice Thursday because of what the 49ers called a kidney issue, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "pos": "RB",
+   "game": "2026_17_HOU_GB",
+   "status": "Ankle, no practice Thursday",
+   "note": "Did not practice Thursday due to an ankle injury, per Underdog NFL. Previously identified as Houston's lead back with David Montgomery out (foot).",
+   "src": "Underdog NFL, Dec 31"
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "pos": "WR",
+   "game": "2026_17_HOU_GB",
+   "status": "Abdomen, no practice Thursday",
+   "note": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
+   "src": "Underdog NFL, Dec 31"
+  },
+  {
+   "player": "Shavon Revel",
+   "team": "DAL",
+   "pos": "CB",
+   "game": "2026_17_NYG_DAL",
+   "status": "Season-ending IR",
+   "note": "Dislocated ankle; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31"
+  },
+  {
+   "player": "Luke Schoonmaker",
+   "team": "DAL",
+   "pos": "TE",
+   "game": "2026_17_NYG_DAL",
+   "status": "Season-ending IR",
+   "note": "High-ankle sprain; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31"
+  },
+  {
+   "player": "Jonathan Mingo",
+   "team": "DAL",
+   "pos": "WR",
+   "game": "2026_17_NYG_DAL",
+   "status": "Season-ending IR",
+   "note": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31"
   }
  ]
 }
