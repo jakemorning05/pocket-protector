@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 4:15 PM ET)
+# Model briefing (updated Thu, Dec 31, 5:12 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,15 +7,15 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.0 | 51.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 49.0 | 51.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 44.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.0 | 45.1 | 44.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.4 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.1 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +3.5 | 39.4 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 46% | +3.2 | +2.5 | 46.3 | 45.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 65% | 59% | +4.8 | -3.0 | 53.5 | 53.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 65% | 60% | +4.8 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 33% | 31% | -5.5 | +5.5 | 46.2 | 46.5 |
@@ -78,7 +78,7 @@
 - Jayden Daniels: Left elbow/right finger; full participant Wednesday.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.
 - Penei Sewell: MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.
-- Jahmyr Gibbs: Jahmyr Gibbs was not spotted during the portion of Thursday's practice open to the media, after not appearing on Wednesday's injury report following a hip contusion, per DetroitOnLion via RotoWire.
+- Jahmyr Gibbs: Did not practice Thursday due to what the Lions called an ankle injury, per Adam Schefter.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -133,7 +133,7 @@
 - Jaxson Dart: Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.
-- Josh Jacobs: Finger, illness; no injury designation Friday vs the Bears, good to go.
+- Josh Jacobs: Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
@@ -189,11 +189,11 @@
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - Zach Durfee: Oblique; ruled out Sunday at Dallas.
-- DJ Moore: DJ Moore (knee) was not spotted during the portion of Thursday's practice open to the media, per Joe Buscaglia via RotoWire.
+- DJ Moore: Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
-- Dalton Kincaid: Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld.
+- Dalton Kincaid: Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
-- Dawson Knox: Right ankle; appeared to roll his ankle late Christmas Day at Denver, got taped up and returned shortly after. No official designation.
+- Dawson Knox: Did not participate in Thursday's Bills practice, per Around the NFL.
 - Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
 - Bud Dupree: Signed to the Bengals practice squad.
@@ -224,7 +224,7 @@
 - Antoine Winfield Jr.: Placed on injured reserve, per Adam Schefter.
 - Bernhard Raimann: Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
-- CeeDee Lamb: Remains in the concussion protocol, Brian Schottenheimer said Wednesday, per Adam Schefter.
+- CeeDee Lamb: Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.
 - Drake Maye: Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.
 - TreVeyon Henderson: Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.
 - Kyle Hamilton: Ruled out for Thursday night at Cincinnati, per Mike Garafolo.
@@ -277,6 +277,10 @@
 
 ## Recent headlines
 
+- DET: Lions RB Jahmyr Gibbs did not practice Thursday due to what the team called an ankle injury, per Adam Schefter. (Adam Schefter, Dec 31)
+- GB: Packers RB Josh Jacobs (quadriceps) was listed as an estimated did-not-participate at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers. (Rob Demovsky, Dec 31)
+- DAL: Cowboys WR CeeDee Lamb did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 31)
+- BUF: WR DJ Moore, TE Dalton Kincaid and TE Dawson Knox were among the Bills who did not participate in Thursday's practice, per Around the NFL. (Around the NFL, Dec 31)
 - KC: Chiefs ruled out WR Xavier Worthy for Saturday night at the Chargers, while R Mason Thomas and L'Jarius Sneed are questionable. Chargers WR Tre Harris and CB Deane Leonard are questionable, and LB Daiyan Henley is out, per Ian Rapoport. (Ian Rapoport, Dec 31)
 - WAS: Commanders WR Stefon Diggs (illness) is questionable for Saturday at the Jaguars, one of four Commanders listed as questionable, per Around the NFL and NFL.com. (Around the NFL and NFL.com, Dec 31)
 - ATL: Falcons listed WR Drake London and RB Bijan Robinson as full participants in Thursday's practice. Za'Darius Smith was limited due to a knee injury, per Adam Schefter. (Adam Schefter, Dec 31)
@@ -285,10 +289,6 @@
 - NE: Patriots RB Rhamondre Stevenson (knee) was not present during the media-viewing portion of Thursday's practice after being limited Wednesday, per Doug Kyed via RotoWire. (Doug Kyed via RotoWire, Dec 31)
 - BUF: Bills TE Dalton Kincaid (hip) was not seen practicing on Thursday after being limited Wednesday, per Rotoworld. (Rotoworld, Dec 31)
 - LAC: Chargers WR Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL. (Underdog NFL, Dec 31)
-- LV: Raiders EDGE Maxx Crosby (shoulder) resumed practicing on Thursday, per Rotoworld. (Rotoworld, Dec 31)
-- MIN: Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers. (Ian Rapoport and Tom Pelissero, Dec 31)
-- ATL: Jordan Schultz reported Thursday that his understanding is Za'Darius Smith is fine and was at practice, contradicting Adam Schefter's earlier report that Smith was injured fighting James Pearce Jr. (Jordan Schultz, Dec 31)
-- NYJ: Jets QB Geno Smith (knee) is practicing Thursday for a second straight day, per Zack Blatt via RotoWire. (Zack Blatt via RotoWire, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
