@@ -273,8 +273,8 @@
    "seen": "2026-12-12"
   },
   "Tommy DeVito": {
-   "note": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
-   "seen": "2026-12-30"
+   "note": "Chest; questionable against the Broncos, per Mike Kadlick.",
+   "seen": "2027-01-01"
   },
   "Matthew Stafford": {
    "note": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
@@ -673,8 +673,8 @@
    "seen": "2026-12-27"
   },
   "Taron Johnson": {
-   "note": "Concussion; out Sunday vs the Titans.",
-   "seen": "2026-12-27"
+   "note": "Placed on injured reserve by the Raiders, per Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Mike Washington Jr.": {
    "note": "Concussion; did not practice Wednesday, per Underdog NFL.",
@@ -733,8 +733,8 @@
    "seen": "2027-01-01"
   },
   "J.J. McCarthy": {
-   "note": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
-   "seen": "2026-12-30"
+   "note": "Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero.",
+   "seen": "2027-01-01"
   },
   "Jameis Winston": {
    "note": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
@@ -773,8 +773,8 @@
    "seen": "2027-01-01"
   },
   "Drake Maye": {
-   "note": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
-   "seen": "2026-12-30"
+   "note": "Fibula; out against the Broncos, per Mike Kadlick.",
+   "seen": "2027-01-01"
   },
   "TreVeyon Henderson": {
    "note": "Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.",
@@ -785,12 +785,12 @@
    "seen": "2026-12-30"
   },
   "Mike Evans": {
-   "note": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "seen": "2026-12-30"
+   "note": "Achilles; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Deebo Samuel": {
-   "note": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "seen": "2026-12-30"
+   "note": "Shoulder; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Tyson Campbell": {
    "note": "Out Sunday against the Colts, per Pro Football Talk.",
@@ -905,20 +905,20 @@
    "seen": "2027-01-01"
   },
   "Rhamondre Stevenson": {
-   "note": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
-   "seen": "2026-12-31"
+   "note": "Knee; questionable against the Broncos, per Mike Kadlick.",
+   "seen": "2027-01-01"
   },
   "Zach Charbonnet": {
-   "note": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
-   "seen": "2026-12-30"
+   "note": "Cleared concussion protocol and cleared to play, per Pro Football Talk.",
+   "seen": "2027-01-01"
   },
   "Darren Waller": {
    "note": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
    "seen": "2027-01-01"
   },
   "James Pearce Jr.": {
-   "note": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
-   "seen": "2026-12-31"
+   "note": "Released by the Falcons; cleared waivers and is now a free agent, per a source via Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Quan Martin": {
    "note": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
@@ -953,8 +953,8 @@
    "seen": "2026-12-31"
   },
   "Christian McCaffrey": {
-   "note": "Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.",
-   "seen": "2026-12-31"
+   "note": "Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.",
+   "seen": "2027-01-01"
   },
   "Tank Dell": {
    "note": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
@@ -1038,6 +1038,18 @@
   },
   "Torricelli Simpkins": {
    "note": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
+   "seen": "2027-01-01"
+  },
+  "De'Zhaun Stribling": {
+   "note": "Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.",
+   "seen": "2027-01-01"
+  },
+  "Josh Jobe": {
+   "note": "Ruled out, per Pro Football Talk.",
+   "seen": "2027-01-01"
+  },
+  "DeMarcus Lawrence": {
+   "note": "Ruled out, per Pro Football Talk.",
    "seen": "2027-01-01"
   }
  }

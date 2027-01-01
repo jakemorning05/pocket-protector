@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Jan 1, 4:19 PM ET)
+# Model briefing (updated Fri, Jan 1, 5:10 PM ET)
 
 - Picking winners this season: 169-70. Betting favorites on the same games: 164-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -11,15 +11,15 @@
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.0 | 45.1 | 43.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +16.5 | 49.0 | 44.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.2 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.9 | +3.5 | 44.0 | 40.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.9 | +3.5 | 44.0 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.4 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 46% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 59% | +3.8 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.1 | 38.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 28% | 36% | -7.5 | +3.5 | 44.9 | 45.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 30% | 36% | -6.7 | +3.5 | 44.9 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 33% | -4.5 | +4.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 67% | +2.5 | -6.0 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 91% | 89% | +17.5 | -15.5 | 42.8 | 38.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 66% | +2.5 | -5.5 | 51.3 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 90% | +16.2 | -15.5 | 42.8 | 38.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.3 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 62% | +2.9 | -3.5 | 40.2 | 41.5 |
 
@@ -98,7 +98,7 @@
 - Trey Hendrickson: Elbow; out for Sunday vs Tampa Bay.
 - Chris Godwin Jr.: Shoulder; out for Sunday at Baltimore, per Schefter.
 - Sam LaPorta: Signed a four-year, $76M extension with Detroit on Dec 11.
-- Tommy DeVito: Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.
+- Tommy DeVito: Chest; questionable against the Broncos, per Mike Kadlick.
 - Matthew Stafford: Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.
 - Abe Lucas: Ankle; inactive vs the Giants, per Brady Henderson.
 - Patrick Mahomes: Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.
@@ -198,7 +198,7 @@
 - Kaimon Rucker: Being evaluated for a concussion Sunday vs the Browns.
 - Drew Allar: Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
-- Taron Johnson: Concussion; out Sunday vs the Titans.
+- Taron Johnson: Placed on injured reserve by the Raiders, per Adam Schefter.
 - Mike Washington Jr.: Concussion; did not practice Wednesday, per Underdog NFL.
 - Tyler Linderbaum: Bicep; placed on injured reserve after season-ending surgery, out for the rest of the year.
 - Ian Thomas: Head; out Sunday vs the Titans.
@@ -213,7 +213,7 @@
 - Kyle McCord: In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.
 - Luke Schoonmaker: High-ankle sprain; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.
 - Geno Smith: Knee; Jets will list him as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.
-- J.J. McCarthy: Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.
+- J.J. McCarthy: Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero.
 - Jameis Winston: Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.
 - Daniel Jones: Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.
 - Chris Hubbard: MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.
@@ -223,11 +223,11 @@
 - Bernhard Raimann: Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
 - CeeDee Lamb: Concussion; officially doubtful for Sunday's game against the Giants, per Adam Schefter. Coach Brian Schottenheimer does not expect him to clear concussion protocol in time.
-- Drake Maye: Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.
+- Drake Maye: Fibula; out against the Broncos, per Mike Kadlick.
 - TreVeyon Henderson: Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.
 - Chase Brown: No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.
-- Mike Evans: Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
-- Deebo Samuel: Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
+- Mike Evans: Achilles; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.
+- Deebo Samuel: Shoulder; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.
 - Tyson Campbell: Out Sunday against the Colts, per Pro Football Talk.
 - Spencer Rattler: Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.
 - Stetson Bennett: Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.
@@ -256,10 +256,10 @@
 - DeVonta Smith: Calf; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.
 - Trey McBride: Knee; coach Mike LaFleur said he will practice fully Friday, per Cardschatter via RotoWire.
 - Will Shipley: Abdomen; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.
-- Rhamondre Stevenson: Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.
-- Zach Charbonnet: Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.
+- Rhamondre Stevenson: Knee; questionable against the Broncos, per Mike Kadlick.
+- Zach Charbonnet: Cleared concussion protocol and cleared to play, per Pro Football Talk.
 - Darren Waller: Officially ruled out for Week 17 against Seattle, per Mike Kaye.
-- James Pearce Jr.: Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.
+- James Pearce Jr.: Released by the Falcons; cleared waivers and is now a free agent, per a source via Adam Schefter.
 - Quan Martin: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Percy Butler: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Za'Darius Smith: Limited at Thursday's practice due to a knee injury, per Adam Schefter.
@@ -268,7 +268,7 @@
 - L'Jarius Sneed: Questionable for Saturday night at the Chargers, per Ian Rapoport.
 - Deane Leonard: Questionable for Saturday night against the Chiefs, per Ian Rapoport.
 - Daiyan Henley: Out for Saturday night against the Chiefs, per Ian Rapoport.
-- Christian McCaffrey: Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.
+- Christian McCaffrey: Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.
 - Tank Dell: Did not practice Thursday due to an abdomen injury, per Underdog NFL.
 - Jonathan Mingo: Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.
 - Kaelon Black: Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.
@@ -290,21 +290,24 @@
 - Jalen Carter: Hand/neck; doubtful for Sunday at the 49ers, per the Eagles via Tim McManus.
 - Kenny Moore II: Foot; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.
 - Torricelli Simpkins: Officially ruled out for Week 17 against Seattle, per Mike Kaye.
+- De'Zhaun Stribling: Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.
+- Josh Jobe: Ruled out, per Pro Football Talk.
+- DeMarcus Lawrence: Ruled out, per Pro Football Talk.
 
 ## Recent headlines
 
+- SF: 49ers officially ruled out RB Christian McCaffrey, WR Mike Evans and WR Deebo Samuel for Sunday's game against the Eagles, per Adam Schefter. Coach Kyle Shanahan calls McCaffrey week-to-week, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
+- SF: 49ers WR De'Zhaun Stribling (ankle) will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire. (Cam Inman via RotoWire, Jan 1)
+- NYG: To make room for Carson Wentz, the Giants placed QB J.J. McCarthy on injured reserve. He's out at least four games, per Tom Pelissero. (Tom Pelissero, Jan 1)
+- NE: Patriots Friday injury report against the Broncos: QB Drake Maye (fibula) and RB TreVeyon Henderson (illness) are out. QB Tommy DeVito (chest) and RB Rhamondre Stevenson (knee) are questionable, per Mike Kadlick. (Mike Kadlick, Jan 1)
+- LV: Raiders placed CB Taron Johnson on injured reserve, per Adam Schefter. (Adam Schefter, Jan 1)
+- ATL: Former Falcons first-round pick James Pearce Jr. cleared waivers today and is now a free agent, per a source via Adam Schefter. (Adam Schefter, Jan 1)
+- SEA: Seahawks RB Zach Charbonnet has cleared concussion protocol and is cleared to play, but Josh Jobe and DeMarcus Lawrence are ruled out, per Pro Football Talk. (Pro Football Talk, Jan 1)
 - NYG: The New York Giants claimed QB Carson Wentz off waivers from the Minnesota Vikings, per a source via Adam Schefter. Wentz gives the Giants an experienced option behind Jameis Winston and has spent time with offensive coordinator Matt Nagy, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
 - DET: Lions have ruled out safeties Brian Branch (concussion) and Kerby Joseph (personal) for Sunday in Chicago against the Bears, per Adam Schefter and the Lions. RB Jahmyr Gibbs (ankle) is officially questionable, per the Lions. (Adam Schefter and Detroit Lions, Jan 1)
 - PHI: Eagles have ruled out LT Jordan Mailata (knee), WR DeVonta Smith (calf), CB Quinyon Mitchell (shoulder), Kenny Moore II (foot) and RB Will Shipley (abdomen) for Sunday at the 49ers. DT Jalen Carter (hand/neck) is doubtful, per the Eagles via Tim McManus. (Tim McManus, Jan 1)
 - DAL: Cowboys officially listed WR CeeDee Lamb as doubtful for Sunday's game, per Adam Schefter. (Adam Schefter, Jan 1)
 - CAR: Panthers have officially ruled out TE Darren Waller, LG Damien Lewis and backup G Torricelli Simpkins for Week 17, per Mike Kaye. CB Jaycee Horn is listed as questionable, although he and Dave Canales have said he'll play against Seattle, per Joe Person. (Mike Kaye and Joe Person, Jan 1)
-- WAS: Commanders elevated WR Jauan Jennings to their active roster for Saturday's game against the Jaguars, per Adam Schefter. (Adam Schefter, Jan 1)
-- LA: Rams have officially ruled out OLB Myles Garrett, WR Davante Adams and LB Omar Speights for Sunday against the Buccaneers, per Around the NFL. Garrett is out due to his knee injury, per head coach Sean McVay via Adam Schefter. (Around the NFL and Adam Schefter, Jan 1)
-- TB: Buccaneers RB Bucky Irving (ankle/personal) is officially ruled out again, per Around the NFL. (Around the NFL, Jan 1)
-- CHI: Bears Pro Bowl offensive tackle Darnell Wright is questionable to play against the Lions, per Around the NFL. (Around the NFL, Jan 1)
-- CLE: Browns CB Tyson Campbell is out and S Grant Delpit is questionable for Sunday against the Colts, per Pro Football Talk. (Pro Football Talk, Jan 1)
-- PIT: Steelers final Week 17 report: QB Mason Rudolph (hamstring) is out. LG Mason McCormick (ankle) and CB Jamel Dean (quad) are questionable after full practices Friday, per Alan Saunders. (Alan Saunders, Jan 1)
-- HOU: Texans RB Woody Marks (ankle) will be listed as a non-participant on Friday's injury report, per Jon Alexander via RotoWire. (Jon Alexander via RotoWire, Jan 1)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

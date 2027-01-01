@@ -1,6 +1,6 @@
 {
  "week": 17,
- "asof": "Fri, Jan 1, 4:27 PM ET",
+ "asof": "Fri, Jan 1, 5:13 PM ET",
  "games": [
   {
    "id": "2026_17_WAS_JAX",
@@ -611,16 +611,16 @@
    ],
    "td": [
     {
-     "player": "Christian McCaffrey",
-     "team": "SF",
-     "pos": "RB",
-     "p": 0.654
-    },
-    {
      "player": "George Kittle",
      "team": "SF",
      "pos": "TE",
      "p": 0.475
+    },
+    {
+     "player": "Kaelon Black",
+     "team": "SF",
+     "pos": "RB",
+     "p": 0.306
     }
    ]
   },
