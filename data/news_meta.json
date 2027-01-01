@@ -1,8 +1,8 @@
 {
  "flags": {
   "Carson Wentz": {
-   "note": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
-   "seen": "2026-12-31"
+   "note": "Giants claimed him off waivers from the Vikings, per a source via Adam Schefter. An experienced option behind Jameis Winston, per Ian Rapoport.",
+   "seen": "2027-01-01"
   },
   "Keenan Allen": {
    "note": "Traded to San Francisco Nov 10; projections use his Colts role in the 49ers offense, so treat them as rough for now",
@@ -61,8 +61,8 @@
    "seen": "2026-12-06"
   },
   "Jaycee Horn": {
-   "note": "Quad/IR; questionable Sunday at Pittsburgh.",
-   "seen": "2026-12-25"
+   "note": "Listed as questionable, although he and Dave Canales have said he'll play against Seattle, per Joe Person.",
+   "seen": "2027-01-01"
   },
   "Derrick Harmon": {
    "note": "Placed on IR (foot)",
@@ -105,8 +105,8 @@
    "seen": "2026-12-02"
   },
   "Jauan Jennings": {
-   "note": "Dan Quinn says there is a chance he plays Saturday at Jacksonville and he is physically ready; decision to be finalized Friday, per John Keim.",
-   "seen": "2026-12-31"
+   "note": "Elevated to the Commanders' active roster for Saturday's game against the Jaguars, per Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "AJ Dillon": {
    "note": "Signing to the Eagles' practice squad today, per Jordan Schultz.",
@@ -189,7 +189,7 @@
    "seen": "2026-12-23"
   },
   "Jahmyr Gibbs": {
-   "note": "Ankle; coach Dan Campbell said he is \"good to go,\" per DetroitOnLion via RotoWire.",
+   "note": "Ankle; officially questionable for Sunday in Chicago, per the Lions. Coach Dan Campbell said earlier Friday he is \"good to go,\" per DetroitOnLion via RotoWire.",
    "seen": "2027-01-01"
   },
   "Carson Schwesinger": {
@@ -457,8 +457,8 @@
    "seen": "2026-12-25"
   },
   "Damien Lewis": {
-   "note": "Knee; Grade 2 sprain, week-to-week. Best-case scenario, and a playoff return is in play, per Cameron Wolfe and Ian Rapoport.",
-   "seen": "2026-12-28"
+   "note": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
+   "seen": "2027-01-01"
   },
   "Akeem Davis-Gaither": {
    "note": "Knee; activated from injured reserve ahead of Saturday vs the Bengals.",
@@ -749,8 +749,8 @@
    "seen": "2026-12-30"
   },
   "Brian Branch": {
-   "note": "Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.",
-   "seen": "2026-12-30"
+   "note": "Concussion; ruled out for Sunday in Chicago against the Bears, per the Lions and Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Travis Hunter": {
    "note": "Thumb; listed as questionable but expected to play Saturday against the Commanders, per a source via Ian Rapoport.",
@@ -769,7 +769,7 @@
    "seen": "2026-12-30"
   },
   "CeeDee Lamb": {
-   "note": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
+   "note": "Concussion; officially doubtful for Sunday's game against the Giants, per Adam Schefter. Coach Brian Schottenheimer does not expect him to clear concussion protocol in time.",
    "seen": "2027-01-01"
   },
   "Drake Maye": {
@@ -893,16 +893,16 @@
    "seen": "2026-12-30"
   },
   "DeVonta Smith": {
-   "note": "Calf; did not practice Wednesday, per Underdog NFL.",
-   "seen": "2026-12-30"
+   "note": "Calf; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
   },
   "Trey McBride": {
    "note": "Knee; coach Mike LaFleur said he will practice fully Friday, per Cardschatter via RotoWire.",
    "seen": "2027-01-01"
   },
   "Will Shipley": {
-   "note": "Abdomen; did not practice Wednesday, per Underdog NFL.",
-   "seen": "2026-12-30"
+   "note": "Abdomen; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
   },
   "Rhamondre Stevenson": {
    "note": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
@@ -913,8 +913,8 @@
    "seen": "2026-12-30"
   },
   "Darren Waller": {
-   "note": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
-   "seen": "2026-12-30"
+   "note": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
+   "seen": "2027-01-01"
   },
   "James Pearce Jr.": {
    "note": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
@@ -1014,6 +1014,30 @@
   },
   "Grant Delpit": {
    "note": "Questionable for Sunday against the Colts, per Pro Football Talk.",
+   "seen": "2027-01-01"
+  },
+  "Kerby Joseph": {
+   "note": "Personal; ruled out for Sunday in Chicago against the Bears, per the Lions and Adam Schefter.",
+   "seen": "2027-01-01"
+  },
+  "Jordan Mailata": {
+   "note": "Knee; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
+  },
+  "Quinyon Mitchell": {
+   "note": "Shoulder; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
+  },
+  "Jalen Carter": {
+   "note": "Hand/neck; doubtful for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
+  },
+  "Kenny Moore II": {
+   "note": "Foot; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
+   "seen": "2027-01-01"
+  },
+  "Torricelli Simpkins": {
+   "note": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
    "seen": "2027-01-01"
   }
  }
