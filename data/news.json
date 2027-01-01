@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Jan 1, 4:19 PM ET",
+ "asof": "Fri, Jan 1, 5:10 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -217,7 +217,10 @@
   "Quinyon Mitchell",
   "Kenny Moore II",
   "Damien Lewis",
-  "Torricelli Simpkins"
+  "Torricelli Simpkins",
+  "Christian McCaffrey",
+  "De'Zhaun Stribling",
+  "DeMarcus Lawrence"
  ],
  "flags": {
   "Carson Wentz": "Giants claimed him off waivers from the Vikings, per a source via Adam Schefter. An experienced option behind Jameis Winston, per Ian Rapoport.",
@@ -288,7 +291,7 @@
   "Trey Hendrickson": "Elbow; out for Sunday vs Tampa Bay.",
   "Chris Godwin Jr.": "Shoulder; out for Sunday at Baltimore, per Schefter.",
   "Sam LaPorta": "Signed a four-year, $76M extension with Detroit on Dec 11.",
-  "Tommy DeVito": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
+  "Tommy DeVito": "Chest; questionable against the Broncos, per Mike Kadlick.",
   "Matthew Stafford": "Playing through a UCL sprain in his throwing elbow; hasn't missed a game, but it needs ice and treatment every week, per Rapoport.",
   "Abe Lucas": "Ankle; inactive vs the Giants, per Brady Henderson.",
   "Patrick Mahomes": "Left hamstring; says he doesn't expect to miss time, per Arrowhead Pride and PFT.",
@@ -388,7 +391,7 @@
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
   "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
-  "Taron Johnson": "Concussion; out Sunday vs the Titans.",
+  "Taron Johnson": "Placed on injured reserve by the Raiders, per Adam Schefter.",
   "Mike Washington Jr.": "Concussion; did not practice Wednesday, per Underdog NFL.",
   "Tyler Linderbaum": "Bicep; placed on injured reserve after season-ending surgery, out for the rest of the year.",
   "Ian Thomas": "Head; out Sunday vs the Titans.",
@@ -403,7 +406,7 @@
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
   "Luke Schoonmaker": "High-ankle sprain; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "Geno Smith": "Knee; Jets will list him as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.",
-  "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
+  "J.J. McCarthy": "Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero.",
   "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
   "Daniel Jones": "Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.",
   "Chris Hubbard": "MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.",
@@ -413,11 +416,11 @@
   "Bernhard Raimann": "Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.",
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
   "CeeDee Lamb": "Concussion; officially doubtful for Sunday's game against the Giants, per Adam Schefter. Coach Brian Schottenheimer does not expect him to clear concussion protocol in time.",
-  "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
+  "Drake Maye": "Fibula; out against the Broncos, per Mike Kadlick.",
   "TreVeyon Henderson": "Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.",
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
-  "Mike Evans": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-  "Deebo Samuel": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
+  "Mike Evans": "Achilles; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
+  "Deebo Samuel": "Shoulder; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
   "Tyson Campbell": "Out Sunday against the Colts, per Pro Football Talk.",
   "Spencer Rattler": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
   "Stetson Bennett": "Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.",
@@ -446,10 +449,10 @@
   "DeVonta Smith": "Calf; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
   "Trey McBride": "Knee; coach Mike LaFleur said he will practice fully Friday, per Cardschatter via RotoWire.",
   "Will Shipley": "Abdomen; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
-  "Rhamondre Stevenson": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
-  "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
+  "Rhamondre Stevenson": "Knee; questionable against the Broncos, per Mike Kadlick.",
+  "Zach Charbonnet": "Cleared concussion protocol and cleared to play, per Pro Football Talk.",
   "Darren Waller": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
-  "James Pearce Jr.": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
+  "James Pearce Jr.": "Released by the Falcons; cleared waivers and is now a free agent, per a source via Adam Schefter.",
   "Quan Martin": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Percy Butler": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Za'Darius Smith": "Limited at Thursday's practice due to a knee injury, per Adam Schefter.",
@@ -458,7 +461,7 @@
   "L'Jarius Sneed": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
   "Deane Leonard": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
   "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
-  "Christian McCaffrey": "Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.",
+  "Christian McCaffrey": "Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.",
   "Tank Dell": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
   "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "Kaelon Black": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
@@ -479,9 +482,61 @@
   "Quinyon Mitchell": "Shoulder; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
   "Jalen Carter": "Hand/neck; doubtful for Sunday at the 49ers, per the Eagles via Tim McManus.",
   "Kenny Moore II": "Foot; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
-  "Torricelli Simpkins": "Officially ruled out for Week 17 against Seattle, per Mike Kaye."
+  "Torricelli Simpkins": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
+  "De'Zhaun Stribling": "Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.",
+  "Josh Jobe": "Ruled out, per Pro Football Talk.",
+  "DeMarcus Lawrence": "Ruled out, per Pro Football Talk."
  },
  "items": [
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers officially ruled out RB Christian McCaffrey, WR Mike Evans and WR Deebo Samuel for Sunday's game against the Eagles, per Adam Schefter. Coach Kyle Shanahan calls McCaffrey week-to-week, per Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139118065795162239"
+  },
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers WR De'Zhaun Stribling (ankle) will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.",
+   "src": "Cam Inman via RotoWire, Jan 1",
+   "url": "https://x.com/RotoWireNFL/status/2139118845398773954"
+  },
+  {
+   "team": "NYG",
+   "tag": "Injury",
+   "text": "To make room for Carson Wentz, the Giants placed QB J.J. McCarthy on injured reserve. He's out at least four games, per Tom Pelissero.",
+   "src": "Tom Pelissero, Jan 1",
+   "url": "https://x.com/TomPelissero/status/2139117659820114063"
+  },
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots Friday injury report against the Broncos: QB Drake Maye (fibula) and RB TreVeyon Henderson (illness) are out. QB Tommy DeVito (chest) and RB Rhamondre Stevenson (knee) are questionable, per Mike Kadlick.",
+   "src": "Mike Kadlick, Jan 1",
+   "url": "https://x.com/mikekadlick/status/2139116915310162389"
+  },
+  {
+   "team": "LV",
+   "tag": "Injury",
+   "text": "Raiders placed CB Taron Johnson on injured reserve, per Adam Schefter.",
+   "src": "Adam Schefter, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139115045686530244"
+  },
+  {
+   "team": "ATL",
+   "tag": "Roster",
+   "text": "Former Falcons first-round pick James Pearce Jr. cleared waivers today and is now a free agent, per a source via Adam Schefter.",
+   "src": "Adam Schefter, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139114477060567456"
+  },
+  {
+   "team": "SEA",
+   "tag": "Status",
+   "text": "Seahawks RB Zach Charbonnet has cleared concussion protocol and is cleared to play, but Josh Jobe and DeMarcus Lawrence are ruled out, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1",
+   "url": "https://x.com/ProFootballTalk/status/2139119387789656288"
+  },
   {
    "team": "NYG",
    "tag": "Roster",
@@ -6380,9 +6435,9 @@
    "team": "NE",
    "pos": "QB",
    "game": "2026_17_DEN_NE",
-   "status": "No practice Wednesday",
-   "note": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
-   "src": "Mike Garafolo, Dec 30"
+   "status": "Fibula, out",
+   "note": "Fibula; out against the Broncos, per Mike Kadlick.",
+   "src": "Mike Kadlick, Jan 1"
   },
   {
    "player": "TreVeyon Henderson",
@@ -6398,18 +6453,18 @@
    "team": "SF",
    "pos": "WR",
    "game": "2026_17_PHI_SF",
-   "status": "Achilles, very unlikely",
-   "note": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "src": "Mike Garafolo and ProFootballTalk, Dec 30"
+   "status": "Achilles, out",
+   "note": "Achilles; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
+   "src": "Adam Schefter and Ian Rapoport, Jan 1"
   },
   {
    "player": "Deebo Samuel",
    "team": "SF",
    "pos": "WR",
    "game": "2026_17_PHI_SF",
-   "status": "Shoulder, very unlikely",
-   "note": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-   "src": "Mike Garafolo and ProFootballTalk, Dec 30"
+   "status": "Shoulder, out",
+   "note": "Shoulder; officially ruled out for Sunday's game against the Eagles, per Adam Schefter.",
+   "src": "Adam Schefter and Ian Rapoport, Jan 1"
   },
   {
    "player": "Tyson Campbell",
@@ -6641,27 +6696,27 @@
    "team": "NE",
    "pos": "RB",
    "game": "2026_17_DEN_NE",
-   "status": "Knee, no practice Thursday",
-   "note": "Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.",
-   "src": "ProFootballTalk, Dec 31"
+   "status": "Knee, questionable",
+   "note": "Knee; questionable against the Broncos, per Mike Kadlick.",
+   "src": "Mike Kadlick, Jan 1"
   },
   {
    "player": "Tommy DeVito",
    "team": "NE",
    "pos": "QB",
    "game": "2026_17_DEN_NE",
-   "status": "Chest, limited Wednesday",
-   "note": "Chest; limited participant on Wednesday's practice report, per RotoWire and the Patriots.",
-   "src": "RotoWire, Dec 30"
+   "status": "Chest, questionable",
+   "note": "Chest; questionable against the Broncos, per Mike Kadlick.",
+   "src": "Mike Kadlick, Jan 1"
   },
   {
    "player": "Zach Charbonnet",
    "team": "SEA",
    "pos": "RB",
    "game": "2026_17_SEA_CAR",
-   "status": "Concussion, full practice Wednesday",
-   "note": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
-   "src": "Underdog NFL, Dec 30"
+   "status": "Cleared to play",
+   "note": "Cleared concussion protocol and cleared to play, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
   },
   {
    "player": "Darren Waller",
@@ -6695,9 +6750,9 @@
    "team": "ATL",
    "pos": "EDGE",
    "game": "2026_17_NO_ATL",
-   "status": "Released",
-   "note": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
-   "src": "Adam Schefter, Dec 31"
+   "status": "Free agent",
+   "note": "Released by the Falcons; cleared waivers and is now a free agent, per a source via Adam Schefter.",
+   "src": "Adam Schefter, Jan 1"
   },
   {
    "player": "Za'Darius Smith",
@@ -6803,9 +6858,9 @@
    "team": "SF",
    "pos": "RB",
    "game": "2026_17_PHI_SF",
-   "status": "Kidney issue, expected to miss",
-   "note": "Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.",
-   "src": "Ian Rapoport, Dec 31"
+   "status": "Kidney injury, out, week-to-week",
+   "note": "Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.",
+   "src": "Adam Schefter and Ian Rapoport, Jan 1"
   },
   {
    "player": "Woody Marks",
@@ -7049,6 +7104,51 @@
    "status": "Questionable, expected to play",
    "note": "Listed as questionable, although he and Dave Canales have said he'll play against Seattle, per Joe Person.",
    "src": "Mike Kaye and Joe Person, Jan 1"
+  },
+  {
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "pos": "WR",
+   "game": "2026_17_PHI_SF",
+   "status": "Ankle, not being activated",
+   "note": "Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.",
+   "src": "Cam Inman via RotoWire, Jan 1"
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "pos": "QB",
+   "game": "2026_17_NYG_DAL",
+   "status": "Injured reserve",
+   "note": "Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero.",
+   "src": "Tom Pelissero, Jan 1"
+  },
+  {
+   "player": "Taron Johnson",
+   "team": "LV",
+   "pos": "CB",
+   "game": "2026_17_LV_ARI",
+   "status": "Injured reserve",
+   "note": "Placed on injured reserve by the Raiders, per Adam Schefter.",
+   "src": "Adam Schefter, Jan 1"
+  },
+  {
+   "player": "Josh Jobe",
+   "team": "SEA",
+   "pos": "CB",
+   "game": "2026_17_SEA_CAR",
+   "status": "Out",
+   "note": "Ruled out, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
+  },
+  {
+   "player": "DeMarcus Lawrence",
+   "team": "SEA",
+   "pos": "DE",
+   "game": "2026_17_SEA_CAR",
+   "status": "Out",
+   "note": "Ruled out, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
   }
  ]
 }
