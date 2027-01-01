@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 6:12 PM ET",
+ "asof": "Thu, Dec 31, 7:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -194,7 +194,14 @@
   "Dalton Risner",
   "Percy Butler",
   "Xavier Worthy",
-  "Jonathan Mingo"
+  "Jonathan Mingo",
+  "Aeneas Peebles",
+  "Rayshaun Benny",
+  "Chidobe Awuzie",
+  "Keyon Martin",
+  "Brian Parker II",
+  "Landon Robinson",
+  "Daxton Hill"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -360,9 +367,9 @@
   "Dalton Kincaid": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
   "Dawson Knox": "Did not participate in Thursday's Bills practice, per Around the NFL.",
-  "Shemar Stewart": "Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.",
+  "Shemar Stewart": "Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
-  "Bud Dupree": "Signed to the Bengals practice squad.",
+  "Bud Dupree": "Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.",
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
   "Drew Allar": "Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.",
   "Maliek Collins": "Achilles; severity unknown, per Todd Monken.",
@@ -440,11 +447,28 @@
   "L'Jarius Sneed": "Questionable for Saturday night at the Chargers, per Ian Rapoport.",
   "Deane Leonard": "Questionable for Saturday night against the Chiefs, per Ian Rapoport.",
   "Daiyan Henley": "Out for Saturday night against the Chiefs, per Ian Rapoport.",
-  "Christian McCaffrey": "Did not practice Thursday because of what the 49ers called a kidney issue, per Ian Rapoport.",
+  "Christian McCaffrey": "Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.",
   "Tank Dell": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
-  "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk."
+  "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
+  "Kaelon Black": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
+  "Daxton Hill": "Inactive for Thursday night against the Ravens, per NFL.com.",
+  "Chidobe Awuzie": "Inactive for Thursday night at Cincinnati, per NFL.com."
  },
  "items": [
+  {
+   "team": "SF",
+   "tag": "Injury",
+   "text": "49ers RB Christian McCaffrey, who missed practice Thursday with a kidney issue, is expected to miss this week's game against the Eagles, per Ian Rapoport's sources. Tests are ongoing. Rookie Kaelon Black becomes San Francisco's lead running back this week.",
+   "src": "Ian Rapoport, Dec 31",
+   "url": "https://x.com/RapSheet/status/2138776952773218529"
+  },
+  {
+   "team": "CIN",
+   "tag": "Inactive",
+   "text": "Thursday night inactives for Ravens at Bengals: Baltimore's Ronnie Stanley, Aeneas Peebles, Rayshaun Benny, Chidobe Awuzie, Marlon Humphrey, Keyon Martin and Kyle Hamilton; Cincinnati's Brian Parker II, Dalton Risner, Landon Robinson, Cedric Johnson, Shemar Stewart, Swayze Bozeman and Daxton Hill, per NFL.com. Bud Dupree is active for his Bengals debut, per ProFootballTalk.",
+   "src": "NFL.com and ProFootballTalk, Dec 31",
+   "url": "https://x.com/AroundTheNFL/status/2138785710266364158"
+  },
   {
    "team": "SF",
    "tag": "Injury",
@@ -6471,8 +6495,8 @@
    "team": "SF",
    "pos": "RB",
    "game": "2026_17_PHI_SF",
-   "status": "Kidney issue, no practice Thursday",
-   "note": "Did not practice Thursday because of what the 49ers called a kidney issue, per Ian Rapoport.",
+   "status": "Kidney issue, expected to miss",
+   "note": "Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.",
    "src": "Ian Rapoport, Dec 31"
   },
   {
@@ -6519,6 +6543,51 @@
    "status": "Season-ending IR",
    "note": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
    "src": "ProFootballTalk, Dec 31"
+  },
+  {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "pos": "RB",
+   "game": "2026_17_PHI_SF",
+   "status": "Lead running back this week",
+   "note": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
+   "src": "Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Daxton Hill",
+   "team": "CIN",
+   "pos": "CB",
+   "game": "2026_17_BAL_CIN",
+   "status": "Inactive",
+   "note": "Inactive for Thursday night against the Ravens, per NFL.com.",
+   "src": "NFL.com, Dec 31"
+  },
+  {
+   "player": "Shemar Stewart",
+   "team": "CIN",
+   "pos": "DE",
+   "game": "2026_17_BAL_CIN",
+   "status": "Knee, inactive",
+   "note": "Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.",
+   "src": "NFL.com and Ian Rapoport, Dec 31"
+  },
+  {
+   "player": "Bud Dupree",
+   "team": "CIN",
+   "pos": "DE",
+   "game": "2026_17_BAL_CIN",
+   "status": "Active",
+   "note": "Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.",
+   "src": "ProFootballTalk, Dec 31"
+  },
+  {
+   "player": "Chidobe Awuzie",
+   "team": "BAL",
+   "pos": "CB",
+   "game": "2026_17_BAL_CIN",
+   "status": "Inactive",
+   "note": "Inactive for Thursday night at Cincinnati, per NFL.com.",
+   "src": "NFL.com, Dec 31"
   }
  ]
 }
