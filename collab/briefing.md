@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Jan 1, 12:17 PM ET)
+# Model briefing (updated Fri, Jan 1, 1:17 PM ET)
 
 - Picking winners this season: 169-70. Betting favorites on the same games: 164-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -8,7 +8,7 @@
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.1 | -6.5 | 45.6 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 43.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 44.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.8 | 44.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.8 | +3.5 | 44.0 | 40.5 |
@@ -77,7 +77,7 @@
 - Jayden Daniels: Left elbow/right finger; full participant Wednesday.
 - Michael Penix Jr.: Placed on injured reserve Dec 9 (left throwing shoulder); out at least four weeks and likely for the season. Andy Dalton starts. The Falcons haven't decided on his future and all QB options are on the table, per Tom Pelissero.
 - Penei Sewell: MCL; improving, but timeline not set in stone, and January surgery if he has not progressed enough.
-- Jahmyr Gibbs: Did not practice Thursday due to an ankle injury, per Adam Schefter. The belief is the injury has him day-to-day, not worse, per Ian Rapoport.
+- Jahmyr Gibbs: Ankle; coach Dan Campbell said he is "good to go," per DetroitOnLion via RotoWire.
 - Carson Schwesinger: Broken tibia and fibula; out for the season, surgery tonight, per Schefter.
 - Malik Mustapha: Broken forearm; surgery, out 4-6 weeks, on track for a playoff return (Lombardi/Sleeper 49ers, Dec 7)
 - Caleb Williams: Right middle finger ligament; 4-6 week timeline but no limits, plays with tape or a splint, per Underdog NFL.
@@ -188,7 +188,7 @@
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - Zach Durfee: Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
-- DJ Moore: Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.
+- DJ Moore: Knee; not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
 - Dalton Kincaid: Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
@@ -204,8 +204,8 @@
 - Ian Thomas: Head; out Sunday vs the Titans.
 - Jeremiah Trotter Jr.: Torn ACL in Thursday's loss to the Texans, per Mike Garafolo.
 - Josiah Trotter: Torn ACL in Sunday's win at Atlanta; out for the rest of the season and placed on injured reserve, per Adam Schefter.
-- Bijan Robinson: Knee; full participant in Thursday's practice, per Adam Schefter.
-- Drake London: Concussion; full participant in Thursday's practice, upgraded from limited Wednesday, per Adam Schefter.
+- Bijan Robinson: Knee; no injury designation for Week 17, per the Falcons via RotoWire.
+- Drake London: Concussion; no injury designation for Week 17, per the Falcons via RotoWire.
 - Davante Adams: Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.
 - Tyler Shough: Shoulder; being placed on season-ending injured reserve, per Adam Schefter.
 - Anthony Richardson: Named by Shane Steichen as the Colts starting QB for the rest of the season.
@@ -218,7 +218,7 @@
 - Daniel Jones: Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.
 - Chris Hubbard: MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.
 - Brian Branch: Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.
-- Travis Hunter: Thumb; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
+- Travis Hunter: Thumb; listed as questionable but expected to play Saturday against the Commanders, per a source via Ian Rapoport.
 - Antoine Winfield Jr.: Placed on injured reserve, per Adam Schefter.
 - Bernhard Raimann: Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
@@ -231,14 +231,14 @@
 - Tyson Campbell: Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.
 - Spencer Rattler: Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.
 - Stetson Bennett: Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.
-- Carnell Tate: Did not practice Wednesday, per Adam Schefter.
+- Carnell Tate: Will not play Sunday against the Steelers; Titans still hope to get him back for the regular-season finale, per Adam Schefter.
 - Deonte Banks: Concussion; returned to practice Wednesday, per Jordan Raanan.
 - Paulson Adebo: Shoulder; remained out of Wednesday's practice, per Jordan Raanan.
 - Darnell Mooney: Knee; practiced Wednesday after missing Monday's game, per Jordan Raanan.
 - Jon Gaines II: Placed on injured reserve Wednesday, per ProFootballTalk.
 - Cam Skattebo: John Harbaugh says he is the Giants' starting running back and they plan on leaning on him a ton, per Jordan Raanan.
 - Xavier Worthy: Ruled out for Saturday night at the Chargers, per Ian Rapoport.
-- Kyle Pitts: Limited at Wednesday's Falcons practice, per Around the NFL.
+- Kyle Pitts: Foot; no injury designation for Week 17, per Tori McElhaney via RotoWire.
 - Bucky Irving: Did not practice again Wednesday, per Around the NFL.
 - Brian Thomas Jr.: Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Treylon Burks: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
@@ -254,7 +254,7 @@
 - Michael Mayer: Placed on injured reserve by the Raiders, per Aaron Wilson.
 - Tim Keenan: Designated for return by the Raiders, per Aaron Wilson.
 - DeVonta Smith: Calf; did not practice Wednesday, per Underdog NFL.
-- Trey McBride: Knee; limited in practice Wednesday, per Underdog NFL.
+- Trey McBride: Knee; coach Mike LaFleur said he will practice fully Friday, per Cardschatter via RotoWire.
 - Will Shipley: Abdomen; did not practice Wednesday, per Underdog NFL.
 - Rhamondre Stevenson: Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk.
 - Zach Charbonnet: Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.
@@ -280,18 +280,18 @@
 
 ## Recent headlines
 
+- TEN: Titans WR Carnell Tate will not play Sunday against the Steelers. Tennessee still hopes to get him back for the regular-season finale, per Adam Schefter. (Adam Schefter, Jan 1)
+- JAX: Jaguars CB/WR Travis Hunter, who missed last week's game with a thumb injury, is expected to play Saturday against the Commanders despite being listed as questionable, per a source via Ian Rapoport. (Ian Rapoport, Jan 1)
+- DET: Lions coach Dan Campbell said RB Jahmyr Gibbs (ankle) is "good to go," per DetroitOnLion via RotoWire. (DetroitOnLion via RotoWire, Jan 1)
+- ATL: Falcons WR Drake London (concussion) and RB Bijan Robinson (knee) have no injury designation for Week 17, per the Falcons via RotoWire. TE Kyle Pitts (foot) also has no injury designation, per Tori McElhaney via RotoWire. (RotoWire, Jan 1)
+- ARI: Cardinals coach Mike LaFleur said TE Trey McBride (knee) will practice fully Friday, per Cardschatter via RotoWire. (Cardschatter via RotoWire, Jan 1)
+- BUF: Bills WR DJ Moore (knee) was not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire. (Joe Buscaglia via RotoWire, Jan 1)
 - DAL: Cowboys coach Brian Schottenheimer told reporters he does not expect WR CeeDee Lamb to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter. (Adam Schefter, Jan 1)
 - NYJ: Jets will list QB Geno Smith (knee) as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk. (ProFootballTalk, Jan 1)
 - CHI: Bears TE Sam Roush is headed to injured reserve with a lacerated kidney and will miss the next four games, per Ben Johnson via Mike Garafolo. Roush played through the injury on Christmas Day and went to the hospital afterward. (Mike Garafolo, Jan 1)
 - JAX: Jaguars WR Brian Thomas Jr. (hamstring), OL Wyatt Milum (ankle) and DE Zach Durfee (oblique) are out for Saturday against the Commanders. S Jessie Bates (concussion), CB Travis Hunter (thumb), RB LeQuint Allen (shoulder) and LB Ventrell Miller (knee) are questionable, per Michael DiRocco and the Jaguars' final injury report. (Michael DiRocco and Jacksonville Jaguars, Dec 31)
 - SF: 49ers RB Christian McCaffrey, who missed practice Thursday with a kidney issue, is expected to miss this week's game against the Eagles, per Ian Rapoport's sources. Tests are ongoing. Rookie Kaelon Black becomes San Francisco's lead running back this week. (Ian Rapoport, Dec 31)
 - CIN: Thursday night inactives for Ravens at Bengals: Baltimore's Ronnie Stanley, Aeneas Peebles, Rayshaun Benny, Chidobe Awuzie, Marlon Humphrey, Keyon Martin and Kyle Hamilton; Cincinnati's Brian Parker II, Dalton Risner, Landon Robinson, Cedric Johnson, Shemar Stewart, Swayze Bozeman and Daxton Hill, per NFL.com. Bud Dupree is active for his Bengals debut, per ProFootballTalk. (NFL.com and ProFootballTalk, Dec 31)
-- SF: 49ers RB Christian McCaffrey did not practice Thursday because of what the team called a kidney issue, per Ian Rapoport. (Ian Rapoport, Dec 31)
-- DET: Lions RB Jahmyr Gibbs is believed to be day-to-day with his ankle injury, not worse, per Ian Rapoport. He did not practice Thursday. (Ian Rapoport, Dec 31)
-- HOU: Texans RB Woody Marks (ankle) did not practice Thursday, per Underdog NFL. (Underdog NFL, Dec 31)
-- HOU: Texans WR Tank Dell (abdomen) did not practice Thursday, per Underdog NFL. (Underdog NFL, Dec 31)
-- DAL: Cowboys placed CB Shavon Revel Jr., TE Luke Schoonmaker and WR Jonathan Mingo on season-ending injured reserve on Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 31)
-- NE: Patriots RB Rhamondre Stevenson (knee) did not practice Thursday after being limited Wednesday, per ProFootballTalk. (ProFootballTalk, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.

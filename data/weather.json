@@ -1,7 +1,25 @@
 {
- "asof": "Fri, Jan 1, 12:19 PM ET",
+ "asof": "Fri, Jan 1, 1:19 PM ET",
  "source": "Open-Meteo (open-meteo.com), CC BY 4.0",
- "errors": [],
+ "errors": [
+  "35.23,-80.85: HTTPError HTTP Error 429: Too Many Requests",
+  "41.51,-81.7: HTTPError HTTP Error 429: Too Many Requests",
+  "30.32,-81.64: HTTPError HTTP Error 429: Too Many Requests",
+  "25.96,-80.24: HTTPError HTTP Error 429: Too Many Requests",
+  "42.09,-71.26: HTTPError HTTP Error 429: Too Many Requests",
+  "40.81,-74.07: HTTPError HTTP Error 429: Too Many Requests",
+  "27.98,-82.5: HTTPError HTTP Error 429: Too Many Requests",
+  "36.17,-86.77: HTTPError HTTP Error 429: Too Many Requests",
+  "41.86,-87.62: HTTPError HTTP Error 429: Too Many Requests",
+  "37.4,-121.97: HTTPError HTTP Error 429: Too Many Requests",
+  "44.5,-88.06: HTTPError HTTP Error 429: Too Many Requests",
+  "39.28,-76.62: HTTPError HTTP Error 429: Too Many Requests",
+  "42.77,-78.79: HTTPError HTTP Error 429: Too Many Requests",
+  "39.1,-84.52: HTTPError HTTP Error 429: Too Many Requests",
+  "39.74,-105.02: HTTPError HTTP Error 429: Too Many Requests",
+  "39.05,-94.48: HTTPError HTTP Error 429: Too Many Requests",
+  "38.91,-76.86: HTTPError HTTP Error 429: Too Many Requests"
+ ],
  "roofs": {
   "2026_17_NO_ATL": "closed",
   "2026_17_NYG_DAL": "closed",
