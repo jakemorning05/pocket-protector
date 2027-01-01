@@ -370,7 +370,6 @@
   "Dalton Kincaid": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
   "Dawson Knox": "Did not participate in Thursday's Bills practice, per Around the NFL.",
-  "Shemar Stewart": "Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
   "Bud Dupree": "Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.",
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
@@ -403,9 +402,6 @@
   "CeeDee Lamb": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
   "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
   "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
-  "Kyle Hamilton": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
-  "Marlon Humphrey": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
-  "Ronnie Stanley": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
   "Mike Evans": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
   "Deebo Samuel": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
@@ -441,7 +437,6 @@
   "Zach Charbonnet": "Concussion; fully practiced Wednesday. Earlier, Mike Macdonald said he was hopeful Charbonnet could play in Week 17, per Underdog NFL.",
   "Darren Waller": "Knee; returned to practice Wednesday on a limited basis after missing the previous two weeks, per the Panthers.",
   "James Pearce Jr.": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
-  "Dalton Risner": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
   "Quan Martin": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Percy Butler": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Za'Darius Smith": "Limited at Thursday's practice due to a knee injury, per Adam Schefter.",
@@ -454,8 +449,6 @@
   "Tank Dell": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
   "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "Kaelon Black": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
-  "Daxton Hill": "Inactive for Thursday night against the Ravens, per NFL.com.",
-  "Chidobe Awuzie": "Inactive for Thursday night at Cincinnati, per NFL.com.",
   "Wyatt Milum": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Jessie Bates": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "LeQuint Allen": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
@@ -5990,6 +5983,38 @@
    "snap": 1.0
   },
   {
+   "team": "JAX",
+   "name": "Travis Hunter",
+   "pos": "CB",
+   "status": "Questionable",
+   "injury": "Thumb",
+   "snap": 0.99
+  },
+  {
+   "team": "JAX",
+   "name": "Jessie Bates",
+   "pos": "S",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "snap": 0.86
+  },
+  {
+   "team": "JAX",
+   "name": "Ventrell Miller",
+   "pos": "LB",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.82
+  },
+  {
+   "team": "JAX",
+   "name": "Brian Thomas Jr.",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Hamstring",
+   "snap": 0.54
+  },
+  {
    "team": "KC",
    "name": "Tyquan Thornton",
    "pos": "WR",
@@ -5998,12 +6023,36 @@
    "snap": 0.63
   },
   {
+   "team": "KC",
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Shoulder",
+   "snap": 0.54
+  },
+  {
    "team": "LA",
    "name": "Puka Nacua",
    "pos": "WR",
    "status": "Out",
    "injury": "Likely IR (late news)",
    "snap": 0.96
+  },
+  {
+   "team": "LAC",
+   "name": "Daiyan Henley",
+   "pos": "LB",
+   "status": "Out",
+   "injury": "Knee",
+   "snap": 0.82
+  },
+  {
+   "team": "LAC",
+   "name": "Tre Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Back",
+   "snap": 0.64
   },
   {
    "team": "MIA",
@@ -6036,6 +6085,46 @@
    "status": "Out",
    "injury": "Out for the season (late news)",
    "snap": 0.5
+  },
+  {
+   "team": "WAS",
+   "name": "Lucas Patrick",
+   "pos": "C",
+   "status": "Questionable",
+   "injury": "Elbow",
+   "snap": 1.0
+  },
+  {
+   "team": "WAS",
+   "name": "Brandon Coleman",
+   "pos": "T",
+   "status": "Questionable",
+   "injury": "Knee",
+   "snap": 0.97
+  },
+  {
+   "team": "WAS",
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "status": "Out",
+   "injury": "Quadricep",
+   "snap": 0.8
+  },
+  {
+   "team": "WAS",
+   "name": "Charles Omenihu",
+   "pos": "DE",
+   "status": "Questionable",
+   "injury": "Calf",
+   "snap": 0.65
+  },
+  {
+   "team": "WAS",
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "status": "Questionable",
+   "injury": "Illness",
+   "snap": 0.61
   }
  ],
  "injury_week": 17,
@@ -6102,15 +6191,6 @@
    "status": "No practice Wednesday",
    "note": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
    "src": "Mike Garafolo, Dec 30"
-  },
-  {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "pos": "RB",
-   "game": "2026_17_BAL_CIN",
-   "status": "Good to go",
-   "note": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 30"
   },
   {
    "player": "Mike Evans",
@@ -6419,15 +6499,6 @@
    "src": "Adam Schefter, Dec 31"
   },
   {
-   "player": "Dalton Risner",
-   "team": "CIN",
-   "pos": "G",
-   "game": "2026_17_BAL_CIN",
-   "status": "Knee, out tonight",
-   "note": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
-   "src": "Ian Rapoport, Dec 31"
-  },
-  {
    "player": "Za'Darius Smith",
    "team": "ATL",
    "pos": "EDGE",
@@ -6588,42 +6659,6 @@
    "status": "Lead running back this week",
    "note": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
    "src": "Ian Rapoport, Dec 31"
-  },
-  {
-   "player": "Daxton Hill",
-   "team": "CIN",
-   "pos": "CB",
-   "game": "2026_17_BAL_CIN",
-   "status": "Inactive",
-   "note": "Inactive for Thursday night against the Ravens, per NFL.com.",
-   "src": "NFL.com, Dec 31"
-  },
-  {
-   "player": "Shemar Stewart",
-   "team": "CIN",
-   "pos": "DE",
-   "game": "2026_17_BAL_CIN",
-   "status": "Knee, inactive",
-   "note": "Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.",
-   "src": "NFL.com and Ian Rapoport, Dec 31"
-  },
-  {
-   "player": "Bud Dupree",
-   "team": "CIN",
-   "pos": "DE",
-   "game": "2026_17_BAL_CIN",
-   "status": "Active",
-   "note": "Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.",
-   "src": "ProFootballTalk, Dec 31"
-  },
-  {
-   "player": "Chidobe Awuzie",
-   "team": "BAL",
-   "pos": "CB",
-   "game": "2026_17_BAL_CIN",
-   "status": "Inactive",
-   "note": "Inactive for Thursday night at Cincinnati, per NFL.com.",
-   "src": "NFL.com, Dec 31"
   },
   {
    "player": "Wyatt Milum",

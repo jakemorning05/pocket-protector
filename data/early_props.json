@@ -1,54 +1,7 @@
 {
  "week": 17,
- "asof": "Thu, Dec 31, 8:52 PM ET",
+ "asof": "Fri, Jan 1, 12:20 PM ET",
  "games": [
-  {
-   "id": "2026_17_BAL_CIN",
-   "a": "BAL",
-   "h": "CIN",
-   "day": "2026-12-31",
-   "time": "20:15",
-   "leans": [
-    {
-     "player": "Jacoby Brissett",
-     "team": "BAL",
-     "pos": "QB",
-     "stat": "pass_yds",
-     "line": 261.5,
-     "proj": 222.8,
-     "p_over": 0.305,
-     "conf": 0.597,
-     "side": "Under",
-     "games": 14
-    },
-    {
-     "player": "Chase Brown",
-     "team": "CIN",
-     "pos": "RB",
-     "stat": "rush_yds",
-     "line": 49.5,
-     "proj": 40.5,
-     "p_over": 0.355,
-     "conf": 0.573,
-     "side": "Under",
-     "games": 14
-    }
-   ],
-   "td": [
-    {
-     "player": "Derrick Henry",
-     "team": "BAL",
-     "pos": "RB",
-     "p": 0.567
-    },
-    {
-     "player": "Ja'Marr Chase",
-     "team": "CIN",
-     "pos": "WR",
-     "p": 0.465
-    }
-   ]
-  },
   {
    "id": "2026_17_WAS_JAX",
    "a": "WAS",
@@ -63,8 +16,8 @@
      "stat": "rush_yds",
      "line": 70.5,
      "proj": 60.2,
-     "p_over": 0.371,
-     "conf": 0.565,
+     "p_over": 0.368,
+     "conf": 0.566,
      "side": "Under",
      "games": 13
     },
@@ -131,8 +84,8 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 96.5,
-     "proj": 88.4,
-     "p_over": 0.349,
+     "proj": 88.3,
+     "p_over": 0.347,
      "conf": 0.576,
      "side": "Under",
      "games": 15
@@ -144,8 +97,8 @@
      "stat": "rec_yds",
      "line": 70.5,
      "proj": 66.6,
-     "p_over": 0.382,
-     "conf": 0.559,
+     "p_over": 0.38,
+     "conf": 0.56,
      "side": "Under",
      "games": 13
     }
@@ -178,9 +131,9 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 83.5,
-     "proj": 71.0,
-     "p_over": 0.325,
-     "conf": 0.588,
+     "proj": 70.9,
+     "p_over": 0.327,
+     "conf": 0.587,
      "side": "Under",
      "games": 15
     },
@@ -225,7 +178,7 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 26.5,
-     "proj": 45.2,
+     "proj": 45.1,
      "p_over": 0.65,
      "conf": 0.575,
      "side": "Over",
@@ -272,9 +225,9 @@
      "pos": "WR",
      "stat": "rec_yds",
      "line": 58.5,
-     "proj": 48.4,
-     "p_over": 0.34,
-     "conf": 0.58,
+     "proj": 48.3,
+     "p_over": 0.337,
+     "conf": 0.582,
      "side": "Under",
      "games": 7
     },
@@ -296,7 +249,7 @@
      "player": "Justin Jefferson",
      "team": "MIN",
      "pos": "WR",
-     "p": 0.38
+     "p": 0.381
     },
     {
      "player": "Braelon Allen",
@@ -332,8 +285,8 @@
      "stat": "pass_yds",
      "line": 173.5,
      "proj": 201.9,
-     "p_over": 0.692,
-     "conf": 0.596,
+     "p_over": 0.693,
+     "conf": 0.597,
      "side": "Over",
      "games": 12
     },
@@ -344,8 +297,8 @@
      "stat": "rec_yds",
      "line": 54.5,
      "proj": 45.3,
-     "p_over": 0.339,
-     "conf": 0.581,
+     "p_over": 0.336,
+     "conf": 0.582,
      "side": "Under",
      "games": 13
     }
@@ -378,9 +331,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 182.5,
-     "proj": 227.1,
-     "p_over": 0.713,
-     "conf": 0.606,
+     "proj": 227.0,
+     "p_over": 0.714,
+     "conf": 0.607,
      "side": "Over",
      "games": 11
     },
@@ -390,9 +343,9 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 279.5,
-     "proj": 256.1,
-     "p_over": 0.34,
-     "conf": 0.58,
+     "proj": 256.0,
+     "p_over": 0.338,
+     "conf": 0.581,
      "side": "Under",
      "games": 15
     },
@@ -403,8 +356,8 @@
      "stat": "rec_yds",
      "line": 25.5,
      "proj": 40.2,
-     "p_over": 0.63,
-     "conf": 0.565,
+     "p_over": 0.628,
+     "conf": 0.564,
      "side": "Over",
      "games": 15
     }
@@ -414,13 +367,13 @@
      "player": "Javonte Williams",
      "team": "DAL",
      "pos": "RB",
-     "p": 0.604
+     "p": 0.603
     },
     {
-     "player": "CeeDee Lamb",
-     "team": "DAL",
-     "pos": "WR",
-     "p": 0.467
+     "player": "Isaiah Likely",
+     "team": "NYG",
+     "pos": "TE",
+     "p": 0.463
     }
    ]
   },
@@ -437,7 +390,7 @@
      "pos": "TE",
      "stat": "rec_yds",
      "line": 33.5,
-     "proj": 24.2,
+     "proj": 24.1,
      "p_over": 0.305,
      "conf": 0.597,
      "side": "Under",
@@ -543,7 +496,7 @@
      "pos": "TE",
      "stat": "rec_yds",
      "line": 92.5,
-     "proj": 85.3,
+     "proj": 85.2,
      "p_over": 0.3,
      "conf": 0.6,
      "side": "Under",
@@ -567,7 +520,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 42.5,
-     "proj": 59.7,
+     "proj": 59.6,
      "p_over": 0.664,
      "conf": 0.582,
      "side": "Over",
@@ -615,7 +568,7 @@
      "stat": "rec_yds",
      "line": 60.5,
      "proj": 55.1,
-     "p_over": 0.389,
+     "p_over": 0.388,
      "conf": 0.556,
      "side": "Under",
      "games": 15
@@ -626,7 +579,7 @@
      "pos": "QB",
      "stat": "pass_yds",
      "line": 275.5,
-     "proj": 266.6,
+     "proj": 266.5,
      "p_over": 0.397,
      "conf": 0.551,
      "side": "Under",
@@ -644,7 +597,7 @@
      "player": "Jameson Williams",
      "team": "DET",
      "pos": "WR",
-     "p": 0.374
+     "p": 0.375
     }
    ]
   },
@@ -661,7 +614,7 @@
      "pos": "TE",
      "stat": "rec_yds",
      "line": 58.5,
-     "proj": 52.2,
+     "proj": 52.1,
      "p_over": 0.376,
      "conf": 0.562,
      "side": "Under",
@@ -697,7 +650,7 @@
      "stat": "rec_yds",
      "line": 47.5,
      "proj": 72.7,
-     "p_over": 0.674,
+     "p_over": 0.675,
      "conf": 0.587,
      "side": "Over",
      "games": 11
@@ -720,7 +673,7 @@
      "pos": "RB",
      "stat": "rush_yds",
      "line": 41.5,
-     "proj": 51.4,
+     "proj": 51.3,
      "p_over": 0.616,
      "conf": 0.558,
      "side": "Over",
@@ -756,8 +709,8 @@
      "stat": "rec_yds",
      "line": 79.5,
      "proj": 77.2,
-     "p_over": 0.348,
-     "conf": 0.576,
+     "p_over": 0.349,
+     "conf": 0.575,
      "side": "Under",
      "games": 15
     },

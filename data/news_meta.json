@@ -652,10 +652,6 @@
    "note": "Did not participate in Thursday's Bills practice, per Around the NFL.",
    "seen": "2026-12-31"
   },
-  "Shemar Stewart": {
-   "note": "Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.",
-   "seen": "2026-12-31"
-  },
   "Jeremiyah Love": {
    "note": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
    "seen": "2026-12-27"
@@ -733,8 +729,8 @@
    "seen": "2026-12-31"
   },
   "Geno Smith": {
-   "note": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
-   "seen": "2026-12-31"
+   "note": "Knee; Jets will list him as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.",
+   "seen": "2027-01-01"
   },
   "J.J. McCarthy": {
    "note": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
@@ -773,8 +769,8 @@
    "seen": "2026-12-30"
   },
   "CeeDee Lamb": {
-   "note": "Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
-   "seen": "2026-12-31"
+   "note": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Drake Maye": {
    "note": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
@@ -782,18 +778,6 @@
   },
   "TreVeyon Henderson": {
    "note": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
-   "seen": "2026-12-30"
-  },
-  "Kyle Hamilton": {
-   "note": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
-   "seen": "2026-12-30"
-  },
-  "Marlon Humphrey": {
-   "note": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
-   "seen": "2026-12-30"
-  },
-  "Ronnie Stanley": {
-   "note": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
    "seen": "2026-12-30"
   },
   "Chase Brown": {
@@ -936,10 +920,6 @@
    "note": "Released by the Falcons on Dec 31 after fighting Za'Darius Smith on the field and in the locker room, per the Falcons and Adam Schefter.",
    "seen": "2026-12-31"
   },
-  "Dalton Risner": {
-   "note": "Spent Wednesday night in the hospital undergoing a knee procedure to clean out an infection, per his wife via Ian Rapoport. Ruled out for Thursday night against the Ravens.",
-   "seen": "2026-12-31"
-  },
   "Quan Martin": {
    "note": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
    "seen": "2026-12-31"
@@ -988,14 +968,6 @@
    "note": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
    "seen": "2026-12-31"
   },
-  "Daxton Hill": {
-   "note": "Inactive for Thursday night against the Ravens, per NFL.com.",
-   "seen": "2026-12-31"
-  },
-  "Chidobe Awuzie": {
-   "note": "Inactive for Thursday night at Cincinnati, per NFL.com.",
-   "seen": "2026-12-31"
-  },
   "Wyatt Milum": {
    "note": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
    "seen": "2026-12-31"
@@ -1011,6 +983,10 @@
   "Ventrell Miller": {
    "note": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
    "seen": "2026-12-31"
+  },
+  "Sam Roush": {
+   "note": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo.",
+   "seen": "2027-01-01"
   }
  }
 }

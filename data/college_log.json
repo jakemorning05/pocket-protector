@@ -2967,7 +2967,11 @@
   "p": 0.554,
   "pick": "Nebraska",
   "line": 2.5,
-  "logged": "Mon Dec 28, 2:12 AM ET"
+  "logged": "Mon Dec 28, 2:12 AM ET",
+  "as": 18,
+  "hs": 22,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874396,
@@ -2979,7 +2983,11 @@
   "p": 0.613,
   "pick": "UCLA",
   "line": -6.5,
-  "logged": "Mon Dec 28, 2:12 AM ET"
+  "logged": "Mon Dec 28, 2:12 AM ET",
+  "as": 0,
+  "hs": 30,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874430,
@@ -2991,7 +2999,11 @@
   "p": 0.545,
   "pick": "Ole Miss",
   "line": 1.5,
-  "logged": "Mon Dec 28, 12:08 PM ET"
+  "logged": "Mon Dec 28, 12:08 PM ET",
+  "as": 24,
+  "hs": 35,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874431,
@@ -3003,7 +3015,11 @@
   "p": 0.559,
   "pick": "Missouri",
   "line": -3.0,
-  "logged": "Mon Dec 28, 12:08 PM ET"
+  "logged": "Mon Dec 28, 12:08 PM ET",
+  "as": 28,
+  "hs": 31,
+  "result": "win",
+  "ats": "push"
  },
  {
   "id": 401874320,
