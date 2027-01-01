@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 6:12 PM ET)
+# Model briefing (updated Thu, Dec 31, 7:17 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,21 +7,21 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 83% | +7.9 | -10.5 | 49.4 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.5 | 43.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 49.5 | 51.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.7 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.2 | 43.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.4 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.1 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +3.5 | 39.4 | 38.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 10% | -14.6 | +16.5 | 48.5 | 44.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.0 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +3.5 | 39.7 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 45% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 63% | 60% | +4.4 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 32% | -4.5 | +4.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -6.0 | 51.4 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 91% | +14.7 | -16.5 | 42.2 | 40.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 38.7 | 38.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.5 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 90% | +14.7 | -15.5 | 43.3 | 39.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 39.0 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 40.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
@@ -194,9 +194,9 @@
 - Dalton Kincaid: Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
 - Dawson Knox: Did not participate in Thursday's Bills practice, per Around the NFL.
-- Shemar Stewart: Knee; week-to-week after leaving Saturday's game. Will miss Thursday night, no surgery, hope is he is back for the playoffs.
+- Shemar Stewart: Knee; inactive for Thursday night against the Ravens, per NFL.com. Previously considered week-to-week, with no surgery needed and hope of returning for the playoffs, per Ian Rapoport.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
-- Bud Dupree: Signed to the Bengals practice squad.
+- Bud Dupree: Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.
 - Kaimon Rucker: Being evaluated for a concussion Sunday vs the Browns.
 - Drew Allar: Will start next week at Tennessee, per Mike McCarthy. Fourth Steelers QB to start this season.
 - Maliek Collins: Achilles; severity unknown, per Todd Monken.
@@ -274,12 +274,17 @@
 - L'Jarius Sneed: Questionable for Saturday night at the Chargers, per Ian Rapoport.
 - Deane Leonard: Questionable for Saturday night against the Chiefs, per Ian Rapoport.
 - Daiyan Henley: Out for Saturday night against the Chiefs, per Ian Rapoport.
-- Christian McCaffrey: Did not practice Thursday because of what the 49ers called a kidney issue, per Ian Rapoport.
+- Christian McCaffrey: Expected to miss this week's game against the Eagles with a kidney issue, per Ian Rapoport's sources. Tests are ongoing.
 - Tank Dell: Did not practice Thursday due to an abdomen injury, per Underdog NFL.
 - Jonathan Mingo: Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.
+- Kaelon Black: Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.
+- Daxton Hill: Inactive for Thursday night against the Ravens, per NFL.com.
+- Chidobe Awuzie: Inactive for Thursday night at Cincinnati, per NFL.com.
 
 ## Recent headlines
 
+- SF: 49ers RB Christian McCaffrey, who missed practice Thursday with a kidney issue, is expected to miss this week's game against the Eagles, per Ian Rapoport's sources. Tests are ongoing. Rookie Kaelon Black becomes San Francisco's lead running back this week. (Ian Rapoport, Dec 31)
+- CIN: Thursday night inactives for Ravens at Bengals: Baltimore's Ronnie Stanley, Aeneas Peebles, Rayshaun Benny, Chidobe Awuzie, Marlon Humphrey, Keyon Martin and Kyle Hamilton; Cincinnati's Brian Parker II, Dalton Risner, Landon Robinson, Cedric Johnson, Shemar Stewart, Swayze Bozeman and Daxton Hill, per NFL.com. Bud Dupree is active for his Bengals debut, per ProFootballTalk. (NFL.com and ProFootballTalk, Dec 31)
 - SF: 49ers RB Christian McCaffrey did not practice Thursday because of what the team called a kidney issue, per Ian Rapoport. (Ian Rapoport, Dec 31)
 - DET: Lions RB Jahmyr Gibbs is believed to be day-to-day with his ankle injury, not worse, per Ian Rapoport. He did not practice Thursday. (Ian Rapoport, Dec 31)
 - HOU: Texans RB Woody Marks (ankle) did not practice Thursday, per Underdog NFL. (Underdog NFL, Dec 31)
@@ -290,8 +295,6 @@
 - GB: Packers RB Josh Jacobs (quadriceps) was listed as an estimated did-not-participate at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers. (Rob Demovsky, Dec 31)
 - DAL: Cowboys WR CeeDee Lamb did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 31)
 - BUF: WR DJ Moore, TE Dalton Kincaid and TE Dawson Knox were among the Bills who did not participate in Thursday's practice, per Around the NFL. (Around the NFL, Dec 31)
-- KC: Chiefs ruled out WR Xavier Worthy for Saturday night at the Chargers, while R Mason Thomas and L'Jarius Sneed are questionable. Chargers WR Tre Harris and CB Deane Leonard are questionable, and LB Daiyan Henley is out, per Ian Rapoport. (Ian Rapoport, Dec 31)
-- WAS: Commanders WR Stefon Diggs (illness) is questionable for Saturday at the Jaguars, one of four Commanders listed as questionable, per Around the NFL and NFL.com. (Around the NFL and NFL.com, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
