@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Jan 1, 1:17 PM ET",
+ "asof": "Fri, Jan 1, 2:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -204,7 +204,11 @@
   "Daxton Hill",
   "Brian Thomas Jr.",
   "Wyatt Milum",
-  "Sam Roush"
+  "Sam Roush",
+  "DJ Moore",
+  "Dawson Knox",
+  "Harrison Butker",
+  "Nikko Remigio"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -365,11 +369,11 @@
   "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
   "Zach Durfee": "Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
-  "DJ Moore": "Knee; not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire.",
+  "DJ Moore": "Knee; out Sunday against the Dolphins, per Cameron Wolfe.",
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
-  "Dalton Kincaid": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
+  "Dalton Kincaid": "Hip; questionable Sunday against the Dolphins after returning to practice Friday, per Cameron Wolfe.",
   "Nehemiah Pritchett": "Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.",
-  "Dawson Knox": "Did not participate in Thursday's Bills practice, per Around the NFL.",
+  "Dawson Knox": "Out Sunday against the Dolphins, per Cameron Wolfe.",
   "Jeremiyah Love": "Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.",
   "Bud Dupree": "Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.",
   "Kaimon Rucker": "Being evaluated for a concussion Sunday vs the Browns.",
@@ -401,7 +405,7 @@
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
   "CeeDee Lamb": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
   "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
-  "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
+  "TreVeyon Henderson": "Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.",
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
   "Mike Evans": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
   "Deebo Samuel": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
@@ -420,7 +424,7 @@
   "Brian Thomas Jr.": "Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Treylon Burks": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Stefon Diggs": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
-  "Audric Estime": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
+  "Audric Estime": "Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
   "Pat Freiermuth": "Knee, hamstring; limited in practice Wednesday, per Underdog NFL.",
   "Tre Harris": "Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.",
   "Mason Rudolph": "Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.",
@@ -453,9 +457,56 @@
   "Jessie Bates": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "LeQuint Allen": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Ventrell Miller": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
-  "Sam Roush": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo."
+  "Sam Roush": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo.",
+  "Harrison Butker": "Personal; ruled out for Saturday against the Chargers. Hasn't played since Week 12, per Around the NFL.",
+  "Christian Darrisaw": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
+  "Joe Huber": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
+  "Tommy Togiai": "Hip; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
+  "Nikko Remigio": "Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson."
  },
  "items": [
+  {
+   "team": "NE",
+   "tag": "Injury",
+   "text": "Patriots RB TreVeyon Henderson (illness) will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.",
+   "src": "Doug Kyed via RotoWire, Jan 1",
+   "url": "https://x.com/RotoWireNFL/status/2139063317394051479"
+  },
+  {
+   "team": "BUF",
+   "tag": "Injury",
+   "text": "Bills WR DJ Moore and TE Dawson Knox are out Sunday against the Dolphins. TE Dalton Kincaid is questionable after returning to practice Friday, per Cameron Wolfe.",
+   "src": "Cameron Wolfe, Jan 1",
+   "url": "https://x.com/CameronWolfe/status/2139071241130533352"
+  },
+  {
+   "team": "KC",
+   "tag": "Status",
+   "text": "Chiefs have ruled out K Harrison Butker for Saturday with a personal designation. Butker hasn't played since Week 12, per Around the NFL.",
+   "src": "Around the NFL, Jan 1",
+   "url": "https://x.com/AroundTheNFL/status/2139074179773145469"
+  },
+  {
+   "team": "MIN",
+   "tag": "Injury",
+   "text": "Vikings list LT Christian Darrisaw and LG Joe Huber as questionable ahead of Sunday's game against the Jets, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1",
+   "url": "https://x.com/ProFootballTalk/status/2139076528860266804"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans are placing Tommy Togiai (hip) and Nikko Remigio (concussion) on injured reserve, per a source via Aaron Wilson.",
+   "src": "Aaron Wilson, Jan 1",
+   "url": "https://x.com/AaronWilson_NFL/status/2139064275993809167"
+  },
+  {
+   "team": "NO",
+   "tag": "Injury",
+   "text": "Saints RB Audric Estime (illness) is listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
+   "src": "Matthew Paras via RotoWire, Jan 1",
+   "url": "https://x.com/RotoWireNFL/status/2139074919497396329"
+  },
   {
    "team": "TEN",
    "tag": "Injury",
@@ -6230,9 +6281,9 @@
    "team": "NE",
    "pos": "RB",
    "game": "2026_17_DEN_NE",
-   "status": "No practice Wednesday",
-   "note": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
-   "src": "Mike Garafolo, Dec 30"
+   "status": "Illness, out",
+   "note": "Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.",
+   "src": "Doug Kyed via RotoWire, Jan 1"
   },
   {
    "player": "Mike Evans",
@@ -6401,18 +6452,18 @@
    "team": "NO",
    "pos": "RB",
    "game": "2026_17_NO_ATL",
-   "status": "Illness, no practice Wednesday",
-   "note": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
-   "src": "Underdog NFL, Dec 30"
+   "status": "Illness, questionable",
+   "note": "Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
+   "src": "Matthew Paras via RotoWire, Jan 1"
   },
   {
    "player": "Dalton Kincaid",
    "team": "BUF",
    "pos": "TE",
    "game": "2026_17_BUF_MIA",
-   "status": "Hip, no practice Thursday",
-   "note": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
-   "src": "Around the NFL, Dec 31"
+   "status": "Hip, questionable",
+   "note": "Hip; questionable Sunday against the Dolphins after returning to practice Friday, per Cameron Wolfe.",
+   "src": "Cameron Wolfe, Jan 1"
   },
   {
    "player": "Pat Freiermuth",
@@ -6572,9 +6623,9 @@
    "team": "BUF",
    "pos": "WR",
    "game": "2026_17_BUF_MIA",
-   "status": "Knee, not seen in Friday media window",
-   "note": "Knee; not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire.",
-   "src": "Joe Buscaglia via RotoWire, Jan 1"
+   "status": "Knee, out",
+   "note": "Knee; out Sunday against the Dolphins, per Cameron Wolfe.",
+   "src": "Cameron Wolfe, Jan 1"
   },
   {
    "player": "Maxx Crosby",
@@ -6635,9 +6686,9 @@
    "team": "BUF",
    "pos": "TE",
    "game": "2026_17_BUF_MIA",
-   "status": "No practice Thursday",
-   "note": "Did not participate in Thursday's Bills practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 31"
+   "status": "Out",
+   "note": "Out Sunday against the Dolphins, per Cameron Wolfe.",
+   "src": "Cameron Wolfe, Jan 1"
   },
   {
    "player": "Christian McCaffrey",
@@ -6755,6 +6806,33 @@
    "status": "Headed to IR",
    "note": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo.",
    "src": "Mike Garafolo, Jan 1"
+  },
+  {
+   "player": "Harrison Butker",
+   "team": "KC",
+   "pos": "K",
+   "game": "2026_17_KC_LAC",
+   "status": "Personal, out",
+   "note": "Personal; ruled out for Saturday against the Chargers. Hasn't played since Week 12, per Around the NFL.",
+   "src": "Around the NFL, Jan 1"
+  },
+  {
+   "player": "Christian Darrisaw",
+   "team": "MIN",
+   "pos": "LT",
+   "game": "2026_17_MIN_NYJ",
+   "status": "Questionable",
+   "note": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
+  },
+  {
+   "player": "Joe Huber",
+   "team": "MIN",
+   "pos": "LG",
+   "game": "2026_17_MIN_NYJ",
+   "status": "Questionable",
+   "note": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
   }
  ]
 }
