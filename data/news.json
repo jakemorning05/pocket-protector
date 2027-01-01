@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Jan 1, 2:17 PM ET",
+ "asof": "Fri, Jan 1, 3:16 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -208,7 +208,8 @@
   "DJ Moore",
   "Dawson Knox",
   "Harrison Butker",
-  "Nikko Remigio"
+  "Nikko Remigio",
+  "Myles Garrett"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -270,7 +271,7 @@
   "Jalen Hurts": "Blood clots; still on IR with no return timeline, and expected to miss the rest of the season. His agent says testing showed positive progress and the clots have shrunk, but some remain.",
   "Jadarian Price": "Torn ACL; out for the season, per GM John Schneider (Brady Henderson, Dec 7)",
   "Puka Nacua": "Suspension lifted, but still out with the knee injury.",
-  "Woody Marks": "Did not practice Thursday due to an ankle injury, per Underdog NFL. Previously identified as Houston's lead back with David Montgomery out (foot).",
+  "Woody Marks": "Ankle; will be listed as a non-participant on Friday's injury report, per Jon Alexander via RotoWire. Previously identified as Houston's lead back with David Montgomery out (foot).",
   "Brock Bowers": "Ankle; upgraded to a full participant Thursday for the first time since Nov. 15.",
   "Dylan Sampson": "Shares Cleveland's backfield with Raheim Sanders while Quinshon Judkins is out (concussion).",
   "Gavin Bartholomew": "MCL sprain; will miss time over the next few weeks, per Rapoport.",
@@ -312,12 +313,12 @@
   "Christian Watson": "Quad; no injury designation Friday vs the Bears, good to go.",
   "Jaxson Dart": "Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
-  "Mason McCormick": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
+  "Mason McCormick": "Ankle; questionable against the Titans after a full practice Friday, per Alan Saunders.",
   "Josh Jacobs": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
-  "Myles Garrett": "Knee; sat out Wednesday's Rams practice, per Around the NFL.",
+  "Myles Garrett": "Knee; out Sunday against the Buccaneers, per head coach Sean McVay via Adam Schefter.",
   "Greg Newsome II": "Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.",
   "Jon Runyan Jr.": "Knee; returned to practice Wednesday, per Jordan Raanan.",
   "Jaylen Wright": "Shoulder; no game status Sunday vs the Chargers.",
@@ -387,7 +388,7 @@
   "Josiah Trotter": "Torn ACL in Sunday's win at Atlanta; out for the rest of the season and placed on injured reserve, per Adam Schefter.",
   "Bijan Robinson": "Knee; no injury designation for Week 17, per the Falcons via RotoWire.",
   "Drake London": "Concussion; no injury designation for Week 17, per the Falcons via RotoWire.",
-  "Davante Adams": "Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.",
+  "Davante Adams": "Hamstring; officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
   "Tyler Shough": "Shoulder; being placed on season-ending injured reserve, per Adam Schefter.",
   "Anthony Richardson": "Named by Shane Steichen as the Colts starting QB for the rest of the season.",
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
@@ -409,7 +410,7 @@
   "Chase Brown": "No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.",
   "Mike Evans": "Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
   "Deebo Samuel": "Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.",
-  "Tyson Campbell": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
+  "Tyson Campbell": "Out Sunday against the Colts, per Pro Football Talk.",
   "Spencer Rattler": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
   "Stetson Bennett": "Suspended two games for violating the NFL's performance-enhancing substances policy; out for the rest of the regular season, per Ian Rapoport.",
   "Carnell Tate": "Will not play Sunday against the Steelers; Titans still hope to get him back for the regular-season finale, per Adam Schefter.",
@@ -420,16 +421,16 @@
   "Cam Skattebo": "John Harbaugh says he is the Giants' starting running back and they plan on leaning on him a ton, per Jordan Raanan.",
   "Xavier Worthy": "Ruled out for Saturday night at the Chargers, per Ian Rapoport.",
   "Kyle Pitts": "Foot; no injury designation for Week 17, per Tori McElhaney via RotoWire.",
-  "Bucky Irving": "Did not practice again Wednesday, per Around the NFL.",
+  "Bucky Irving": "Ankle/personal; officially ruled out again, per Around the NFL.",
   "Brian Thomas Jr.": "Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Treylon Burks": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Stefon Diggs": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
-  "Audric Estime": "Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
+  "Audric Estime": "Illness; questionable but on track to play after being limited Friday in practice, coach Kellen Moore said, per Matthew Paras.",
   "Pat Freiermuth": "Knee, hamstring; limited in practice Wednesday, per Underdog NFL.",
   "Tre Harris": "Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.",
-  "Mason Rudolph": "Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.",
+  "Mason Rudolph": "Hamstring; out against the Titans, per Alan Saunders.",
   "Chris Boswell": "Illness; did not participate in Wednesday's walkthrough, per Steelers Depot.",
-  "Jamel Dean": "Quad; did not participate in Wednesday's walkthrough, per Steelers Depot.",
+  "Jamel Dean": "Quad; questionable against the Titans after a full practice Friday, per Alan Saunders.",
   "Aaron Banks": "Placed on injured reserve by the Packers, per Around the NFL.",
   "Collin Oliver": "Activated from injured reserve by the Packers, per Around the NFL.",
   "Michael Mayer": "Placed on injured reserve by the Raiders, per Aaron Wilson.",
@@ -461,9 +462,61 @@
   "Christian Darrisaw": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
   "Joe Huber": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
   "Tommy Togiai": "Hip; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
-  "Nikko Remigio": "Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson."
+  "Nikko Remigio": "Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
+  "Omar Speights": "Officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
+  "Darnell Wright": "Questionable to play against the Lions, per Around the NFL.",
+  "Grant Delpit": "Questionable for Sunday against the Colts, per Pro Football Talk."
  },
  "items": [
+  {
+   "team": "LA",
+   "tag": "Injury",
+   "text": "Rams have officially ruled out OLB Myles Garrett, WR Davante Adams and LB Omar Speights for Sunday against the Buccaneers, per Around the NFL. Garrett is out due to his knee injury, per head coach Sean McVay via Adam Schefter.",
+   "src": "Around the NFL and Adam Schefter, Jan 1",
+   "url": "https://x.com/AroundTheNFL/status/2139090533750571098"
+  },
+  {
+   "team": "TB",
+   "tag": "Injury",
+   "text": "Buccaneers RB Bucky Irving (ankle/personal) is officially ruled out again, per Around the NFL.",
+   "src": "Around the NFL, Jan 1",
+   "url": "https://x.com/AroundTheNFL/status/2139091791798263863"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears Pro Bowl offensive tackle Darnell Wright is questionable to play against the Lions, per Around the NFL.",
+   "src": "Around the NFL, Jan 1",
+   "url": "https://x.com/AroundTheNFL/status/2139084242034319854"
+  },
+  {
+   "team": "CLE",
+   "tag": "Injury",
+   "text": "Browns CB Tyson Campbell is out and S Grant Delpit is questionable for Sunday against the Colts, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1",
+   "url": "https://x.com/ProFootballTalk/status/2139086215102321127"
+  },
+  {
+   "team": "PIT",
+   "tag": "Injury",
+   "text": "Steelers final Week 17 report: QB Mason Rudolph (hamstring) is out. LG Mason McCormick (ankle) and CB Jamel Dean (quad) are questionable after full practices Friday, per Alan Saunders.",
+   "src": "Alan Saunders, Jan 1",
+   "url": "https://x.com/ASaunders_PGH/status/2139077636152324470"
+  },
+  {
+   "team": "HOU",
+   "tag": "Injury",
+   "text": "Texans RB Woody Marks (ankle) will be listed as a non-participant on Friday's injury report, per Jon Alexander via RotoWire.",
+   "src": "Jon Alexander via RotoWire, Jan 1",
+   "url": "https://x.com/RotoWireNFL/status/2139091975726846128"
+  },
+  {
+   "team": "NO",
+   "tag": "Status",
+   "text": "Saints RB Audric Estime (illness) is questionable but on track to play after being limited Friday in practice, coach Kellen Moore said, per Matthew Paras.",
+   "src": "Matthew Paras, Jan 1",
+   "url": "https://x.com/Matthew_Paras/status/2139074381905051890"
+  },
   {
    "team": "NE",
    "tag": "Injury",
@@ -6307,9 +6360,9 @@
    "team": "CLE",
    "pos": "CB",
    "game": "2026_17_IND_CLE",
-   "status": "Expected out",
-   "note": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
-   "src": "ProFootballTalk, Dec 30"
+   "status": "Out",
+   "note": "Out Sunday against the Colts, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
   },
   {
    "player": "Spencer Rattler",
@@ -6370,18 +6423,18 @@
    "team": "LA",
    "pos": "WR",
    "game": "2026_17_LA_TB",
-   "status": "Hamstring, expected out",
-   "note": "Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.",
-   "src": "ProFootballTalk and Adam Schefter, Dec 30"
+   "status": "Hamstring, out",
+   "note": "Hamstring; officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
+   "src": "Around the NFL and Adam Schefter, Jan 1"
   },
   {
    "player": "Myles Garrett",
    "team": "LA",
    "pos": "EDGE",
    "game": "2026_17_LA_TB",
-   "status": "Knee, no practice Wednesday",
-   "note": "Knee; sat out Wednesday's Rams practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Knee, out",
+   "note": "Knee; out Sunday against the Buccaneers, per head coach Sean McVay via Adam Schefter.",
+   "src": "Around the NFL and Adam Schefter, Jan 1"
   },
   {
    "player": "Xavier Worthy",
@@ -6415,9 +6468,9 @@
    "team": "TB",
    "pos": "RB",
    "game": "2026_17_LA_TB",
-   "status": "No practice Wednesday",
-   "note": "Did not practice again Wednesday, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Ankle/personal, out",
+   "note": "Ankle/personal; officially ruled out again, per Around the NFL.",
+   "src": "Around the NFL, Jan 1"
   },
   {
    "player": "Brian Thomas Jr.",
@@ -6451,9 +6504,9 @@
    "team": "NO",
    "pos": "RB",
    "game": "2026_17_NO_ATL",
-   "status": "Illness, questionable",
-   "note": "Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
-   "src": "Matthew Paras via RotoWire, Jan 1"
+   "status": "Illness, questionable, on track to play",
+   "note": "Illness; questionable but on track to play after being limited Friday in practice, coach Kellen Moore said, per Matthew Paras.",
+   "src": "Matthew Paras, Jan 1"
   },
   {
    "player": "Dalton Kincaid",
@@ -6703,9 +6756,9 @@
    "team": "HOU",
    "pos": "RB",
    "game": "2026_17_HOU_GB",
-   "status": "Ankle, no practice Thursday",
-   "note": "Did not practice Thursday due to an ankle injury, per Underdog NFL. Previously identified as Houston's lead back with David Montgomery out (foot).",
-   "src": "Underdog NFL, Dec 31"
+   "status": "Ankle, no practice Friday",
+   "note": "Ankle; will be listed as a non-participant on Friday's injury report, per Jon Alexander via RotoWire. Previously identified as Houston's lead back with David Montgomery out (foot).",
+   "src": "Jon Alexander via RotoWire, Jan 1"
   },
   {
    "player": "Tank Dell",
@@ -6832,6 +6885,60 @@
    "status": "Questionable",
    "note": "Questionable for Sunday's game against the Jets, per Pro Football Talk.",
    "src": "Pro Football Talk, Jan 1"
+  },
+  {
+   "player": "Omar Speights",
+   "team": "LA",
+   "pos": "LB",
+   "game": "2026_17_LA_TB",
+   "status": "Out",
+   "note": "Officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
+   "src": "Around the NFL and Adam Schefter, Jan 1"
+  },
+  {
+   "player": "Darnell Wright",
+   "team": "CHI",
+   "pos": "OT",
+   "game": "2026_17_DET_CHI",
+   "status": "Questionable",
+   "note": "Questionable to play against the Lions, per Around the NFL.",
+   "src": "Around the NFL, Jan 1"
+  },
+  {
+   "player": "Grant Delpit",
+   "team": "CLE",
+   "pos": "S",
+   "game": "2026_17_IND_CLE",
+   "status": "Questionable",
+   "note": "Questionable for Sunday against the Colts, per Pro Football Talk.",
+   "src": "Pro Football Talk, Jan 1"
+  },
+  {
+   "player": "Mason McCormick",
+   "team": "PIT",
+   "pos": "LG",
+   "game": "2026_17_PIT_TEN",
+   "status": "Ankle, questionable",
+   "note": "Ankle; questionable against the Titans after a full practice Friday, per Alan Saunders.",
+   "src": "Alan Saunders, Jan 1"
+  },
+  {
+   "player": "Jamel Dean",
+   "team": "PIT",
+   "pos": "CB",
+   "game": "2026_17_PIT_TEN",
+   "status": "Quad, questionable",
+   "note": "Quad; questionable against the Titans after a full practice Friday, per Alan Saunders.",
+   "src": "Alan Saunders, Jan 1"
+  },
+  {
+   "player": "Mason Rudolph",
+   "team": "PIT",
+   "pos": "QB",
+   "game": "2026_17_PIT_TEN",
+   "status": "Hamstring, out",
+   "note": "Hamstring; out against the Titans, per Alan Saunders.",
+   "src": "Alan Saunders, Jan 1"
   }
  ]
 }
