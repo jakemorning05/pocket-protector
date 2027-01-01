@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 8:15 PM ET",
+ "asof": "Fri, Jan 1, 12:17 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -203,7 +203,8 @@
   "Landon Robinson",
   "Daxton Hill",
   "Brian Thomas Jr.",
-  "Wyatt Milum"
+  "Wyatt Milum",
+  "Sam Roush"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -389,7 +390,7 @@
   "Carson Beck": "Starting at QB for the Cardinals in Week 17, per Pro Football Talk.",
   "Kyle McCord": "In line to start at QB for the Dolphins for the rest of the season with Malik Willis having surgery, per Cameron Wolfe.",
   "Luke Schoonmaker": "High-ankle sprain; placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
-  "Geno Smith": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
+  "Geno Smith": "Knee; Jets will list him as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.",
   "J.J. McCarthy": "Fractured thumb; team does not believe he needs surgery, but he is expected to miss a few weeks, per Adam Schefter. Could return for the playoffs, per Jordan Raanan.",
   "Jameis Winston": "Giants quarterback for the rest of the regular season with J.J. McCarthy injured, per John Harbaugh via Jordan Raanan.",
   "Daniel Jones": "Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.",
@@ -399,7 +400,7 @@
   "Antoine Winfield Jr.": "Placed on injured reserve, per Adam Schefter.",
   "Bernhard Raimann": "Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.",
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
-  "CeeDee Lamb": "Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
+  "CeeDee Lamb": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
   "Drake Maye": "Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.",
   "TreVeyon Henderson": "Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.",
   "Kyle Hamilton": "Ruled out for Thursday night at Cincinnati, per Mike Garafolo.",
@@ -458,9 +459,31 @@
   "Wyatt Milum": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Jessie Bates": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "LeQuint Allen": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
-  "Ventrell Miller": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report."
+  "Ventrell Miller": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+  "Sam Roush": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo."
  },
  "items": [
+  {
+   "team": "DAL",
+   "tag": "Injury",
+   "text": "Cowboys coach Brian Schottenheimer told reporters he does not expect WR CeeDee Lamb to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
+   "src": "Adam Schefter, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139043467510829281"
+  },
+  {
+   "team": "NYJ",
+   "tag": "Injury",
+   "text": "Jets will list QB Geno Smith (knee) as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Jan 1",
+   "url": "https://x.com/ProFootballTalk/status/2139030821117829629"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears TE Sam Roush is headed to injured reserve with a lacerated kidney and will miss the next four games, per Ben Johnson via Mike Garafolo. Roush played through the injury on Christmas Day and went to the hospital afterward.",
+   "src": "Mike Garafolo, Jan 1",
+   "url": "https://x.com/MikeGarafolo/status/2139042695712543027"
+  },
   {
    "team": "JAX",
    "tag": "Injury",
@@ -6022,9 +6045,9 @@
    "team": "NYJ",
    "pos": "QB",
    "game": "2026_17_MIN_NYJ",
-   "status": "Knee, practicing Thursday",
-   "note": "Practicing Thursday for a second straight day after a low-grade MCL sprain, per Zack Blatt via RotoWire.",
-   "src": "Zack Blatt via RotoWire, Dec 31"
+   "status": "Knee, will be questionable",
+   "note": "Knee; Jets will list him as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk.",
+   "src": "ProFootballTalk, Jan 1"
   },
   {
    "player": "Brian Branch",
@@ -6058,9 +6081,9 @@
    "team": "DAL",
    "pos": "WR",
    "game": "2026_17_NYG_DAL",
-   "status": "Concussion protocol, no practice Thursday",
-   "note": "Did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter.",
-   "src": "Adam Schefter, Dec 31"
+   "status": "Concussion, not expected to play",
+   "note": "Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.",
+   "src": "Adam Schefter, Jan 1"
   },
   {
    "player": "Drake Maye",
@@ -6646,6 +6669,15 @@
    "status": "Knee, questionable",
    "note": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
    "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "pos": "TE",
+   "game": "2026_17_DET_CHI",
+   "status": "Headed to IR",
+   "note": "Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo.",
+   "src": "Mike Garafolo, Jan 1"
   }
  ]
 }
