@@ -9,8 +9,8 @@
 |---|---|---|---|---|---|---|---|---|
 | BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 49.0 | 52.5 |
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 73% | +7.8 | -6.5 | 45.7 | 43.5 |
-| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 10% | -14.6 | +16.5 | 48.5 | 44.5 |
+| KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 44.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.5 | 44.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.8 | +3.5 | 44.0 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.7 | 38.5 |
@@ -20,7 +20,7 @@
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 37% | -7.0 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 32% | -4.5 | +4.5 | 46.2 | 46.5 |
 | DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 56% | 68% | +1.8 | -5.5 | 51.5 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 90% | +14.7 | -15.5 | 43.3 | 39.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 89% | +14.7 | -15.5 | 43.3 | 38.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 44% | -7.4 | +2.5 | 39.0 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 65% | 61% | +5.0 | -3.5 | 39.7 | 40.5 |
 
