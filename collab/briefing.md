@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Jan 1, 1:17 PM ET)
+# Model briefing (updated Fri, Jan 1, 2:17 PM ET)
 
 - Picking winners this season: 169-70. Betting favorites on the same games: 164-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -9,19 +9,19 @@
 |---|---|---|---|---|---|---|---|---|
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.1 | -6.5 | 45.6 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 44.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 9% | -14.6 | +16.5 | 48.8 | 44.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.8 | +3.5 | 44.0 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.4 | 38.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +16.5 | 48.8 | 44.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.0 | 41.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.8 | +3.5 | 44.1 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.6 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 45% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 59% | +3.8 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.1 | 38.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 36% | -7.0 | +3.5 | 45.0 | 45.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.3 | 38.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 29% | 36% | -7.0 | +3.5 | 45.1 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 33% | -4.5 | +4.5 | 46.2 | 46.5 |
 | DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 68% | 67% | +6.0 | -6.0 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 89% | +14.7 | -15.5 | 42.9 | 38.5 |
-| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.6 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 61% | +2.9 | -3.5 | 40.0 | 41.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 87% | 89% | +14.7 | -15.5 | 42.8 | 38.5 |
+| DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.3 | 38.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 62% | +2.9 | -3.5 | 40.2 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -188,11 +188,11 @@
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
 - Zach Durfee: Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
-- DJ Moore: Knee; not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire.
+- DJ Moore: Knee; out Sunday against the Dolphins, per Cameron Wolfe.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
-- Dalton Kincaid: Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.
+- Dalton Kincaid: Hip; questionable Sunday against the Dolphins after returning to practice Friday, per Cameron Wolfe.
 - Nehemiah Pritchett: Starting at cornerback Christmas night vs the Rams with Josh Jobe (knee) inactive.
-- Dawson Knox: Did not participate in Thursday's Bills practice, per Around the NFL.
+- Dawson Knox: Out Sunday against the Dolphins, per Cameron Wolfe.
 - Jeremiyah Love: Ankle; expected to take about half the snaps in Week 16 at New Orleans, per Jay Glazer.
 - Bud Dupree: Active for Thursday night against the Ravens and will make his Bengals debut, per ProFootballTalk.
 - Kaimon Rucker: Being evaluated for a concussion Sunday vs the Browns.
@@ -224,7 +224,7 @@
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
 - CeeDee Lamb: Coach Brian Schottenheimer does not expect him to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter.
 - Drake Maye: Won't be at Wednesday's practice ahead of the Broncos game, Mike Vrabel said, per Mike Garafolo.
-- TreVeyon Henderson: Won't practice Wednesday ahead of the Broncos game, per Mike Garafolo.
+- TreVeyon Henderson: Illness; will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire.
 - Chase Brown: No injury designation for Thursday night vs the Ravens; good to go, per Adam Schefter.
 - Mike Evans: Achilles; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
 - Deebo Samuel: Shoulder; did not practice Wednesday, per ProFootballTalk. Not ruled out vs the Eagles, but Kyle Shanahan says he'd be very surprised if he plays, per Mike Garafolo.
@@ -243,7 +243,7 @@
 - Brian Thomas Jr.: Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Treylon Burks: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Stefon Diggs: Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.
-- Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
+- Audric Estime: Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.
 - Pat Freiermuth: Knee, hamstring; limited in practice Wednesday, per Underdog NFL.
 - Tre Harris: Tre Harris (back) is listed as questionable for Week 17, per Underdog NFL.
 - Mason Rudolph: Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.
@@ -277,21 +277,25 @@
 - LeQuint Allen: Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Ventrell Miller: Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Sam Roush: Headed to injured reserve with a lacerated kidney; will miss the next four games, per Ben Johnson via Mike Garafolo.
+- Christian Darrisaw: Questionable for Sunday's game against the Jets, per Pro Football Talk.
+- Joe Huber: Questionable for Sunday's game against the Jets, per Pro Football Talk.
+- Tommy Togiai: Hip; Texans are placing him on injured reserve, per a source via Aaron Wilson.
+- Nikko Remigio: Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson.
 
 ## Recent headlines
 
+- NE: Patriots RB TreVeyon Henderson (illness) will be ruled out Sunday against the Broncos, per head coach Mike Vrabel via Doug Kyed and RotoWire. (Doug Kyed via RotoWire, Jan 1)
+- BUF: Bills WR DJ Moore and TE Dawson Knox are out Sunday against the Dolphins. TE Dalton Kincaid is questionable after returning to practice Friday, per Cameron Wolfe. (Cameron Wolfe, Jan 1)
+- KC: Chiefs have ruled out K Harrison Butker for Saturday with a personal designation. Butker hasn't played since Week 12, per Around the NFL. (Around the NFL, Jan 1)
+- MIN: Vikings list LT Christian Darrisaw and LG Joe Huber as questionable ahead of Sunday's game against the Jets, per Pro Football Talk. (Pro Football Talk, Jan 1)
+- HOU: Texans are placing Tommy Togiai (hip) and Nikko Remigio (concussion) on injured reserve, per a source via Aaron Wilson. (Aaron Wilson, Jan 1)
+- NO: Saints RB Audric Estime (illness) is listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire. (Matthew Paras via RotoWire, Jan 1)
 - TEN: Titans WR Carnell Tate will not play Sunday against the Steelers. Tennessee still hopes to get him back for the regular-season finale, per Adam Schefter. (Adam Schefter, Jan 1)
 - JAX: Jaguars CB/WR Travis Hunter, who missed last week's game with a thumb injury, is expected to play Saturday against the Commanders despite being listed as questionable, per a source via Ian Rapoport. (Ian Rapoport, Jan 1)
 - DET: Lions coach Dan Campbell said RB Jahmyr Gibbs (ankle) is "good to go," per DetroitOnLion via RotoWire. (DetroitOnLion via RotoWire, Jan 1)
 - ATL: Falcons WR Drake London (concussion) and RB Bijan Robinson (knee) have no injury designation for Week 17, per the Falcons via RotoWire. TE Kyle Pitts (foot) also has no injury designation, per Tori McElhaney via RotoWire. (RotoWire, Jan 1)
 - ARI: Cardinals coach Mike LaFleur said TE Trey McBride (knee) will practice fully Friday, per Cardschatter via RotoWire. (Cardschatter via RotoWire, Jan 1)
 - BUF: Bills WR DJ Moore (knee) was not spotted during the portion of Friday's practice open to the media, after not participating Thursday, per Joe Buscaglia via RotoWire. (Joe Buscaglia via RotoWire, Jan 1)
-- DAL: Cowboys coach Brian Schottenheimer told reporters he does not expect WR CeeDee Lamb to clear concussion protocol in time to play Sunday against the Giants, per Adam Schefter. (Adam Schefter, Jan 1)
-- NYJ: Jets will list QB Geno Smith (knee) as questionable for Sunday against the Vikings and won't reveal their starting quarterback on Friday, per ProFootballTalk. (ProFootballTalk, Jan 1)
-- CHI: Bears TE Sam Roush is headed to injured reserve with a lacerated kidney and will miss the next four games, per Ben Johnson via Mike Garafolo. Roush played through the injury on Christmas Day and went to the hospital afterward. (Mike Garafolo, Jan 1)
-- JAX: Jaguars WR Brian Thomas Jr. (hamstring), OL Wyatt Milum (ankle) and DE Zach Durfee (oblique) are out for Saturday against the Commanders. S Jessie Bates (concussion), CB Travis Hunter (thumb), RB LeQuint Allen (shoulder) and LB Ventrell Miller (knee) are questionable, per Michael DiRocco and the Jaguars' final injury report. (Michael DiRocco and Jacksonville Jaguars, Dec 31)
-- SF: 49ers RB Christian McCaffrey, who missed practice Thursday with a kidney issue, is expected to miss this week's game against the Eagles, per Ian Rapoport's sources. Tests are ongoing. Rookie Kaelon Black becomes San Francisco's lead running back this week. (Ian Rapoport, Dec 31)
-- CIN: Thursday night inactives for Ravens at Bengals: Baltimore's Ronnie Stanley, Aeneas Peebles, Rayshaun Benny, Chidobe Awuzie, Marlon Humphrey, Keyon Martin and Kyle Hamilton; Cincinnati's Brian Parker II, Dalton Risner, Landon Robinson, Cedric Johnson, Shemar Stewart, Swayze Bozeman and Daxton Hill, per NFL.com. Bud Dupree is active for his Bengals debut, per ProFootballTalk. (NFL.com and ProFootballTalk, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
