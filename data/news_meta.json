@@ -237,8 +237,8 @@
    "seen": "2026-12-14"
   },
   "Woody Marks": {
-   "note": "Did not practice Thursday due to an ankle injury, per Underdog NFL. Previously identified as Houston's lead back with David Montgomery out (foot).",
-   "seen": "2026-12-31"
+   "note": "Ankle; will be listed as a non-participant on Friday's injury report, per Jon Alexander via RotoWire. Previously identified as Houston's lead back with David Montgomery out (foot).",
+   "seen": "2027-01-01"
   },
   "Brock Bowers": {
    "note": "Ankle; upgraded to a full participant Thursday for the first time since Nov. 15.",
@@ -405,8 +405,8 @@
    "seen": "2026-12-23"
   },
   "Mason McCormick": {
-   "note": "Ankle, injured reserve; ruled out Sunday vs the Panthers and will not return this week.",
-   "seen": "2026-12-25"
+   "note": "Ankle; questionable against the Titans after a full practice Friday, per Alan Saunders.",
+   "seen": "2027-01-01"
   },
   "Josh Jacobs": {
    "note": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
@@ -425,8 +425,8 @@
    "seen": "2026-12-24"
   },
   "Myles Garrett": {
-   "note": "Knee; sat out Wednesday's Rams practice, per Around the NFL.",
-   "seen": "2026-12-30"
+   "note": "Knee; out Sunday against the Buccaneers, per head coach Sean McVay via Adam Schefter.",
+   "seen": "2027-01-01"
   },
   "Greg Newsome II": {
    "note": "Ankle; returned to practice Wednesday and had his practice window opened, but remains on injured reserve, per Jordan Raanan.",
@@ -705,8 +705,8 @@
    "seen": "2027-01-01"
   },
   "Davante Adams": {
-   "note": "Hamstring; will not practice this week, per ProFootballTalk. Not expected to play Week 17 vs the Buccaneers, Sean McVay said earlier, per Adam Schefter.",
-   "seen": "2026-12-30"
+   "note": "Hamstring; officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
+   "seen": "2027-01-01"
   },
   "Tyler Shough": {
    "note": "Shoulder; being placed on season-ending injured reserve, per Adam Schefter.",
@@ -793,8 +793,8 @@
    "seen": "2026-12-30"
   },
   "Tyson Campbell": {
-   "note": "Todd Monken anticipates he won't play in Week 17 vs the Colts, per ProFootballTalk.",
-   "seen": "2026-12-30"
+   "note": "Out Sunday against the Colts, per Pro Football Talk.",
+   "seen": "2027-01-01"
   },
   "Spencer Rattler": {
    "note": "Will start the last two games with Tyler Shough going on season-ending injured reserve, per Nick Underhill.",
@@ -837,8 +837,8 @@
    "seen": "2027-01-01"
   },
   "Bucky Irving": {
-   "note": "Did not practice again Wednesday, per Around the NFL.",
-   "seen": "2026-12-30"
+   "note": "Ankle/personal; officially ruled out again, per Around the NFL.",
+   "seen": "2027-01-01"
   },
   "Brian Thomas Jr.": {
    "note": "Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
@@ -853,7 +853,7 @@
    "seen": "2026-12-31"
   },
   "Audric Estime": {
-   "note": "Illness; listed as questionable for Sunday's game against the Falcons, per Matthew Paras via RotoWire.",
+   "note": "Illness; questionable but on track to play after being limited Friday in practice, coach Kellen Moore said, per Matthew Paras.",
    "seen": "2027-01-01"
   },
   "Pat Freiermuth": {
@@ -865,16 +865,16 @@
    "seen": "2026-12-31"
   },
   "Mason Rudolph": {
-   "note": "Hamstring; did not participate in Wednesday's walkthrough, per Steelers Depot.",
-   "seen": "2026-12-30"
+   "note": "Hamstring; out against the Titans, per Alan Saunders.",
+   "seen": "2027-01-01"
   },
   "Chris Boswell": {
    "note": "Illness; did not participate in Wednesday's walkthrough, per Steelers Depot.",
    "seen": "2026-12-30"
   },
   "Jamel Dean": {
-   "note": "Quad; did not participate in Wednesday's walkthrough, per Steelers Depot.",
-   "seen": "2026-12-30"
+   "note": "Quad; questionable against the Titans after a full practice Friday, per Alan Saunders.",
+   "seen": "2027-01-01"
   },
   "Aaron Banks": {
    "note": "Placed on injured reserve by the Packers, per Around the NFL.",
@@ -1002,6 +1002,18 @@
   },
   "Nikko Remigio": {
    "note": "Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
+   "seen": "2027-01-01"
+  },
+  "Omar Speights": {
+   "note": "Officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
+   "seen": "2027-01-01"
+  },
+  "Darnell Wright": {
+   "note": "Questionable to play against the Lions, per Around the NFL.",
+   "seen": "2027-01-01"
+  },
+  "Grant Delpit": {
+   "note": "Questionable for Sunday against the Colts, per Pro Football Talk.",
    "seen": "2027-01-01"
   }
  }
