@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Jan 1, 5:10 PM ET)
+# Model briefing (updated Fri, Jan 1, 6:16 PM ET)
 
 - Picking winners this season: 169-70. Betting favorites on the same games: 164-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -14,14 +14,14 @@
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.9 | +3.5 | 44.0 | 40.5 |
 | MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.4 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 46% | +3.2 | +2.5 | 46.3 | 45.5 |
-| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 59% | +3.8 | -3.0 | 53.5 | 53.5 |
+| NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 58% | +3.8 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.1 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 30% | 36% | -6.7 | +3.5 | 44.9 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 33% | -4.5 | +4.5 | 46.2 | 46.5 |
 | DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 66% | +2.5 | -5.5 | 51.3 | 49.5 |
 | PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 90% | +16.2 | -15.5 | 42.8 | 38.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.3 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 62% | +2.9 | -3.5 | 40.2 | 41.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 61% | +2.9 | -3.5 | 40.2 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -271,7 +271,7 @@
 - Christian McCaffrey: Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.
 - Tank Dell: Did not practice Thursday due to an abdomen injury, per Underdog NFL.
 - Jonathan Mingo: Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.
-- Kaelon Black: Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.
+- Kaelon Black: First NFL start Sunday against the Eagles with Christian McCaffrey ruled out, per Adam Schefter.
 - Wyatt Milum: Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Jessie Bates: Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - LeQuint Allen: Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
@@ -293,9 +293,12 @@
 - De'Zhaun Stribling: Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.
 - Josh Jobe: Ruled out, per Pro Football Talk.
 - DeMarcus Lawrence: Ruled out, per Pro Football Talk.
+- Jack Campbell: Neck; has not played since Nov. 1. Posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL.
 
 ## Recent headlines
 
+- DET: Lions LB Jack Campbell, who has not played since Nov. 1 when he suffered a neck injury, posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL. (Adam Schefter and Around the NFL, Jan 1)
+- SF: With Christian McCaffrey ruled out for Sunday's game against the Eagles, 49ers rookie RB Kaelon Black will make his first NFL start, per Adam Schefter. The 49ers ruled out five players and listed five as questionable, per Pro Football Talk. (Adam Schefter and Pro Football Talk, Jan 1)
 - SF: 49ers officially ruled out RB Christian McCaffrey, WR Mike Evans and WR Deebo Samuel for Sunday's game against the Eagles, per Adam Schefter. Coach Kyle Shanahan calls McCaffrey week-to-week, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
 - SF: 49ers WR De'Zhaun Stribling (ankle) will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire. (Cam Inman via RotoWire, Jan 1)
 - NYG: To make room for Carson Wentz, the Giants placed QB J.J. McCarthy on injured reserve. He's out at least four games, per Tom Pelissero. (Tom Pelissero, Jan 1)
@@ -306,8 +309,6 @@
 - NYG: The New York Giants claimed QB Carson Wentz off waivers from the Minnesota Vikings, per a source via Adam Schefter. Wentz gives the Giants an experienced option behind Jameis Winston and has spent time with offensive coordinator Matt Nagy, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
 - DET: Lions have ruled out safeties Brian Branch (concussion) and Kerby Joseph (personal) for Sunday in Chicago against the Bears, per Adam Schefter and the Lions. RB Jahmyr Gibbs (ankle) is officially questionable, per the Lions. (Adam Schefter and Detroit Lions, Jan 1)
 - PHI: Eagles have ruled out LT Jordan Mailata (knee), WR DeVonta Smith (calf), CB Quinyon Mitchell (shoulder), Kenny Moore II (foot) and RB Will Shipley (abdomen) for Sunday at the 49ers. DT Jalen Carter (hand/neck) is doubtful, per the Eagles via Tim McManus. (Tim McManus, Jan 1)
-- DAL: Cowboys officially listed WR CeeDee Lamb as doubtful for Sunday's game, per Adam Schefter. (Adam Schefter, Jan 1)
-- CAR: Panthers have officially ruled out TE Darren Waller, LG Damien Lewis and backup G Torricelli Simpkins for Week 17, per Mike Kaye. CB Jaycee Horn is listed as questionable, although he and Dave Canales have said he'll play against Seattle, per Joe Person. (Mike Kaye and Joe Person, Jan 1)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
