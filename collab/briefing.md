@@ -1,4 +1,4 @@
-# Model briefing (updated Thu, Dec 31, 7:17 PM ET)
+# Model briefing (updated Thu, Dec 31, 8:15 PM ET)
 
 - Picking winners this season: 168-70. Betting favorites on the same games: 163-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -7,13 +7,13 @@
 
 | Game | Kickoff (ET) | QBs | Model win % (home) | Market win % (home) | Model margin (home) | Line (home) | Model total | Market total |
 |---|---|---|---|---|---|---|---|---|
-| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 49.5 | 51.5 |
-| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.4 | -6.5 | 45.7 | 43.5 |
+| BAL @ CIN | 2026-12-31 20:15 | Jacoby Brissett / Joe Burrow | 73% | 82% | +7.9 | -10.5 | 49.0 | 52.5 |
+| WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 73% | 73% | +7.8 | -6.5 | 45.7 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.5 | 45.1 | 43.5 |
 | BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 13% | 10% | -14.6 | +16.5 | 48.5 | 44.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.3 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 36% | -2.8 | +3.5 | 44.0 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 36% | -3.2 | +3.5 | 39.7 | 38.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.8 | +3.5 | 44.0 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.7 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 45% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 63% | 60% | +4.4 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.2 | 38.5 |
@@ -188,7 +188,7 @@
 - Michael Dansby: Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.
 - Kyle Monangai: Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.
 - Justin Strnad: Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.
-- Zach Durfee: Oblique; ruled out Sunday at Dallas.
+- Zach Durfee: Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - DJ Moore: Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.
 - Zach Allen: Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.
 - Dalton Kincaid: Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.
@@ -220,7 +220,7 @@
 - Daniel Jones: Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.
 - Chris Hubbard: MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.
 - Brian Branch: Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.
-- Travis Hunter: Limited on Tuesday's projected injury report, per Mike Garafolo.
+- Travis Hunter: Thumb; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Antoine Winfield Jr.: Placed on injured reserve, per Adam Schefter.
 - Bernhard Raimann: Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.
 - George Holani: Seahawks plan to designate him to return to practice this week, per Adam Schefter.
@@ -245,7 +245,7 @@
 - Xavier Worthy: Ruled out for Saturday night at the Chargers, per Ian Rapoport.
 - Kyle Pitts: Limited at Wednesday's Falcons practice, per Around the NFL.
 - Bucky Irving: Did not practice again Wednesday, per Around the NFL.
-- Brian Thomas Jr.: Did not participate in Wednesday's practice, per Around the NFL.
+- Brian Thomas Jr.: Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 - Treylon Burks: Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.
 - Stefon Diggs: Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.
 - Audric Estime: Illness; did not participate in Wednesday's practice, per Underdog NFL.
@@ -280,9 +280,14 @@
 - Kaelon Black: Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.
 - Daxton Hill: Inactive for Thursday night against the Ravens, per NFL.com.
 - Chidobe Awuzie: Inactive for Thursday night at Cincinnati, per NFL.com.
+- Wyatt Milum: Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
+- Jessie Bates: Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
+- LeQuint Allen: Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
+- Ventrell Miller: Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.
 
 ## Recent headlines
 
+- JAX: Jaguars WR Brian Thomas Jr. (hamstring), OL Wyatt Milum (ankle) and DE Zach Durfee (oblique) are out for Saturday against the Commanders. S Jessie Bates (concussion), CB Travis Hunter (thumb), RB LeQuint Allen (shoulder) and LB Ventrell Miller (knee) are questionable, per Michael DiRocco and the Jaguars' final injury report. (Michael DiRocco and Jacksonville Jaguars, Dec 31)
 - SF: 49ers RB Christian McCaffrey, who missed practice Thursday with a kidney issue, is expected to miss this week's game against the Eagles, per Ian Rapoport's sources. Tests are ongoing. Rookie Kaelon Black becomes San Francisco's lead running back this week. (Ian Rapoport, Dec 31)
 - CIN: Thursday night inactives for Ravens at Bengals: Baltimore's Ronnie Stanley, Aeneas Peebles, Rayshaun Benny, Chidobe Awuzie, Marlon Humphrey, Keyon Martin and Kyle Hamilton; Cincinnati's Brian Parker II, Dalton Risner, Landon Robinson, Cedric Johnson, Shemar Stewart, Swayze Bozeman and Daxton Hill, per NFL.com. Bud Dupree is active for his Bengals debut, per ProFootballTalk. (NFL.com and ProFootballTalk, Dec 31)
 - SF: 49ers RB Christian McCaffrey did not practice Thursday because of what the team called a kidney issue, per Ian Rapoport. (Ian Rapoport, Dec 31)
@@ -294,7 +299,6 @@
 - DET: Lions RB Jahmyr Gibbs did not practice Thursday due to what the team called an ankle injury, per Adam Schefter. (Adam Schefter, Dec 31)
 - GB: Packers RB Josh Jacobs (quadriceps) was listed as an estimated did-not-participate at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers. (Rob Demovsky, Dec 31)
 - DAL: Cowboys WR CeeDee Lamb did not practice Thursday for a second straight day and remains in the concussion protocol, per Adam Schefter. (Adam Schefter, Dec 31)
-- BUF: WR DJ Moore, TE Dalton Kincaid and TE Dawson Knox were among the Bills who did not participate in Thursday's practice, per Around the NFL. (Around the NFL, Dec 31)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
