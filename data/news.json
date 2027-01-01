@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Jan 1, 5:10 PM ET",
+ "asof": "Fri, Jan 1, 6:16 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -464,7 +464,7 @@
   "Christian McCaffrey": "Kidney injury; officially ruled out for Sunday against the Eagles. Kyle Shanahan calls him week-to-week and said the team will reevaluate him next week, per Ian Rapoport.",
   "Tank Dell": "Did not practice Thursday due to an abdomen injury, per Underdog NFL.",
   "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
-  "Kaelon Black": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
+  "Kaelon Black": "First NFL start Sunday against the Eagles with Christian McCaffrey ruled out, per Adam Schefter.",
   "Wyatt Milum": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Jessie Bates": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "LeQuint Allen": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
@@ -485,9 +485,24 @@
   "Torricelli Simpkins": "Officially ruled out for Week 17 against Seattle, per Mike Kaye.",
   "De'Zhaun Stribling": "Ankle; will not be activated from injured reserve for Week 17, per Cam Inman via RotoWire.",
   "Josh Jobe": "Ruled out, per Pro Football Talk.",
-  "DeMarcus Lawrence": "Ruled out, per Pro Football Talk."
+  "DeMarcus Lawrence": "Ruled out, per Pro Football Talk.",
+  "Jack Campbell": "Neck; has not played since Nov. 1. Posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL."
  },
  "items": [
+  {
+   "team": "DET",
+   "tag": "Injury",
+   "text": "Lions LB Jack Campbell, who has not played since Nov. 1 when he suffered a neck injury, posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL.",
+   "src": "Adam Schefter and Around the NFL, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139127140587327766"
+  },
+  {
+   "team": "SF",
+   "tag": "Lineup",
+   "text": "With Christian McCaffrey ruled out for Sunday's game against the Eagles, 49ers rookie RB Kaelon Black will make his first NFL start, per Adam Schefter. The 49ers ruled out five players and listed five as questionable, per Pro Football Talk.",
+   "src": "Adam Schefter and Pro Football Talk, Jan 1",
+   "url": "https://x.com/AdamSchefter/status/2139122536491413969"
+  },
   {
    "team": "SF",
    "tag": "Injury",
@@ -6912,9 +6927,9 @@
    "team": "SF",
    "pos": "RB",
    "game": "2026_17_PHI_SF",
-   "status": "Lead running back this week",
-   "note": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
-   "src": "Ian Rapoport, Dec 31"
+   "status": "First NFL start Sunday",
+   "note": "First NFL start Sunday against the Eagles with Christian McCaffrey ruled out, per Adam Schefter.",
+   "src": "Adam Schefter and Pro Football Talk, Jan 1"
   },
   {
    "player": "Wyatt Milum",
@@ -7149,6 +7164,15 @@
    "status": "Out",
    "note": "Ruled out, per Pro Football Talk.",
    "src": "Pro Football Talk, Jan 1"
+  },
+  {
+   "player": "Jack Campbell",
+   "team": "DET",
+   "pos": "LB",
+   "game": "2026_17_DET_CHI",
+   "status": "Neck, recovering",
+   "note": "Neck; has not played since Nov. 1. Posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL.",
+   "src": "Adam Schefter and Around the NFL, Jan 1"
   }
  ]
 }
