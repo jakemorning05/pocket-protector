@@ -1,5 +1,5 @@
 {
- "asof": "Thu, Dec 31, 7:17 PM ET",
+ "asof": "Thu, Dec 31, 8:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -201,7 +201,9 @@
   "Keyon Martin",
   "Brian Parker II",
   "Landon Robinson",
-  "Daxton Hill"
+  "Daxton Hill",
+  "Brian Thomas Jr.",
+  "Wyatt Milum"
  ],
  "flags": {
   "Carson Wentz": "Vikings waived QB Carson Wentz after carrying four quarterbacks; a roster spot may be needed for a player currently on the practice squad, per Ian Rapoport. Wentz could return on the practice squad if he clears waivers.",
@@ -361,7 +363,7 @@
   "Michael Dansby": "Elevated from the practice squad for Friday night vs the Rams, his third straight elevation.",
   "Kyle Monangai": "Knee; Bears expecting him to miss 2-4 weeks. Playoffs in sight if he is on the early side of that timeline.",
   "Justin Strnad": "Right shoulder; went to the sideline favoring it after a sack of Josh Allen. No official game status yet.",
-  "Zach Durfee": "Oblique; ruled out Sunday at Dallas.",
+  "Zach Durfee": "Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "DJ Moore": "Did not participate in Thursday's Bills practice; previously listed with a knee injury, per Around the NFL and RotoWire.",
   "Zach Allen": "Lost a shoe and was guided to the bench by medical staff late vs Buffalo. No official designation yet.",
   "Dalton Kincaid": "Did not participate in Thursday's Bills practice after being limited Wednesday with a hip injury, per Around the NFL and Underdog NFL.",
@@ -393,7 +395,7 @@
   "Daniel Jones": "Will start Sunday for the Falcons after the Giants explored bringing him back, per Ian Rapoport. He would have been a backup with the Giants.",
   "Chris Hubbard": "MCL injury suffered Monday night; out for the rest of the year, per Dan Campbell via Jeremy Fowler.",
   "Brian Branch": "Back soreness, no major injury, and tests negative; in the concussion protocol, per Jeremy Fowler and Mike Garafolo.",
-  "Travis Hunter": "Limited on Tuesday's projected injury report, per Mike Garafolo.",
+  "Travis Hunter": "Thumb; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Antoine Winfield Jr.": "Placed on injured reserve, per Adam Schefter.",
   "Bernhard Raimann": "Torn hip labrum per Joel A. Erickson; out for the rest of the regular season and facing surgery. Shane Steichen estimated a six-month rehab, per Stephen Holder.",
   "George Holani": "Seahawks plan to designate him to return to practice this week, per Adam Schefter.",
@@ -418,7 +420,7 @@
   "Xavier Worthy": "Ruled out for Saturday night at the Chargers, per Ian Rapoport.",
   "Kyle Pitts": "Limited at Wednesday's Falcons practice, per Around the NFL.",
   "Bucky Irving": "Did not practice again Wednesday, per Around the NFL.",
-  "Brian Thomas Jr.": "Did not participate in Wednesday's practice, per Around the NFL.",
+  "Brian Thomas Jr.": "Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
   "Treylon Burks": "Ruled out for Saturday at Jacksonville, per Dan Quinn via John Keim.",
   "Stefon Diggs": "Questionable due to illness for Saturday at the Jaguars, per Around the NFL and NFL.com.",
   "Audric Estime": "Illness; did not participate in Wednesday's practice, per Underdog NFL.",
@@ -452,9 +454,20 @@
   "Jonathan Mingo": "Placed on season-ending injured reserve by the Cowboys on Wednesday, per ProFootballTalk.",
   "Kaelon Black": "Rookie Kaelon Black becomes the 49ers' lead running back this week with Christian McCaffrey expected to miss the game, per Ian Rapoport.",
   "Daxton Hill": "Inactive for Thursday night against the Ravens, per NFL.com.",
-  "Chidobe Awuzie": "Inactive for Thursday night at Cincinnati, per NFL.com."
+  "Chidobe Awuzie": "Inactive for Thursday night at Cincinnati, per NFL.com.",
+  "Wyatt Milum": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+  "Jessie Bates": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+  "LeQuint Allen": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+  "Ventrell Miller": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report."
  },
  "items": [
+  {
+   "team": "JAX",
+   "tag": "Injury",
+   "text": "Jaguars WR Brian Thomas Jr. (hamstring), OL Wyatt Milum (ankle) and DE Zach Durfee (oblique) are out for Saturday against the Commanders. S Jessie Bates (concussion), CB Travis Hunter (thumb), RB LeQuint Allen (shoulder) and LB Ventrell Miller (knee) are questionable, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31",
+   "url": "https://x.com/ESPNdirocco/status/2138772207367270554"
+  },
   {
    "team": "SF",
    "tag": "Injury",
@@ -6027,9 +6040,9 @@
    "team": "JAX",
    "pos": "WR/CB",
    "game": "2026_17_WAS_JAX",
-   "status": "Limited, Tuesday projected report",
-   "note": "Listed as limited on Tuesday's projected injury report, per Mike Garafolo.",
-   "src": "Mike Garafolo, Dec 29"
+   "status": "Thumb, questionable",
+   "note": "Thumb; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
   },
   {
    "player": "Bijan Robinson",
@@ -6216,9 +6229,9 @@
    "team": "JAX",
    "pos": "WR",
    "game": "2026_17_WAS_JAX",
-   "status": "No practice Wednesday",
-   "note": "Did not participate in Wednesday's practice, per Around the NFL.",
-   "src": "Around the NFL, Dec 30"
+   "status": "Hamstring, out",
+   "note": "Hamstring; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
   },
   {
    "player": "Stefon Diggs",
@@ -6588,6 +6601,51 @@
    "status": "Inactive",
    "note": "Inactive for Thursday night at Cincinnati, per NFL.com.",
    "src": "NFL.com, Dec 31"
+  },
+  {
+   "player": "Wyatt Milum",
+   "team": "JAX",
+   "pos": "G",
+   "game": "2026_17_WAS_JAX",
+   "status": "Ankle, out",
+   "note": "Ankle; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
+  },
+  {
+   "player": "Zach Durfee",
+   "team": "JAX",
+   "pos": "DE",
+   "game": "2026_17_WAS_JAX",
+   "status": "Oblique, out",
+   "note": "Oblique; out for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
+  },
+  {
+   "player": "Jessie Bates",
+   "team": "JAX",
+   "pos": "S",
+   "game": "2026_17_WAS_JAX",
+   "status": "Concussion, questionable",
+   "note": "Concussion; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
+  },
+  {
+   "player": "LeQuint Allen",
+   "team": "JAX",
+   "pos": "RB",
+   "game": "2026_17_WAS_JAX",
+   "status": "Shoulder, questionable",
+   "note": "Shoulder; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
+  },
+  {
+   "player": "Ventrell Miller",
+   "team": "JAX",
+   "pos": "LB",
+   "game": "2026_17_WAS_JAX",
+   "status": "Knee, questionable",
+   "note": "Knee; questionable for Saturday against the Commanders, per Michael DiRocco and the Jaguars' final injury report.",
+   "src": "Michael DiRocco and Jacksonville Jaguars, Dec 31"
   }
  ]
 }
