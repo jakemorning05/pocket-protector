@@ -9,17 +9,17 @@
 |---|---|---|---|---|---|---|---|---|
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.1 | -6.5 | 45.7 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.0 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +16.5 | 49.1 | 44.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +15.5 | 49.1 | 44.5 |
 | IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.6 | 41.5 |
 | LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.9 | +3.5 | 43.9 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.2 | 38.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 38% | -3.2 | +3.5 | 39.2 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 46% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 58% | +3.8 | -3.0 | 53.5 | 53.5 |
 | PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 37.9 | 38.5 |
 | SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 30% | 36% | -6.7 | +3.5 | 45.0 | 45.5 |
-| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 33% | -4.5 | +4.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 66% | +2.5 | -5.5 | 51.5 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 89% | +16.2 | -15.5 | 44.0 | 38.5 |
+| LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 32% | -4.5 | +4.5 | 46.2 | 46.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 67% | +2.5 | -5.5 | 51.5 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 91% | +16.2 | -16.5 | 44.0 | 38.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.3 | 38.5 |
 | HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 61% | +2.9 | -3.5 | 40.3 | 41.5 |
 
