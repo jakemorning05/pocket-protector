@@ -1,5 +1,5 @@
 {
- "asof": "Fri, Jan 1, 6:16 PM ET",
+ "asof": "Fri, Jan 1, 7:15 PM ET",
  "outs": [
   "Puka Nacua",
   "Jake Ferguson",
@@ -325,7 +325,7 @@
   "Jaxson Dart": "Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.",
   "Keeanu Benton": "Placed on IR; out until at least the second round of the playoffs.",
   "Mason McCormick": "Ankle; questionable against the Titans after a full practice Friday, per Alan Saunders.",
-  "Josh Jacobs": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
+  "Josh Jacobs": "Quad; listed as not participating in Friday's walkthrough, per Around the NFL. Matt LaFleur said there's concern about his availability for Monday night, per Rob Demovsky.",
   "Cade Mays": "Ankle, on IR; Campbell does not expect him to play again this season.",
   "T.J. Hockenson": "Chest; upgraded to a full participant Wednesday.",
   "Alex Singleton": "Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.",
@@ -475,7 +475,7 @@
   "Tommy Togiai": "Hip; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
   "Nikko Remigio": "Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson.",
   "Omar Speights": "Officially ruled out for Sunday against the Buccaneers, per Around the NFL.",
-  "Darnell Wright": "Questionable to play against the Lions, per Around the NFL.",
+  "Darnell Wright": "Back; questionable against the Lions after not practicing Thursday or Friday, per the Bears.",
   "Grant Delpit": "Questionable for Sunday against the Colts, per Pro Football Talk.",
   "Kerby Joseph": "Personal; ruled out for Sunday in Chicago against the Bears, per the Lions and Adam Schefter.",
   "Jordan Mailata": "Knee; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.",
@@ -489,6 +489,20 @@
   "Jack Campbell": "Neck; has not played since Nov. 1. Posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL."
  },
  "items": [
+  {
+   "team": "GB",
+   "tag": "Injury",
+   "text": "Packers RB Josh Jacobs (quad) was listed as not participating in Friday's walkthrough, per Around the NFL. Matt LaFleur said earlier Friday that Jacobs wouldn't practice again and that there's concern about his availability for Monday night, per Rob Demovsky.",
+   "src": "Rob Demovsky and Around the NFL, Jan 1",
+   "url": "https://x.com/RobDemovsky/status/2139040242976145525"
+  },
+  {
+   "team": "CHI",
+   "tag": "Injury",
+   "text": "Bears final Week 17 injury report against the Lions: DB Kyler Gordon (hamstring), LB Buddy Johnson (hamstring), RB Kyle Monangai (knee) and TE Sam Roush (kidney) are out. RT Darnell Wright (back), DB Coby Bryant (knee) and RB Zavier Scott (thumb) are questionable, per the Bears.",
+   "src": "Chicago Bears, Jan 1",
+   "url": "https://x.com/BearsPR/status/2139080141783605541"
+  },
   {
    "team": "DET",
    "tag": "Injury",
@@ -6855,9 +6869,9 @@
    "team": "GB",
    "pos": "RB",
    "game": "2026_17_HOU_GB",
-   "status": "Quad, estimated no practice Thursday",
-   "note": "Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.",
-   "src": "Rob Demovsky, Dec 31"
+   "status": "Quad, no practice Friday",
+   "note": "Quad; listed as not participating in Friday's walkthrough, per Around the NFL. Matt LaFleur said there's concern about his availability for Monday night, per Rob Demovsky.",
+   "src": "Rob Demovsky and Around the NFL, Jan 1"
   },
   {
    "player": "Dawson Knox",
@@ -7024,11 +7038,11 @@
   {
    "player": "Darnell Wright",
    "team": "CHI",
-   "pos": "OT",
+   "pos": "RT",
    "game": "2026_17_DET_CHI",
-   "status": "Questionable",
-   "note": "Questionable to play against the Lions, per Around the NFL.",
-   "src": "Around the NFL, Jan 1"
+   "status": "Back, questionable",
+   "note": "Back; questionable against the Lions after not practicing Thursday or Friday, per the Bears.",
+   "src": "Chicago Bears, Jan 1"
   },
   {
    "player": "Grant Delpit",
