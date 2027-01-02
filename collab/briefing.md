@@ -1,4 +1,4 @@
-# Model briefing (updated Fri, Jan 1, 6:16 PM ET)
+# Model briefing (updated Fri, Jan 1, 7:15 PM ET)
 
 - Picking winners this season: 169-70. Betting favorites on the same games: 164-75.
 - Prop test vs. Kalshi (since Week 9): 158-159, -2.62 units at one contract each.
@@ -9,19 +9,19 @@
 |---|---|---|---|---|---|---|---|---|
 | WAS @ JAX | 2027-01-02 16:30 | Jayden Daniels / Trevor Lawrence | 74% | 73% | +8.1 | -6.5 | 45.7 | 43.5 |
 | KC @ LAC | 2027-01-02 20:00 | Patrick Mahomes / Justin Herbert | 22% | 23% | -10.0 | +7.0 | 45.1 | 43.5 |
-| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +16.5 | 49.0 | 44.5 |
-| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.2 | 41.5 |
-| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.9 | +3.5 | 44.0 | 40.5 |
-| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.4 | 38.5 |
+| BUF @ MIA | 2027-01-03 13:00 | Josh Allen / Malik Willis | 14% | 9% | -13.7 | +16.5 | 49.1 | 44.5 |
+| IND @ CLE | 2027-01-03 13:00 | Anthony Richardson / Shedeur Sanders | 57% | 72% | +2.4 | -6.5 | 40.6 | 41.5 |
+| LA @ TB | 2027-01-03 13:00 | Matthew Stafford / Baker Mayfield | 41% | 37% | -2.9 | +3.5 | 43.9 | 40.5 |
+| MIN @ NYJ | 2027-01-03 13:00 | Kirk Cousins / Geno Smith | 40% | 37% | -3.2 | +3.5 | 39.2 | 38.5 |
 | NO @ ATL | 2027-01-03 13:00 | Spencer Rattler / Daniel Jones | 60% | 46% | +3.2 | +2.5 | 46.3 | 45.5 |
 | NYG @ DAL | 2027-01-03 13:00 | J.J. McCarthy / Dak Prescott | 62% | 58% | +3.8 | -3.0 | 53.5 | 53.5 |
-| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 38.1 | 38.5 |
-| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 30% | 36% | -6.7 | +3.5 | 44.9 | 45.5 |
+| PIT @ TEN | 2027-01-03 13:00 | Will Howard / Cam Ward | 42% | 43% | -2.5 | +2.5 | 37.9 | 38.5 |
+| SEA @ CAR | 2027-01-03 13:00 | Sam Darnold / Bryce Young | 30% | 36% | -6.7 | +3.5 | 45.0 | 45.5 |
 | LV @ ARI | 2027-01-03 16:05 | Fernando Mendoza / Carson Beck | 36% | 33% | -4.5 | +4.5 | 46.2 | 46.5 |
-| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 66% | +2.5 | -5.5 | 51.3 | 49.5 |
-| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 90% | +16.2 | -15.5 | 42.8 | 38.5 |
+| DET @ CHI | 2027-01-03 16:25 | Jared Goff / Caleb Williams | 58% | 66% | +2.5 | -5.5 | 51.5 | 49.5 |
+| PHI @ SF | 2027-01-03 16:25 | Tanner McKee / Brock Purdy | 90% | 89% | +16.2 | -15.5 | 44.0 | 38.5 |
 | DEN @ NE | 2027-01-03 20:20 | Bo Nix / Tommy DeVito | 28% | 43% | -7.4 | +2.5 | 38.3 | 38.5 |
-| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 61% | +2.9 | -3.5 | 40.2 | 41.5 |
+| HOU @ GB | 2027-01-04 20:15 | C.J. Stroud / Jordan Love | 59% | 61% | +2.9 | -3.5 | 40.3 | 41.5 |
 
 ## Logged Kalshi props for those games (model chance of YES vs. price)
 
@@ -132,7 +132,7 @@
 - Jaxson Dart: Knee; John Harbaugh says he is not close to returning this season, per Underdog NFL.
 - Keeanu Benton: Placed on IR; out until at least the second round of the playoffs.
 - Mason McCormick: Ankle; questionable against the Titans after a full practice Friday, per Alan Saunders.
-- Josh Jacobs: Listed as an estimated did-not-participate with a quadriceps injury at Thursday's walkthrough, although he looked like he was going to practice during the open portion, per Rob Demovsky and the Packers.
+- Josh Jacobs: Quad; listed as not participating in Friday's walkthrough, per Around the NFL. Matt LaFleur said there's concern about his availability for Monday night, per Rob Demovsky.
 - Cade Mays: Ankle, on IR; Campbell does not expect him to play again this season.
 - T.J. Hockenson: Chest; upgraded to a full participant Wednesday.
 - Alex Singleton: Ankle; clean-up procedure, likely out for the rest of the regular season, could return for the playoffs.
@@ -282,7 +282,7 @@
 - Tommy Togiai: Hip; Texans are placing him on injured reserve, per a source via Aaron Wilson.
 - Nikko Remigio: Concussion; Texans are placing him on injured reserve, per a source via Aaron Wilson.
 - Omar Speights: Officially ruled out for Sunday against the Buccaneers, per Around the NFL.
-- Darnell Wright: Questionable to play against the Lions, per Around the NFL.
+- Darnell Wright: Back; questionable against the Lions after not practicing Thursday or Friday, per the Bears.
 - Grant Delpit: Questionable for Sunday against the Colts, per Pro Football Talk.
 - Kerby Joseph: Personal; ruled out for Sunday in Chicago against the Bears, per the Lions and Adam Schefter.
 - Jordan Mailata: Knee; ruled out for Sunday at the 49ers, per the Eagles via Tim McManus.
@@ -297,6 +297,8 @@
 
 ## Recent headlines
 
+- GB: Packers RB Josh Jacobs (quad) was listed as not participating in Friday's walkthrough, per Around the NFL. Matt LaFleur said earlier Friday that Jacobs wouldn't practice again and that there's concern about his availability for Monday night, per Rob Demovsky. (Rob Demovsky and Around the NFL, Jan 1)
+- CHI: Bears final Week 17 injury report against the Lions: DB Kyler Gordon (hamstring), LB Buddy Johnson (hamstring), RB Kyle Monangai (knee) and TE Sam Roush (kidney) are out. RT Darnell Wright (back), DB Coby Bryant (knee) and RB Zavier Scott (thumb) are questionable, per the Bears. (Chicago Bears, Jan 1)
 - DET: Lions LB Jack Campbell, who has not played since Nov. 1 when he suffered a neck injury, posted on Instagram that he has full movement and mobility in all extremities and is now working on rebuilding his strength, per Adam Schefter and Around the NFL. (Adam Schefter and Around the NFL, Jan 1)
 - SF: With Christian McCaffrey ruled out for Sunday's game against the Eagles, 49ers rookie RB Kaelon Black will make his first NFL start, per Adam Schefter. The 49ers ruled out five players and listed five as questionable, per Pro Football Talk. (Adam Schefter and Pro Football Talk, Jan 1)
 - SF: 49ers officially ruled out RB Christian McCaffrey, WR Mike Evans and WR Deebo Samuel for Sunday's game against the Eagles, per Adam Schefter. Coach Kyle Shanahan calls McCaffrey week-to-week, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
@@ -307,8 +309,6 @@
 - ATL: Former Falcons first-round pick James Pearce Jr. cleared waivers today and is now a free agent, per a source via Adam Schefter. (Adam Schefter, Jan 1)
 - SEA: Seahawks RB Zach Charbonnet has cleared concussion protocol and is cleared to play, but Josh Jobe and DeMarcus Lawrence are ruled out, per Pro Football Talk. (Pro Football Talk, Jan 1)
 - NYG: The New York Giants claimed QB Carson Wentz off waivers from the Minnesota Vikings, per a source via Adam Schefter. Wentz gives the Giants an experienced option behind Jameis Winston and has spent time with offensive coordinator Matt Nagy, per Ian Rapoport. (Adam Schefter and Ian Rapoport, Jan 1)
-- DET: Lions have ruled out safeties Brian Branch (concussion) and Kerby Joseph (personal) for Sunday in Chicago against the Bears, per Adam Schefter and the Lions. RB Jahmyr Gibbs (ankle) is officially questionable, per the Lions. (Adam Schefter and Detroit Lions, Jan 1)
-- PHI: Eagles have ruled out LT Jordan Mailata (knee), WR DeVonta Smith (calf), CB Quinyon Mitchell (shoulder), Kenny Moore II (foot) and RB Will Shipley (abdomen) for Sunday at the 49ers. DT Jalen Carter (hand/neck) is doubtful, per the Eagles via Tim McManus. (Tim McManus, Jan 1)
 
 Known model weak spots: backups who inherit a starter's carries are underprojected; running back props ignore game
 script (trailing teams run less); very low receiving lines (10-15 yards) are overrated for YES; no weather inputs.
