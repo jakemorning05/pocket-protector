@@ -1,5 +1,5 @@
 {
- "asof": "Sat, Jan 2, 1:12 AM ET",
+ "asof": "Sat, Jan 2, 8:40 AM ET",
  "week": 17,
  "proposals": [
   {
@@ -42,12 +42,13 @@
    "name": "Jameis Winston",
    "through_week": 18,
    "why": [
+    "official Week 17 injury report: Out (Thumb)",
     "news watch: Injured reserve — Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero. (Tom Pelissero, Jan 1)",
     "news flag: Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero.",
     "news: listed out — To make room for Carson Wentz, the Giants placed QB J.J. McCarthy on injured reserve. He's out at least four games, per Tom Pelissero. (Tom Pelissero, Jan 1)"
    ],
    "how": "the other QB with the most pass attempts this season (171)",
-   "source": "Auto-proposal Jan 2: J.J. McCarthy — news watch: Injured reserve — Thumb; placed on injured reserve to make room for Carson Wentz. Out at least four games, per Tom Pelissero. (Tom Pelissero, Jan 1); Jameis Winston is the other QB with the most pass attempts this season (171) (long-term)",
+   "source": "Auto-proposal Jan 2: J.J. McCarthy — official Week 17 injury report: Out (Thumb); Jameis Winston is the other QB with the most pass attempts this season (171) (long-term)",
    "branch": "qb/nyg-wk17-jameis-winston"
   },
   {

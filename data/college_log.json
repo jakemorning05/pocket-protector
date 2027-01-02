@@ -3031,7 +3031,11 @@
   "p": 0.695,
   "pick": "Notre Dame",
   "line": -10.0,
-  "logged": "Tue Dec 29, 2:34 AM ET"
+  "logged": "Tue Dec 29, 2:34 AM ET",
+  "as": 21,
+  "hs": 34,
+  "result": "win",
+  "ats": "loss"
  },
  {
   "id": 401874342,
@@ -3043,7 +3047,11 @@
   "p": 0.812,
   "pick": "Georgia",
   "line": -17.5,
-  "logged": "Tue Dec 29, 8:37 AM ET"
+  "logged": "Tue Dec 29, 8:37 AM ET",
+  "as": 15,
+  "hs": 31,
+  "result": "win",
+  "ats": "win"
  },
  {
   "id": 401874321,
